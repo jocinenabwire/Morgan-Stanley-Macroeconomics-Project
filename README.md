@@ -59,6 +59,8 @@ The selected Morgan Stanley Y-9C source data cover 2009Q1–2026Q3 (71 quarters)
 
 The approved target-only split is in `data_splits/`: 62 training quarters through 2024Q2 and the latest nine Y-9C outcome quarters from 2024Q3–2026Q3. Macro and balance-sheet predictors are not included yet; see [SPLIT_SPEC.md](data_splits/SPLIT_SPEC.md) before using these files for model evaluation.
 
+The [OLS timing and training backtest note](OLS_TRAINING_TIMING.md) documents the corrected predictor alignment, the four selected formulas, and how to reproduce their comparison against the last observed PPNR benchmark.
+
 ### Timeline
 •	Week 4: Data analysis: Finalize the construction and scaling of the selected Morgan Stanley PPNR components and macroeconomic variables. Conduct descriptive analysis, correlations and preliminary time-series diagnostics.
 
