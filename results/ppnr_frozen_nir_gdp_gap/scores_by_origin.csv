@@ -1,0 +1,481 @@
+"Model","GDP_Path","Origin","APE","AE_USD_bn"
+"2% trend gap level","Projected","2017 Q2",5.76042436083467,0.493630750610309
+"2% trend gap level + quarterly change","Projected","2017 Q2",6.82213555406103,0.56518507262877
+"2% trend gap level + year-on-year change","Projected","2017 Q2",10.0253696648135,0.815356204690452
+"2% trend gap quarterly change","Projected","2017 Q2",5.82037947923842,0.495494780342371
+"2% trend gap year-on-year change","Projected","2017 Q2",5.76635627844643,0.492034537899762
+"Eight-quarter blend","Projected","2017 Q2",6.51339814585595,0.562888860802507
+"Frozen cycle model","Projected","2017 Q2",5.86024773018192,0.505136062196518
+"GDP year-on-year growth less 2%","Projected","2017 Q2",5.93954111597231,0.512508293333817
+"HP gap level","Projected","2017 Q2",6.64826709623439,0.550912297723383
+"HP gap level + quarterly change","Projected","2017 Q2",6.43941971684361,0.536687900884829
+"HP gap level + year-on-year change","Projected","2017 Q2",9.2032309631834,0.744530588582041
+"HP gap quarterly change","Projected","2017 Q2",6.27240128626264,0.541780941033645
+"HP gap year-on-year change","Projected","2017 Q2",5.75903872793227,0.490680913432455
+"2% trend gap level","Realized diagnostic","2017 Q2",8.40424575738878,0.690853464910569
+"2% trend gap level + quarterly change","Realized diagnostic","2017 Q2",16.6664130651444,1.36401957440467
+"2% trend gap level + year-on-year change","Realized diagnostic","2017 Q2",25.8115145318975,2.11103337282173
+"2% trend gap quarterly change","Realized diagnostic","2017 Q2",6.03959195956084,0.522419585511084
+"2% trend gap year-on-year change","Realized diagnostic","2017 Q2",5.76521460937326,0.495567833886898
+"GDP year-on-year growth less 2%","Realized diagnostic","2017 Q2",5.88008183534938,0.506206824393783
+"HP gap level","Realized diagnostic","2017 Q2",6.78716261112597,0.564456914942719
+"HP gap level + quarterly change","Realized diagnostic","2017 Q2",6.56665415386053,0.549489582590775
+"HP gap level + year-on-year change","Realized diagnostic","2017 Q2",9.42386564696043,0.766110561260739
+"HP gap quarterly change","Realized diagnostic","2017 Q2",6.23101510199842,0.53850080473828
+"HP gap year-on-year change","Realized diagnostic","2017 Q2",5.77783824388734,0.49209137562658
+"2% trend gap level","Projected","2017 Q3",10.4027941878268,0.909072203218681
+"2% trend gap level + quarterly change","Projected","2017 Q3",10.1548020262664,0.886891013657938
+"2% trend gap level + year-on-year change","Projected","2017 Q3",6.80976773157308,0.582311497197955
+"2% trend gap quarterly change","Projected","2017 Q3",8.37809963067082,0.730201336823342
+"2% trend gap year-on-year change","Projected","2017 Q3",6.73051766774161,0.582021501102456
+"Eight-quarter blend","Projected","2017 Q3",7.6550338804701,0.66625080628788
+"Frozen cycle model","Projected","2017 Q3",8.15795202135972,0.710683739472778
+"GDP year-on-year growth less 2%","Projected","2017 Q3",8.3578050610499,0.728394352092223
+"HP gap level","Projected","2017 Q3",6.6128661733789,0.563045234593504
+"HP gap level + quarterly change","Projected","2017 Q3",6.73032878108955,0.567744099419325
+"HP gap level + year-on-year change","Projected","2017 Q3",8.0360727273038,0.667777457337739
+"HP gap quarterly change","Projected","2017 Q3",7.17593569909292,0.623602141505658
+"HP gap year-on-year change","Projected","2017 Q3",6.67407874767889,0.576734017154893
+"2% trend gap level","Realized diagnostic","2017 Q3",10.8847833673875,0.907981354351909
+"2% trend gap level + quarterly change","Realized diagnostic","2017 Q3",13.6518090111138,1.14038653330049
+"2% trend gap level + year-on-year change","Realized diagnostic","2017 Q3",20.1999977487764,1.69185066725268
+"2% trend gap quarterly change","Realized diagnostic","2017 Q3",8.08936687621596,0.704420487935517
+"2% trend gap year-on-year change","Realized diagnostic","2017 Q3",7.03502250875521,0.611077264609629
+"GDP year-on-year growth less 2%","Realized diagnostic","2017 Q3",8.1438329439065,0.709161810782789
+"HP gap level","Realized diagnostic","2017 Q3",6.67745920432373,0.570653323529816
+"HP gap level + quarterly change","Realized diagnostic","2017 Q3",6.72917370071201,0.569757005479768
+"HP gap level + year-on-year change","Realized diagnostic","2017 Q3",8.37048973541642,0.701244619151965
+"HP gap quarterly change","Realized diagnostic","2017 Q3",7.21074553692116,0.626362190577195
+"HP gap year-on-year change","Realized diagnostic","2017 Q3",6.69447100671499,0.578411217562618
+"2% trend gap level","Projected","2017 Q4",7.19586549579413,0.609850130495892
+"2% trend gap level + quarterly change","Projected","2017 Q4",8.53676660716433,0.706782927718424
+"2% trend gap level + year-on-year change","Projected","2017 Q4",14.2744289485751,1.17737404220906
+"2% trend gap quarterly change","Projected","2017 Q4",7.17021669080786,0.621931861792228
+"2% trend gap year-on-year change","Projected","2017 Q4",6.98664843515814,0.596523622539013
+"Eight-quarter blend","Projected","2017 Q4",6.96875586920859,0.60020490071672
+"Frozen cycle model","Projected","2017 Q4",7.27558785316102,0.631756426417453
+"GDP year-on-year growth less 2%","Projected","2017 Q4",6.96885539563559,0.600634078996942
+"HP gap level","Projected","2017 Q4",7.53164015666328,0.630159782844562
+"HP gap level + quarterly change","Projected","2017 Q4",7.64086429414184,0.637561930557115
+"HP gap level + year-on-year change","Projected","2017 Q4",7.71689812778345,0.643808372638448
+"HP gap quarterly change","Projected","2017 Q4",6.93770953978005,0.599519971952017
+"HP gap year-on-year change","Projected","2017 Q4",7.01545261202018,0.597175465651012
+"2% trend gap level","Realized diagnostic","2017 Q4",15.9762539551909,1.32009231088703
+"2% trend gap level + quarterly change","Realized diagnostic","2017 Q4",22.6215211493355,1.87201449471907
+"2% trend gap level + year-on-year change","Realized diagnostic","2017 Q4",29.0265925167078,2.4045675591368
+"2% trend gap quarterly change","Realized diagnostic","2017 Q4",7.30390433496891,0.634492955686875
+"2% trend gap year-on-year change","Realized diagnostic","2017 Q4",6.93652798305983,0.595768502459342
+"GDP year-on-year growth less 2%","Realized diagnostic","2017 Q4",7.94334931402024,0.69664568802551
+"HP gap level","Realized diagnostic","2017 Q4",8.91249364934699,0.74450371399876
+"HP gap level + quarterly change","Realized diagnostic","2017 Q4",9.073016278776,0.757046254668291
+"HP gap level + year-on-year change","Realized diagnostic","2017 Q4",8.56302757256098,0.713426026499294
+"HP gap quarterly change","Realized diagnostic","2017 Q4",6.96433250019241,0.602061506387708
+"HP gap year-on-year change","Realized diagnostic","2017 Q4",7.01998183549208,0.597786386335204
+"2% trend gap level","Projected","2018 Q1",18.3931854239756,1.51374377375714
+"2% trend gap level + quarterly change","Projected","2018 Q1",26.0854430086539,2.15370125586835
+"2% trend gap level + year-on-year change","Projected","2018 Q1",30.2495641875651,2.53485460634265
+"2% trend gap quarterly change","Projected","2018 Q1",12.3742644227307,1.04851702813435
+"2% trend gap year-on-year change","Projected","2018 Q1",11.6850098828296,0.99670865482453
+"Eight-quarter blend","Projected","2018 Q1",9.45514851161593,0.828331446878319
+"Frozen cycle model","Projected","2018 Q1",12.0124289328854,1.02071534505967
+"GDP year-on-year growth less 2%","Projected","2018 Q1",12.0036487531791,1.0201350005749
+"HP gap level","Projected","2018 Q1",12.1643772854006,1.0330253339888
+"HP gap level + quarterly change","Projected","2018 Q1",12.4030413090476,1.05168836544056
+"HP gap level + year-on-year change","Projected","2018 Q1",14.1048753690439,1.18482095183644
+"HP gap quarterly change","Projected","2018 Q1",12.1467820380367,1.0312142613469
+"HP gap year-on-year change","Projected","2018 Q1",14.0921537169013,1.18337156880255
+"2% trend gap level","Realized diagnostic","2018 Q1",29.663455323408,2.48390663382955
+"2% trend gap level + quarterly change","Realized diagnostic","2018 Q1",42.0317672629858,3.59027952834363
+"2% trend gap level + year-on-year change","Realized diagnostic","2018 Q1",45.7078346411815,3.92218720597635
+"2% trend gap quarterly change","Realized diagnostic","2018 Q1",12.0285927717105,1.02001098553778
+"2% trend gap year-on-year change","Realized diagnostic","2018 Q1",12.2081458214034,1.0372251040645
+"GDP year-on-year growth less 2%","Realized diagnostic","2018 Q1",12.131695034781,1.03025086057279
+"HP gap level","Realized diagnostic","2018 Q1",14.498999844446,1.19501264124252
+"HP gap level + quarterly change","Realized diagnostic","2018 Q1",14.7277025201112,1.21556065872051
+"HP gap level + year-on-year change","Realized diagnostic","2018 Q1",16.0136091291674,1.31504488291323
+"HP gap quarterly change","Realized diagnostic","2018 Q1",12.1125188122501,1.03022827145389
+"HP gap year-on-year change","Realized diagnostic","2018 Q1",13.6425153566177,1.14962464105001
+"2% trend gap level","Projected","2018 Q2",14.1685760022975,1.1979196213347
+"2% trend gap level + quarterly change","Projected","2018 Q2",20.4363733850958,1.70428947162977
+"2% trend gap level + year-on-year change","Projected","2018 Q2",25.0093411409706,2.13072233271598
+"2% trend gap quarterly change","Projected","2018 Q2",9.87201877649224,0.854160938069665
+"2% trend gap year-on-year change","Projected","2018 Q2",9.65592729780418,0.845064071497627
+"Eight-quarter blend","Projected","2018 Q2",9.52254121824522,0.842320353626028
+"Frozen cycle model","Projected","2018 Q2",9.71692508804476,0.845977231975614
+"GDP year-on-year growth less 2%","Projected","2018 Q2",9.71586876937717,0.846027874653735
+"HP gap level","Projected","2018 Q2",9.13296715035724,0.807660054453371
+"HP gap level + quarterly change","Projected","2018 Q2",9.18694346396728,0.810336573119696
+"HP gap level + year-on-year change","Projected","2018 Q2",9.87597910819751,0.852487604310137
+"HP gap quarterly change","Projected","2018 Q2",9.74557166498619,0.847598104973739
+"HP gap year-on-year change","Projected","2018 Q2",10.5384279722432,0.904591900793849
+"2% trend gap level","Realized diagnostic","2018 Q2",17.4578659736899,1.43270260358099
+"2% trend gap level + quarterly change","Realized diagnostic","2018 Q2",29.0901325321012,2.50412350046236
+"2% trend gap level + year-on-year change","Realized diagnostic","2018 Q2",32.1604258720927,2.78195764908041
+"2% trend gap quarterly change","Realized diagnostic","2018 Q2",9.77565507992666,0.848317641991854
+"2% trend gap year-on-year change","Realized diagnostic","2018 Q2",9.89301021493906,0.863749760170236
+"GDP year-on-year growth less 2%","Realized diagnostic","2018 Q2",9.77385719247319,0.851290843630006
+"HP gap level","Realized diagnostic","2018 Q2",15.392177836372,1.33949210695123
+"HP gap level + quarterly change","Realized diagnostic","2018 Q2",15.0673827910357,1.30680085150003
+"HP gap level + year-on-year change","Realized diagnostic","2018 Q2",16.3622313667442,1.41041350788936
+"HP gap quarterly change","Realized diagnostic","2018 Q2",10.0295175196402,0.877061676146852
+"HP gap year-on-year change","Realized diagnostic","2018 Q2",10.5981619067139,0.91980153682065
+"2% trend gap level","Projected","2018 Q3",9.37525458224366,0.872783552506823
+"2% trend gap level + quarterly change","Projected","2018 Q3",9.83385845392308,0.89039189874962
+"2% trend gap level + year-on-year change","Projected","2018 Q3",11.6573908074179,0.998759615379056
+"2% trend gap quarterly change","Projected","2018 Q3",10.8277871233852,1.0760858505198
+"2% trend gap year-on-year change","Projected","2018 Q3",11.453387471898,1.14421421289784
+"Eight-quarter blend","Projected","2018 Q3",10.4466141316053,1.02266842054972
+"Frozen cycle model","Projected","2018 Q3",10.3657692915487,1.02091499548022
+"GDP year-on-year growth less 2%","Projected","2018 Q3",10.4621242857022,1.03292892574697
+"HP gap level","Projected","2018 Q3",10.3771619253777,1.02604141876907
+"HP gap level + quarterly change","Projected","2018 Q3",10.2352660138188,1.00347566350683
+"HP gap level + year-on-year change","Projected","2018 Q3",9.49967716229096,0.899234135308948
+"HP gap quarterly change","Projected","2018 Q3",10.2969435600431,1.00971040715522
+"HP gap year-on-year change","Projected","2018 Q3",9.83056268748893,0.94333512239277
+"2% trend gap level","Realized diagnostic","2018 Q3",12.1429809086403,1.09378342997512
+"2% trend gap level + quarterly change","Realized diagnostic","2018 Q3",11.9276483238648,1.04514274476242
+"2% trend gap level + year-on-year change","Realized diagnostic","2018 Q3",13.1918685270603,1.09282942440727
+"2% trend gap quarterly change","Realized diagnostic","2018 Q3",11.3148126236484,1.12053466667694
+"2% trend gap year-on-year change","Realized diagnostic","2018 Q3",11.8259519224912,1.17749505256803
+"GDP year-on-year growth less 2%","Realized diagnostic","2018 Q3",11.1890356900995,1.10862592169449
+"HP gap level","Realized diagnostic","2018 Q3",14.2650691069049,1.33418635187931
+"HP gap level + quarterly change","Realized diagnostic","2018 Q3",15.4861183829529,1.4663445818008
+"HP gap level + year-on-year change","Realized diagnostic","2018 Q3",16.1091091799048,1.48099295117211
+"HP gap quarterly change","Realized diagnostic","2018 Q3",11.5627707529172,1.13822511072777
+"HP gap year-on-year change","Realized diagnostic","2018 Q3",12.0583251068731,1.18678496408846
+"2% trend gap level","Projected","2018 Q4",15.0682998213272,1.66413827857453
+"2% trend gap level + quarterly change","Projected","2018 Q4",14.5938515506887,1.61207358731925
+"2% trend gap level + year-on-year change","Projected","2018 Q4",9.24453743359094,1.01157981300169
+"2% trend gap quarterly change","Projected","2018 Q4",17.7131757926659,1.94350113090166
+"2% trend gap year-on-year change","Projected","2018 Q4",16.3623165299985,1.80507079498617
+"Eight-quarter blend","Projected","2018 Q4",17.5970507374113,1.93720301114791
+"Frozen cycle model","Projected","2018 Q4",16.9162863764559,1.862851492873
+"GDP year-on-year growth less 2%","Projected","2018 Q4",16.4666428926891,1.81669002748516
+"HP gap level","Projected","2018 Q4",16.5254966455255,1.82520801219879
+"HP gap level + quarterly change","Projected","2018 Q4",15.9938228185962,1.76902531112073
+"HP gap level + year-on-year change","Projected","2018 Q4",14.614434465716,1.61049931467754
+"HP gap quarterly change","Projected","2018 Q4",16.6774070718921,1.83937378796634
+"HP gap year-on-year change","Projected","2018 Q4",16.1683029113005,1.78280633530992
+"2% trend gap level","Realized diagnostic","2018 Q4",16.3263968788061,1.79814676780217
+"2% trend gap level + quarterly change","Realized diagnostic","2018 Q4",15.7685879468727,1.73863650139227
+"2% trend gap level + year-on-year change","Realized diagnostic","2018 Q4",9.83683293137702,1.06328657875489
+"2% trend gap quarterly change","Realized diagnostic","2018 Q4",17.9000653784732,1.96448196346961
+"2% trend gap year-on-year change","Realized diagnostic","2018 Q4",16.2364793643755,1.78959459509254
+"GDP year-on-year growth less 2%","Realized diagnostic","2018 Q4",15.245097451834,1.68127278913033
+"HP gap level","Realized diagnostic","2018 Q4",9.97586533504524,1.00763461108321
+"HP gap level + quarterly change","Realized diagnostic","2018 Q4",10.8126289471259,1.12349908008981
+"HP gap level + year-on-year change","Realized diagnostic","2018 Q4",10.1391368836665,1.0053837702499
+"HP gap quarterly change","Realized diagnostic","2018 Q4",17.965932588267,1.96708104559063
+"HP gap year-on-year change","Realized diagnostic","2018 Q4",18.8911594361199,2.08015085130789
+"2% trend gap level","Projected","2019 Q1",12.7593261996613,1.44945383886432
+"2% trend gap level + quarterly change","Projected","2019 Q1",10.9236118684734,1.21927339831859
+"2% trend gap level + year-on-year change","Projected","2019 Q1",11.013028435377,1.03853950701886
+"2% trend gap quarterly change","Projected","2019 Q1",10.9425078330223,1.22622383659887
+"2% trend gap year-on-year change","Projected","2019 Q1",9.15507786227229,0.917036827264085
+"Eight-quarter blend","Projected","2019 Q1",15.4465773622844,1.77984526545125
+"Frozen cycle model","Projected","2019 Q1",12.305374932795,1.3958945996285
+"GDP year-on-year growth less 2%","Projected","2019 Q1",10.2944229378289,1.14357915230136
+"HP gap level","Projected","2019 Q1",11.0430206319396,1.23371162161135
+"HP gap level + quarterly change","Projected","2019 Q1",10.7834269645649,1.18674874200183
+"HP gap level + year-on-year change","Projected","2019 Q1",9.71277157298286,1.05477084393682
+"HP gap quarterly change","Projected","2019 Q1",12.3265459764846,1.39868436764534
+"HP gap year-on-year change","Projected","2019 Q1",12.2322774593286,1.38731107647525
+"2% trend gap level","Realized diagnostic","2019 Q1",14.7499337227134,1.65959328502461
+"2% trend gap level + quarterly change","Realized diagnostic","2019 Q1",13.6262225926672,1.51145288897871
+"2% trend gap level + year-on-year change","Realized diagnostic","2019 Q1",11.6824137502042,1.09782184848333
+"2% trend gap quarterly change","Realized diagnostic","2019 Q1",11.4401217476302,1.27818300904495
+"2% trend gap year-on-year change","Realized diagnostic","2019 Q1",8.6491582094736,0.867442339352189
+"GDP year-on-year growth less 2%","Realized diagnostic","2019 Q1",7.22035309021251,0.739230161236831
+"HP gap level","Realized diagnostic","2019 Q1",14.6097353433201,1.51947447681336
+"HP gap level + quarterly change","Realized diagnostic","2019 Q1",16.6272027035029,1.76479455733009
+"HP gap level + year-on-year change","Realized diagnostic","2019 Q1",15.0629636666705,1.56630496287226
+"HP gap quarterly change","Realized diagnostic","2019 Q1",12.2305410020948,1.38905447864797
+"HP gap year-on-year change","Realized diagnostic","2019 Q1",12.5575520878152,1.42442410691215
+"2% trend gap level","Projected","2019 Q2",13.7976059296581,1.59637358234526
+"2% trend gap level + quarterly change","Projected","2019 Q2",15.6424170324053,1.82052809498289
+"2% trend gap level + year-on-year change","Projected","2019 Q2",9.65793194812376,1.07598334386244
+"2% trend gap quarterly change","Projected","2019 Q2",14.4458599810637,1.67529716240964
+"2% trend gap year-on-year change","Projected","2019 Q2",9.99418272605179,1.12501149093137
+"Eight-quarter blend","Projected","2019 Q2",20.2773980826307,2.37278965060066
+"Frozen cycle model","Projected","2019 Q2",13.4587010967771,1.55526377651097
+"GDP year-on-year growth less 2%","Projected","2019 Q2",12.0726628808813,1.38572873815124
+"HP gap level","Projected","2019 Q2",12.8928291640947,1.48362561766592
+"HP gap level + quarterly change","Projected","2019 Q2",12.0485511881969,1.37965614692474
+"HP gap level + year-on-year change","Projected","2019 Q2",12.2542465245731,1.40640684659543
+"HP gap quarterly change","Projected","2019 Q2",13.0375279705783,1.5037773015693
+"HP gap year-on-year change","Projected","2019 Q2",14.1689689146119,1.64027762528605
+"2% trend gap level","Realized diagnostic","2019 Q2",12.7773120538321,1.47973221179024
+"2% trend gap level + quarterly change","Realized diagnostic","2019 Q2",14.4189068134236,1.65799845370803
+"2% trend gap level + year-on-year change","Realized diagnostic","2019 Q2",8.09467586302761,0.877243236670735
+"2% trend gap quarterly change","Realized diagnostic","2019 Q2",15.5854492493608,1.78819584160071
+"2% trend gap year-on-year change","Realized diagnostic","2019 Q2",8.04705092578092,0.873978898071435
+"GDP year-on-year growth less 2%","Realized diagnostic","2019 Q2",9.12686456218439,1.01841634506711
+"HP gap level","Realized diagnostic","2019 Q2",8.11999448413642,0.853998594421341
+"HP gap level + quarterly change","Realized diagnostic","2019 Q2",8.13356963458121,0.865386486552288
+"HP gap level + year-on-year change","Realized diagnostic","2019 Q2",7.80531906975304,0.808927249265162
+"HP gap quarterly change","Realized diagnostic","2019 Q2",14.2234179987458,1.61826872873716
+"HP gap year-on-year change","Realized diagnostic","2019 Q2",12.2295247112983,1.41727740344698
+"2% trend gap level","Projected","2019 Q3",11.8538123499354,1.36957550569937
+"2% trend gap level + quarterly change","Projected","2019 Q3",14.4112282396731,1.67627087827883
+"2% trend gap level + year-on-year change","Projected","2019 Q3",15.2295931815768,1.7739729419929
+"2% trend gap quarterly change","Projected","2019 Q3",15.0167441142352,1.74999490414778
+"2% trend gap year-on-year change","Projected","2019 Q3",14.6271434932459,1.70295960939523
+"Eight-quarter blend","Projected","2019 Q3",24.0268078154007,2.83165299419568
+"Frozen cycle model","Projected","2019 Q3",13.1964393794705,1.53145258631946
+"GDP year-on-year growth less 2%","Projected","2019 Q3",13.5464575719858,1.57347849250394
+"HP gap level","Projected","2019 Q3",13.414017658803,1.55767442400751
+"HP gap level + quarterly change","Projected","2019 Q3",13.4429440482037,1.56124553528762
+"HP gap level + year-on-year change","Projected","2019 Q3",14.1093964661895,1.64139444697321
+"HP gap quarterly change","Projected","2019 Q3",13.0797206850954,1.51744628986494
+"HP gap year-on-year change","Projected","2019 Q3",14.0784564780995,1.63767556248236
+"2% trend gap level","Realized diagnostic","2019 Q3",7.40752873089684,0.811379762347556
+"2% trend gap level + quarterly change","Realized diagnostic","2019 Q3",6.50674159157003,0.724839277362944
+"2% trend gap level + year-on-year change","Realized diagnostic","2019 Q3",10.1835651226117,1.1701743549993
+"2% trend gap quarterly change","Realized diagnostic","2019 Q3",16.1558379093373,1.85874278015763
+"2% trend gap year-on-year change","Realized diagnostic","2019 Q3",15.6988543390887,1.82463644589728
+"GDP year-on-year growth less 2%","Realized diagnostic","2019 Q3",14.8379319292407,1.72256704378105
+"HP gap level","Realized diagnostic","2019 Q3",11.6785889281477,1.34765697390368
+"HP gap level + quarterly change","Realized diagnostic","2019 Q3",10.0056285370787,1.1467350812506
+"HP gap level + year-on-year change","Realized diagnostic","2019 Q3",13.266167539752,1.54676632599683
+"HP gap quarterly change","Realized diagnostic","2019 Q3",13.6330296072851,1.56953156729494
+"HP gap year-on-year change","Realized diagnostic","2019 Q3",12.866515421852,1.49526964984557
+"2% trend gap level","Projected","2019 Q4",23.271955652572,2.76914724628626
+"2% trend gap level + quarterly change","Projected","2019 Q4",22.5228787287974,2.67824130282882
+"2% trend gap level + year-on-year change","Projected","2019 Q4",17.900485352458,2.11720370436802
+"2% trend gap quarterly change","Projected","2019 Q4",21.7120069809138,2.57981481206661
+"2% trend gap year-on-year change","Projected","2019 Q4",17.9286999344321,2.1206288480126
+"Eight-quarter blend","Projected","2019 Q4",24.3957788900814,2.9045792130368
+"Frozen cycle model","Projected","2019 Q4",22.5758018030885,2.68462547561931
+"GDP year-on-year growth less 2%","Projected","2019 Q4",21.6667746126508,2.57470873437382
+"HP gap level","Projected","2019 Q4",25.7990496586754,3.07620339093596
+"HP gap level + quarterly change","Projected","2019 Q4",26.3928363205913,3.14816588375658
+"HP gap level + year-on-year change","Projected","2019 Q4",25.2409130177926,3.009281529385
+"HP gap quarterly change","Projected","2019 Q4",22.5769326678409,2.68477571715401
+"HP gap year-on-year change","Projected","2019 Q4",23.5824187260635,2.80644298349671
+"2% trend gap level","Realized diagnostic","2019 Q4",19.4385148582918,2.31766965555955
+"2% trend gap level + quarterly change","Realized diagnostic","2019 Q4",19.2696022961538,2.30373853288874
+"2% trend gap level + year-on-year change","Realized diagnostic","2019 Q4",13.615471426408,1.60440494551673
+"2% trend gap quarterly change","Realized diagnostic","2019 Q4",21.0568233271362,2.51584393606628
+"2% trend gap year-on-year change","Realized diagnostic","2019 Q4",13.5853906954391,1.60063200278259
+"GDP year-on-year growth less 2%","Realized diagnostic","2019 Q4",15.001290513626,1.78087197518635
+"HP gap level","Realized diagnostic","2019 Q4",12.4716510186096,1.44189580188008
+"HP gap level + quarterly change","Realized diagnostic","2019 Q4",10.5255527287406,1.21132210045138
+"HP gap level + year-on-year change","Realized diagnostic","2019 Q4",8.81848708697924,0.980522488028438
+"HP gap quarterly change","Realized diagnostic","2019 Q4",22.5115882908944,2.67888029267452
+"HP gap year-on-year change","Realized diagnostic","2019 Q4",21.8594279897748,2.61360574950807
+"2% trend gap level","Projected","2020 Q1",27.841964520402,3.31225831989439
+"2% trend gap level + quarterly change","Projected","2020 Q1",26.7114477396331,3.18015159137555
+"2% trend gap level + year-on-year change","Projected","2020 Q1",21.2948420350341,2.54469033839366
+"2% trend gap quarterly change","Projected","2020 Q1",26.5935682609368,3.16638194098329
+"2% trend gap year-on-year change","Projected","2020 Q1",22.1826806469537,2.64850857675047
+"Eight-quarter blend","Projected","2020 Q1",28.7344043614757,3.4169713450928
+"Frozen cycle model","Projected","2020 Q1",27.5034718416575,3.2727243513404
+"GDP year-on-year growth less 2%","Projected","2020 Q1",27.0692246726007,3.22136460908807
+"HP gap level","Projected","2020 Q1",29.759203890636,3.53629871105374
+"HP gap level + quarterly change","Projected","2020 Q1",30.3349466923322,3.60369957685964
+"HP gap level + year-on-year change","Projected","2020 Q1",29.2775606496126,3.48086659468695
+"HP gap quarterly change","Projected","2020 Q1",27.518920302171,3.27454556145807
+"HP gap year-on-year change","Projected","2020 Q1",28.1152093133629,3.343863142731
+"2% trend gap level","Realized diagnostic","2020 Q1",26.316210735791,3.13446918469881
+"2% trend gap level + quarterly change","Realized diagnostic","2020 Q1",25.6719388336749,3.06914573790382
+"2% trend gap level + year-on-year change","Realized diagnostic","2020 Q1",17.8835806152175,2.15100382195498
+"2% trend gap quarterly change","Realized diagnostic","2020 Q1",25.9513079776781,3.10196478193506
+"2% trend gap year-on-year change","Realized diagnostic","2020 Q1",16.4716201944768,1.97984168223703
+"GDP year-on-year growth less 2%","Realized diagnostic","2020 Q1",18.0806718025051,2.16876884515291
+"HP gap level","Realized diagnostic","2020 Q1",14.5639708273165,1.72386899673234
+"HP gap level + quarterly change","Realized diagnostic","2020 Q1",11.2916414217252,1.34793054980666
+"HP gap level + year-on-year change","Realized diagnostic","2020 Q1",9.9673467532085,1.16670951600066
+"HP gap quarterly change","Realized diagnostic","2020 Q1",27.6419296568963,3.28537553231472
+"HP gap year-on-year change","Realized diagnostic","2020 Q1",26.8711330155847,3.2036575728592
+"2% trend gap level","Projected","2020 Q2",11.8731591951842,1.45385864048974
+"2% trend gap level + quarterly change","Projected","2020 Q2",11.1683411223207,1.36165935650154
+"2% trend gap level + year-on-year change","Projected","2020 Q2",7.68431378064406,0.837402851668551
+"2% trend gap quarterly change","Projected","2020 Q2",11.2620885999912,1.37386214161233
+"2% trend gap year-on-year change","Projected","2020 Q2",7.69030908320462,0.8385291057502
+"Eight-quarter blend","Projected","2020 Q2",15.5833246994662,1.88282018744094
+"Frozen cycle model","Projected","2020 Q2",13.0041360812775,1.5880191910928
+"GDP year-on-year growth less 2%","Projected","2020 Q2",12.403604924654,1.51974500240659
+"HP gap level","Projected","2020 Q2",9.58541066133933,1.12531472475608
+"HP gap level + quarterly change","Projected","2020 Q2",9.95101484789223,1.18240393384962
+"HP gap level + year-on-year change","Projected","2020 Q2",9.49026260285002,1.0811695398484
+"HP gap quarterly change","Projected","2020 Q2",16.3000109544647,1.96573150149009
+"HP gap year-on-year change","Projected","2020 Q2",13.9628292109382,1.69170136285048
+"2% trend gap level","Realized diagnostic","2020 Q2",10.2314583185988,1.22812023698856
+"2% trend gap level + quarterly change","Realized diagnostic","2020 Q2",16.276754817287,1.90256599322852
+"2% trend gap level + year-on-year change","Realized diagnostic","2020 Q2",10.0530562295071,1.1227093395539
+"2% trend gap quarterly change","Realized diagnostic","2020 Q2",16.7411660226529,1.9624459347234
+"2% trend gap year-on-year change","Realized diagnostic","2020 Q2",9.73991455453367,1.08888988793927
+"GDP year-on-year growth less 2%","Realized diagnostic","2020 Q2",9.83680976501313,1.13267563746692
+"HP gap level","Realized diagnostic","2020 Q2",9.86939936955159,1.05361028424477
+"HP gap level + quarterly change","Realized diagnostic","2020 Q2",9.69999078586117,1.04428776584722
+"HP gap level + year-on-year change","Realized diagnostic","2020 Q2",13.2710605939815,1.41609501405679
+"HP gap quarterly change","Realized diagnostic","2020 Q2",20.6454204358577,2.43619208236919
+"HP gap year-on-year change","Realized diagnostic","2020 Q2",16.5179997422296,1.94957515546556
+"2% trend gap level","Projected","2020 Q3",13.9280388171348,1.6920628423614
+"2% trend gap level + quarterly change","Projected","2020 Q3",29.1181988758357,3.41650124004387
+"2% trend gap level + year-on-year change","Projected","2020 Q3",16.3049370598503,1.94908831126604
+"2% trend gap quarterly change","Projected","2020 Q3",12.7043322760584,1.50689303967636
+"2% trend gap year-on-year change","Projected","2020 Q3",14.1645055570103,1.70914443423268
+"Eight-quarter blend","Projected","2020 Q3",15.4102513748405,1.86405024902217
+"Frozen cycle model","Projected","2020 Q3",13.3544342874029,1.6354338999753
+"GDP year-on-year growth less 2%","Projected","2020 Q3",18.9118224756553,2.25267630258383
+"HP gap level","Projected","2020 Q3",18.2767938293643,2.18269313497059
+"HP gap level + quarterly change","Projected","2020 Q3",30.3166909204119,3.52400250203823
+"HP gap level + year-on-year change","Projected","2020 Q3",37.787966304805,4.09391787402685
+"HP gap quarterly change","Projected","2020 Q3",12.8782822756706,1.50974739569118
+"HP gap year-on-year change","Projected","2020 Q3",17.7842282963965,2.06220588193821
+"2% trend gap level","Realized diagnostic","2020 Q3",33.9493350375834,3.66405988094131
+"2% trend gap level + quarterly change","Realized diagnostic","2020 Q3",41.2497764724296,4.44674381094255
+"2% trend gap level + year-on-year change","Realized diagnostic","2020 Q3",38.6352216045085,4.16385214423051
+"2% trend gap quarterly change","Realized diagnostic","2020 Q3",12.200901881058,1.43993877723454
+"2% trend gap year-on-year change","Realized diagnostic","2020 Q3",13.4220711932714,1.58702908749265
+"GDP year-on-year growth less 2%","Realized diagnostic","2020 Q3",14.5065999232172,1.64429248396554
+"HP gap level","Realized diagnostic","2020 Q3",13.5461080812485,1.56193231812904
+"HP gap level + quarterly change","Realized diagnostic","2020 Q3",15.0398072401577,1.76169838734311
+"HP gap level + year-on-year change","Realized diagnostic","2020 Q3",28.813480751246,3.17788973803377
+"HP gap quarterly change","Realized diagnostic","2020 Q3",11.8331953750339,1.37112727393246
+"HP gap year-on-year change","Realized diagnostic","2020 Q3",19.3782294896998,2.12075732590335
+"2% trend gap level","Projected","2020 Q4",11.905862645273,1.45936333494074
+"2% trend gap level + quarterly change","Projected","2020 Q4",11.5268773856177,1.38358525843975
+"2% trend gap level + year-on-year change","Projected","2020 Q4",11.9083395391965,1.45945491390647
+"2% trend gap quarterly change","Projected","2020 Q4",13.5817400370082,1.65665648106962
+"2% trend gap year-on-year change","Projected","2020 Q4",12.8961075120003,1.58277790979219
+"Eight-quarter blend","Projected","2020 Q4",12.3615093066785,1.52089541988491
+"Frozen cycle model","Projected","2020 Q4",13.615299412089,1.66041172139015
+"GDP year-on-year growth less 2%","Projected","2020 Q4",11.1113196810672,1.3572856629467
+"HP gap level","Projected","2020 Q4",12.1368643604391,1.49245918768954
+"HP gap level + quarterly change","Projected","2020 Q4",12.115158419006,1.49017851758019
+"HP gap level + year-on-year change","Projected","2020 Q4",17.6389065318961,1.96492811716865
+"HP gap quarterly change","Projected","2020 Q4",13.555650420532,1.65352427097841
+"HP gap year-on-year change","Projected","2020 Q4",10.4693646134886,1.22578744306387
+"2% trend gap level","Realized diagnostic","2020 Q4",14.2521837867985,1.61117683101876
+"2% trend gap level + quarterly change","Realized diagnostic","2020 Q4",32.9563616097337,3.59784156565089
+"2% trend gap level + year-on-year change","Realized diagnostic","2020 Q4",14.2491268657703,1.6105205307641
+"2% trend gap quarterly change","Realized diagnostic","2020 Q4",13.5217546769914,1.64970557786514
+"2% trend gap year-on-year change","Realized diagnostic","2020 Q4",12.0415005261521,1.4787048662278
+"GDP year-on-year growth less 2%","Realized diagnostic","2020 Q4",11.8455225596211,1.42811931925003
+"HP gap level","Realized diagnostic","2020 Q4",11.8186135443122,1.44732624780508
+"HP gap level + quarterly change","Realized diagnostic","2020 Q4",11.8239457026072,1.44670556266213
+"HP gap level + year-on-year change","Realized diagnostic","2020 Q4",18.8933460787205,2.10976948603017
+"HP gap quarterly change","Realized diagnostic","2020 Q4",13.5357421854651,1.65120484714715
+"HP gap year-on-year change","Realized diagnostic","2020 Q4",10.9367590741171,1.25694101370778
+"2% trend gap level","Projected","2021 Q1",7.97868490547494,0.879722745075292
+"2% trend gap level + quarterly change","Projected","2021 Q1",8.38201762306859,0.905739344354986
+"2% trend gap level + year-on-year change","Projected","2021 Q1",7.87081154893768,0.893752110939043
+"2% trend gap quarterly change","Projected","2021 Q1",7.78305328961387,0.872116521318299
+"2% trend gap year-on-year change","Projected","2021 Q1",7.72248755367419,0.887691654222567
+"Eight-quarter blend","Projected","2021 Q1",8.09397880047787,0.901870850708988
+"Frozen cycle model","Projected","2021 Q1",7.81394015302717,0.875931868711322
+"GDP year-on-year growth less 2%","Projected","2021 Q1",7.86603627904854,0.875829588175082
+"HP gap level","Projected","2021 Q1",7.81002775696741,0.874385522956048
+"HP gap level + quarterly change","Projected","2021 Q1",7.80006614487422,0.872578626094494
+"HP gap level + year-on-year change","Projected","2021 Q1",28.4680415536605,3.1011961079348
+"HP gap quarterly change","Projected","2021 Q1",7.79939867556357,0.872830418483984
+"HP gap year-on-year change","Projected","2021 Q1",9.44647205343338,0.993820894729037
+"2% trend gap level","Realized diagnostic","2021 Q1",17.5034395832702,1.86153913482985
+"2% trend gap level + quarterly change","Realized diagnostic","2021 Q1",37.965110498335,4.08717321401218
+"2% trend gap level + year-on-year change","Realized diagnostic","2021 Q1",15.0606342920335,1.61898438717637
+"2% trend gap quarterly change","Realized diagnostic","2021 Q1",7.76483777294772,0.867335906841656
+"2% trend gap year-on-year change","Realized diagnostic","2021 Q1",7.50227503978048,0.890327543189545
+"GDP year-on-year growth less 2%","Realized diagnostic","2021 Q1",7.5944405235188,0.901638720024156
+"HP gap level","Realized diagnostic","2021 Q1",8.15496635858732,0.90020584301822
+"HP gap level + quarterly change","Realized diagnostic","2021 Q1",7.92074744623315,0.877850526145135
+"HP gap level + year-on-year change","Realized diagnostic","2021 Q1",26.7142705008694,2.92016371848301
+"HP gap quarterly change","Realized diagnostic","2021 Q1",7.71676203915407,0.861970047069625
+"HP gap year-on-year change","Realized diagnostic","2021 Q1",11.3466799635206,1.1992189472983
+"2% trend gap level","Projected","2021 Q2",7.47001814254821,0.838477735683719
+"2% trend gap level + quarterly change","Projected","2021 Q2",7.7176228780705,0.857699943369211
+"2% trend gap level + year-on-year change","Projected","2021 Q2",7.68614234940529,0.88691604439813
+"2% trend gap quarterly change","Projected","2021 Q2",7.63638260843438,0.853773426771327
+"2% trend gap year-on-year change","Projected","2021 Q2",7.95283125233634,0.90670691952105
+"Eight-quarter blend","Projected","2021 Q2",8.0242984283944,0.876403470682766
+"Frozen cycle model","Projected","2021 Q2",7.72824828197124,0.86158958158963
+"GDP year-on-year growth less 2%","Projected","2021 Q2",8.11972719459973,0.897413649744502
+"HP gap level","Projected","2021 Q2",7.65801758781426,0.855040623282569
+"HP gap level + quarterly change","Projected","2021 Q2",7.65570152299434,0.855982621840506
+"HP gap level + year-on-year change","Projected","2021 Q2",24.9316313198103,2.6963863740727
+"HP gap quarterly change","Projected","2021 Q2",7.66176847258385,0.856583600627097
+"HP gap year-on-year change","Projected","2021 Q2",8.42441581677286,0.903060708002233
+"2% trend gap level","Realized diagnostic","2021 Q2",15.7549654678852,1.68170016657686
+"2% trend gap level + quarterly change","Realized diagnostic","2021 Q2",33.5284756317839,3.57957190859571
+"2% trend gap level + year-on-year change","Realized diagnostic","2021 Q2",14.007581762886,1.52916734573017
+"2% trend gap quarterly change","Realized diagnostic","2021 Q2",7.6632032947947,0.854912343834581
+"2% trend gap year-on-year change","Realized diagnostic","2021 Q2",7.12263024237451,0.841731983407409
+"GDP year-on-year growth less 2%","Realized diagnostic","2021 Q2",7.57938509721295,0.895981363806436
+"HP gap level","Realized diagnostic","2021 Q2",7.96068683346619,0.882683812040918
+"HP gap level + quarterly change","Realized diagnostic","2021 Q2",7.6446429607153,0.852929262385296
+"HP gap level + year-on-year change","Realized diagnostic","2021 Q2",21.2333208685443,2.30139552648282
+"HP gap quarterly change","Realized diagnostic","2021 Q2",7.61478648957858,0.850185231810597
+"HP gap year-on-year change","Realized diagnostic","2021 Q2",8.89631317635816,0.939055215694173
+"2% trend gap level","Projected","2021 Q3",8.24370357950296,0.880313227319538
+"2% trend gap level + quarterly change","Projected","2021 Q3",8.13647195668835,0.867026719121272
+"2% trend gap level + year-on-year change","Projected","2021 Q3",9.44092627027256,1.00194362909056
+"2% trend gap quarterly change","Projected","2021 Q3",9.00998240826247,0.956461857163654
+"2% trend gap year-on-year change","Projected","2021 Q3",10.5152764076959,1.11244886283413
+"Eight-quarter blend","Projected","2021 Q3",8.73557471262107,0.933395370155878
+"Frozen cycle model","Projected","2021 Q3",9.18096417708045,0.973087021273371
+"GDP year-on-year growth less 2%","Projected","2021 Q3",9.39968667111941,0.99868084373398
+"HP gap level","Projected","2021 Q3",9.03331705040504,0.958472390367785
+"HP gap level + quarterly change","Projected","2021 Q3",9.01067700855569,0.956732066615788
+"HP gap level + year-on-year change","Projected","2021 Q3",8.87935291528172,0.942200373631685
+"HP gap quarterly change","Projected","2021 Q3",9.03605936370225,0.959282222609462
+"HP gap year-on-year change","Projected","2021 Q3",8.88845790419651,0.943056105784472
+"2% trend gap level","Realized diagnostic","2021 Q3",17.9783530555991,1.89953766521418
+"2% trend gap level + quarterly change","Realized diagnostic","2021 Q3",36.785741795396,3.90518258295184
+"2% trend gap level + year-on-year change","Realized diagnostic","2021 Q3",18.3050694023505,1.93731863532141
+"2% trend gap quarterly change","Realized diagnostic","2021 Q3",9.07891970583952,0.962712229729792
+"2% trend gap year-on-year change","Realized diagnostic","2021 Q3",9.24116495160725,0.981764075374462
+"GDP year-on-year growth less 2%","Realized diagnostic","2021 Q3",8.93959963216092,0.950591338591334
+"HP gap level","Realized diagnostic","2021 Q3",9.38327241841977,0.992902075123235
+"HP gap level + quarterly change","Realized diagnostic","2021 Q3",9.08485523820776,0.963141941093855
+"HP gap level + year-on-year change","Realized diagnostic","2021 Q3",9.0937941937079,0.962533421931097
+"HP gap quarterly change","Realized diagnostic","2021 Q3",9.02572588301505,0.957309526258895
+"HP gap year-on-year change","Realized diagnostic","2021 Q3",9.05908869934687,0.959044122680652
+"2% trend gap level","Projected","2021 Q4",6.8180395269365,0.779221474614723
+"2% trend gap level + quarterly change","Projected","2021 Q4",7.69589305433544,0.887560395351136
+"2% trend gap level + year-on-year change","Projected","2021 Q4",7.14224019681202,0.798010110401514
+"2% trend gap quarterly change","Projected","2021 Q4",7.22372995273925,0.805264449079064
+"2% trend gap year-on-year change","Projected","2021 Q4",8.41887709160773,0.916739128219518
+"Eight-quarter blend","Projected","2021 Q4",9.76991739028497,1.04279425002169
+"Frozen cycle model","Projected","2021 Q4",7.33891886669211,0.81586063185997
+"GDP year-on-year growth less 2%","Projected","2021 Q4",7.9067963183995,0.868668379199711
+"HP gap level","Projected","2021 Q4",7.18227613480873,0.801248313465532
+"HP gap level + quarterly change","Projected","2021 Q4",7.15112060104489,0.798455382383366
+"HP gap level + year-on-year change","Projected","2021 Q4",6.77670243817295,0.763085560339755
+"HP gap quarterly change","Projected","2021 Q4",7.21817193479701,0.804773050388716
+"HP gap year-on-year change","Projected","2021 Q4",6.74327876984854,0.759893182789986
+"2% trend gap level","Realized diagnostic","2021 Q4",11.297731558942,1.19666633750213
+"2% trend gap level + quarterly change","Realized diagnostic","2021 Q4",30.6861740540782,3.33638415101074
+"2% trend gap level + year-on-year change","Realized diagnostic","2021 Q4",12.5895914299981,1.33940024002681
+"2% trend gap quarterly change","Realized diagnostic","2021 Q4",7.26573849453712,0.808718758872331
+"2% trend gap year-on-year change","Realized diagnostic","2021 Q4",7.76007680819341,0.855669004755624
+"GDP year-on-year growth less 2%","Realized diagnostic","2021 Q4",7.49957223432023,0.831504719167511
+"HP gap level","Realized diagnostic","2021 Q4",7.4633860380285,0.826838667359069
+"HP gap level + quarterly change","Realized diagnostic","2021 Q4",7.34583796338149,0.81578653559557
+"HP gap level + year-on-year change","Realized diagnostic","2021 Q4",7.02909957246873,0.786310261051278
+"HP gap quarterly change","Realized diagnostic","2021 Q4",7.21716066722045,0.804068848997099
+"HP gap year-on-year change","Realized diagnostic","2021 Q4",6.88243715569176,0.772862612954173
+"2% trend gap level","Projected","2022 Q1",9.36982880291873,0.999715979679396
+"2% trend gap level + quarterly change","Projected","2022 Q1",9.04958285865071,0.971796095407858
+"2% trend gap level + year-on-year change","Projected","2022 Q1",10.749058316948,1.13324420076871
+"2% trend gap quarterly change","Projected","2022 Q1",9.94287807446104,1.05082792224584
+"2% trend gap year-on-year change","Projected","2022 Q1",12.3409629417818,1.30094799205581
+"Eight-quarter blend","Projected","2022 Q1",11.7815272205378,1.24131449413597
+"Frozen cycle model","Projected","2022 Q1",10.190652052915,1.07529285396075
+"GDP year-on-year growth less 2%","Projected","2022 Q1",10.5689739725196,1.11344742308516
+"HP gap level","Projected","2022 Q1",10.048131119599,1.06138170042256
+"HP gap level + quarterly change","Projected","2022 Q1",9.92796204239525,1.0493101869146
+"HP gap level + year-on-year change","Projected","2022 Q1",9.71095084541634,1.03074965557086
+"HP gap quarterly change","Projected","2022 Q1",9.95414836457348,1.05178625555708
+"HP gap year-on-year change","Projected","2022 Q1",9.67772254275799,1.02805519633895
+"2% trend gap level","Realized diagnostic","2022 Q1",12.0560294305901,1.27058814925846
+"2% trend gap level + quarterly change","Realized diagnostic","2022 Q1",18.1868962601782,1.96638233617282
+"2% trend gap level + year-on-year change","Realized diagnostic","2022 Q1",14.2768101949452,1.51760836532218
+"2% trend gap quarterly change","Realized diagnostic","2022 Q1",10.0298310900945,1.05927306968532
+"2% trend gap year-on-year change","Realized diagnostic","2022 Q1",11.4052902549942,1.2022738800095
+"GDP year-on-year growth less 2%","Realized diagnostic","2022 Q1",10.7049576002291,1.12821051285882
+"HP gap level","Realized diagnostic","2022 Q1",10.1136396392738,1.06690384339307
+"HP gap level + quarterly change","Realized diagnostic","2022 Q1",9.98281056331244,1.05431115725929
+"HP gap level + year-on-year change","Realized diagnostic","2022 Q1",9.74511161720574,1.03268064016482
+"HP gap quarterly change","Realized diagnostic","2022 Q1",9.98202147214237,1.0546045210484
+"HP gap year-on-year change","Realized diagnostic","2022 Q1",9.70465987591744,1.03007840970268

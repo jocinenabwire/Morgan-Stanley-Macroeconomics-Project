@@ -1,0 +1,901 @@
+"Model","Origin","Target","Lead","Origin_regime","Target_regime","Net_interest","Net_actual","PPNR","PPNR_actual"
+"Damped margin","2017 Q2","2017 Q3",1,"Rising","Rising",1.64671376518782,1.407,2.49611761684916,2.484
+"Damped margin","2017 Q2","2017 Q4",2,"Rising","Rising",1.67260810342904,1.46,2.54914330673844,2.443
+"Damped margin","2017 Q2","2018 Q1",3,"Rising","Rising",1.67580731230952,1.551,2.65409171705843,3.439
+"Damped margin","2017 Q2","2018 Q2",4,"Rising","Rising",1.68291559114608,1.818,2.73229273734663,3.049
+"Damped margin","2017 Q2","2018 Q3",5,"Rising","Rising",1.69766586891316,1.845,2.80026054210205,2.848
+"Damped margin","2017 Q2","2018 Q4",6,"Rising","Rising",1.71287813123341,1.339,2.85810825614661,1.869
+"Damped margin","2017 Q2","2019 Q1",7,"Rising","Rising",1.68545044379071,1.325,2.91770677704255,2.971
+"Damped margin","2017 Q2","2019 Q2",8,"Rising","Little change",1.71734903561283,1.995,3.01764130098886,2.858
+"Damped margin","2017 Q2","2019 Q3",9,"Rising","Little change",1.72577712953375,1.568,3.07701670999033,2.718
+"Delayed rate changes","2017 Q2","2017 Q3",1,"Rising","Rising",1.59643336849585,1.407,2.45162435410373,2.484
+"Delayed rate changes","2017 Q2","2017 Q4",2,"Rising","Rising",1.57939622902855,1.46,2.46681712404066,2.443
+"Delayed rate changes","2017 Q2","2018 Q1",3,"Rising","Rising",1.54737575650579,1.551,2.54038587437861,3.439
+"Delayed rate changes","2017 Q2","2018 Q2",4,"Rising","Rising",1.51747116454,1.818,2.58571141092944,3.049
+"Delayed rate changes","2017 Q2","2018 Q3",5,"Rising","Rising",1.51054696387392,1.845,2.63467850309086,2.848
+"Delayed rate changes","2017 Q2","2018 Q4",6,"Rising","Rising",1.51285966537429,1.339,2.68144882440407,1.869
+"Delayed rate changes","2017 Q2","2019 Q1",7,"Rising","Rising",1.40352173957032,1.325,2.6681034713098,2.971
+"Delayed rate changes","2017 Q2","2019 Q2",8,"Rising","Little change",1.42373900416016,1.995,2.75750713544095,2.858
+"Delayed rate changes","2017 Q2","2019 Q3",9,"Rising","Little change",1.39910237389684,1.568,2.78794131100539,2.718
+"Separate rising and falling slopes","2017 Q2","2017 Q3",1,"Rising","Rising",1.64662322862347,1.407,2.4960375007918,2.484
+"Separate rising and falling slopes","2017 Q2","2017 Q4",2,"Rising","Rising",1.67237556531636,1.46,2.54893792544692,2.443
+"Separate rising and falling slopes","2017 Q2","2018 Q1",3,"Rising","Rising",1.67559312990417,1.551,2.65390209239231,3.439
+"Separate rising and falling slopes","2017 Q2","2018 Q2",4,"Rising","Rising",1.68253157912717,1.818,2.73195250835103,3.049
+"Separate rising and falling slopes","2017 Q2","2018 Q3",5,"Rising","Rising",1.69740068118079,1.845,2.80002587674081,2.848
+"Separate rising and falling slopes","2017 Q2","2018 Q4",6,"Rising","Rising",1.71270091043568,1.339,2.85795173197128,1.869
+"Separate rising and falling slopes","2017 Q2","2019 Q1",7,"Rising","Rising",1.68438927256239,1.325,2.91676727764936,2.971
+"Separate rising and falling slopes","2017 Q2","2019 Q2",8,"Rising","Little change",1.71675870901159,1.995,3.01711828031053,2.858
+"Separate rising and falling slopes","2017 Q2","2019 Q3",9,"Rising","Little change",1.72514111253506,1.568,3.07645389678091,2.718
+"Repeat origin net interest","2017 Q2","2017 Q3",1,"Rising","Rising",1.691,1.407,2.53530662909136,2.484
+"Repeat origin net interest","2017 Q2","2017 Q4",2,"Rising","Rising",1.691,1.46,2.56538731692489,2.443
+"Repeat origin net interest","2017 Q2","2018 Q1",3,"Rising","Rising",1.691,1.551,2.66754244064117,3.439
+"Repeat origin net interest","2017 Q2","2018 Q2",4,"Rising","Rising",1.691,1.818,2.73945540457825,3.049
+"Repeat origin net interest","2017 Q2","2018 Q3",5,"Rising","Rising",1.691,1.845,2.79436189617853,2.848
+"Repeat origin net interest","2017 Q2","2018 Q4",6,"Rising","Rising",1.691,1.339,2.83878514907906,1.869
+"Repeat origin net interest","2017 Q2","2019 Q1",7,"Rising","Rising",1.691,1.325,2.92262003189901,2.971
+"Repeat origin net interest","2017 Q2","2019 Q2",8,"Rising","Little change",1.691,1.995,2.99429644332776,2.858
+"Repeat origin net interest","2017 Q2","2019 Q3",9,"Rising","Little change",1.691,1.568,3.0462423314317,2.718
+"Repeat last PPNR","2017 Q2","2017 Q3",1,"Rising","Rising",1.691,1.407,2.635,2.484
+"Repeat last PPNR","2017 Q2","2017 Q4",2,"Rising","Rising",1.691,1.46,2.635,2.443
+"Repeat last PPNR","2017 Q2","2018 Q1",3,"Rising","Rising",1.691,1.551,2.635,3.439
+"Repeat last PPNR","2017 Q2","2018 Q2",4,"Rising","Rising",1.691,1.818,2.635,3.049
+"Repeat last PPNR","2017 Q2","2018 Q3",5,"Rising","Rising",1.691,1.845,2.635,2.848
+"Repeat last PPNR","2017 Q2","2018 Q4",6,"Rising","Rising",1.691,1.339,2.635,1.869
+"Repeat last PPNR","2017 Q2","2019 Q1",7,"Rising","Rising",1.691,1.325,2.635,2.971
+"Repeat last PPNR","2017 Q2","2019 Q2",8,"Rising","Little change",1.691,1.995,2.635,2.858
+"Repeat last PPNR","2017 Q2","2019 Q3",9,"Rising","Little change",1.691,1.568,2.635,2.718
+"Damped margin","2017 Q3","2017 Q4",1,"Rising","Rising",1.42739188139646,1.46,2.37376071028439,2.443
+"Damped margin","2017 Q3","2018 Q1",2,"Rising","Rising",1.42362825945944,1.551,2.49983837299966,3.439
+"Damped margin","2017 Q3","2018 Q2",3,"Rising","Rising",1.4272777234183,1.818,2.58890081001688,3.049
+"Damped margin","2017 Q3","2018 Q3",4,"Rising","Rising",1.42662001657162,1.845,2.69533480992701,2.848
+"Damped margin","2017 Q3","2018 Q4",5,"Rising","Rising",1.43839832517099,1.339,2.77471071955889,1.869
+"Damped margin","2017 Q3","2019 Q1",6,"Rising","Rising",1.41276085924191,1.325,2.86869253607839,2.971
+"Damped margin","2017 Q3","2019 Q2",7,"Rising","Little change",1.42782162651237,1.995,2.9808687662895,2.858
+"Damped margin","2017 Q3","2019 Q3",8,"Rising","Little change",1.43282670316524,1.568,3.07599427124624,2.718
+"Damped margin","2017 Q3","2019 Q4",9,"Rising","Falling",1.44031633272981,1.781,3.15170866809125,2.686
+"Delayed rate changes","2017 Q3","2017 Q4",1,"Rising","Rising",1.42352658996147,1.46,2.37034558448737,2.443
+"Delayed rate changes","2017 Q3","2018 Q1",2,"Rising","Rising",1.4172674118013,1.551,2.49420480712165,3.439
+"Delayed rate changes","2017 Q3","2018 Q2",3,"Rising","Rising",1.4188029573848,1.818,2.58138957320993,3.049
+"Delayed rate changes","2017 Q3","2018 Q3",4,"Rising","Rising",1.41621503408502,1.845,2.68611611486467,2.848
+"Delayed rate changes","2017 Q3","2018 Q4",5,"Rising","Rising",1.42252370953347,1.339,2.76068491832414,1.869
+"Delayed rate changes","2017 Q3","2019 Q1",6,"Rising","Rising",1.40455808098522,1.325,2.86142764086704,2.971
+"Delayed rate changes","2017 Q3","2019 Q2",7,"Rising","Little change",1.40896290200531,1.995,2.96415416377545,2.858
+"Delayed rate changes","2017 Q3","2019 Q3",8,"Rising","Little change",1.40991438439289,1.568,3.0556942197848,2.718
+"Delayed rate changes","2017 Q3","2019 Q4",9,"Rising","Falling",1.41102226537941,1.781,3.12582629239184,2.686
+"Separate rising and falling slopes","2017 Q3","2017 Q4",1,"Rising","Rising",1.42974557716276,1.46,2.37584028624006,2.443
+"Separate rising and falling slopes","2017 Q3","2018 Q1",2,"Rising","Rising",1.4273680126853,1.551,2.50315053315467,3.439
+"Separate rising and falling slopes","2017 Q3","2018 Q2",3,"Rising","Rising",1.43194395887555,1.818,2.59303652295312,3.049
+"Separate rising and falling slopes","2017 Q3","2018 Q3",4,"Rising","Rising",1.43366260576631,1.845,2.70157446312381,2.848
+"Separate rising and falling slopes","2017 Q3","2018 Q4",5,"Rising","Rising",1.44778363853381,1.339,2.7830029858259,1.869
+"Separate rising and falling slopes","2017 Q3","2019 Q1",6,"Rising","Rising",1.43678468395714,1.325,2.88996954292538,2.971
+"Separate rising and falling slopes","2017 Q3","2019 Q2",7,"Rising","Little change",1.44622323338248,1.995,2.99717822265483,2.858
+"Separate rising and falling slopes","2017 Q3","2019 Q3",8,"Rising","Little change",1.45053328478281,1.568,3.0916820993362,2.718
+"Separate rising and falling slopes","2017 Q3","2019 Q4",9,"Rising","Falling",1.45613025908674,1.781,3.16568084813566,2.686
+"Repeat origin net interest","2017 Q3","2017 Q4",1,"Rising","Rising",1.407,1.46,2.35574374018571,2.443
+"Repeat origin net interest","2017 Q3","2018 Q1",2,"Rising","Rising",1.407,1.551,2.48511134287162,3.439
+"Repeat origin net interest","2017 Q3","2018 Q2",3,"Rising","Rising",1.407,1.818,2.57092854011602,3.049
+"Repeat origin net interest","2017 Q3","2018 Q3",4,"Rising","Rising",1.407,1.845,2.67795170042877,2.848
+"Repeat origin net interest","2017 Q3","2018 Q4",5,"Rising","Rising",1.407,1.339,2.74696915541598,1.869
+"Repeat origin net interest","2017 Q3","2019 Q1",6,"Rising","Rising",1.407,1.325,2.86359035759567,2.971
+"Repeat origin net interest","2017 Q3","2019 Q2",7,"Rising","Little change",1.407,1.995,2.96241443176014,2.858
+"Repeat origin net interest","2017 Q3","2019 Q3",8,"Rising","Little change",1.407,1.568,3.05311210866187,2.718
+"Repeat origin net interest","2017 Q3","2019 Q4",9,"Rising","Falling",1.407,1.781,3.12227247439629,2.686
+"Repeat last PPNR","2017 Q3","2017 Q4",1,"Rising","Rising",1.407,1.46,2.484,2.443
+"Repeat last PPNR","2017 Q3","2018 Q1",2,"Rising","Rising",1.407,1.551,2.484,3.439
+"Repeat last PPNR","2017 Q3","2018 Q2",3,"Rising","Rising",1.407,1.818,2.484,3.049
+"Repeat last PPNR","2017 Q3","2018 Q3",4,"Rising","Rising",1.407,1.845,2.484,2.848
+"Repeat last PPNR","2017 Q3","2018 Q4",5,"Rising","Rising",1.407,1.339,2.484,1.869
+"Repeat last PPNR","2017 Q3","2019 Q1",6,"Rising","Rising",1.407,1.325,2.484,2.971
+"Repeat last PPNR","2017 Q3","2019 Q2",7,"Rising","Little change",1.407,1.995,2.484,2.858
+"Repeat last PPNR","2017 Q3","2019 Q3",8,"Rising","Little change",1.407,1.568,2.484,2.718
+"Repeat last PPNR","2017 Q3","2019 Q4",9,"Rising","Falling",1.407,1.781,2.484,2.686
+"Damped margin","2017 Q4","2018 Q1",1,"Rising","Rising",1.45928665229888,1.551,2.49378882103651,3.439
+"Damped margin","2017 Q4","2018 Q2",2,"Rising","Rising",1.46357491768341,1.818,2.50319772440191,3.049
+"Damped margin","2017 Q4","2018 Q3",3,"Rising","Rising",1.46596698475158,1.845,2.60831865569836,2.848
+"Damped margin","2017 Q4","2018 Q4",4,"Rising","Rising",1.46949471569273,1.339,2.69596754829158,1.869
+"Damped margin","2017 Q4","2019 Q1",5,"Rising","Rising",1.47016069420198,1.325,2.78392900020797,2.971
+"Damped margin","2017 Q4","2019 Q2",6,"Rising","Little change",1.4757219581304,1.995,2.86797106031039,2.858
+"Damped margin","2017 Q4","2019 Q3",7,"Rising","Little change",1.47934798793764,1.568,2.9503588793954,2.718
+"Damped margin","2017 Q4","2019 Q4",8,"Rising","Falling",1.48373906631367,1.781,3.03058183846684,2.686
+"Damped margin","2017 Q4","2020 Q1",9,"Rising","Falling",1.48493234719161,1.761,3.10373549244461,2.431
+"Delayed rate changes","2017 Q4","2018 Q1",1,"Rising","Rising",1.45895546032313,1.551,2.49349539919231,3.439
+"Delayed rate changes","2017 Q4","2018 Q2",2,"Rising","Rising",1.46378627207245,1.818,2.50338511127174,3.049
+"Delayed rate changes","2017 Q4","2018 Q3",3,"Rising","Rising",1.46621153808425,1.845,2.60853539909851,2.848
+"Delayed rate changes","2017 Q4","2018 Q4",4,"Rising","Rising",1.46977826829882,1.339,2.69621878890731,1.869
+"Delayed rate changes","2017 Q4","2019 Q1",5,"Rising","Rising",1.47181292418433,1.325,2.78539280490119,2.971
+"Delayed rate changes","2017 Q4","2019 Q2",6,"Rising","Little change",1.47578075132852,1.995,2.8680231863789,2.858
+"Delayed rate changes","2017 Q4","2019 Q3",7,"Rising","Little change",1.47923254081673,1.568,2.95025656060362,2.718
+"Delayed rate changes","2017 Q4","2019 Q4",8,"Rising","Falling",1.48308005602192,1.781,3.02999792511914,2.686
+"Delayed rate changes","2017 Q4","2020 Q1",9,"Rising","Falling",1.48607174385273,1.761,3.1047449488749,2.431
+"Separate rising and falling slopes","2017 Q4","2018 Q1",1,"Rising","Rising",1.45922004735199,1.551,2.49372981191859,3.439
+"Separate rising and falling slopes","2017 Q4","2018 Q2",2,"Rising","Rising",1.46110711022096,1.818,2.50100976550577,3.049
+"Separate rising and falling slopes","2017 Q4","2018 Q3",3,"Rising","Rising",1.46224566911832,1.845,2.60502051784612,2.848
+"Separate rising and falling slopes","2017 Q4","2018 Q4",4,"Rising","Rising",1.46517702407708,1.339,2.69214187546495,1.869
+"Separate rising and falling slopes","2017 Q4","2019 Q1",5,"Rising","Rising",1.45805275422119,1.325,2.77320188621146,2.971
+"Separate rising and falling slopes","2017 Q4","2019 Q2",6,"Rising","Little change",1.46950675140725,1.995,2.86246065601501,2.858
+"Separate rising and falling slopes","2017 Q4","2019 Q3",7,"Rising","Little change",1.47356028973615,1.568,2.94522934231849,2.718
+"Separate rising and falling slopes","2017 Q4","2019 Q4",8,"Rising","Falling",1.48056172364503,1.781,3.02776656711576,2.686
+"Separate rising and falling slopes","2017 Q4","2020 Q1",9,"Rising","Falling",1.47517911425527,1.761,3.0950945476011,2.431
+"Repeat origin net interest","2017 Q4","2018 Q1",1,"Rising","Rising",1.46,1.551,2.49442081641485,3.439
+"Repeat origin net interest","2017 Q4","2018 Q2",2,"Rising","Rising",1.46,1.818,2.500028201225,3.049
+"Repeat origin net interest","2017 Q4","2018 Q3",3,"Rising","Rising",1.46,1.845,2.60303022004484,2.848
+"Repeat origin net interest","2017 Q4","2018 Q4",4,"Rising","Rising",1.46,1.339,2.68755479465938,1.869
+"Repeat origin net interest","2017 Q4","2019 Q1",5,"Rising","Rising",1.46,1.325,2.77492706221016,2.971
+"Repeat origin net interest","2017 Q4","2019 Q2",6,"Rising","Little change",1.46,1.995,2.85403196713578,2.858
+"Repeat origin net interest","2017 Q4","2019 Q3",7,"Rising","Little change",1.46,1.568,2.9332110914433,2.718
+"Repeat origin net interest","2017 Q4","2019 Q4",8,"Rising","Falling",1.46,1.781,3.00954793678739,2.686
+"Repeat origin net interest","2017 Q4","2020 Q1",9,"Rising","Falling",1.46,1.761,3.08164650530483,2.431
+"Repeat last PPNR","2017 Q4","2018 Q1",1,"Rising","Rising",1.46,1.551,2.443,3.439
+"Repeat last PPNR","2017 Q4","2018 Q2",2,"Rising","Rising",1.46,1.818,2.443,3.049
+"Repeat last PPNR","2017 Q4","2018 Q3",3,"Rising","Rising",1.46,1.845,2.443,2.848
+"Repeat last PPNR","2017 Q4","2018 Q4",4,"Rising","Rising",1.46,1.339,2.443,1.869
+"Repeat last PPNR","2017 Q4","2019 Q1",5,"Rising","Rising",1.46,1.325,2.443,2.971
+"Repeat last PPNR","2017 Q4","2019 Q2",6,"Rising","Little change",1.46,1.995,2.443,2.858
+"Repeat last PPNR","2017 Q4","2019 Q3",7,"Rising","Little change",1.46,1.568,2.443,2.718
+"Repeat last PPNR","2017 Q4","2019 Q4",8,"Rising","Falling",1.46,1.781,2.443,2.686
+"Repeat last PPNR","2017 Q4","2020 Q1",9,"Rising","Falling",1.46,1.761,2.443,2.431
+"Damped margin","2018 Q1","2018 Q2",1,"Rising","Rising",1.55200992464734,1.818,2.90331386489569,3.049
+"Damped margin","2018 Q1","2018 Q3",2,"Rising","Rising",1.56079034367913,1.845,2.96832997761812,2.848
+"Damped margin","2018 Q1","2018 Q4",3,"Rising","Rising",1.56678988219501,1.339,3.11634544292057,1.869
+"Damped margin","2018 Q1","2019 Q1",4,"Rising","Rising",1.57351890384627,1.325,3.23261882634799,2.971
+"Damped margin","2018 Q1","2019 Q2",5,"Rising","Little change",1.580459930124,1.995,3.36471886131534,2.858
+"Damped margin","2018 Q1","2019 Q3",6,"Rising","Little change",1.58582920652082,1.568,3.46567333495663,2.718
+"Damped margin","2018 Q1","2019 Q4",7,"Rising","Falling",1.59181117657015,1.781,3.5671936904486,2.686
+"Damped margin","2018 Q1","2020 Q1",8,"Rising","Falling",1.59999715330436,1.761,3.66967034323097,2.431
+"Damped margin","2018 Q1","2020 Q2",9,"Rising","Falling",1.60488112777646,1.967,3.76805533592313,4.534
+"Delayed rate changes","2018 Q1","2018 Q2",1,"Rising","Rising",1.55241268490432,1.818,2.9036709707422,3.049
+"Delayed rate changes","2018 Q1","2018 Q3",2,"Rising","Rising",1.56120007803797,1.845,2.96869313690432,2.848
+"Delayed rate changes","2018 Q1","2018 Q4",3,"Rising","Rising",1.56717026072773,1.339,3.11668249319436,1.869
+"Delayed rate changes","2018 Q1","2019 Q1",4,"Rising","Rising",1.5738737567441,1.325,3.23293336178114,2.971
+"Delayed rate changes","2018 Q1","2019 Q2",5,"Rising","Little change",1.58055044551137,1.995,3.3647991164385,2.858
+"Delayed rate changes","2018 Q1","2019 Q3",6,"Rising","Little change",1.58665268741058,1.568,3.46640320963196,2.718
+"Delayed rate changes","2018 Q1","2019 Q4",7,"Rising","Falling",1.59278585341228,1.781,3.56805734354212,2.686
+"Delayed rate changes","2018 Q1","2020 Q1",8,"Rising","Falling",1.59981584845538,1.761,3.66950963776807,2.431
+"Delayed rate changes","2018 Q1","2020 Q2",9,"Rising","Falling",1.60558133072313,1.967,3.76867616819658,4.534
+"Separate rising and falling slopes","2018 Q1","2018 Q2",1,"Rising","Rising",1.55277783209014,1.818,2.90399472710255,3.049
+"Separate rising and falling slopes","2018 Q1","2018 Q3",2,"Rising","Rising",1.56081346660686,1.845,2.96835047213059,2.848
+"Separate rising and falling slopes","2018 Q1","2018 Q4",3,"Rising","Rising",1.56591572043149,1.339,3.11557085540738,1.869
+"Separate rising and falling slopes","2018 Q1","2019 Q1",4,"Rising","Rising",1.57285485780217,1.325,3.23203022749087,2.971
+"Separate rising and falling slopes","2018 Q1","2019 Q2",5,"Rising","Little change",1.57811182785013,1.995,3.36263692538531,2.858
+"Separate rising and falling slopes","2018 Q1","2019 Q3",6,"Rising","Little change",1.58691505952049,1.568,3.46663575754038,2.718
+"Separate rising and falling slopes","2018 Q1","2019 Q4",7,"Rising","Falling",1.59432864303928,1.781,3.56942439667855,2.686
+"Separate rising and falling slopes","2018 Q1","2020 Q1",8,"Rising","Falling",1.59755058750594,1.761,3.66750174988473,2.431
+"Separate rising and falling slopes","2018 Q1","2020 Q2",9,"Rising","Falling",1.60715127008053,1.967,3.77006814894312,4.534
+"Repeat origin net interest","2018 Q1","2018 Q2",1,"Rising","Rising",1.551,1.818,2.90241841905702,3.049
+"Repeat origin net interest","2018 Q1","2018 Q3",2,"Rising","Rising",1.551,1.845,2.95965251587853,2.848
+"Repeat origin net interest","2018 Q1","2018 Q4",3,"Rising","Rising",1.551,1.339,3.10235415882023,1.869
+"Repeat origin net interest","2018 Q1","2019 Q1",4,"Rising","Rising",1.551,1.325,3.21265846187419,2.971
+"Repeat origin net interest","2018 Q1","2019 Q2",5,"Rising","Little change",1.551,1.995,3.33859832657379,2.858
+"Repeat origin net interest","2018 Q1","2019 Q3",6,"Rising","Little change",1.551,1.568,3.43480321262896,2.718
+"Repeat origin net interest","2018 Q1","2019 Q4",7,"Rising","Falling",1.551,1.781,3.53103124421815,2.686
+"Repeat origin net interest","2018 Q1","2020 Q1",8,"Rising","Falling",1.551,1.761,3.62624011923737,2.431
+"Repeat origin net interest","2018 Q1","2020 Q2",9,"Rising","Falling",1.551,1.967,3.72028183937799,4.534
+"Repeat last PPNR","2018 Q1","2018 Q2",1,"Rising","Rising",1.551,1.818,3.439,3.049
+"Repeat last PPNR","2018 Q1","2018 Q3",2,"Rising","Rising",1.551,1.845,3.439,2.848
+"Repeat last PPNR","2018 Q1","2018 Q4",3,"Rising","Rising",1.551,1.339,3.439,1.869
+"Repeat last PPNR","2018 Q1","2019 Q1",4,"Rising","Rising",1.551,1.325,3.439,2.971
+"Repeat last PPNR","2018 Q1","2019 Q2",5,"Rising","Little change",1.551,1.995,3.439,2.858
+"Repeat last PPNR","2018 Q1","2019 Q3",6,"Rising","Little change",1.551,1.568,3.439,2.718
+"Repeat last PPNR","2018 Q1","2019 Q4",7,"Rising","Falling",1.551,1.781,3.439,2.686
+"Repeat last PPNR","2018 Q1","2020 Q1",8,"Rising","Falling",1.551,1.761,3.439,2.431
+"Repeat last PPNR","2018 Q1","2020 Q2",9,"Rising","Falling",1.551,1.967,3.439,4.534
+"Damped margin","2018 Q2","2018 Q3",1,"Rising","Rising",1.80710868396893,1.845,2.88607138327546,2.848
+"Damped margin","2018 Q2","2018 Q4",2,"Rising","Rising",1.82657234648877,1.339,2.97991520400042,1.869
+"Damped margin","2018 Q2","2019 Q1",3,"Rising","Rising",1.832747138026,1.325,3.09345931571103,2.971
+"Damped margin","2018 Q2","2019 Q2",4,"Rising","Little change",1.84482486338875,1.995,3.23513855960751,2.858
+"Damped margin","2018 Q2","2019 Q3",5,"Rising","Little change",1.85442874383915,1.568,3.34241948770548,2.718
+"Damped margin","2018 Q2","2019 Q4",6,"Rising","Falling",1.86522598941095,1.781,3.45266424487956,2.686
+"Damped margin","2018 Q2","2020 Q1",7,"Rising","Falling",1.87500164266906,1.761,3.5610615895579,2.431
+"Damped margin","2018 Q2","2020 Q2",8,"Rising","Falling",1.88572417571281,1.967,3.67161071850964,4.534
+"Damped margin","2018 Q2","2020 Q3",9,"Rising","Falling",1.89603486369513,1.902,3.76716220515728,3.485
+"Delayed rate changes","2018 Q2","2018 Q3",1,"Rising","Rising",1.80751719237826,1.845,2.8864334900489,2.848
+"Delayed rate changes","2018 Q2","2018 Q4",2,"Rising","Rising",1.82719860255354,1.339,2.98047017657083,1.869
+"Delayed rate changes","2018 Q2","2019 Q1",3,"Rising","Rising",1.83376358955138,1.325,3.09436036545518,2.971
+"Delayed rate changes","2018 Q2","2019 Q2",4,"Rising","Little change",1.84598772113168,1.995,3.23616995991674,2.858
+"Delayed rate changes","2018 Q2","2019 Q3",5,"Rising","Little change",1.85570455219963,1.568,3.34355037959997,2.718
+"Delayed rate changes","2018 Q2","2019 Q4",6,"Rising","Falling",1.86644013662246,1.781,3.45374019198287,2.686
+"Delayed rate changes","2018 Q2","2020 Q1",7,"Rising","Falling",1.87690627865614,1.761,3.56274998465203,2.431
+"Delayed rate changes","2018 Q2","2020 Q2",8,"Rising","Falling",1.88730981608977,1.967,3.67301710719739,4.534
+"Delayed rate changes","2018 Q2","2020 Q3",9,"Rising","Falling",1.89772322398763,1.902,3.76865878805241,3.485
+"Separate rising and falling slopes","2018 Q2","2018 Q3",1,"Rising","Rising",1.80535812213436,1.845,2.88451966418438,2.848
+"Separate rising and falling slopes","2018 Q2","2018 Q4",2,"Rising","Rising",1.82407718050298,1.339,2.97770404987574,1.869
+"Separate rising and falling slopes","2018 Q2","2019 Q1",3,"Rising","Rising",1.8269670861158,1.325,3.08833549606507,2.971
+"Separate rising and falling slopes","2018 Q2","2019 Q2",4,"Rising","Little change",1.83976498555335,1.995,3.23065068514838,2.858
+"Separate rising and falling slopes","2018 Q2","2019 Q3",5,"Rising","Little change",1.85047521609956,1.568,3.33891503310725,2.718
+"Separate rising and falling slopes","2018 Q2","2019 Q4",6,"Rising","Falling",1.86493166969338,1.781,3.45240342605581,2.686
+"Separate rising and falling slopes","2018 Q2","2020 Q1",7,"Rising","Falling",1.86562528039183,1.761,3.5527497629532,2.431
+"Separate rising and falling slopes","2018 Q2","2020 Q2",8,"Rising","Falling",1.88447521781187,1.967,3.67050295139617,4.534
+"Separate rising and falling slopes","2018 Q2","2020 Q3",9,"Rising","Falling",1.89536143802918,1.902,3.76656527253733,3.485
+"Repeat origin net interest","2018 Q2","2018 Q3",1,"Rising","Rising",1.818,1.845,2.8957255769627,2.848
+"Repeat origin net interest","2018 Q2","2018 Q4",2,"Rising","Rising",1.818,1.339,2.97231860345168,1.869
+"Repeat origin net interest","2018 Q2","2019 Q1",3,"Rising","Rising",1.818,1.325,3.08038647887266,2.971
+"Repeat origin net interest","2018 Q2","2019 Q2",4,"Rising","Little change",1.818,1.995,3.21134616319235,2.858
+"Repeat origin net interest","2018 Q2","2019 Q3",5,"Rising","Little change",1.818,1.568,3.31012861047792,2.718
+"Repeat origin net interest","2018 Q2","2019 Q4",6,"Rising","Falling",1.818,1.781,3.41081374600574,2.686
+"Repeat origin net interest","2018 Q2","2020 Q1",7,"Rising","Falling",1.818,1.761,3.51053156991492,2.431
+"Repeat origin net interest","2018 Q2","2020 Q2",8,"Rising","Falling",1.818,1.967,3.61154254921098,4.534
+"Repeat origin net interest","2018 Q2","2020 Q3",9,"Rising","Falling",1.818,1.902,3.69799116225294,3.485
+"Repeat last PPNR","2018 Q2","2018 Q3",1,"Rising","Rising",1.818,1.845,3.049,2.848
+"Repeat last PPNR","2018 Q2","2018 Q4",2,"Rising","Rising",1.818,1.339,3.049,1.869
+"Repeat last PPNR","2018 Q2","2019 Q1",3,"Rising","Rising",1.818,1.325,3.049,2.971
+"Repeat last PPNR","2018 Q2","2019 Q2",4,"Rising","Little change",1.818,1.995,3.049,2.858
+"Repeat last PPNR","2018 Q2","2019 Q3",5,"Rising","Little change",1.818,1.568,3.049,2.718
+"Repeat last PPNR","2018 Q2","2019 Q4",6,"Rising","Falling",1.818,1.781,3.049,2.686
+"Repeat last PPNR","2018 Q2","2020 Q1",7,"Rising","Falling",1.818,1.761,3.049,2.431
+"Repeat last PPNR","2018 Q2","2020 Q2",8,"Rising","Falling",1.818,1.967,3.049,4.534
+"Repeat last PPNR","2018 Q2","2020 Q3",9,"Rising","Falling",1.818,1.902,3.049,3.485
+"Damped margin","2018 Q3","2018 Q4",1,"Rising","Rising",1.85574079021158,1.339,2.81903357791418,1.869
+"Damped margin","2018 Q3","2019 Q1",2,"Rising","Rising",1.86706825040003,1.325,2.92898567937461,2.971
+"Damped margin","2018 Q3","2019 Q2",3,"Rising","Little change",1.87804589764941,1.995,2.94754076500028,2.858
+"Damped margin","2018 Q3","2019 Q3",4,"Rising","Little change",1.88909595164918,1.568,3.02662060691135,2.718
+"Damped margin","2018 Q3","2019 Q4",5,"Rising","Falling",1.8997571620849,1.781,3.06056258974432,2.686
+"Damped margin","2018 Q3","2020 Q1",6,"Rising","Falling",1.9113992635133,1.761,3.12011853694854,2.431
+"Damped margin","2018 Q3","2020 Q2",7,"Rising","Falling",1.92194105430814,1.967,3.17192093650915,4.534
+"Damped margin","2018 Q3","2020 Q3",8,"Rising","Falling",1.93296891253385,1.902,3.22979376317257,3.485
+"Damped margin","2018 Q3","2020 Q4",9,"Rising","Falling",1.94378204817109,2.272,3.26856490826569,4.297
+"Delayed rate changes","2018 Q3","2018 Q4",1,"Rising","Rising",1.85661374395478,1.339,2.81980716784003,1.869
+"Delayed rate changes","2018 Q3","2019 Q1",2,"Rising","Rising",1.86826974817663,1.325,2.93005076633367,2.971
+"Delayed rate changes","2018 Q3","2019 Q2",3,"Rising","Little change",1.87978441236404,1.995,2.94908274605959,2.858
+"Delayed rate changes","2018 Q3","2019 Q3",4,"Rising","Little change",1.89120125345666,1.568,3.02848827092137,2.718
+"Delayed rate changes","2018 Q3","2019 Q4",5,"Rising","Falling",1.90192853160662,1.781,3.06248680348461,2.686
+"Delayed rate changes","2018 Q3","2020 Q1",6,"Rising","Falling",1.91405710832436,1.761,3.12247462607549,2.431
+"Delayed rate changes","2018 Q3","2020 Q2",7,"Rising","Falling",1.92462412229202,1.967,3.17430069204252,4.534
+"Delayed rate changes","2018 Q3","2020 Q3",8,"Rising","Falling",1.93575701232057,1.902,3.232267153738,3.485
+"Delayed rate changes","2018 Q3","2020 Q4",9,"Rising","Falling",1.94672200009188,2.272,3.27117022063892,4.297
+"Separate rising and falling slopes","2018 Q3","2018 Q4",1,"Rising","Rising",1.85289575176848,1.339,2.81651237550754,1.869
+"Separate rising and falling slopes","2018 Q3","2019 Q1",2,"Rising","Rising",1.86303544250886,1.325,2.92541073219036,2.971
+"Separate rising and falling slopes","2018 Q3","2019 Q2",3,"Rising","Little change",1.87352130398311,1.995,2.94352766250779,2.858
+"Separate rising and falling slopes","2018 Q3","2019 Q3",4,"Rising","Little change",1.88506958306793,1.568,3.02304871823316,2.718
+"Separate rising and falling slopes","2018 Q3","2019 Q4",5,"Rising","Falling",1.88761847217623,1.781,3.0498055842334,2.686
+"Separate rising and falling slopes","2018 Q3","2020 Q1",6,"Rising","Falling",1.8959931768992,1.761,3.10646156457405,2.431
+"Separate rising and falling slopes","2018 Q3","2020 Q2",7,"Rising","Falling",1.91165845316603,1.967,3.16280075129118,4.534
+"Separate rising and falling slopes","2018 Q3","2020 Q3",8,"Rising","Falling",1.92408725783697,1.902,3.22191463307926,3.485
+"Separate rising and falling slopes","2018 Q3","2020 Q4",9,"Rising","Falling",1.93795281521351,2.272,3.26339918679814,4.297
+"Repeat origin net interest","2018 Q3","2018 Q4",1,"Rising","Rising",1.845,1.339,2.80951535639547,1.869
+"Repeat origin net interest","2018 Q3","2019 Q1",2,"Rising","Rising",1.845,1.325,2.90942292514533,2.971
+"Repeat origin net interest","2018 Q3","2019 Q2",3,"Rising","Little change",1.845,1.995,2.91823060280579,2.858
+"Repeat origin net interest","2018 Q3","2019 Q3",4,"Rising","Little change",1.845,1.568,2.98750202467754,2.718
+"Repeat origin net interest","2018 Q3","2019 Q4",5,"Rising","Falling",1.845,1.781,3.01203815269703,2.686
+"Repeat origin net interest","2018 Q3","2020 Q1",6,"Rising","Falling",1.845,1.761,3.06125784570346,2.431
+"Repeat origin net interest","2018 Q3","2020 Q2",7,"Rising","Falling",1.845,1.967,3.10367782793596,4.534
+"Repeat origin net interest","2018 Q3","2020 Q3",8,"Rising","Falling",1.845,1.902,3.15175441919034,3.485
+"Repeat origin net interest","2018 Q3","2020 Q4",9,"Rising","Falling",1.845,2.272,3.18102671060584,4.297
+"Repeat last PPNR","2018 Q3","2018 Q4",1,"Rising","Rising",1.845,1.339,2.848,1.869
+"Repeat last PPNR","2018 Q3","2019 Q1",2,"Rising","Rising",1.845,1.325,2.848,2.971
+"Repeat last PPNR","2018 Q3","2019 Q2",3,"Rising","Little change",1.845,1.995,2.848,2.858
+"Repeat last PPNR","2018 Q3","2019 Q3",4,"Rising","Little change",1.845,1.568,2.848,2.718
+"Repeat last PPNR","2018 Q3","2019 Q4",5,"Rising","Falling",1.845,1.781,2.848,2.686
+"Repeat last PPNR","2018 Q3","2020 Q1",6,"Rising","Falling",1.845,1.761,2.848,2.431
+"Repeat last PPNR","2018 Q3","2020 Q2",7,"Rising","Falling",1.845,1.967,2.848,4.534
+"Repeat last PPNR","2018 Q3","2020 Q3",8,"Rising","Falling",1.845,1.902,2.848,3.485
+"Repeat last PPNR","2018 Q3","2020 Q4",9,"Rising","Falling",1.845,2.272,2.848,4.297
+"Damped margin","2018 Q4","2019 Q1",1,"Rising","Rising",1.39767445109582,1.325,2.30766046641192,2.971
+"Damped margin","2018 Q4","2019 Q2",2,"Rising","Little change",1.37442251084788,1.995,2.37184753777471,2.858
+"Damped margin","2018 Q4","2019 Q3",3,"Rising","Little change",1.39238399067954,1.568,2.43786648796879,2.718
+"Damped margin","2018 Q4","2019 Q4",4,"Rising","Falling",1.3941399780916,1.781,2.54155030382685,2.686
+"Damped margin","2018 Q4","2020 Q1",5,"Rising","Falling",1.39708458693626,1.761,2.61829689001882,2.431
+"Damped margin","2018 Q4","2020 Q2",6,"Rising","Falling",1.40968270723592,1.967,2.71738313264636,4.534
+"Damped margin","2018 Q4","2020 Q3",7,"Rising","Falling",1.41789894634366,1.902,2.79525263117279,3.485
+"Damped margin","2018 Q4","2020 Q4",8,"Rising","Falling",1.42810419047508,2.272,2.86729133929882,4.297
+"Damped margin","2018 Q4","2021 Q1",9,"Rising","Falling",1.43685060953871,2.421,2.93628451139339,5.127
+"Delayed rate changes","2018 Q4","2019 Q1",1,"Rising","Rising",1.39181950428992,1.325,2.3024697985922,2.971
+"Delayed rate changes","2018 Q4","2019 Q2",2,"Rising","Little change",1.36628106273902,1.995,2.36462582030504,2.858
+"Delayed rate changes","2018 Q4","2019 Q3",3,"Rising","Little change",1.37899504007505,1.568,2.42598778329792,2.718
+"Delayed rate changes","2018 Q4","2019 Q4",4,"Rising","Falling",1.37857605843304,1.781,2.52774671974496,2.686
+"Delayed rate changes","2018 Q4","2020 Q1",5,"Rising","Falling",1.38089113069972,1.761,2.60394067894405,2.431
+"Delayed rate changes","2018 Q4","2020 Q2",6,"Rising","Falling",1.38969939881802,1.967,2.69965731709443,4.534
+"Delayed rate changes","2018 Q4","2020 Q3",7,"Rising","Falling",1.39721221555269,1.902,2.77689932082529,3.485
+"Delayed rate changes","2018 Q4","2020 Q4",8,"Rising","Falling",1.4063137895376,2.272,2.84796551147927,4.297
+"Delayed rate changes","2018 Q4","2021 Q1",9,"Rising","Falling",1.41682813890047,2.421,2.91853371066734,5.127
+"Separate rising and falling slopes","2018 Q4","2019 Q1",1,"Rising","Rising",1.3968175195858,1.325,2.30690075894399,2.971
+"Separate rising and falling slopes","2018 Q4","2019 Q2",2,"Rising","Little change",1.37137063450959,1.995,2.36914042862498,2.858
+"Separate rising and falling slopes","2018 Q4","2019 Q3",3,"Rising","Little change",1.39148861278249,1.568,2.43707210684647,2.718
+"Separate rising and falling slopes","2018 Q4","2019 Q4",4,"Rising","Falling",1.39514666351058,1.781,2.5424431294858,2.686
+"Separate rising and falling slopes","2018 Q4","2020 Q1",5,"Rising","Falling",1.39527004982095,1.761,2.61668822307027,2.431
+"Separate rising and falling slopes","2018 Q4","2020 Q2",6,"Rising","Falling",1.4153797010965,1.967,2.72243654323591,4.534
+"Separate rising and falling slopes","2018 Q4","2020 Q3",7,"Rising","Falling",1.42629278042836,1.902,2.80269965813508,3.485
+"Separate rising and falling slopes","2018 Q4","2020 Q4",8,"Rising","Falling",1.4414376126997,2.272,2.87911670326976,4.297
+"Separate rising and falling slopes","2018 Q4","2021 Q1",9,"Rising","Falling",1.45363378261338,2.421,2.95116353237847,5.127
+"Repeat origin net interest","2018 Q4","2019 Q1",1,"Rising","Rising",1.339,1.325,2.25564298525636,2.971
+"Repeat origin net interest","2018 Q4","2019 Q2",2,"Rising","Little change",1.339,1.995,2.34042666989112,2.858
+"Repeat origin net interest","2018 Q4","2019 Q3",3,"Rising","Little change",1.339,1.568,2.39050410101503,2.718
+"Repeat origin net interest","2018 Q4","2019 Q4",4,"Rising","Falling",1.339,1.781,2.49264685658742,2.686
+"Repeat origin net interest","2018 Q4","2020 Q1",5,"Rising","Falling",1.339,1.761,2.56680234938048,2.431
+"Repeat origin net interest","2018 Q4","2020 Q2",6,"Rising","Falling",1.339,1.967,2.65468537484902,4.534
+"Repeat origin net interest","2018 Q4","2020 Q3",7,"Rising","Falling",1.339,1.902,2.72525332277707,3.485
+"Repeat origin net interest","2018 Q4","2020 Q4",8,"Rising","Falling",1.339,2.272,2.7882651548765,4.297
+"Repeat origin net interest","2018 Q4","2021 Q1",9,"Rising","Falling",1.339,2.421,2.84953564297317,5.127
+"Repeat last PPNR","2018 Q4","2019 Q1",1,"Rising","Rising",1.339,1.325,1.869,2.971
+"Repeat last PPNR","2018 Q4","2019 Q2",2,"Rising","Little change",1.339,1.995,1.869,2.858
+"Repeat last PPNR","2018 Q4","2019 Q3",3,"Rising","Little change",1.339,1.568,1.869,2.718
+"Repeat last PPNR","2018 Q4","2019 Q4",4,"Rising","Falling",1.339,1.781,1.869,2.686
+"Repeat last PPNR","2018 Q4","2020 Q1",5,"Rising","Falling",1.339,1.761,1.869,2.431
+"Repeat last PPNR","2018 Q4","2020 Q2",6,"Rising","Falling",1.339,1.967,1.869,4.534
+"Repeat last PPNR","2018 Q4","2020 Q3",7,"Rising","Falling",1.339,1.902,1.869,3.485
+"Repeat last PPNR","2018 Q4","2020 Q4",8,"Rising","Falling",1.339,2.272,1.869,4.297
+"Repeat last PPNR","2018 Q4","2021 Q1",9,"Rising","Falling",1.339,2.421,1.869,5.127
+"Damped margin","2019 Q1","2019 Q2",1,"Rising","Little change",1.3400330012143,1.995,2.75977926882887,2.858
+"Damped margin","2019 Q1","2019 Q3",2,"Rising","Little change",1.34532844800506,1.568,2.81651790436979,2.718
+"Damped margin","2019 Q1","2019 Q4",3,"Rising","Falling",1.35434545625616,1.781,3.00219984047895,2.686
+"Damped margin","2019 Q1","2020 Q1",4,"Rising","Falling",1.3630658643617,1.761,3.13283504770354,2.431
+"Damped margin","2019 Q1","2020 Q2",5,"Rising","Falling",1.3733883278359,1.967,3.29751647212675,4.534
+"Damped margin","2019 Q1","2020 Q3",6,"Rising","Falling",1.38458670643643,1.902,3.42359541096632,3.485
+"Damped margin","2019 Q1","2020 Q4",7,"Rising","Falling",1.39541897862842,2.272,3.54526021921129,4.297
+"Damped margin","2019 Q1","2021 Q1",8,"Rising","Falling",1.40907381816942,2.421,3.66301598941939,5.127
+"Damped margin","2019 Q1","2021 Q2",9,"Rising","Little change",1.41887936292449,2.633,3.78161716517852,4.592
+"Delayed rate changes","2019 Q1","2019 Q2",1,"Rising","Little change",1.3325287368524,1.995,2.75312215189163,2.858
+"Delayed rate changes","2019 Q1","2019 Q3",2,"Rising","Little change",1.335125972842,1.568,2.80746542986568,2.718
+"Delayed rate changes","2019 Q1","2019 Q4",3,"Rising","Falling",1.3435462104973,1.781,2.99262116320445,2.686
+"Delayed rate changes","2019 Q1","2020 Q1",4,"Rising","Falling",1.35114358006321,1.761,3.12226212411528,2.431
+"Delayed rate changes","2019 Q1","2020 Q2",5,"Rising","Falling",1.36130879157124,1.967,3.28680058025738,4.534
+"Delayed rate changes","2019 Q1","2020 Q3",6,"Rising","Falling",1.37261929473914,1.902,3.41297693970925,3.485
+"Delayed rate changes","2019 Q1","2020 Q4",7,"Rising","Falling",1.38480398299656,2.272,3.53584496747072,4.297
+"Delayed rate changes","2019 Q1","2021 Q1",8,"Rising","Falling",1.40011064881777,2.421,3.65506726899877,5.127
+"Delayed rate changes","2019 Q1","2021 Q2",9,"Rising","Little change",1.41290966117783,2.633,3.77632137591906,4.592
+"Separate rising and falling slopes","2019 Q1","2019 Q2",1,"Rising","Little change",1.34349559162371,1.995,2.76285097155008,2.858
+"Separate rising and falling slopes","2019 Q1","2019 Q3",2,"Rising","Little change",1.3521153279952,1.568,2.82253978210939,2.718
+"Separate rising and falling slopes","2019 Q1","2019 Q4",3,"Rising","Falling",1.36427793600359,1.781,3.01100971666482,2.686
+"Separate rising and falling slopes","2019 Q1","2020 Q1",4,"Rising","Falling",1.37738441652249,1.761,3.14553303024618,2.431
+"Separate rising and falling slopes","2019 Q1","2020 Q2",5,"Rising","Falling",1.39297438421315,1.967,3.31489148203505,4.534
+"Separate rising and falling slopes","2019 Q1","2020 Q3",6,"Rising","Falling",1.41052114292725,1.902,3.44660657456727,3.485
+"Separate rising and falling slopes","2019 Q1","2020 Q4",7,"Rising","Falling",1.42723106387787,2.272,3.57347679144586,4.297
+"Separate rising and falling slopes","2019 Q1","2021 Q1",8,"Rising","Falling",1.43076464849002,2.421,3.68225185779863,5.127
+"Separate rising and falling slopes","2019 Q1","2021 Q2",9,"Rising","Little change",1.45346741851565,2.633,3.81230061655994,4.592
+"Repeat origin net interest","2019 Q1","2019 Q2",1,"Rising","Little change",1.325,1.995,2.74644332513408,2.858
+"Repeat origin net interest","2019 Q1","2019 Q3",2,"Rising","Little change",1.325,1.568,2.79848083450852,2.718
+"Repeat origin net interest","2019 Q1","2019 Q4",3,"Rising","Falling",1.325,1.781,2.97617111021134,2.686
+"Repeat origin net interest","2019 Q1","2020 Q1",4,"Rising","Falling",1.325,1.761,3.09907746692949,2.431
+"Repeat origin net interest","2019 Q1","2020 Q2",5,"Rising","Falling",1.325,1.967,3.25459064472174,4.534
+"Repeat origin net interest","2019 Q1","2020 Q3",6,"Rising","Falling",1.325,1.902,3.37072518759612,3.485
+"Repeat origin net interest","2019 Q1","2020 Q4",7,"Rising","Falling",1.325,2.272,3.48280023956605,4.297
+"Repeat origin net interest","2019 Q1","2021 Q1",8,"Rising","Falling",1.325,2.421,3.58845762182605,5.127
+"Repeat origin net interest","2019 Q1","2021 Q2",9,"Rising","Little change",1.325,2.633,3.69833573120429,4.592
+"Repeat last PPNR","2019 Q1","2019 Q2",1,"Rising","Little change",1.325,1.995,2.971,2.858
+"Repeat last PPNR","2019 Q1","2019 Q3",2,"Rising","Little change",1.325,1.568,2.971,2.718
+"Repeat last PPNR","2019 Q1","2019 Q4",3,"Rising","Falling",1.325,1.781,2.971,2.686
+"Repeat last PPNR","2019 Q1","2020 Q1",4,"Rising","Falling",1.325,1.761,2.971,2.431
+"Repeat last PPNR","2019 Q1","2020 Q2",5,"Rising","Falling",1.325,1.967,2.971,4.534
+"Repeat last PPNR","2019 Q1","2020 Q3",6,"Rising","Falling",1.325,1.902,2.971,3.485
+"Repeat last PPNR","2019 Q1","2020 Q4",7,"Rising","Falling",1.325,2.272,2.971,4.297
+"Repeat last PPNR","2019 Q1","2021 Q1",8,"Rising","Falling",1.325,2.421,2.971,5.127
+"Repeat last PPNR","2019 Q1","2021 Q2",9,"Rising","Little change",1.325,2.633,2.971,4.592
+"Damped margin","2019 Q2","2019 Q3",1,"Little change","Little change",1.93063560140869,1.568,3.21259709893483,2.718
+"Damped margin","2019 Q2","2019 Q4",2,"Little change","Falling",1.99011737686505,1.781,3.4730860935252,2.686
+"Damped margin","2019 Q2","2020 Q1",3,"Little change","Falling",1.98141882879433,1.761,3.70765195541276,2.431
+"Damped margin","2019 Q2","2020 Q2",4,"Little change","Falling",2.01795512043306,1.967,3.98416032817638,4.534
+"Damped margin","2019 Q2","2020 Q3",5,"Little change","Falling",2.02591503359003,1.902,4.25438857006112,3.485
+"Damped margin","2019 Q2","2020 Q4",6,"Little change","Falling",2.05414390743566,2.272,4.52954202465783,4.297
+"Damped margin","2019 Q2","2021 Q1",7,"Little change","Falling",2.07828303115096,2.421,4.76373755249112,5.127
+"Damped margin","2019 Q2","2021 Q2",8,"Little change","Little change",2.09844348500067,2.633,5.013729943789,4.592
+"Damped margin","2019 Q2","2021 Q3",9,"Little change","Little change",2.12058806405754,2.518,5.23162241587099,4.93
+"Delayed rate changes","2019 Q2","2019 Q3",1,"Little change","Little change",1.9301639533407,1.568,3.21217842642704,2.718
+"Delayed rate changes","2019 Q2","2019 Q4",2,"Little change","Falling",1.98983953991563,1.781,3.47283954818109,2.686
+"Delayed rate changes","2019 Q2","2020 Q1",3,"Little change","Falling",1.98624432645672,1.761,3.71193322376544,2.431
+"Delayed rate changes","2019 Q2","2020 Q2",4,"Little change","Falling",2.01523573601905,1.967,3.9817459336297,4.534
+"Delayed rate changes","2019 Q2","2020 Q3",5,"Little change","Falling",2.02768567749407,1.902,4.25596033505715,3.485
+"Delayed rate changes","2019 Q2","2020 Q4",6,"Little change","Falling",2.05147631444031,2.272,4.52717487142501,4.297
+"Delayed rate changes","2019 Q2","2021 Q1",7,"Little change","Falling",2.07508610479634,2.421,4.76090118190605,5.127
+"Delayed rate changes","2019 Q2","2021 Q2",8,"Little change","Little change",2.09654752374503,2.633,5.01204662219138,4.592
+"Delayed rate changes","2019 Q2","2021 Q3",9,"Little change","Little change",2.12019394748122,2.518,5.23127256650963,4.93
+"Separate rising and falling slopes","2019 Q2","2019 Q3",1,"Little change","Little change",1.9296306684653,1.568,3.21170504016447,2.718
+"Separate rising and falling slopes","2019 Q2","2019 Q4",2,"Little change","Falling",1.98722037806718,1.781,3.47051537149909,2.686
+"Separate rising and falling slopes","2019 Q2","2020 Q1",3,"Little change","Falling",1.97786275317939,1.761,3.70449694114166,2.431
+"Separate rising and falling slopes","2019 Q2","2020 Q2",4,"Little change","Falling",2.01180218442314,1.967,3.97869746861454,4.534
+"Separate rising and falling slopes","2019 Q2","2020 Q3",5,"Little change","Falling",2.01884332941727,1.902,4.24811116043873,3.485
+"Separate rising and falling slopes","2019 Q2","2020 Q4",6,"Little change","Falling",2.04461155474619,2.272,4.52108326069924,4.297
+"Separate rising and falling slopes","2019 Q2","2021 Q1",7,"Little change","Falling",2.07142732234017,2.421,4.75765504427739,5.127
+"Separate rising and falling slopes","2019 Q2","2021 Q2",8,"Little change","Little change",2.08734221633296,2.633,5.0038737269208,4.592
+"Separate rising and falling slopes","2019 Q2","2021 Q3",9,"Little change","Little change",2.10868881547732,2.518,5.22105969213258,4.93
+"Repeat origin net interest","2019 Q2","2019 Q3",1,"Little change","Little change",1.995,1.568,3.26973208156212,2.718
+"Repeat origin net interest","2019 Q2","2019 Q4",2,"Little change","Falling",1.995,1.781,3.47741880738324,2.686
+"Repeat origin net interest","2019 Q2","2020 Q1",3,"Little change","Falling",1.995,1.761,3.71970141487647,2.431
+"Repeat origin net interest","2019 Q2","2020 Q2",4,"Little change","Falling",1.995,1.967,3.96377971655474,4.534
+"Repeat origin net interest","2019 Q2","2020 Q3",5,"Little change","Falling",1.995,1.902,4.22694591626886,3.485
+"Repeat origin net interest","2019 Q2","2020 Q4",6,"Little change","Falling",1.995,2.272,4.47705924638843,4.297
+"Repeat origin net interest","2019 Q2","2021 Q1",7,"Little change","Falling",1.995,2.421,4.68984734871772,5.127
+"Repeat origin net interest","2019 Q2","2021 Q2",8,"Little change","Little change",1.995,2.633,4.92188806046128,4.592
+"Repeat origin net interest","2019 Q2","2021 Q3",9,"Little change","Little change",1.995,2.518,5.12014041626926,4.93
+"Repeat last PPNR","2019 Q2","2019 Q3",1,"Little change","Little change",1.995,1.568,2.858,2.718
+"Repeat last PPNR","2019 Q2","2019 Q4",2,"Little change","Falling",1.995,1.781,2.858,2.686
+"Repeat last PPNR","2019 Q2","2020 Q1",3,"Little change","Falling",1.995,1.761,2.858,2.431
+"Repeat last PPNR","2019 Q2","2020 Q2",4,"Little change","Falling",1.995,1.967,2.858,4.534
+"Repeat last PPNR","2019 Q2","2020 Q3",5,"Little change","Falling",1.995,1.902,2.858,3.485
+"Repeat last PPNR","2019 Q2","2020 Q4",6,"Little change","Falling",1.995,2.272,2.858,4.297
+"Repeat last PPNR","2019 Q2","2021 Q1",7,"Little change","Falling",1.995,2.421,2.858,5.127
+"Repeat last PPNR","2019 Q2","2021 Q2",8,"Little change","Little change",1.995,2.633,2.858,4.592
+"Repeat last PPNR","2019 Q2","2021 Q3",9,"Little change","Little change",1.995,2.518,2.858,4.93
+"Damped margin","2019 Q3","2019 Q4",1,"Little change","Falling",1.65705039621753,1.781,3.17775100443297,2.686
+"Damped margin","2019 Q3","2020 Q1",2,"Little change","Falling",1.64170296235831,1.761,3.44368630966062,2.431
+"Damped margin","2019 Q3","2020 Q2",3,"Little change","Falling",1.67457653967311,1.967,3.73282700555679,4.534
+"Damped margin","2019 Q3","2020 Q3",4,"Little change","Falling",1.68462754247865,1.902,4.00596790999405,3.485
+"Damped margin","2019 Q3","2020 Q4",5,"Little change","Falling",1.70253682121898,2.272,4.26805239126656,4.297
+"Damped margin","2019 Q3","2021 Q1",6,"Little change","Falling",1.69112120864873,2.421,4.42384413636183,5.127
+"Damped margin","2019 Q3","2021 Q2",7,"Little change","Little change",1.72334435250273,2.633,4.6740248830427,4.592
+"Damped margin","2019 Q3","2021 Q3",8,"Little change","Little change",1.73229589595454,2.518,4.85908678618434,4.93
+"Damped margin","2019 Q3","2021 Q4",9,"Little change","Little change",1.75365767814033,2.431,5.03784354929542,4.891
+"Delayed rate changes","2019 Q3","2019 Q4",1,"Little change","Falling",1.66492166047448,1.781,3.18474066504814,2.686
+"Delayed rate changes","2019 Q3","2020 Q1",2,"Little change","Falling",1.65594284338252,1.761,3.45632905958942,2.431
+"Delayed rate changes","2019 Q3","2020 Q2",3,"Little change","Falling",1.69697075883186,1.967,3.75272357454029,4.534
+"Delayed rate changes","2019 Q3","2020 Q3",4,"Little change","Falling",1.70686631767994,1.902,4.02572468172743,3.485
+"Delayed rate changes","2019 Q3","2020 Q4",5,"Little change","Falling",1.72979385881411,2.272,4.29225656431241,4.297
+"Delayed rate changes","2019 Q3","2021 Q1",6,"Little change","Falling",1.72545127597648,2.421,4.45432377699407,5.127
+"Delayed rate changes","2019 Q3","2021 Q2",7,"Little change","Little change",1.7494362359686,2.633,4.69720671204991,4.592
+"Delayed rate changes","2019 Q3","2021 Q3",8,"Little change","Little change",1.75806806874925,2.518,4.88198260352903,4.93
+"Delayed rate changes","2019 Q3","2021 Q4",9,"Little change","Little change",1.77552433631077,2.431,5.05726108050894,4.891
+"Separate rising and falling slopes","2019 Q3","2019 Q4",1,"Little change","Falling",1.65704930357519,1.781,3.17775003416963,2.686
+"Separate rising and falling slopes","2019 Q3","2020 Q1",2,"Little change","Falling",1.64019792374198,1.761,3.44235007470001,2.431
+"Separate rising and falling slopes","2019 Q3","2020 Q2",3,"Little change","Falling",1.67898421881507,1.967,3.73674309173436,4.534
+"Separate rising and falling slopes","2019 Q3","2020 Q3",4,"Little change","Falling",1.69055742770001,1.902,4.01123597838644,3.485
+"Separate rising and falling slopes","2019 Q3","2020 Q4",5,"Little change","Falling",1.71241106229811,2.272,4.2768206896901,4.297
+"Separate rising and falling slopes","2019 Q3","2021 Q1",6,"Little change","Falling",1.68901543943492,2.421,4.42197454815863,5.127
+"Separate rising and falling slopes","2019 Q3","2021 Q2",7,"Little change","Little change",1.73347906390822,2.633,4.68302925971588,4.592
+"Separate rising and falling slopes","2019 Q3","2021 Q3",8,"Little change","Little change",1.74290524708406,2.518,4.86851205923144,4.93
+"Separate rising and falling slopes","2019 Q3","2021 Q4",9,"Little change","Little change",1.7704221450977,2.431,5.05273034900142,4.891
+"Repeat origin net interest","2019 Q3","2019 Q4",1,"Little change","Falling",1.568,1.781,3.09867450199474,2.686
+"Repeat origin net interest","2019 Q3","2020 Q1",2,"Little change","Falling",1.568,1.761,3.37824979930467,2.431
+"Repeat origin net interest","2019 Q3","2020 Q2",3,"Little change","Falling",1.568,1.967,3.6381370563964,4.534
+"Repeat origin net interest","2019 Q3","2020 Q3",4,"Little change","Falling",1.568,1.902,3.90235682018717,3.485
+"Repeat origin net interest","2019 Q3","2020 Q4",5,"Little change","Falling",1.568,2.272,4.14858407082061,4.297
+"Repeat origin net interest","2019 Q3","2021 Q1",6,"Little change","Falling",1.568,2.421,4.31453208177152,5.127
+"Repeat origin net interest","2019 Q3","2021 Q2",7,"Little change","Little change",1.568,2.633,4.536006245114,4.592
+"Repeat origin net interest","2019 Q3","2021 Q3",8,"Little change","Little change",1.568,2.518,4.71312746586543,4.93
+"Repeat origin net interest","2019 Q3","2021 Q4",9,"Little change","Little change",1.568,2.431,4.87298005107719,4.891
+"Repeat last PPNR","2019 Q3","2019 Q4",1,"Little change","Falling",1.568,1.781,2.718,2.686
+"Repeat last PPNR","2019 Q3","2020 Q1",2,"Little change","Falling",1.568,1.761,2.718,2.431
+"Repeat last PPNR","2019 Q3","2020 Q2",3,"Little change","Falling",1.568,1.967,2.718,4.534
+"Repeat last PPNR","2019 Q3","2020 Q3",4,"Little change","Falling",1.568,1.902,2.718,3.485
+"Repeat last PPNR","2019 Q3","2020 Q4",5,"Little change","Falling",1.568,2.272,2.718,4.297
+"Repeat last PPNR","2019 Q3","2021 Q1",6,"Little change","Falling",1.568,2.421,2.718,5.127
+"Repeat last PPNR","2019 Q3","2021 Q2",7,"Little change","Little change",1.568,2.633,2.718,4.592
+"Repeat last PPNR","2019 Q3","2021 Q3",8,"Little change","Little change",1.568,2.518,2.718,4.93
+"Repeat last PPNR","2019 Q3","2021 Q4",9,"Little change","Little change",1.568,2.431,2.718,4.891
+"Damped margin","2019 Q4","2020 Q1",1,"Falling","Falling",1.7708238869526,1.761,2.87400896976323,2.431
+"Damped margin","2019 Q4","2020 Q2",2,"Falling","Falling",1.79788321542824,1.967,2.88251042274562,4.534
+"Damped margin","2019 Q4","2020 Q3",3,"Falling","Falling",1.801456633778,1.902,3.08643333045875,3.485
+"Damped margin","2019 Q4","2020 Q4",4,"Falling","Falling",1.81936254456383,2.272,3.19950230527678,4.297
+"Damped margin","2019 Q4","2021 Q1",5,"Falling","Falling",1.82636543608284,2.421,3.3237368848768,5.127
+"Damped margin","2019 Q4","2021 Q2",6,"Falling","Little change",1.8424471062163,2.633,3.45500605304855,4.592
+"Damped margin","2019 Q4","2021 Q3",7,"Falling","Little change",1.853699499022,2.518,3.57236337973767,4.93
+"Damped margin","2019 Q4","2021 Q4",8,"Falling","Little change",1.86752073070998,2.431,3.66936025956049,4.891
+"Damped margin","2019 Q4","2022 Q1",9,"Falling","Little change",1.85658008206222,2.456,3.75157293037033,4.709
+"Delayed rate changes","2019 Q4","2020 Q1",1,"Falling","Falling",1.78118790208061,1.761,2.883210567115,2.431
+"Delayed rate changes","2019 Q4","2020 Q2",2,"Falling","Falling",1.81131437761168,1.967,2.89444359366874,4.534
+"Delayed rate changes","2019 Q4","2020 Q3",3,"Falling","Falling",1.82013524183944,1.902,3.10302727470375,3.485
+"Delayed rate changes","2019 Q4","2020 Q4",4,"Falling","Falling",1.83672835325055,2.272,3.21492309475426,4.297
+"Delayed rate changes","2019 Q4","2021 Q1",5,"Falling","Falling",1.84687083534576,2.421,3.34194241866116,5.127
+"Delayed rate changes","2019 Q4","2021 Q2",6,"Falling","Little change",1.86154776454692,2.633,3.47197639541286,4.592
+"Delayed rate changes","2019 Q4","2021 Q3",7,"Falling","Little change",1.87426321993205,2.518,3.59063204500055,4.93
+"Delayed rate changes","2019 Q4","2021 Q4",8,"Falling","Little change",1.88801635151356,2.431,3.6875603134321,4.891
+"Delayed rate changes","2019 Q4","2022 Q1",9,"Falling","Little change",1.88531303269531,2.456,3.77708322142917,4.709
+"Separate rising and falling slopes","2019 Q4","2020 Q1",1,"Falling","Falling",1.77986735383344,1.761,2.88203813026462,2.431
+"Separate rising and falling slopes","2019 Q4","2020 Q2",2,"Falling","Falling",1.80743245137234,1.967,2.89099462263464,4.534
+"Separate rising and falling slopes","2019 Q4","2020 Q3",3,"Falling","Falling",1.81701777049772,1.902,3.10025773505391,3.485
+"Separate rising and falling slopes","2019 Q4","2020 Q4",4,"Falling","Falling",1.84110464969117,2.272,3.21880923373687,4.297
+"Separate rising and falling slopes","2019 Q4","2021 Q1",5,"Falling","Falling",1.84880230204888,2.421,3.3436572539524,5.127
+"Separate rising and falling slopes","2019 Q4","2021 Q2",6,"Falling","Little change",1.87390682275888,2.633,3.48295703521736,4.592
+"Separate rising and falling slopes","2019 Q4","2021 Q3",7,"Falling","Little change",1.88962729740122,2.518,3.60428138354123,4.93
+"Separate rising and falling slopes","2019 Q4","2021 Q4",8,"Falling","Little change",1.91040671307865,2.431,3.70744289179335,4.891
+"Separate rising and falling slopes","2019 Q4","2022 Q1",9,"Falling","Little change",1.8673047435855,2.456,3.76109472437124,4.709
+"Repeat origin net interest","2019 Q4","2020 Q1",1,"Falling","Falling",1.781,1.761,2.88304373994754,2.431
+"Repeat origin net interest","2019 Q4","2020 Q2",2,"Falling","Falling",1.781,1.967,2.86751020960802,4.534
+"Repeat origin net interest","2019 Q4","2020 Q3",3,"Falling","Falling",1.781,1.902,3.06825980065204,3.485
+"Repeat origin net interest","2019 Q4","2020 Q4",4,"Falling","Falling",1.781,2.272,3.16543647314585,4.297
+"Repeat origin net interest","2019 Q4","2021 Q1",5,"Falling","Falling",1.781,2.421,3.28345959163037,5.127
+"Repeat origin net interest","2019 Q4","2021 Q2",6,"Falling","Little change",1.781,2.633,3.4004122054577,4.592
+"Repeat origin net interest","2019 Q4","2021 Q3",7,"Falling","Little change",1.781,2.518,3.5077776552853,4.93
+"Repeat origin net interest","2019 Q4","2021 Q4",8,"Falling","Little change",1.781,2.431,3.59253009300814,4.891
+"Repeat origin net interest","2019 Q4","2022 Q1",9,"Falling","Little change",1.781,2.456,3.68446983621621,4.709
+"Repeat last PPNR","2019 Q4","2020 Q1",1,"Falling","Falling",1.781,1.761,2.686,2.431
+"Repeat last PPNR","2019 Q4","2020 Q2",2,"Falling","Falling",1.781,1.967,2.686,4.534
+"Repeat last PPNR","2019 Q4","2020 Q3",3,"Falling","Falling",1.781,1.902,2.686,3.485
+"Repeat last PPNR","2019 Q4","2020 Q4",4,"Falling","Falling",1.781,2.272,2.686,4.297
+"Repeat last PPNR","2019 Q4","2021 Q1",5,"Falling","Falling",1.781,2.421,2.686,5.127
+"Repeat last PPNR","2019 Q4","2021 Q2",6,"Falling","Little change",1.781,2.633,2.686,4.592
+"Repeat last PPNR","2019 Q4","2021 Q3",7,"Falling","Little change",1.781,2.518,2.686,4.93
+"Repeat last PPNR","2019 Q4","2021 Q4",8,"Falling","Little change",1.781,2.431,2.686,4.891
+"Repeat last PPNR","2019 Q4","2022 Q1",9,"Falling","Little change",1.781,2.456,2.686,4.709
+"Damped margin","2020 Q1","2020 Q2",1,"Falling","Falling",1.7865737647334,1.967,2.55129355464781,4.534
+"Damped margin","2020 Q1","2020 Q3",2,"Falling","Falling",1.79312001442407,1.902,2.80031996052504,3.485
+"Damped margin","2020 Q1","2020 Q4",3,"Falling","Falling",1.80988750605774,2.272,2.88706475271827,4.297
+"Damped margin","2020 Q1","2021 Q1",4,"Falling","Falling",1.82148919384057,2.421,3.05059889271961,5.127
+"Damped margin","2020 Q1","2021 Q2",5,"Falling","Little change",1.83438908481156,2.633,3.17589008182235,4.592
+"Damped margin","2020 Q1","2021 Q3",6,"Falling","Little change",1.84803584554638,2.518,3.31195680481491,4.93
+"Damped margin","2020 Q1","2021 Q4",7,"Falling","Little change",1.86128768361832,2.431,3.4206354514727,4.891
+"Damped margin","2020 Q1","2022 Q1",8,"Falling","Little change",1.86758173887079,2.456,3.53123422184487,4.709
+"Damped margin","2020 Q1","2022 Q2",9,"Falling","Rising",1.88472147034679,2.784,3.64163478588651,3.533
+"Delayed rate changes","2020 Q1","2020 Q2",1,"Falling","Falling",1.79735318841405,1.967,2.56087427332162,4.534
+"Delayed rate changes","2020 Q1","2020 Q3",2,"Falling","Falling",1.80172550959005,1.902,2.80796784420335,3.485
+"Delayed rate changes","2020 Q1","2020 Q4",3,"Falling","Falling",1.82059468740612,2.272,2.89657621122114,4.297
+"Delayed rate changes","2020 Q1","2021 Q1",4,"Falling","Falling",1.8289427555698,2.421,3.0572228891823,5.127
+"Delayed rate changes","2020 Q1","2021 Q2",5,"Falling","Little change",1.84459691445335,2.633,3.18496276946926,4.592
+"Delayed rate changes","2020 Q1","2021 Q3",6,"Falling","Little change",1.85721518894515,2.518,3.32011467942909,4.93
+"Delayed rate changes","2020 Q1","2021 Q4",7,"Falling","Little change",1.87149486772563,2.431,3.42970274985022,4.891
+"Delayed rate changes","2020 Q1","2022 Q1",8,"Falling","Little change",1.87951030498262,2.456,3.54183516440095,4.709
+"Delayed rate changes","2020 Q1","2022 Q2",9,"Falling","Rising",1.89478140458939,2.784,3.65057602455666,3.533
+"Separate rising and falling slopes","2020 Q1","2020 Q2",1,"Falling","Falling",1.75192893337488,1.967,2.52050133489828,4.534
+"Separate rising and falling slopes","2020 Q1","2020 Q3",2,"Falling","Falling",1.78709726402848,1.902,2.79496741618441,3.485
+"Separate rising and falling slopes","2020 Q1","2020 Q4",3,"Falling","Falling",1.79951370920397,2.272,2.87784944804736,4.297
+"Separate rising and falling slopes","2020 Q1","2021 Q1",4,"Falling","Falling",1.82527866280508,2.421,3.0539666020012,5.127
+"Separate rising and falling slopes","2020 Q1","2021 Q2",5,"Falling","Little change",1.8365794190125,2.633,3.17783684413568,4.592
+"Separate rising and falling slopes","2020 Q1","2021 Q3",6,"Falling","Little change",1.86293886342934,2.518,3.3252014287472,4.93
+"Separate rising and falling slopes","2020 Q1","2021 Q4",7,"Falling","Little change",1.88127434050984,2.431,3.43839010150146,4.891
+"Separate rising and falling slopes","2020 Q1","2022 Q1",8,"Falling","Little change",1.86712789372289,2.456,3.53083088867832,4.709
+"Separate rising and falling slopes","2020 Q1","2022 Q2",9,"Falling","Rising",1.90704678785993,2.784,3.66147745955198,3.533
+"Repeat origin net interest","2020 Q1","2020 Q2",1,"Falling","Falling",1.761,1.967,2.52856367106591,4.534
+"Repeat origin net interest","2020 Q1","2020 Q3",2,"Falling","Falling",1.761,1.902,2.77177423139234,3.485
+"Repeat origin net interest","2020 Q1","2020 Q4",3,"Falling","Falling",1.761,2.272,2.84363675144995,4.297
+"Repeat origin net interest","2020 Q1","2021 Q1",4,"Falling","Falling",1.761,2.421,2.99684201505672,5.127
+"Repeat origin net interest","2020 Q1","2021 Q2",5,"Falling","Little change",1.761,2.633,3.1106620885512,4.592
+"Repeat origin net interest","2020 Q1","2021 Q3",6,"Falling","Little change",1.761,2.518,3.23460622710344,4.93
+"Repeat origin net interest","2020 Q1","2021 Q4",7,"Falling","Little change",1.761,2.431,3.33154737964043,4.891
+"Repeat origin net interest","2020 Q1","2022 Q1",8,"Falling","Little change",1.761,2.456,3.43651479951835,4.709
+"Repeat origin net interest","2020 Q1","2022 Q2",9,"Falling","Rising",1.761,2.784,3.53167152287539,3.533
+"Repeat last PPNR","2020 Q1","2020 Q2",1,"Falling","Falling",1.761,1.967,2.431,4.534
+"Repeat last PPNR","2020 Q1","2020 Q3",2,"Falling","Falling",1.761,1.902,2.431,3.485
+"Repeat last PPNR","2020 Q1","2020 Q4",3,"Falling","Falling",1.761,2.272,2.431,4.297
+"Repeat last PPNR","2020 Q1","2021 Q1",4,"Falling","Falling",1.761,2.421,2.431,5.127
+"Repeat last PPNR","2020 Q1","2021 Q2",5,"Falling","Little change",1.761,2.633,2.431,4.592
+"Repeat last PPNR","2020 Q1","2021 Q3",6,"Falling","Little change",1.761,2.518,2.431,4.93
+"Repeat last PPNR","2020 Q1","2021 Q4",7,"Falling","Little change",1.761,2.431,2.431,4.891
+"Repeat last PPNR","2020 Q1","2022 Q1",8,"Falling","Little change",1.761,2.456,2.431,4.709
+"Repeat last PPNR","2020 Q1","2022 Q2",9,"Falling","Rising",1.761,2.784,2.431,3.533
+"Damped margin","2020 Q2","2020 Q3",1,"Falling","Falling",1.96867968003159,1.902,3.82603634879047,3.485
+"Damped margin","2020 Q2","2020 Q4",2,"Falling","Falling",1.99074650613534,2.272,4.03330430534852,4.297
+"Damped margin","2020 Q2","2021 Q1",3,"Falling","Falling",2.00150969716742,2.421,4.48883769781155,5.127
+"Damped margin","2020 Q2","2021 Q2",4,"Falling","Little change",2.01878085094642,2.633,4.59827201552006,4.592
+"Damped margin","2020 Q2","2021 Q3",5,"Falling","Little change",2.03212221142383,2.518,4.80006347570102,4.93
+"Damped margin","2020 Q2","2021 Q4",6,"Falling","Little change",2.04815144782685,2.431,4.91420255603014,4.891
+"Damped margin","2020 Q2","2022 Q1",7,"Falling","Little change",2.05642728073281,2.456,5.06497492010061,4.709
+"Damped margin","2020 Q2","2022 Q2",8,"Falling","Rising",2.07522372674696,2.784,4.97566809882331,3.533
+"Damped margin","2020 Q2","2022 Q3",9,"Falling","Rising",2.08827294479772,2.929,5.01861121464185,3.419
+"Delayed rate changes","2020 Q2","2020 Q3",1,"Falling","Falling",1.97771403845363,1.902,3.83406560277699,3.485
+"Delayed rate changes","2020 Q2","2020 Q4",2,"Falling","Falling",2.00193298140956,2.272,4.04324181817879,4.297
+"Delayed rate changes","2020 Q2","2021 Q1",3,"Falling","Falling",2.01637742400541,2.421,4.50205105829778,5.127
+"Delayed rate changes","2020 Q2","2021 Q2",4,"Falling","Little change",2.03190103804423,2.633,4.60993533937701,4.592
+"Delayed rate changes","2020 Q2","2021 Q3",5,"Falling","Little change",2.04662801966625,2.518,4.81295546129837,4.93
+"Delayed rate changes","2020 Q2","2021 Q4",6,"Falling","Little change",2.06216190264674,2.431,4.92664875298831,4.891
+"Delayed rate changes","2020 Q2","2022 Q1",7,"Falling","Little change",2.07242426423399,2.456,5.07919188224933,4.709
+"Delayed rate changes","2020 Q2","2022 Q2",8,"Falling","Rising",2.08891366650376,2.784,4.98783791010537,3.533
+"Delayed rate changes","2020 Q2","2022 Q3",9,"Falling","Rising",2.10214989167067,2.929,5.03094430192878,3.419
+"Separate rising and falling slopes","2020 Q2","2020 Q3",1,"Falling","Falling",1.97795512378541,1.902,3.83427986651005,3.485
+"Separate rising and falling slopes","2020 Q2","2020 Q4",2,"Falling","Falling",2.00595255935399,2.272,4.04681261294799,4.297
+"Separate rising and falling slopes","2020 Q2","2021 Q1",3,"Falling","Falling",2.02294793210078,2.421,4.50789045076093,5.127
+"Separate rising and falling slopes","2020 Q2","2021 Q2",4,"Falling","Little change",2.04891376296647,2.633,4.62505897435099,4.592
+"Separate rising and falling slopes","2020 Q2","2021 Q3",5,"Falling","Little change",2.0667115280909,2.518,4.83080460813856,4.93
+"Separate rising and falling slopes","2020 Q2","2021 Q4",6,"Falling","Little change",2.09360333257483,2.431,4.95457976840231,4.891
+"Separate rising and falling slopes","2020 Q2","2022 Q1",7,"Falling","Little change",2.06330108888851,2.456,5.07108386372489,4.709
+"Separate rising and falling slopes","2020 Q2","2022 Q2",8,"Falling","Rising",2.11735277089693,2.784,5.01311914140694,3.533
+"Separate rising and falling slopes","2020 Q2","2022 Q3",9,"Falling","Rising",2.12377364477821,2.929,5.0501623357649,3.419
+"Repeat origin net interest","2020 Q2","2020 Q3",1,"Falling","Falling",1.967,1.902,3.82454353912323,3.485
+"Repeat origin net interest","2020 Q2","2020 Q4",2,"Falling","Falling",1.967,2.272,4.01220908065893,4.297
+"Repeat origin net interest","2020 Q2","2021 Q1",3,"Falling","Falling",1.967,2.421,4.45816797446295,5.127
+"Repeat origin net interest","2020 Q2","2021 Q2",4,"Falling","Little change",1.967,2.633,4.55224090104929,4.592
+"Repeat origin net interest","2020 Q2","2021 Q3",5,"Falling","Little change",1.967,2.518,4.74218634140331,4.93
+"Repeat origin net interest","2020 Q2","2021 Q4",6,"Falling","Little change",1.967,2.431,4.84211161279684,4.891
+"Repeat origin net interest","2020 Q2","2022 Q1",7,"Falling","Little change",1.967,2.456,4.98549841972487,4.709
+"Repeat origin net interest","2020 Q2","2022 Q2",8,"Falling","Rising",1.967,2.784,4.87946151543793,3.533
+"Repeat origin net interest","2020 Q2","2022 Q3",9,"Falling","Rising",1.967,2.929,4.9108303153254,3.419
+"Repeat last PPNR","2020 Q2","2020 Q3",1,"Falling","Falling",1.967,1.902,4.534,3.485
+"Repeat last PPNR","2020 Q2","2020 Q4",2,"Falling","Falling",1.967,2.272,4.534,4.297
+"Repeat last PPNR","2020 Q2","2021 Q1",3,"Falling","Falling",1.967,2.421,4.534,5.127
+"Repeat last PPNR","2020 Q2","2021 Q2",4,"Falling","Little change",1.967,2.633,4.534,4.592
+"Repeat last PPNR","2020 Q2","2021 Q3",5,"Falling","Little change",1.967,2.518,4.534,4.93
+"Repeat last PPNR","2020 Q2","2021 Q4",6,"Falling","Little change",1.967,2.431,4.534,4.891
+"Repeat last PPNR","2020 Q2","2022 Q1",7,"Falling","Little change",1.967,2.456,4.534,4.709
+"Repeat last PPNR","2020 Q2","2022 Q2",8,"Falling","Rising",1.967,2.784,4.534,3.533
+"Repeat last PPNR","2020 Q2","2022 Q3",9,"Falling","Rising",1.967,2.929,4.534,3.419
+"Damped margin","2020 Q3","2020 Q4",1,"Falling","Falling",1.92902320521968,2.272,3.10051614348625,4.297
+"Damped margin","2020 Q3","2021 Q1",2,"Falling","Falling",1.93760400816566,2.421,3.1903674826333,5.127
+"Damped margin","2020 Q3","2021 Q2",3,"Falling","Little change",1.95674268771558,2.633,3.22189049661785,4.592
+"Damped margin","2020 Q3","2021 Q3",4,"Falling","Little change",1.96992426314086,2.518,3.34696382233868,4.93
+"Damped margin","2020 Q3","2021 Q4",5,"Falling","Little change",1.98650482977136,2.431,3.38807003082824,4.891
+"Damped margin","2020 Q3","2022 Q1",6,"Falling","Little change",1.99928736310403,2.456,3.46332109807278,4.709
+"Damped margin","2020 Q3","2022 Q2",7,"Falling","Rising",2.01608980437343,2.784,3.50935943448847,3.533
+"Damped margin","2020 Q3","2022 Q3",8,"Falling","Rising",2.03065710394127,2.929,3.5404858269266,3.419
+"Damped margin","2020 Q3","2022 Q4",9,"Falling","Rising",2.04646718282264,2.675,3.5414738726499,2.907
+"Delayed rate changes","2020 Q3","2020 Q4",1,"Falling","Falling",1.93492718441417,2.272,3.10576142269407,4.297
+"Delayed rate changes","2020 Q3","2021 Q1",2,"Falling","Falling",1.94416380892431,2.421,3.19619788731041,5.127
+"Delayed rate changes","2020 Q3","2021 Q2",3,"Falling","Little change",1.96307115435137,2.633,3.2275167609406,4.592
+"Delayed rate changes","2020 Q3","2021 Q3",4,"Falling","Little change",1.97654955904341,2.518,3.3528564571551,4.93
+"Delayed rate changes","2020 Q3","2021 Q4",5,"Falling","Little change",1.99318099285275,2.431,3.39400134227856,4.891
+"Delayed rate changes","2020 Q3","2022 Q1",6,"Falling","Little change",2.00692811584779,2.456,3.47011226173353,4.709
+"Delayed rate changes","2020 Q3","2022 Q2",7,"Falling","Rising",2.02307514009719,2.784,3.51556968215618,3.533
+"Delayed rate changes","2020 Q3","2022 Q3",8,"Falling","Rising",2.03790650549772,2.929,3.54693355041519,3.419
+"Delayed rate changes","2020 Q3","2022 Q4",9,"Falling","Rising",2.05346906224476,2.675,3.54769456065346,2.907
+"Separate rising and falling slopes","2020 Q3","2020 Q4",1,"Falling","Falling",1.9400854802734,2.272,3.11034421357575,4.297
+"Separate rising and falling slopes","2020 Q3","2021 Q1",2,"Falling","Falling",1.9537848157844,2.421,3.20474911705952,5.127
+"Separate rising and falling slopes","2020 Q3","2021 Q2",3,"Falling","Little change",1.98416634262654,2.633,3.24627124160788,4.592
+"Separate rising and falling slopes","2020 Q3","2021 Q3",4,"Falling","Little change",2.0041467177994,2.518,3.37740177270202,4.93
+"Separate rising and falling slopes","2020 Q3","2021 Q4",5,"Falling","Little change",2.03088506520908,2.431,3.42749881580708,4.891
+"Separate rising and falling slopes","2020 Q3","2022 Q1",6,"Falling","Little change",2.03775333247784,2.456,3.49750996691166,4.709
+"Separate rising and falling slopes","2020 Q3","2022 Q2",7,"Falling","Rising",2.07209707077885,2.784,3.5591521730659,3.533
+"Separate rising and falling slopes","2020 Q3","2022 Q3",8,"Falling","Rising",2.09050426412065,2.929,3.59371476415808,3.419
+"Separate rising and falling slopes","2020 Q3","2022 Q4",9,"Falling","Rising",2.11815510118156,2.675,3.60516365461426,2.907
+"Repeat origin net interest","2020 Q3","2020 Q4",1,"Falling","Falling",1.902,2.272,3.07650788536105,4.297
+"Repeat origin net interest","2020 Q3","2021 Q1",2,"Falling","Falling",1.902,2.421,3.1587223483723,5.127
+"Repeat origin net interest","2020 Q3","2021 Q2",3,"Falling","Little change",1.902,2.633,3.17322201994704,4.592
+"Repeat origin net interest","2020 Q3","2021 Q3",4,"Falling","Little change",1.902,2.518,3.2865509919156,4.93
+"Repeat origin net interest","2020 Q3","2021 Q4",5,"Falling","Little change",1.902,2.431,3.31299330512215,4.891
+"Repeat origin net interest","2020 Q3","2022 Q1",6,"Falling","Little change",1.902,2.456,3.37685129239808,4.709
+"Repeat origin net interest","2020 Q3","2022 Q2",7,"Falling","Rising",1.902,2.784,3.40792895647879,3.533
+"Repeat origin net interest","2020 Q3","2022 Q3",8,"Falling","Rising",1.902,2.929,3.42605632200859,3.419
+"Repeat origin net interest","2020 Q3","2022 Q4",9,"Falling","Rising",1.902,2.675,3.41312472281252,2.907
+"Repeat last PPNR","2020 Q3","2020 Q4",1,"Falling","Falling",1.902,2.272,3.485,4.297
+"Repeat last PPNR","2020 Q3","2021 Q1",2,"Falling","Falling",1.902,2.421,3.485,5.127
+"Repeat last PPNR","2020 Q3","2021 Q2",3,"Falling","Little change",1.902,2.633,3.485,4.592
+"Repeat last PPNR","2020 Q3","2021 Q3",4,"Falling","Little change",1.902,2.518,3.485,4.93
+"Repeat last PPNR","2020 Q3","2021 Q4",5,"Falling","Little change",1.902,2.431,3.485,4.891
+"Repeat last PPNR","2020 Q3","2022 Q1",6,"Falling","Little change",1.902,2.456,3.485,4.709
+"Repeat last PPNR","2020 Q3","2022 Q2",7,"Falling","Rising",1.902,2.784,3.485,3.533
+"Repeat last PPNR","2020 Q3","2022 Q3",8,"Falling","Rising",1.902,2.929,3.485,3.419
+"Repeat last PPNR","2020 Q3","2022 Q4",9,"Falling","Rising",1.902,2.675,3.485,2.907
+"Damped margin","2020 Q4","2021 Q1",1,"Falling","Falling",2.28661780549277,2.421,3.55893520766363,5.127
+"Damped margin","2020 Q4","2021 Q2",2,"Falling","Little change",2.30031730889775,2.633,3.37276030230042,4.592
+"Damped margin","2020 Q4","2021 Q3",3,"Falling","Little change",2.31460270885749,2.518,3.3935740090588,4.93
+"Damped margin","2020 Q4","2021 Q4",4,"Falling","Little change",2.32864709756415,2.431,3.26492877245735,4.891
+"Damped margin","2020 Q4","2022 Q1",5,"Falling","Little change",2.34133603253914,2.456,3.22689626773252,4.709
+"Damped margin","2020 Q4","2022 Q2",6,"Falling","Rising",2.35634021393918,2.784,3.14996894037171,3.533
+"Damped margin","2020 Q4","2022 Q3",7,"Falling","Rising",2.37006791486207,2.929,3.09214206889679,3.419
+"Damped margin","2020 Q4","2022 Q4",8,"Falling","Rising",2.38449938640347,2.675,3.02251543213604,2.907
+"Damped margin","2020 Q4","2023 Q1",9,"Falling","Rising",2.3948039215293,2.75,2.95979257080419,4.025
+"Delayed rate changes","2020 Q4","2021 Q1",1,"Falling","Falling",2.2915501322515,2.421,3.56332041318719,5.127
+"Delayed rate changes","2020 Q4","2021 Q2",2,"Falling","Little change",2.30272592525219,2.633,3.37490230145576,4.592
+"Delayed rate changes","2020 Q4","2021 Q3",3,"Falling","Little change",2.31851058340611,2.518,3.39705077003306,4.93
+"Delayed rate changes","2020 Q4","2021 Q4",4,"Falling","Little change",2.33177490335097,2.431,3.26770941806282,4.891
+"Delayed rate changes","2020 Q4","2022 Q1",5,"Falling","Little change",2.34558871470975,2.456,3.23067721864204,4.709
+"Delayed rate changes","2020 Q4","2022 Q2",6,"Falling","Rising",2.35975749281923,2.784,3.15300795007584,3.533
+"Delayed rate changes","2020 Q4","2022 Q3",7,"Falling","Rising",2.37376235497912,2.929,3.09542894135415,3.419
+"Delayed rate changes","2020 Q4","2022 Q4",8,"Falling","Rising",2.38787293457414,2.675,3.02551454478401,2.907
+"Delayed rate changes","2020 Q4","2023 Q1",9,"Falling","Rising",2.400047002387,2.75,2.96445405984624,4.025
+"Separate rising and falling slopes","2020 Q4","2021 Q1",1,"Falling","Falling",2.29802342102135,2.421,3.56907564860804,5.127
+"Separate rising and falling slopes","2020 Q4","2021 Q2",2,"Falling","Little change",2.31661062860879,2.633,3.3872500640238,4.592
+"Separate rising and falling slopes","2020 Q4","2021 Q3",3,"Falling","Little change",2.33988335865305,2.518,3.41606571791984,4.93
+"Separate rising and falling slopes","2020 Q4","2021 Q4",4,"Falling","Little change",2.36095934202452,2.431,3.29365462907554,4.891
+"Separate rising and falling slopes","2020 Q4","2022 Q1",5,"Falling","Little change",2.37477683740799,2.456,3.25662763173094,4.709
+"Separate rising and falling slopes","2020 Q4","2022 Q2",6,"Falling","Rising",2.40168696495148,2.784,3.19029611916343,3.533
+"Separate rising and falling slopes","2020 Q4","2022 Q3",7,"Falling","Rising",2.42114869056245,2.929,3.13758765454192,3.419
+"Separate rising and falling slopes","2020 Q4","2022 Q4",8,"Falling","Rising",2.44484781402209,2.675,3.07616569097312,2.907
+"Separate rising and falling slopes","2020 Q4","2023 Q1",9,"Falling","Rising",2.44476231390176,2.75,3.00420929923601,4.025
+"Repeat origin net interest","2020 Q4","2021 Q1",1,"Falling","Falling",2.272,2.421,3.54593889080858,5.127
+"Repeat origin net interest","2020 Q4","2021 Q2",2,"Falling","Little change",2.272,2.633,3.3475775239684,4.592
+"Repeat origin net interest","2020 Q4","2021 Q3",3,"Falling","Little change",2.272,2.518,3.35567119674729,4.93
+"Repeat origin net interest","2020 Q4","2021 Q4",4,"Falling","Little change",2.272,2.431,3.21456902711499,4.891
+"Repeat origin net interest","2020 Q4","2022 Q1",5,"Falling","Little change",2.272,2.456,3.16525137522136,4.709
+"Repeat origin net interest","2020 Q4","2022 Q2",6,"Falling","Rising",2.272,2.784,3.07496460575169,3.533
+"Repeat origin net interest","2020 Q4","2022 Q3",7,"Falling","Rising",2.272,2.929,3.00489292745764,3.419
+"Repeat origin net interest","2020 Q4","2022 Q4",8,"Falling","Rising",2.272,2.675,2.9225025330809,2.907
+"Repeat origin net interest","2020 Q4","2023 Q1",9,"Falling","Rising",2.272,2.75,2.85061074621177,4.025
+"Repeat last PPNR","2020 Q4","2021 Q1",1,"Falling","Falling",2.272,2.421,4.297,5.127
+"Repeat last PPNR","2020 Q4","2021 Q2",2,"Falling","Little change",2.272,2.633,4.297,4.592
+"Repeat last PPNR","2020 Q4","2021 Q3",3,"Falling","Little change",2.272,2.518,4.297,4.93
+"Repeat last PPNR","2020 Q4","2021 Q4",4,"Falling","Little change",2.272,2.431,4.297,4.891
+"Repeat last PPNR","2020 Q4","2022 Q1",5,"Falling","Little change",2.272,2.456,4.297,4.709
+"Repeat last PPNR","2020 Q4","2022 Q2",6,"Falling","Rising",2.272,2.784,4.297,3.533
+"Repeat last PPNR","2020 Q4","2022 Q3",7,"Falling","Rising",2.272,2.929,4.297,3.419
+"Repeat last PPNR","2020 Q4","2022 Q4",8,"Falling","Rising",2.272,2.675,4.297,2.907
+"Repeat last PPNR","2020 Q4","2023 Q1",9,"Falling","Rising",2.272,2.75,4.297,4.025
+"Damped margin","2021 Q1","2021 Q2",1,"Falling","Little change",2.43637332455343,2.633,3.98780117674234,4.592
+"Damped margin","2021 Q1","2021 Q3",2,"Falling","Little change",2.45176550399071,2.518,3.61981451154523,4.93
+"Damped margin","2021 Q1","2021 Q4",3,"Falling","Little change",2.46714737181037,2.431,3.71655698675915,4.891
+"Damped margin","2021 Q1","2022 Q1",4,"Falling","Little change",2.48225891315024,2.456,3.66080982986386,4.709
+"Damped margin","2021 Q1","2022 Q2",5,"Falling","Rising",2.4969498518908,2.784,3.6170424090482,3.533
+"Damped margin","2021 Q1","2022 Q3",6,"Falling","Rising",2.51271522384547,2.929,3.18551934283124,3.419
+"Damped margin","2021 Q1","2022 Q4",7,"Falling","Rising",2.52789299502008,2.675,3.30354822745905,2.907
+"Damped margin","2021 Q1","2023 Q1",8,"Falling","Rising",2.53944132838224,2.75,3.27983331375661,4.025
+"Damped margin","2021 Q1","2023 Q2",9,"Falling","Rising",2.5569253714907,2.662,3.07957884757476,2.948
+"Delayed rate changes","2021 Q1","2021 Q2",1,"Falling","Little change",2.43635709753837,2.633,3.98778673894771,4.592
+"Delayed rate changes","2021 Q1","2021 Q3",2,"Falling","Little change",2.45174187336727,2.518,3.61979347764216,4.93
+"Delayed rate changes","2021 Q1","2021 Q4",3,"Falling","Little change",2.46711153997817,2.431,3.71652511650657,4.891
+"Delayed rate changes","2021 Q1","2022 Q1",4,"Falling","Little change",2.48232485766517,2.456,3.6608685206759,4.709
+"Delayed rate changes","2021 Q1","2022 Q2",5,"Falling","Rising",2.49722961720244,2.784,3.61729132692377,3.533
+"Delayed rate changes","2021 Q1","2022 Q3",6,"Falling","Rising",2.51263857342595,2.929,3.18545111536788,3.419
+"Delayed rate changes","2021 Q1","2022 Q4",7,"Falling","Rising",2.527772295251,2.675,3.30344087229772,2.907
+"Delayed rate changes","2021 Q1","2023 Q1",8,"Falling","Rising",2.54075472168099,2.75,3.28100223765133,4.025
+"Delayed rate changes","2021 Q1","2023 Q2",9,"Falling","Rising",2.55665033021857,2.662,3.07933413285745,2.948
+"Separate rising and falling slopes","2021 Q1","2021 Q2",1,"Falling","Little change",2.44978883865251,2.633,3.99973747166589,4.592
+"Separate rising and falling slopes","2021 Q1","2021 Q3",2,"Falling","Little change",2.47106978125822,2.518,3.6369974816865,4.93
+"Separate rising and falling slopes","2021 Q1","2021 Q4",3,"Falling","Little change",2.49656328973414,2.431,3.74272067073753,4.891
+"Separate rising and falling slopes","2021 Q1","2022 Q1",4,"Falling","Little change",2.51797491546312,2.456,3.69259717685803,4.709
+"Separate rising and falling slopes","2021 Q1","2022 Q2",5,"Falling","Rising",2.5381374677603,2.784,3.65368860289405,3.533
+"Separate rising and falling slopes","2021 Q1","2022 Q3",6,"Falling","Rising",2.56425848796707,2.929,3.23139862420042,3.419
+"Separate rising and falling slopes","2021 Q1","2022 Q4",7,"Falling","Rising",2.5870363027807,2.675,3.35615263088766,2.907
+"Separate rising and falling slopes","2021 Q1","2023 Q1",8,"Falling","Rising",2.58709068383729,2.75,3.32224138010819,4.025
+"Separate rising and falling slopes","2021 Q1","2023 Q2",9,"Falling","Rising",2.62449409199303,2.662,3.13969731709942,2.948
+"Repeat origin net interest","2021 Q1","2021 Q2",1,"Falling","Little change",2.421,2.633,3.97412294313385,4.592
+"Repeat origin net interest","2021 Q1","2021 Q3",2,"Falling","Little change",2.421,2.518,3.59242976519459,4.93
+"Repeat origin net interest","2021 Q1","2021 Q4",3,"Falling","Little change",2.421,2.431,3.67551168415774,4.891
+"Repeat origin net interest","2021 Q1","2022 Q1",4,"Falling","Little change",2.421,2.456,3.60628921717789,4.709
+"Repeat origin net interest","2021 Q1","2022 Q2",5,"Falling","Rising",2.421,2.784,3.54946692704479,3.533
+"Repeat origin net interest","2021 Q1","2022 Q3",6,"Falling","Rising",2.421,2.929,3.10388251535526,3.419
+"Repeat origin net interest","2021 Q1","2022 Q4",7,"Falling","Rising",2.421,2.675,3.20847335852395,2.907
+"Repeat origin net interest","2021 Q1","2023 Q1",8,"Falling","Rising",2.421,2.75,3.17442018350889,4.025
+"Repeat origin net interest","2021 Q1","2023 Q2",9,"Falling","Rising",2.421,2.662,2.9586408566991,2.948
+"Repeat last PPNR","2021 Q1","2021 Q2",1,"Falling","Little change",2.421,2.633,5.127,4.592
+"Repeat last PPNR","2021 Q1","2021 Q3",2,"Falling","Little change",2.421,2.518,5.127,4.93
+"Repeat last PPNR","2021 Q1","2021 Q4",3,"Falling","Little change",2.421,2.431,5.127,4.891
+"Repeat last PPNR","2021 Q1","2022 Q1",4,"Falling","Little change",2.421,2.456,5.127,4.709
+"Repeat last PPNR","2021 Q1","2022 Q2",5,"Falling","Rising",2.421,2.784,5.127,3.533
+"Repeat last PPNR","2021 Q1","2022 Q3",6,"Falling","Rising",2.421,2.929,5.127,3.419
+"Repeat last PPNR","2021 Q1","2022 Q4",7,"Falling","Rising",2.421,2.675,5.127,2.907
+"Repeat last PPNR","2021 Q1","2023 Q1",8,"Falling","Rising",2.421,2.75,5.127,4.025
+"Repeat last PPNR","2021 Q1","2023 Q2",9,"Falling","Rising",2.421,2.662,5.127,2.948
+"Damped margin","2021 Q2","2021 Q3",1,"Little change","Little change",2.62706629058348,2.518,3.29173567684294,4.93
+"Damped margin","2021 Q2","2021 Q4",2,"Little change","Little change",2.65267098467587,2.431,3.51164682253309,4.891
+"Damped margin","2021 Q2","2022 Q1",3,"Little change","Little change",2.66149888517562,2.456,3.51524134624645,4.709
+"Damped margin","2021 Q2","2022 Q2",4,"Little change","Rising",2.67902067952297,2.784,3.46242006428087,3.533
+"Damped margin","2021 Q2","2022 Q3",5,"Little change","Rising",2.69195017111895,2.929,2.85270489914603,3.419
+"Damped margin","2021 Q2","2022 Q4",6,"Little change","Rising",2.70779777551759,2.675,2.96346578597062,2.907
+"Damped margin","2021 Q2","2023 Q1",7,"Little change","Rising",2.71393533007676,2.75,2.88030104522629,4.025
+"Damped margin","2021 Q2","2023 Q2",8,"Little change","Rising",2.73337251028409,2.662,2.79692631810051,2.948
+"Damped margin","2021 Q2","2023 Q3",9,"Little change","Rising",2.74578076571893,2.639,2.69312607621778,3.293
+"Delayed rate changes","2021 Q2","2021 Q3",1,"Little change","Little change",2.62821153442716,2.518,3.2927550722079,4.93
+"Delayed rate changes","2021 Q2","2021 Q4",2,"Little change","Little change",2.65349822649748,2.431,3.51238260421601,4.891
+"Delayed rate changes","2021 Q2","2022 Q1",3,"Little change","Little change",2.66281988931498,2.456,3.51641704381167,4.709
+"Delayed rate changes","2021 Q2","2022 Q2",4,"Little change","Rising",2.67992181530399,2.784,3.46322205345825,3.533
+"Delayed rate changes","2021 Q2","2022 Q3",5,"Little change","Rising",2.69310524353648,2.929,2.85373304304318,3.419
+"Delayed rate changes","2021 Q2","2022 Q4",6,"Little change","Rising",2.70858613977892,2.675,2.9641669884096,2.907
+"Delayed rate changes","2021 Q2","2023 Q1",7,"Little change","Rising",2.71817946973573,2.75,2.88407834199231,4.025
+"Delayed rate changes","2021 Q2","2023 Q2",8,"Little change","Rising",2.73413184503243,2.662,2.7976021077684,2.948
+"Delayed rate changes","2021 Q2","2023 Q3",9,"Little change","Rising",2.74682554184583,2.639,2.69405604405568,3.293
+"Separate rising and falling slopes","2021 Q2","2021 Q3",1,"Little change","Little change",2.63248337368621,2.518,3.29655748788083,4.93
+"Separate rising and falling slopes","2021 Q2","2021 Q4",2,"Little change","Little change",2.66726873367869,2.431,3.52463063941399,4.891
+"Separate rising and falling slopes","2021 Q2","2022 Q1",3,"Little change","Little change",2.68216593366157,2.456,3.53363508011994,4.709
+"Separate rising and falling slopes","2021 Q2","2022 Q2",4,"Little change","Rising",2.7069451528452,2.784,3.48727217409629,3.533
+"Separate rising and falling slopes","2021 Q2","2022 Q3",5,"Little change","Rising",2.72634290332401,2.929,2.88331828510018,3.419
+"Separate rising and falling slopes","2021 Q2","2022 Q4",6,"Little change","Rising",2.75145515055177,2.675,3.00229638669095,2.907
+"Separate rising and falling slopes","2021 Q2","2023 Q1",7,"Little change","Rising",2.72726866281113,2.75,2.89216775053399,4.025
+"Separate rising and falling slopes","2021 Q2","2023 Q2",8,"Little change","Rising",2.7761771873817,2.662,2.83502145148292,2.948
+"Separate rising and falling slopes","2021 Q2","2023 Q3",9,"Little change","Rising",2.785177037248,2.639,2.72819317290213,3.293
+"Repeat origin net interest","2021 Q2","2021 Q3",1,"Little change","Little change",2.633,2.518,3.29701734319688,4.93
+"Repeat origin net interest","2021 Q2","2021 Q4",2,"Little change","Little change",2.633,2.431,3.49415066865012,4.891
+"Repeat origin net interest","2021 Q2","2022 Q1",3,"Little change","Little change",2.633,2.456,3.48987725470876,4.709
+"Repeat origin net interest","2021 Q2","2022 Q2",4,"Little change","Rising",2.633,2.784,3.42146276606836,3.533
+"Repeat origin net interest","2021 Q2","2022 Q3",5,"Little change","Rising",2.633,2.929,2.80023264047908,3.419
+"Repeat origin net interest","2021 Q2","2022 Q4",6,"Little change","Rising",2.633,2.675,2.8969376780938,2.907
+"Repeat origin net interest","2021 Q2","2023 Q1",7,"Little change","Rising",2.633,2.75,2.80826836366526,4.025
+"Repeat origin net interest","2021 Q2","2023 Q2",8,"Little change","Rising",2.633,2.662,2.7075971973953,2.948
+"Repeat origin net interest","2021 Q2","2023 Q3",9,"Little change","Rising",2.633,2.639,2.59273855572153,3.293
+"Repeat last PPNR","2021 Q2","2021 Q3",1,"Little change","Little change",2.633,2.518,4.592,4.93
+"Repeat last PPNR","2021 Q2","2021 Q4",2,"Little change","Little change",2.633,2.431,4.592,4.891
+"Repeat last PPNR","2021 Q2","2022 Q1",3,"Little change","Little change",2.633,2.456,4.592,4.709
+"Repeat last PPNR","2021 Q2","2022 Q2",4,"Little change","Rising",2.633,2.784,4.592,3.533
+"Repeat last PPNR","2021 Q2","2022 Q3",5,"Little change","Rising",2.633,2.929,4.592,3.419
+"Repeat last PPNR","2021 Q2","2022 Q4",6,"Little change","Rising",2.633,2.675,4.592,2.907
+"Repeat last PPNR","2021 Q2","2023 Q1",7,"Little change","Rising",2.633,2.75,4.592,4.025
+"Repeat last PPNR","2021 Q2","2023 Q2",8,"Little change","Rising",2.633,2.662,4.592,2.948
+"Repeat last PPNR","2021 Q2","2023 Q3",9,"Little change","Rising",2.633,2.639,4.592,3.293
+"Damped margin","2021 Q3","2021 Q4",1,"Little change","Little change",2.56328042472239,2.431,4.17592000076517,4.891
+"Damped margin","2021 Q3","2022 Q1",2,"Little change","Little change",2.56299777514699,2.456,4.24385258516943,4.709
+"Damped margin","2021 Q3","2022 Q2",3,"Little change","Rising",2.58664665553905,2.784,4.11758670995575,3.533
+"Damped margin","2021 Q3","2022 Q3",4,"Little change","Rising",2.59718632412067,2.929,3.68868885847647,3.419
+"Damped margin","2021 Q3","2022 Q4",5,"Little change","Rising",2.61551357983131,2.675,3.7147081442237,2.907
+"Damped margin","2021 Q3","2023 Q1",6,"Little change","Rising",2.62238983246779,2.75,3.64119060131211,4.025
+"Damped margin","2021 Q3","2023 Q2",7,"Little change","Rising",2.64243049729396,2.662,3.519900475021,2.948
+"Damped margin","2021 Q3","2023 Q3",8,"Little change","Rising",2.6556461900008,2.639,3.46575570604892,3.293
+"Damped margin","2021 Q3","2023 Q4",9,"Little change","Rising",2.67240022864808,2.311,3.3316342233483,2.107
+"Delayed rate changes","2021 Q3","2021 Q4",1,"Little change","Little change",2.56443645376163,2.431,4.17694821883849,4.891
+"Delayed rate changes","2021 Q3","2022 Q1",2,"Little change","Little change",2.56386250507159,2.456,4.24462219734295,4.709
+"Delayed rate changes","2021 Q3","2022 Q2",3,"Little change","Rising",2.58738257236208,2.784,4.11824165823319,3.533
+"Delayed rate changes","2021 Q3","2022 Q3",4,"Little change","Rising",2.59807870816789,2.929,3.68948332132243,3.419
+"Delayed rate changes","2021 Q3","2022 Q4",5,"Little change","Rising",2.6160186539503,2.675,3.71515737717537,2.907
+"Delayed rate changes","2021 Q3","2023 Q1",6,"Little change","Rising",2.62678446121879,2.75,3.64510183381217,4.025
+"Delayed rate changes","2021 Q3","2023 Q2",7,"Little change","Rising",2.64356777664413,2.662,3.52091262629687,2.948
+"Delayed rate changes","2021 Q3","2023 Q3",8,"Little change","Rising",2.65736301447038,2.639,3.46728414356231,3.293
+"Delayed rate changes","2021 Q3","2023 Q4",9,"Little change","Rising",2.6726758889346,2.311,3.33187940653928,2.107
+"Separate rising and falling slopes","2021 Q3","2021 Q4",1,"Little change","Little change",2.56741487540306,2.431,4.17959734516468,4.891
+"Separate rising and falling slopes","2021 Q3","2022 Q1",2,"Little change","Little change",2.57405661836792,2.456,4.25369498812758,4.709
+"Separate rising and falling slopes","2021 Q3","2022 Q2",3,"Little change","Rising",2.60549789866336,2.784,4.13436386306,3.533
+"Separate rising and falling slopes","2021 Q3","2022 Q3",4,"Little change","Rising",2.61930909448535,2.929,3.70838409973411,3.419
+"Separate rising and falling slopes","2021 Q3","2022 Q4",5,"Little change","Rising",2.64734430861885,2.675,3.74301965675093,2.907
+"Separate rising and falling slopes","2021 Q3","2023 Q1",6,"Little change","Rising",2.62301269852864,2.75,3.64174495393628,4.025
+"Separate rising and falling slopes","2021 Q3","2023 Q2",7,"Little change","Rising",2.67165881929747,2.662,3.54591297881185,2.948
+"Separate rising and falling slopes","2021 Q3","2023 Q3",8,"Little change","Rising",2.68128167743382,2.639,3.48857821432558,3.293
+"Separate rising and falling slopes","2021 Q3","2023 Q4",9,"Little change","Rising",2.71177138095653,2.311,3.36665248759328,2.107
+"Repeat origin net interest","2021 Q3","2021 Q4",1,"Little change","Little change",2.518,2.431,4.13564579528521,4.891
+"Repeat origin net interest","2021 Q3","2022 Q1",2,"Little change","Little change",2.518,2.456,4.20380443308252,4.709
+"Repeat origin net interest","2021 Q3","2022 Q2",3,"Little change","Rising",2.518,2.784,4.05649283712841,3.533
+"Repeat origin net interest","2021 Q3","2022 Q3",4,"Little change","Rising",2.518,2.929,3.61819164080646,3.419
+"Repeat origin net interest","2021 Q3","2022 Q4",5,"Little change","Rising",2.518,2.675,3.6279756991265,2.907
+"Repeat origin net interest","2021 Q3","2023 Q1",6,"Little change","Rising",2.518,2.75,3.54828334371236,4.025
+"Repeat origin net interest","2021 Q3","2023 Q2",7,"Little change","Rising",2.518,2.662,3.40916032434905,2.948
+"Repeat origin net interest","2021 Q3","2023 Q3",8,"Little change","Rising",2.518,2.639,3.34321341701493,3.293
+"Repeat origin net interest","2021 Q3","2023 Q4",9,"Little change","Rising",2.518,2.311,3.19430453678177,2.107
+"Repeat last PPNR","2021 Q3","2021 Q4",1,"Little change","Little change",2.518,2.431,4.93,4.891
+"Repeat last PPNR","2021 Q3","2022 Q1",2,"Little change","Little change",2.518,2.456,4.93,4.709
+"Repeat last PPNR","2021 Q3","2022 Q2",3,"Little change","Rising",2.518,2.784,4.93,3.533
+"Repeat last PPNR","2021 Q3","2022 Q3",4,"Little change","Rising",2.518,2.929,4.93,3.419
+"Repeat last PPNR","2021 Q3","2022 Q4",5,"Little change","Rising",2.518,2.675,4.93,2.907
+"Repeat last PPNR","2021 Q3","2023 Q1",6,"Little change","Rising",2.518,2.75,4.93,4.025
+"Repeat last PPNR","2021 Q3","2023 Q2",7,"Little change","Rising",2.518,2.662,4.93,2.948
+"Repeat last PPNR","2021 Q3","2023 Q3",8,"Little change","Rising",2.518,2.639,4.93,3.293
+"Repeat last PPNR","2021 Q3","2023 Q4",9,"Little change","Rising",2.518,2.311,4.93,2.107
+"Damped margin","2021 Q4","2022 Q1",1,"Little change","Little change",2.46442638891116,2.456,4.18763782720211,4.709
+"Damped margin","2021 Q4","2022 Q2",2,"Little change","Rising",2.46913987139312,2.784,3.94448949314885,3.533
+"Damped margin","2021 Q4","2022 Q3",3,"Little change","Rising",2.48751720593574,2.929,3.49814818550548,3.419
+"Damped margin","2021 Q4","2022 Q4",4,"Little change","Rising",2.4974839203656,2.675,3.4441869777484,2.907
+"Damped margin","2021 Q4","2023 Q1",5,"Little change","Rising",2.50122588048994,2.75,3.28596574052922,4.025
+"Damped margin","2021 Q4","2023 Q2",6,"Little change","Rising",2.52172401857534,2.662,3.12434864124788,2.948
+"Damped margin","2021 Q4","2023 Q3",7,"Little change","Rising",2.53349091422533,2.639,3.03671417409382,3.293
+"Damped margin","2021 Q4","2023 Q4",8,"Little change","Rising",2.54980745088791,2.311,2.93001771726102,2.107
+"Damped margin","2021 Q4","2024 Q1",9,"Little change","Rising",2.55447421462006,2.498,2.79349634550787,4.338
+"Delayed rate changes","2021 Q4","2022 Q1",1,"Little change","Little change",2.46425125114266,2.456,4.18748190130426,4.709
+"Delayed rate changes","2021 Q4","2022 Q2",2,"Little change","Rising",2.46888766558148,2.784,3.94426496005069,3.533
+"Delayed rate changes","2021 Q4","2022 Q3",3,"Little change","Rising",2.48773856186511,2.929,3.49834531876853,3.419
+"Delayed rate changes","2021 Q4","2022 Q4",4,"Little change","Rising",2.49868211986853,2.675,3.44525525607315,2.907
+"Delayed rate changes","2021 Q4","2023 Q1",5,"Little change","Rising",2.50807738966632,2.75,3.29206566819851,4.025
+"Delayed rate changes","2021 Q4","2023 Q2",6,"Little change","Rising",2.52270170874374,2.662,3.12521905656912,2.948
+"Delayed rate changes","2021 Q4","2023 Q3",7,"Little change","Rising",2.53486521659231,2.639,3.03793808849626,3.293
+"Delayed rate changes","2021 Q4","2023 Q4",8,"Little change","Rising",2.54877969063541,2.311,2.92910139740101,2.107
+"Delayed rate changes","2021 Q4","2024 Q1",9,"Little change","Rising",2.55946542503964,2.498,2.79794004130654,4.338
+"Separate rising and falling slopes","2021 Q4","2022 Q1",1,"Little change","Little change",2.47628426175745,2.456,4.19819494167309,4.709
+"Separate rising and falling slopes","2021 Q4","2022 Q2",2,"Little change","Rising",2.48465239831368,2.784,3.95829994306345,3.533
+"Separate rising and falling slopes","2021 Q4","2022 Q3",3,"Little change","Rising",2.50563345248503,2.929,3.51428199681396,3.419
+"Separate rising and falling slopes","2021 Q4","2022 Q4",4,"Little change","Rising",2.51261666062318,2.675,3.45767886985124,2.907
+"Separate rising and falling slopes","2021 Q4","2023 Q1",5,"Little change","Rising",2.46786863947754,2.75,3.2562676474253,4.025
+"Separate rising and falling slopes","2021 Q4","2023 Q2",6,"Little change","Rising",2.52645048120637,2.662,3.12855650343393,2.948
+"Separate rising and falling slopes","2021 Q4","2023 Q3",7,"Little change","Rising",2.5294336122189,2.639,3.03310085690833,3.293
+"Separate rising and falling slopes","2021 Q4","2023 Q4",8,"Little change","Rising",2.56233274764024,2.311,2.94118489184156,2.107
+"Separate rising and falling slopes","2021 Q4","2024 Q1",9,"Little change","Rising",2.5272929162009,2.498,2.76929672027995,4.338
+"Repeat origin net interest","2021 Q4","2022 Q1",1,"Little change","Little change",2.431,2.456,4.15787817143075,4.709
+"Repeat origin net interest","2021 Q4","2022 Q2",2,"Little change","Rising",2.431,2.784,3.91053443306602,3.533
+"Repeat origin net interest","2021 Q4","2022 Q3",3,"Little change","Rising",2.431,2.929,3.44781557749152,3.419
+"Repeat origin net interest","2021 Q4","2022 Q4",4,"Little change","Rising",2.431,2.675,3.38491193140002,2.907
+"Repeat origin net interest","2021 Q4","2023 Q1",5,"Little change","Rising",2.431,2.75,3.22344334137998,4.025
+"Repeat origin net interest","2021 Q4","2023 Q2",6,"Little change","Rising",2.431,2.662,3.04357911085463,2.948
+"Repeat origin net interest","2021 Q4","2023 Q3",7,"Little change","Rising",2.431,2.639,2.94543869567471,3.293
+"Repeat origin net interest","2021 Q4","2023 Q4",8,"Little change","Rising",2.431,2.311,2.82409259853776,2.107
+"Repeat origin net interest","2021 Q4","2024 Q1",9,"Little change","Rising",2.431,2.498,2.68356672871623,4.338
+"Repeat last PPNR","2021 Q4","2022 Q1",1,"Little change","Little change",2.431,2.456,4.891,4.709
+"Repeat last PPNR","2021 Q4","2022 Q2",2,"Little change","Rising",2.431,2.784,4.891,3.533
+"Repeat last PPNR","2021 Q4","2022 Q3",3,"Little change","Rising",2.431,2.929,4.891,3.419
+"Repeat last PPNR","2021 Q4","2022 Q4",4,"Little change","Rising",2.431,2.675,4.891,2.907
+"Repeat last PPNR","2021 Q4","2023 Q1",5,"Little change","Rising",2.431,2.75,4.891,4.025
+"Repeat last PPNR","2021 Q4","2023 Q2",6,"Little change","Rising",2.431,2.662,4.891,2.948
+"Repeat last PPNR","2021 Q4","2023 Q3",7,"Little change","Rising",2.431,2.639,4.891,3.293
+"Repeat last PPNR","2021 Q4","2023 Q4",8,"Little change","Rising",2.431,2.311,4.891,2.107
+"Repeat last PPNR","2021 Q4","2024 Q1",9,"Little change","Rising",2.431,2.498,4.891,4.338
+"Damped margin","2022 Q1","2022 Q2",1,"Little change","Rising",2.47425644921392,2.784,4.25773436547955,3.533
+"Damped margin","2022 Q1","2022 Q3",2,"Little change","Rising",2.47711165594996,2.929,3.64694950237161,3.419
+"Damped margin","2022 Q1","2022 Q4",3,"Little change","Rising",2.48711172493851,2.675,3.62545330214676,2.907
+"Damped margin","2022 Q1","2023 Q1",4,"Little change","Rising",2.49733860679607,2.75,3.479690704588,4.025
+"Damped margin","2022 Q1","2023 Q2",5,"Little change","Rising",2.50400266007004,2.662,3.24814833405465,2.948
+"Damped margin","2022 Q1","2023 Q3",6,"Little change","Rising",2.51948518051239,2.639,3.13531642989903,3.293
+"Damped margin","2022 Q1","2023 Q4",7,"Little change","Rising",2.53033150507728,2.311,2.97314411189228,2.107
+"Damped margin","2022 Q1","2024 Q1",8,"Little change","Rising",2.53359658758908,2.498,2.8469379948696,4.338
+"Damped margin","2022 Q1","2024 Q2",9,"Little change","Little change",2.55086607326408,3.276,2.69665222622663,4.153
+"Delayed rate changes","2022 Q1","2022 Q2",1,"Little change","Rising",2.47565988113115,2.784,4.258983975871,3.533
+"Delayed rate changes","2022 Q1","2022 Q3",2,"Little change","Rising",2.47795710590758,2.929,3.6477025364635,3.419
+"Delayed rate changes","2022 Q1","2022 Q4",3,"Little change","Rising",2.4881552095365,2.675,3.62638376543083,2.907
+"Delayed rate changes","2022 Q1","2023 Q1",4,"Little change","Rising",2.49596884391729,2.75,3.47847062272177,4.025
+"Delayed rate changes","2022 Q1","2023 Q2",5,"Little change","Rising",2.50372751696049,2.662,3.24790334768615,2.948
+"Delayed rate changes","2022 Q1","2023 Q3",6,"Little change","Rising",2.51521419698756,2.639,3.13151230622373,3.293
+"Delayed rate changes","2022 Q1","2023 Q4",7,"Little change","Rising",2.52609784078086,2.311,2.96936900184998,2.107
+"Delayed rate changes","2022 Q1","2024 Q1",8,"Little change","Rising",2.53248878309898,2.498,2.84595124585584,4.338
+"Delayed rate changes","2022 Q1","2024 Q2",9,"Little change","Little change",2.54612735674477,3.276,2.69243289122935,4.153
+"Separate rising and falling slopes","2022 Q1","2022 Q2",1,"Little change","Rising",2.46067646964627,2.784,4.24564280380485,3.533
+"Separate rising and falling slopes","2022 Q1","2022 Q3",2,"Little change","Rising",2.45714873606704,2.929,3.62916872290636,3.419
+"Separate rising and falling slopes","2022 Q1","2022 Q4",3,"Little change","Rising",2.4533535668295,2.675,3.59535153857642,2.907
+"Separate rising and falling slopes","2022 Q1","2023 Q1",4,"Little change","Rising",2.46941936372128,2.75,3.45482234034597,4.025
+"Separate rising and falling slopes","2022 Q1","2023 Q2",5,"Little change","Rising",2.45767785999751,2.662,3.20690090990684,2.948
+"Separate rising and falling slopes","2022 Q1","2023 Q3",6,"Little change","Rising",2.49538286059486,2.639,3.11384872689926,3.293
+"Separate rising and falling slopes","2022 Q1","2023 Q4",7,"Little change","Rising",2.50629456542918,2.311,2.95171064766401,2.107
+"Separate rising and falling slopes","2022 Q1","2024 Q1",8,"Little change","Rising",2.48213336178773,2.498,2.80109841960354,4.338
+"Separate rising and falling slopes","2022 Q1","2024 Q2",9,"Little change","Little change",2.52656815446546,3.276,2.67501745260587,4.153
+"Repeat origin net interest","2022 Q1","2022 Q2",1,"Little change","Rising",2.456,2.784,4.24147889318436,3.533
+"Repeat origin net interest","2022 Q1","2022 Q3",2,"Little change","Rising",2.456,2.929,3.62814555481313,3.419
+"Repeat origin net interest","2022 Q1","2022 Q4",3,"Little change","Rising",2.456,2.675,3.5977113327733,2.907
+"Repeat origin net interest","2022 Q1","2023 Q1",4,"Little change","Rising",2.456,2.75,3.44286937929959,4.025
+"Repeat origin net interest","2022 Q1","2023 Q2",5,"Little change","Rising",2.456,2.662,3.20540694980621,2.948
+"Repeat origin net interest","2022 Q1","2023 Q3",6,"Little change","Rising",2.456,2.639,3.07877079425939,3.293
+"Repeat origin net interest","2022 Q1","2023 Q4",7,"Little change","Rising",2.456,2.311,2.90686355877563,2.107
+"Repeat origin net interest","2022 Q1","2024 Q1",8,"Little change","Rising",2.456,2.498,2.77782078424411,4.338
+"Repeat origin net interest","2022 Q1","2024 Q2",9,"Little change","Little change",2.456,3.276,2.61218383877467,4.153
+"Repeat last PPNR","2022 Q1","2022 Q2",1,"Little change","Rising",2.456,2.784,4.709,3.533
+"Repeat last PPNR","2022 Q1","2022 Q3",2,"Little change","Rising",2.456,2.929,4.709,3.419
+"Repeat last PPNR","2022 Q1","2022 Q4",3,"Little change","Rising",2.456,2.675,4.709,2.907
+"Repeat last PPNR","2022 Q1","2023 Q1",4,"Little change","Rising",2.456,2.75,4.709,4.025
+"Repeat last PPNR","2022 Q1","2023 Q2",5,"Little change","Rising",2.456,2.662,4.709,2.948
+"Repeat last PPNR","2022 Q1","2023 Q3",6,"Little change","Rising",2.456,2.639,4.709,3.293
+"Repeat last PPNR","2022 Q1","2023 Q4",7,"Little change","Rising",2.456,2.311,4.709,2.107
+"Repeat last PPNR","2022 Q1","2024 Q1",8,"Little change","Rising",2.456,2.498,4.709,4.338
+"Repeat last PPNR","2022 Q1","2024 Q2",9,"Little change","Little change",2.456,3.276,4.709,4.153

@@ -1,0 +1,8 @@
+"Model","Income","Expense","NIR","NIE"
+"Previous selected","II","IE_simple","NIR_selected","NIE_selected"
+"Split funding, BBB borrowing","II","BBB - slower","NIR_selected","NIE_selected"
+"Split funding, short-rate borrowing","II","Short - slower","NIR_selected","NIE_selected"
+"Compact split funding","II","Short - slower","NIR_compact","NIE_compact"
+"Repeat NII + compact","NII_last","Short - slower","NIR_compact","NIE_compact"
+"Direct NII AR","NII_AR","Short - slower","NIR_compact","NIE_compact"
+"Direct NII macro","NII_macro","Short - slower","NIR_compact","NIE_compact"

@@ -1,0 +1,13 @@
+"Scope","Model","Origins","Cells","MAPE","MAE"
+"Matched 19","Challenger, origin inputs",19,171,20.5534035108927,0.732896826788894
+"Matched 19","Challenger, prior-quarter inputs",19,171,20.5364685006029,0.72853844860656
+"Matched 19","Repeat last, origin inputs",19,171,29.484295775284,1.05345029239766
+"Matched 19","Repeat last, prior-quarter inputs",19,171,30.0851898282213,1.09269005847953
+"Later seven","Challenger, origin inputs",7,63,19.767711027415,0.776310132545142
+"Later seven","Challenger, prior-quarter inputs",7,63,19.1721449123989,0.733754488672655
+"Later seven","Repeat last, origin inputs",7,63,34.1966879114867,1.10638095238095
+"Later seven","Repeat last, prior-quarter inputs",7,63,33.5952680872535,1.08579365079365
+"Matched 19 Q7–9","Challenger, origin inputs",19,57,22.2737794254739,0.789491374672313
+"Matched 19 Q7–9","Challenger, prior-quarter inputs",19,57,22.2084200669793,0.797188501076716
+"Matched 19 Q7–9","Repeat last, origin inputs",19,57,37.5335939991107,1.35084210526316
+"Matched 19 Q7–9","Repeat last, prior-quarter inputs",19,57,36.4364166751715,1.33835087719298

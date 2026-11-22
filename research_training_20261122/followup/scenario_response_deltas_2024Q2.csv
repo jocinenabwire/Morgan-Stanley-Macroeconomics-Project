@@ -1,0 +1,9 @@
+"Scenario","Control","II","IE","NII","NIR","NIE","PPNR"
+"Historical model specification","Historical model specification",0,0,0,0,0,0
+"Rates +100 bp","Historical model specification",14.1731786684968,14.1718625401653,0.00131612833154904,0,0.000143124403095385,0.001173003928443
+"Rates -100 bp","Historical model specification",-14.1731786684968,-14.1718625401653,-0.00131612833155259,0,-0.000143124403138017,-0.00117300392843589
+"CRE +10% by Q4","Historical model specification",0,0,0,0,-1.51028558800449,1.51028558800446
+"CRE -10% by Q4","Historical model specification",0,0,0,0,1.51028558800442,-1.51028558800444
+"GDP-linked scenario control","GDP-linked scenario control",0,0,0,0,0,0
+"GDP growth +2 pp for four quarters","GDP-linked scenario control",0,0,0,-0.749772246747426,-0.0815574813958051,-0.668214765351635
+"GDP growth -2 pp for four quarters","GDP-linked scenario control",0,0,0,0.743026363224274,0.080823697875644,0.662202665348623

@@ -1,0 +1,2 @@
+Training_Start,Training_End,Training_Quarters,Raw_Macro_Series,Raw_Balance_Sheet_Series,Y9C_Outcome_Series,Rebuilt_Interaction_Series,Legacy_Income_Panel_Series,Legacy_Expense_Panel_Series,Holdout_Outcomes_Loaded,OLS_Fits
+2009 Q1,2024 Q2,62,16,15,6,6,11,17,FALSE,0

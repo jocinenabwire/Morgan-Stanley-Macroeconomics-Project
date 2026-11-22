@@ -1,0 +1,5 @@
+Target,Target_Transform,Candidate_Predictor_Terms,Stage1_Max_Predictors,Stage1_Model_Count,Training_Origins,Stage1_Origin_Fits,Stage2_Shortlist_Size,Stage2_Max_Predictors
+NIR,Difference,75,3,68982,20,1379640,25,6
+NIR,LogDifference,75,3,68982,20,1379640,25,6
+NIE,Difference,75,3,68982,20,1379640,25,6
+NIE,LogDifference,75,3,68982,20,1379640,25,6

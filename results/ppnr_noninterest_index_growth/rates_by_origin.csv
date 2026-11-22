@@ -1,0 +1,341 @@
+"Method","Origin","Eligible_Completed_Origins","Stock_Growth_pct","CRE_Growth_pct"
+"Flat indices","2017 Q2",0,0,0
+"Flat indices","2017 Q3",0,0,0
+"Flat indices","2017 Q4",0,0,0
+"Flat indices","2018 Q1",0,0,0
+"Flat indices","2018 Q2",0,0,0
+"Flat indices","2018 Q3",0,0,0
+"Flat indices","2018 Q4",0,0,0
+"Flat indices","2019 Q1",0,0,0
+"Flat indices","2019 Q2",0,0,0
+"Flat indices","2019 Q3",1,0,0
+"Flat indices","2019 Q4",2,0,0
+"Flat indices","2020 Q1",3,0,0
+"Flat indices","2020 Q2",4,0,0
+"Flat indices","2020 Q3",5,0,0
+"Flat indices","2020 Q4",6,0,0
+"Flat indices","2021 Q1",7,0,0
+"Flat indices","2021 Q2",8,0,0
+"Flat indices","2021 Q3",9,0,0
+"Flat indices","2021 Q4",10,0,0
+"Flat indices","2022 Q1",11,0,0
+"Expanding historical growth","2017 Q2",0,1.79186746745345,1.01954461529174
+"Expanding historical growth","2017 Q3",0,1.8103655926865,0.999768963808153
+"Expanding historical growth","2017 Q4",0,1.84242921187664,1.00369701102374
+"Expanding historical growth","2018 Q1",0,1.81877932174408,1.00390000535331
+"Expanding historical growth","2018 Q2",0,1.83132625490677,1.00099163879267
+"Expanding historical growth","2018 Q3",0,1.8685100280604,0.997886296229055
+"Expanding historical growth","2018 Q4",0,1.72538007832645,0.982942633291642
+"Expanding historical growth","2019 Q1",0,1.81236804690062,1.0011771708547
+"Expanding historical growth","2019 Q2",0,1.82607813717491,1.02380906473025
+"Expanding historical growth","2019 Q3",1,1.81701555234231,1.01159563042237
+"Expanding historical growth","2019 Q4",2,1.86658063193015,0.999852279337393
+"Expanding historical growth","2020 Q1",3,1.667239594926,1.00335956988039
+"Expanding historical growth","2020 Q2",4,1.80368441071216,0.981379421311871
+"Expanding historical growth","2020 Q3",5,1.85309067117666,0.986230886235673
+"Expanding historical growth","2020 Q4",6,1.94026960403163,0.997445943053504
+"Expanding historical growth","2021 Q1",7,1.97008518361797,0.997260633746607
+"Expanding historical growth","2021 Q2",8,2.01241466935875,1.00569491520849
+"Expanding historical growth","2021 Q3",9,1.99441280851183,1.04201397335271
+"Expanding historical growth","2021 Q4",10,2.04173594412874,1.05567800424119
+"Expanding historical growth","2022 Q1",11,1.98400798828037,1.03906747965566
+"Historical stock growth only","2017 Q2",0,1.79186746745345,0
+"Historical stock growth only","2017 Q3",0,1.8103655926865,0
+"Historical stock growth only","2017 Q4",0,1.84242921187664,0
+"Historical stock growth only","2018 Q1",0,1.81877932174408,0
+"Historical stock growth only","2018 Q2",0,1.83132625490677,0
+"Historical stock growth only","2018 Q3",0,1.8685100280604,0
+"Historical stock growth only","2018 Q4",0,1.72538007832645,0
+"Historical stock growth only","2019 Q1",0,1.81236804690062,0
+"Historical stock growth only","2019 Q2",0,1.82607813717491,0
+"Historical stock growth only","2019 Q3",1,1.81701555234231,0
+"Historical stock growth only","2019 Q4",2,1.86658063193015,0
+"Historical stock growth only","2020 Q1",3,1.667239594926,0
+"Historical stock growth only","2020 Q2",4,1.80368441071216,0
+"Historical stock growth only","2020 Q3",5,1.85309067117666,0
+"Historical stock growth only","2020 Q4",6,1.94026960403163,0
+"Historical stock growth only","2021 Q1",7,1.97008518361797,0
+"Historical stock growth only","2021 Q2",8,2.01241466935875,0
+"Historical stock growth only","2021 Q3",9,1.99441280851183,0
+"Historical stock growth only","2021 Q4",10,2.04173594412874,0
+"Historical stock growth only","2022 Q1",11,1.98400798828037,0
+"Historical CRE growth only","2017 Q2",0,0,1.01954461529174
+"Historical CRE growth only","2017 Q3",0,0,0.999768963808153
+"Historical CRE growth only","2017 Q4",0,0,1.00369701102374
+"Historical CRE growth only","2018 Q1",0,0,1.00390000535331
+"Historical CRE growth only","2018 Q2",0,0,1.00099163879267
+"Historical CRE growth only","2018 Q3",0,0,0.997886296229055
+"Historical CRE growth only","2018 Q4",0,0,0.982942633291642
+"Historical CRE growth only","2019 Q1",0,0,1.0011771708547
+"Historical CRE growth only","2019 Q2",0,0,1.02380906473025
+"Historical CRE growth only","2019 Q3",1,0,1.01159563042237
+"Historical CRE growth only","2019 Q4",2,0,0.999852279337393
+"Historical CRE growth only","2020 Q1",3,0,1.00335956988039
+"Historical CRE growth only","2020 Q2",4,0,0.981379421311871
+"Historical CRE growth only","2020 Q3",5,0,0.986230886235673
+"Historical CRE growth only","2020 Q4",6,0,0.997445943053504
+"Historical CRE growth only","2021 Q1",7,0,0.997260633746607
+"Historical CRE growth only","2021 Q2",8,0,1.00569491520849
+"Historical CRE growth only","2021 Q3",9,0,1.04201397335271
+"Historical CRE growth only","2021 Q4",10,0,1.05567800424119
+"Historical CRE growth only","2022 Q1",11,0,1.03906747965566
+"Trailing 20-year growth","2017 Q2",0,1.37942848678265,1.18930554933586
+"Trailing 20-year growth","2017 Q3",0,1.31702592799589,1.12089394853613
+"Trailing 20-year growth","2017 Q4",0,1.37263987427005,1.03376680590083
+"Trailing 20-year growth","2018 Q1",0,1.20602960710716,1.02566900014041
+"Trailing 20-year growth","2018 Q2",0,1.22812179056674,0.980806621870992
+"Trailing 20-year growth","2018 Q3",0,1.4763715917046,0.984771393914296
+"Trailing 20-year growth","2018 Q4",0,1.03164111042324,0.942485550239686
+"Trailing 20-year growth","2019 Q1",0,1.14868863452246,1.03819467920975
+"Trailing 20-year growth","2019 Q2",0,1.10215044877241,1.10179568325009
+"Trailing 20-year growth","2019 Q3",1,1.2009656560302,1.02323846035366
+"Trailing 20-year growth","2019 Q4",2,1.09595109166794,0.993840934956096
+"Trailing 20-year growth","2020 Q1",3,0.749693716561572,1.07708789571573
+"Trailing 20-year growth","2020 Q2",4,1.05678684987967,0.956221763607194
+"Trailing 20-year growth","2020 Q3",5,1.1620337346938,0.89991295432688
+"Trailing 20-year growth","2020 Q4",6,1.47288920836269,0.912837462475382
+"Trailing 20-year growth","2021 Q1",7,1.71833417347081,0.93452202425668
+"Trailing 20-year growth","2021 Q2",8,1.72761460970428,0.958269980194544
+"Trailing 20-year growth","2021 Q3",9,1.94645332207255,1.04571026209554
+"Trailing 20-year growth","2021 Q4",10,1.90971356484541,1.15668282840263
+"Trailing 20-year growth","2022 Q1",11,1.82650868411073,1.09398753976226
+"Early fixed, minimize component MAPEs","2017 Q2",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2017 Q3",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2017 Q4",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2018 Q1",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2018 Q2",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2018 Q3",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2018 Q4",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2019 Q1",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2019 Q2",0,3.375,2.75
+"Early fixed, minimize component MAPEs","2019 Q3",1,3.375,2.75
+"Early fixed, minimize component MAPEs","2019 Q4",2,3.375,2.75
+"Early fixed, minimize component MAPEs","2020 Q1",3,3.375,2.75
+"Early fixed, minimize component MAPEs","2020 Q2",4,3.375,2.75
+"Early fixed, minimize component MAPEs","2020 Q3",5,3.375,2.75
+"Early fixed, minimize component MAPEs","2020 Q4",6,3.375,2.75
+"Early fixed, minimize component MAPEs","2021 Q1",7,3.375,2.75
+"Early fixed, minimize component MAPEs","2021 Q2",8,3.375,2.75
+"Early fixed, minimize component MAPEs","2021 Q3",9,3.375,2.75
+"Early fixed, minimize component MAPEs","2021 Q4",10,3.375,2.75
+"Early fixed, minimize component MAPEs","2022 Q1",11,3.375,2.75
+"Early fixed, minimize PPNR MAPE","2017 Q2",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2017 Q3",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2017 Q4",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2018 Q1",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2018 Q2",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2018 Q3",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2018 Q4",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2019 Q1",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2019 Q2",0,5,-0.875
+"Early fixed, minimize PPNR MAPE","2019 Q3",1,5,-0.875
+"Early fixed, minimize PPNR MAPE","2019 Q4",2,5,-0.875
+"Early fixed, minimize PPNR MAPE","2020 Q1",3,5,-0.875
+"Early fixed, minimize PPNR MAPE","2020 Q2",4,5,-0.875
+"Early fixed, minimize PPNR MAPE","2020 Q3",5,5,-0.875
+"Early fixed, minimize PPNR MAPE","2020 Q4",6,5,-0.875
+"Early fixed, minimize PPNR MAPE","2021 Q1",7,5,-0.875
+"Early fixed, minimize PPNR MAPE","2021 Q2",8,5,-0.875
+"Early fixed, minimize PPNR MAPE","2021 Q3",9,5,-0.875
+"Early fixed, minimize PPNR MAPE","2021 Q4",10,5,-0.875
+"Early fixed, minimize PPNR MAPE","2022 Q1",11,5,-0.875
+"Early fixed, nonnegative PPNR rates","2017 Q2",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2017 Q3",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2017 Q4",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2018 Q1",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2018 Q2",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2018 Q3",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2018 Q4",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2019 Q1",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2019 Q2",0,4.625,0
+"Early fixed, nonnegative PPNR rates","2019 Q3",1,4.625,0
+"Early fixed, nonnegative PPNR rates","2019 Q4",2,4.625,0
+"Early fixed, nonnegative PPNR rates","2020 Q1",3,4.625,0
+"Early fixed, nonnegative PPNR rates","2020 Q2",4,4.625,0
+"Early fixed, nonnegative PPNR rates","2020 Q3",5,4.625,0
+"Early fixed, nonnegative PPNR rates","2020 Q4",6,4.625,0
+"Early fixed, nonnegative PPNR rates","2021 Q1",7,4.625,0
+"Early fixed, nonnegative PPNR rates","2021 Q2",8,4.625,0
+"Early fixed, nonnegative PPNR rates","2021 Q3",9,4.625,0
+"Early fixed, nonnegative PPNR rates","2021 Q4",10,4.625,0
+"Early fixed, nonnegative PPNR rates","2022 Q1",11,4.625,0
+"Walk-forward, minimize component MAPEs","2017 Q2",0,NA,NA
+"Walk-forward, minimize component MAPEs","2017 Q3",0,NA,NA
+"Walk-forward, minimize component MAPEs","2017 Q4",0,NA,NA
+"Walk-forward, minimize component MAPEs","2018 Q1",0,NA,NA
+"Walk-forward, minimize component MAPEs","2018 Q2",0,NA,NA
+"Walk-forward, minimize component MAPEs","2018 Q3",0,NA,NA
+"Walk-forward, minimize component MAPEs","2018 Q4",0,NA,NA
+"Walk-forward, minimize component MAPEs","2019 Q1",0,NA,NA
+"Walk-forward, minimize component MAPEs","2019 Q2",0,NA,NA
+"Walk-forward, minimize component MAPEs","2019 Q3",1,NA,NA
+"Walk-forward, minimize component MAPEs","2019 Q4",2,NA,NA
+"Walk-forward, minimize component MAPEs","2020 Q1",3,NA,NA
+"Walk-forward, minimize component MAPEs","2020 Q2",4,NA,NA
+"Walk-forward, minimize component MAPEs","2020 Q3",5,3.375,2.75
+"Walk-forward, minimize component MAPEs","2020 Q4",6,2.375,2.75
+"Walk-forward, minimize component MAPEs","2021 Q1",7,2,3
+"Walk-forward, minimize component MAPEs","2021 Q2",8,1.875,3
+"Walk-forward, minimize component MAPEs","2021 Q3",9,1.75,3
+"Walk-forward, minimize component MAPEs","2021 Q4",10,1.875,3
+"Walk-forward, minimize component MAPEs","2022 Q1",11,3,3
+"Walk-forward, minimize PPNR MAPE","2017 Q2",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2017 Q3",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2017 Q4",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2018 Q1",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2018 Q2",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2018 Q3",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2018 Q4",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2019 Q1",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2019 Q2",0,NA,NA
+"Walk-forward, minimize PPNR MAPE","2019 Q3",1,NA,NA
+"Walk-forward, minimize PPNR MAPE","2019 Q4",2,NA,NA
+"Walk-forward, minimize PPNR MAPE","2020 Q1",3,NA,NA
+"Walk-forward, minimize PPNR MAPE","2020 Q2",4,NA,NA
+"Walk-forward, minimize PPNR MAPE","2020 Q3",5,5,-0.875
+"Walk-forward, minimize PPNR MAPE","2020 Q4",6,5,-0.875
+"Walk-forward, minimize PPNR MAPE","2021 Q1",7,5,-0.875
+"Walk-forward, minimize PPNR MAPE","2021 Q2",8,5,-1
+"Walk-forward, minimize PPNR MAPE","2021 Q3",9,5,-1
+"Walk-forward, minimize PPNR MAPE","2021 Q4",10,5,-1.625
+"Walk-forward, minimize PPNR MAPE","2022 Q1",11,5,-2.25
+"Walk-forward, nonnegative PPNR rates","2017 Q2",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2017 Q3",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2017 Q4",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2018 Q1",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2018 Q2",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2018 Q3",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2018 Q4",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2019 Q1",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2019 Q2",0,NA,NA
+"Walk-forward, nonnegative PPNR rates","2019 Q3",1,NA,NA
+"Walk-forward, nonnegative PPNR rates","2019 Q4",2,NA,NA
+"Walk-forward, nonnegative PPNR rates","2020 Q1",3,NA,NA
+"Walk-forward, nonnegative PPNR rates","2020 Q2",4,NA,NA
+"Walk-forward, nonnegative PPNR rates","2020 Q3",5,4.625,0
+"Walk-forward, nonnegative PPNR rates","2020 Q4",6,4.625,0
+"Walk-forward, nonnegative PPNR rates","2021 Q1",7,4.5,0
+"Walk-forward, nonnegative PPNR rates","2021 Q2",8,4.5,0
+"Walk-forward, nonnegative PPNR rates","2021 Q3",9,4.125,0
+"Walk-forward, nonnegative PPNR rates","2021 Q4",10,4.5,0
+"Walk-forward, nonnegative PPNR rates","2022 Q1",11,5,0
+"Retrospective all 20, minimize component MAPEs","2017 Q2",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2017 Q3",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2017 Q4",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2018 Q1",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2018 Q2",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2018 Q3",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2018 Q4",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2019 Q1",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2019 Q2",0,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2019 Q3",1,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2019 Q4",2,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2020 Q1",3,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2020 Q2",4,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2020 Q3",5,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2020 Q4",6,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2021 Q1",7,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2021 Q2",8,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2021 Q3",9,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2021 Q4",10,-0.25,3
+"Retrospective all 20, minimize component MAPEs","2022 Q1",11,-0.25,3
+"Retrospective all 20, minimize PPNR MAPE","2017 Q2",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2017 Q3",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2017 Q4",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2018 Q1",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2018 Q2",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2018 Q3",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2018 Q4",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2019 Q1",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2019 Q2",0,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2019 Q3",1,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2019 Q4",2,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2020 Q1",3,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2020 Q2",4,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2020 Q3",5,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2020 Q4",6,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2021 Q1",7,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2021 Q2",8,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2021 Q3",9,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2021 Q4",10,2.5,-2.125
+"Retrospective all 20, minimize PPNR MAPE","2022 Q1",11,2.5,-2.125
+"Retrospective all 20, nonnegative PPNR rates","2017 Q2",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2017 Q3",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2017 Q4",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2018 Q1",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2018 Q2",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2018 Q3",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2018 Q4",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2019 Q1",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2019 Q2",0,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2019 Q3",1,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2019 Q4",2,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2020 Q1",3,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2020 Q2",4,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2020 Q3",5,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2020 Q4",6,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2021 Q1",7,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2021 Q2",8,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2021 Q3",9,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2021 Q4",10,1.75,0
+"Retrospective all 20, nonnegative PPNR rates","2022 Q1",11,1.75,0
+"Retrospective late seven, minimize component MAPEs","2017 Q2",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2017 Q3",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2017 Q4",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2018 Q1",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2018 Q2",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2018 Q3",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2018 Q4",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2019 Q1",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2019 Q2",0,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2019 Q3",1,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2019 Q4",2,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2020 Q1",3,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2020 Q2",4,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2020 Q3",5,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2020 Q4",6,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2021 Q1",7,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2021 Q2",8,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2021 Q3",9,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2021 Q4",10,-3.75,1.75
+"Retrospective late seven, minimize component MAPEs","2022 Q1",11,-3.75,1.75
+"Retrospective late seven, minimize PPNR MAPE","2017 Q2",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2017 Q3",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2017 Q4",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2018 Q1",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2018 Q2",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2018 Q3",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2018 Q4",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2019 Q1",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2019 Q2",0,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2019 Q3",1,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2019 Q4",2,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2020 Q1",3,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2020 Q2",4,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2020 Q3",5,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2020 Q4",6,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2021 Q1",7,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2021 Q2",8,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2021 Q3",9,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2021 Q4",10,-0.625,-3
+"Retrospective late seven, minimize PPNR MAPE","2022 Q1",11,-0.625,-3
+"Retrospective late seven, nonnegative PPNR rates","2017 Q2",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2017 Q3",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2017 Q4",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2018 Q1",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2018 Q2",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2018 Q3",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2018 Q4",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2019 Q1",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2019 Q2",0,0,0
+"Retrospective late seven, nonnegative PPNR rates","2019 Q3",1,0,0
+"Retrospective late seven, nonnegative PPNR rates","2019 Q4",2,0,0
+"Retrospective late seven, nonnegative PPNR rates","2020 Q1",3,0,0
+"Retrospective late seven, nonnegative PPNR rates","2020 Q2",4,0,0
+"Retrospective late seven, nonnegative PPNR rates","2020 Q3",5,0,0
+"Retrospective late seven, nonnegative PPNR rates","2020 Q4",6,0,0
+"Retrospective late seven, nonnegative PPNR rates","2021 Q1",7,0,0
+"Retrospective late seven, nonnegative PPNR rates","2021 Q2",8,0,0
+"Retrospective late seven, nonnegative PPNR rates","2021 Q3",9,0,0
+"Retrospective late seven, nonnegative PPNR rates","2021 Q4",10,0,0
+"Retrospective late seven, nonnegative PPNR rates","2022 Q1",11,0,0

@@ -1,0 +1,76 @@
+Predictor,Models_Containing_Predictor,Valid_Models_Containing_Predictor,Best_Stage1_MAPE_pct,Median_Stage1_MAPE_pct,Source_Class,Original_Variable,Form,Shortlist_Rank
+Balance_Trading_assets_LogGrowth,2648,2648,5.249568745745335,14.402037533039906,Y9C balance sheet,Trading assets,LogGrowth,1
+Balance_Loans_held_for_investment_Difference,2720,2720,5.249568745745335,14.941386265077675,Y9C balance sheet,Loans held for investment,Difference,2
+Balance_Trading_assets_Difference,2648,2648,5.333642779124257,14.33643097563181,Y9C balance sheet,Trading assets,Difference,3
+Balance_Other_borrowed_money_Difference,2648,2648,5.98340051323773,14.84610999320873,Y9C balance sheet,Other borrowed money,Difference,4
+Balance_Other_borrowed_money_LogGrowth,2648,2648,6.034379105282214,15.154497222659113,Y9C balance sheet,Other borrowed money,LogGrowth,5
+Macro_Commercial_Real_Estate_Price_Index_Level_Difference,2648,2648,6.037276035238855,15.314587993912756,Macroeconomic,Commercial Real Estate Price Index (Level),Difference,6
+Macro_Real_GDP_growth_Level,2794,2794,6.044412519531408,16.516497546402327,Macroeconomic,Real GDP growth,Level,7
+Balance_Interest_bearing_balances_US_LogGrowth,2648,2648,6.044652378523369,16.57571816879956,Y9C balance sheet,Interest-bearing balances US,LogGrowth,8
+Macro_Commercial_Real_Estate_Price_Index_Level_LogGrowth,2648,2648,6.118656515218876,15.442796160947376,Macroeconomic,Commercial Real Estate Price Index (Level),LogGrowth,9
+Balance_Interest_bearing_balances_US_Difference,2648,2648,6.218012771816069,16.82330910499448,Y9C balance sheet,Interest-bearing balances US,Difference,10
+Balance_Repos_Difference,2648,2648,6.304868828480761,15.001528795389067,Y9C balance sheet,Repos,Difference,11
+Balance_Interest_bearing_domestic_deposits_Difference,2648,2648,6.305596734318263,16.46588770039462,Y9C balance sheet,Interest-bearing domestic deposits,Difference,12
+Macro_Nominal_disposable_income_growth_Level,2794,2794,6.306142665631575,16.59578223031613,Macroeconomic,Nominal disposable income growth,Level,13
+Macro_BBB_corporate_yield_Level,2720,2720,6.366882639015217,15.44962561872135,Macroeconomic,BBB corporate yield,Level,14
+Balance_Repos_LogGrowth,2648,2648,6.3809645546056135,15.2554322478022,Y9C balance sheet,Repos,LogGrowth,15
+Balance_Subordinated_debt_LogGrowth,2648,2648,6.430435646247646,15.352731835584937,Y9C balance sheet,Subordinated debt,LogGrowth,16
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,6.431757560367769,15.224330254980245,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,17
+Balance_Subordinated_debt_Difference,2648,2648,6.484509190459388,15.49924927665318,Y9C balance sheet,Subordinated debt,Difference,18
+Balance_Interest_bearing_domestic_deposits_LogGrowth,2648,2648,6.547019679395852,15.294717475329321,Y9C balance sheet,Interest-bearing domestic deposits,LogGrowth,19
+Macro_Real_disposable_income_growth_Level,2794,2794,6.6725837411373,17.153446128430925,Macroeconomic,Real disposable income growth,Level,20
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,6.7425345648332335,15.091976963984791,Y9C balance sheet,Interest-bearing balances foreign,Difference,21
+Balance_Total_assets_LogGrowth,2648,2648,6.759782446461851,17.473124255261023,Y9C balance sheet,Total assets,LogGrowth,22
+Balance_Reverse_repos_Difference,2648,2648,6.921904715869975,16.97993958034305,Y9C balance sheet,Reverse repos,Difference,23
+Macro_10_year_Treasury_yield_Difference,2720,2720,6.9576352259851415,17.733646644391378,Macroeconomic,10-year Treasury yield,Difference,24
+Macro_CPI_inflation_rate_Difference,2720,2720,6.972137565120708,15.753193254332029,Macroeconomic,CPI inflation rate,Difference,25
+Macro_Mortgage_rate_Difference,2720,2720,6.981094622529695,16.743830018319102,Macroeconomic,Mortgage rate,Difference,26
+Balance_Total_liabilities_LogGrowth,2648,2648,6.988913219428163,16.492733184504537,Y9C balance sheet,Total liabilities,LogGrowth,27
+Balance_Interest_bearing_balances_US_Level,2648,2648,7.023494848059577,17.14781060817588,Y9C balance sheet,Interest-bearing balances US,Level,28
+Macro_BBB_corporate_yield_Difference,2720,2720,7.059801538643999,16.15718890883053,Macroeconomic,BBB corporate yield,Difference,29
+Balance_Total_assets_Difference,2648,2648,7.0627655413121495,17.915708546788657,Y9C balance sheet,Total assets,Difference,30
+Balance_Total_liabilities_Difference,2648,2648,7.117073619436897,16.680510357415034,Y9C balance sheet,Total liabilities,Difference,31
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_Difference,2648,2648,7.145126504053542,14.825544404593543,Macroeconomic,Dow Jones Total Stock Market Index (Level),Difference,32
+Macro_Nominal_GDP_growth_Level,2794,2794,7.150235427418475,17.16095994129727,Macroeconomic,Nominal GDP growth,Level,33
+Balance_Reverse_repos_LogGrowth,2648,2648,7.17542923432527,17.305686266751614,Y9C balance sheet,Reverse repos,LogGrowth,34
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_LogGrowth,2648,2648,7.248060193896168,13.552070095059616,Macroeconomic,Dow Jones Total Stock Market Index (Level),LogGrowth,35
+Balance_Available_for_sale_securities_Difference,2720,2720,7.268709487189071,16.37143541207143,Y9C balance sheet,Available-for-sale securities,Difference,36
+Balance_Subordinated_debt_Level,2648,2648,7.2983417545578995,16.859412335249772,Y9C balance sheet,Subordinated debt,Level,37
+Macro_5_year_Treasury_yield_Difference,2720,2720,7.360358541797392,15.977925060925324,Macroeconomic,5-year Treasury yield,Difference,38
+Macro_Prime_rate_Level,2720,2720,7.3803367351226035,20.48749671162743,Macroeconomic,Prime rate,Level,39
+Balance_Trading_liabilities_LogGrowth,2648,2648,7.456805801767551,18.76704737816039,Y9C balance sheet,Trading liabilities,LogGrowth,40
+Balance_Trading_liabilities_Difference,2648,2648,7.539776478209445,18.906266443000654,Y9C balance sheet,Trading liabilities,Difference,41
+Balance_Interest_bearing_foreign_deposits_Level,2648,2648,7.5801851023362685,16.505806983197683,Y9C balance sheet,Interest-bearing foreign deposits,Level,42
+Macro_Unemployment_rate_Level,2648,2648,7.626679834425079,16.663551967553275,Macroeconomic,Unemployment rate,Level,43
+Balance_Repos_Level,2648,2648,7.6505040318779844,18.25157760532157,Y9C balance sheet,Repos,Level,44
+Macro_Mortgage_rate_Level,2720,2720,7.785338742310006,17.75620268963925,Macroeconomic,Mortgage rate,Level,45
+Balance_Available_for_sale_securities_Level,2720,2720,8.010763547516717,19.820559598045826,Y9C balance sheet,Available-for-sale securities,Level,46
+Balance_Interest_bearing_foreign_deposits_Difference,2648,2648,8.051411261062592,16.234225465115898,Y9C balance sheet,Interest-bearing foreign deposits,Difference,47
+Macro_Commercial_Real_Estate_Price_Index_Level_Level,2648,2648,8.054335121864915,19.489316056874124,Macroeconomic,Commercial Real Estate Price Index (Level),Level,48
+Macro_CPI_inflation_rate_Level,2720,2720,8.107165245427582,16.016674704466134,Macroeconomic,CPI inflation rate,Level,49
+Balance_Trading_assets_Level,2648,2648,8.107165245427582,17.828438858274417,Y9C balance sheet,Trading assets,Level,50
+Balance_Reverse_repos_Level,2648,2648,8.18848296500235,17.88532428074308,Y9C balance sheet,Reverse repos,Level,51
+Macro_10_year_Treasury_yield_Level,2720,2720,8.226756799366182,17.824222075917813,Macroeconomic,10-year Treasury yield,Level,52
+Balance_Other_borrowed_money_Level,2648,2648,8.509530647867395,18.263997975545216,Y9C balance sheet,Other borrowed money,Level,53
+Macro_5_year_Treasury_yield_Level,2720,2720,8.566227272517201,17.736427793669904,Macroeconomic,5-year Treasury yield,Level,54
+Balance_Interest_bearing_foreign_deposits_LogGrowth,2648,2648,8.619318356028765,17.47331179383839,Y9C balance sheet,Interest-bearing foreign deposits,LogGrowth,55
+Macro_Market_Volatility_Index_Level_Level,2794,2794,8.713018292412453,19.124879918360158,Macroeconomic,Market Volatility Index (Level),Level,56
+Macro_Prime_rate_Difference,2720,2720,8.858723774085728,16.84710762397674,Macroeconomic,Prime rate,Difference,57
+Balance_Loans_held_for_investment_Level,2720,2720,9.091950493943479,21.37556751479162,Y9C balance sheet,Loans held for investment,Level,58
+Macro_House_Price_Index_Level_Level,2794,2794,9.579759168465824,21.614933011994687,Macroeconomic,House Price Index (Level),Level,59
+Balance_Total_liabilities_Level,2648,2648,9.950744386469456,26.1673973455842,Y9C balance sheet,Total liabilities,Level,60
+Interaction_Rate3M_x_DomesticDeposits_Difference,2720,2720,9.960479690024432,24.751600587669664,Rate x balance interaction,Rate3M_x_DomesticDeposits,Difference,61
+Balance_Interest_bearing_domestic_deposits_Level,2648,2648,10.128987593440453,22.64406993449863,Y9C balance sheet,Interest-bearing domestic deposits,Level,62
+Balance_Total_assets_Level,2648,2648,10.154847123669475,26.905050878899765,Y9C balance sheet,Total assets,Level,63
+Macro_3_month_Treasury_rate_Level,2720,2720,10.251012763876213,22.69406504204808,Macroeconomic,3-month Treasury rate,Level,64
+Balance_Interest_bearing_balances_foreign_Level,2648,2648,10.318661496046525,22.25739526228196,Y9C balance sheet,Interest-bearing balances foreign,Level,65
+Interaction_Rate3M_x_DomesticDeposits_Level,2720,2720,10.372409454111036,24.14434162760368,Rate x balance interaction,Rate3M_x_DomesticDeposits,Level,66
+Interaction_Rate3M_x_OtherBorrowing_Level,2720,2720,10.522966462489137,22.92919910188045,Rate x balance interaction,Rate3M_x_OtherBorrowing,Level,67
+Interaction_Rate3M_x_Repos_Difference,2720,2720,10.581203191334376,21.912617670814484,Rate x balance interaction,Rate3M_x_Repos,Difference,68
+Interaction_Rate3M_x_Repos_Level,2720,2720,10.634621082416052,26.74475234969554,Rate x balance interaction,Rate3M_x_Repos,Level,69
+Macro_3_month_Treasury_rate_Difference,2720,2720,10.758119239772729,21.865424911414383,Macroeconomic,3-month Treasury rate,Difference,70
+Interaction_Rate3M_x_OtherBorrowing_Difference,2720,2720,10.89598270911038,21.868697472857093,Rate x balance interaction,Rate3M_x_OtherBorrowing,Difference,71
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_Level,2648,2648,11.130126774767707,23.00496841596241,Macroeconomic,Dow Jones Total Stock Market Index (Level),Level,72
+Balance_Trading_liabilities_Level,2648,2648,11.169509815921545,24.014406283319943,Y9C balance sheet,Trading liabilities,Level,73
+Macro_Unemployment_rate_Difference,2648,2648,12.44166274773492,25.730657795760585,Macroeconomic,Unemployment rate,Difference,74
+Macro_Unemployment_rate_LogGrowth,2648,2648,13.23490519075113,24.441670930764708,Macroeconomic,Unemployment rate,LogGrowth,75

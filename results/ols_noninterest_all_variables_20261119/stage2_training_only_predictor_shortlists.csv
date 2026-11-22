@@ -1,0 +1,101 @@
+Predictor,Models_Containing_Predictor,Valid_Models_Containing_Predictor,Best_Stage1_MAPE_pct,Median_Stage1_MAPE_pct,Source_Class,Original_Variable,Form,Shortlist_Rank,Target,Target_Transform
+Macro_Real_disposable_income_growth_Level,2794,2794,7.629716780057812,16.003369735141057,Macroeconomic,Real disposable income growth,Level,1,NIR,Difference
+Balance_Reverse_repos_LogGrowth,2648,2648,7.629716780057812,18.375650087919087,Y9C balance sheet,Reverse repos,LogGrowth,2,NIR,Difference
+Macro_BBB_corporate_yield_Difference,2720,2720,7.629716780057812,20.00895622607377,Macroeconomic,BBB corporate yield,Difference,3,NIR,Difference
+Balance_Reverse_repos_Difference,2648,2648,7.759945621918729,18.283283491296093,Y9C balance sheet,Reverse repos,Difference,4,NIR,Difference
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_LogGrowth,2648,2648,7.82235444928076,17.11597962318901,Macroeconomic,Dow Jones Total Stock Market Index (Level),LogGrowth,5,NIR,Difference
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_Difference,2648,2648,8.661124847419577,16.672290977603282,Macroeconomic,Dow Jones Total Stock Market Index (Level),Difference,6,NIR,Difference
+Macro_5_year_Treasury_yield_Difference,2720,2720,8.746033278215263,18.877881194965852,Macroeconomic,5-year Treasury yield,Difference,7,NIR,Difference
+Macro_Nominal_disposable_income_growth_Level,2794,2794,8.79168980492581,16.48762302016894,Macroeconomic,Nominal disposable income growth,Level,8,NIR,Difference
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,8.79168980492581,20.130020395302004,Y9C balance sheet,Interest-bearing balances foreign,Difference,9,NIR,Difference
+Balance_Trading_liabilities_Difference,2648,2648,8.86896103581,15.405442161075388,Y9C balance sheet,Trading liabilities,Difference,10,NIR,Difference
+Balance_Trading_liabilities_LogGrowth,2648,2648,8.883384208984019,15.51764573879634,Y9C balance sheet,Trading liabilities,LogGrowth,11,NIR,Difference
+Macro_Real_GDP_growth_Level,2794,2794,8.927425749835335,19.514296588944934,Macroeconomic,Real GDP growth,Level,12,NIR,Difference
+Macro_CPI_inflation_rate_Difference,2720,2720,8.984555029885378,19.17017125093224,Macroeconomic,CPI inflation rate,Difference,13,NIR,Difference
+Macro_Unemployment_rate_Level,2648,2648,8.99744204230047,19.123834366493874,Macroeconomic,Unemployment rate,Level,14,NIR,Difference
+Macro_Commercial_Real_Estate_Price_Index_Level_Difference,2648,2648,9.03531759691907,19.459723958498756,Macroeconomic,Commercial Real Estate Price Index (Level),Difference,15,NIR,Difference
+Macro_Commercial_Real_Estate_Price_Index_Level_LogGrowth,2648,2648,9.036989033490215,19.200889834140334,Macroeconomic,Commercial Real Estate Price Index (Level),LogGrowth,16,NIR,Difference
+Balance_Other_borrowed_money_LogGrowth,2648,2648,9.07541956939221,18.75080084157797,Y9C balance sheet,Other borrowed money,LogGrowth,17,NIR,Difference
+Balance_Total_liabilities_LogGrowth,2648,2648,9.14837051649842,16.410372572456073,Y9C balance sheet,Total liabilities,LogGrowth,18,NIR,Difference
+Macro_10_year_Treasury_yield_Difference,2720,2720,9.14837051649842,19.999051768105822,Macroeconomic,10-year Treasury yield,Difference,19,NIR,Difference
+Balance_Other_borrowed_money_Difference,2648,2648,9.192413309731,18.67607188599974,Y9C balance sheet,Other borrowed money,Difference,20,NIR,Difference
+Balance_Interest_bearing_foreign_deposits_Difference,2648,2648,9.201742181086342,20.18719815133949,Y9C balance sheet,Interest-bearing foreign deposits,Difference,21,NIR,Difference
+Balance_Total_assets_LogGrowth,2648,2648,9.2356101533445,16.89233335841741,Y9C balance sheet,Total assets,LogGrowth,22,NIR,Difference
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,9.238190134812154,19.676150302327684,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,23,NIR,Difference
+Balance_Interest_bearing_domestic_deposits_Difference,2648,2648,9.243753141960601,25.00017154141453,Y9C balance sheet,Interest-bearing domestic deposits,Difference,24,NIR,Difference
+Macro_Mortgage_rate_Difference,2720,2720,9.24443424105047,18.668680280599567,Macroeconomic,Mortgage rate,Difference,25,NIR,Difference
+Macro_Real_disposable_income_growth_Level,2794,2794,8.507783379217525,18.998319502673553,Macroeconomic,Real disposable income growth,Level,1,NIR,LogDifference
+Macro_5_year_Treasury_yield_Difference,2720,2720,8.507783379217525,21.648954452240517,Macroeconomic,5-year Treasury yield,Difference,2,NIR,LogDifference
+Balance_Reverse_repos_Difference,2648,2648,8.507783379217525,21.82634452031178,Y9C balance sheet,Reverse repos,Difference,3,NIR,LogDifference
+Balance_Reverse_repos_LogGrowth,2648,2648,8.623766116366413,22.113279590563195,Y9C balance sheet,Reverse repos,LogGrowth,4,NIR,LogDifference
+Macro_Nominal_disposable_income_growth_Level,2794,2794,9.090129277514835,20.163569737936545,Macroeconomic,Nominal disposable income growth,Level,5,NIR,LogDifference
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_LogGrowth,2648,2648,9.090129277514835,20.878691209563033,Macroeconomic,Dow Jones Total Stock Market Index (Level),LogGrowth,6,NIR,LogDifference
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,9.090129277514835,22.57585492143,Y9C balance sheet,Interest-bearing balances foreign,Difference,7,NIR,LogDifference
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,9.118690668643048,22.323295070262176,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,8,NIR,LogDifference
+Macro_Dow_Jones_Total_Stock_Market_Index_Level_Difference,2648,2648,9.133921304092977,21.211262022667793,Macroeconomic,Dow Jones Total Stock Market Index (Level),Difference,9,NIR,LogDifference
+Balance_Interest_bearing_foreign_deposits_LogGrowth,2648,2648,9.133921304092977,24.754592874237588,Y9C balance sheet,Interest-bearing foreign deposits,LogGrowth,10,NIR,LogDifference
+Macro_CPI_inflation_rate_Difference,2720,2720,9.18663189622407,22.313898712165308,Macroeconomic,CPI inflation rate,Difference,11,NIR,LogDifference
+Balance_Other_borrowed_money_LogGrowth,2648,2648,9.273345779620868,22.157357336426927,Y9C balance sheet,Other borrowed money,LogGrowth,12,NIR,LogDifference
+Balance_Interest_bearing_foreign_deposits_Difference,2648,2648,9.311174423689502,22.594237882088912,Y9C balance sheet,Interest-bearing foreign deposits,Difference,13,NIR,LogDifference
+Balance_Trading_liabilities_LogGrowth,2648,2648,9.3443095606659,18.9738648263741,Y9C balance sheet,Trading liabilities,LogGrowth,14,NIR,LogDifference
+Macro_BBB_corporate_yield_Difference,2720,2720,9.3443095606659,22.874781976107492,Macroeconomic,BBB corporate yield,Difference,15,NIR,LogDifference
+Balance_Other_borrowed_money_Difference,2648,2648,9.387032370628704,22.198060723930865,Y9C balance sheet,Other borrowed money,Difference,16,NIR,LogDifference
+Balance_Subordinated_debt_Difference,2648,2648,9.442922143880384,22.55100226855952,Y9C balance sheet,Subordinated debt,Difference,17,NIR,LogDifference
+Balance_Repos_LogGrowth,2648,2648,9.492172846446858,22.868456616711967,Y9C balance sheet,Repos,LogGrowth,18,NIR,LogDifference
+Balance_Repos_Difference,2648,2648,9.55746629564553,22.781515255696476,Y9C balance sheet,Repos,Difference,19,NIR,LogDifference
+Balance_Subordinated_debt_LogGrowth,2648,2648,9.601014292692733,22.755618765835,Y9C balance sheet,Subordinated debt,LogGrowth,20,NIR,LogDifference
+Balance_Interest_bearing_domestic_deposits_LogGrowth,2648,2648,9.644561318997303,23.694842786210216,Y9C balance sheet,Interest-bearing domestic deposits,LogGrowth,21,NIR,LogDifference
+Balance_Trading_liabilities_Difference,2648,2648,9.659932297618095,19.231893514533077,Y9C balance sheet,Trading liabilities,Difference,22,NIR,LogDifference
+Balance_Trading_assets_LogGrowth,2648,2648,9.676744517851791,21.845025400646357,Y9C balance sheet,Trading assets,LogGrowth,23,NIR,LogDifference
+Macro_Unemployment_rate_Level,2648,2648,9.686151360719654,22.555950146481912,Macroeconomic,Unemployment rate,Level,24,NIR,LogDifference
+Balance_Trading_assets_Difference,2648,2648,9.715564534739354,21.953882900465366,Y9C balance sheet,Trading assets,Difference,25,NIR,LogDifference
+Balance_Loans_held_for_investment_Difference,2720,2720,5.081731565002667,12.26127193266112,Y9C balance sheet,Loans held for investment,Difference,1,NIE,Difference
+Balance_Trading_assets_LogGrowth,2648,2648,5.081731565002667,14.010700489113049,Y9C balance sheet,Trading assets,LogGrowth,2,NIE,Difference
+Balance_Trading_assets_Difference,2648,2648,5.085902767043141,13.881208608937362,Y9C balance sheet,Trading assets,Difference,3,NIE,Difference
+Macro_Nominal_disposable_income_growth_Level,2794,2794,5.592154272699275,16.012510243462124,Macroeconomic,Nominal disposable income growth,Level,4,NIE,Difference
+Balance_Other_borrowed_money_Difference,2648,2648,5.665007871314005,14.397445971379828,Y9C balance sheet,Other borrowed money,Difference,5,NIE,Difference
+Macro_Commercial_Real_Estate_Price_Index_Level_Difference,2648,2648,5.748272715254514,14.656768903134495,Macroeconomic,Commercial Real Estate Price Index (Level),Difference,6,NIE,Difference
+Balance_Other_borrowed_money_LogGrowth,2648,2648,5.769535063572671,14.60276400988209,Y9C balance sheet,Other borrowed money,LogGrowth,7,NIE,Difference
+Macro_Commercial_Real_Estate_Price_Index_Level_LogGrowth,2648,2648,5.777778468049474,14.794467841133013,Macroeconomic,Commercial Real Estate Price Index (Level),LogGrowth,8,NIE,Difference
+Balance_Repos_Difference,2648,2648,5.839253125358442,14.087434351915137,Y9C balance sheet,Repos,Difference,9,NIE,Difference
+Macro_Real_GDP_growth_Level,2794,2794,5.841362166195317,16.307434276673774,Macroeconomic,Real GDP growth,Level,10,NIE,Difference
+Balance_Repos_LogGrowth,2648,2648,5.854891505827718,14.309638847563777,Y9C balance sheet,Repos,LogGrowth,11,NIE,Difference
+Balance_Total_liabilities_LogGrowth,2648,2648,5.856238365141368,16.601831641086267,Y9C balance sheet,Total liabilities,LogGrowth,12,NIE,Difference
+Balance_Subordinated_debt_Difference,2648,2648,5.900179165986214,14.717502484721587,Y9C balance sheet,Subordinated debt,Difference,13,NIE,Difference
+Balance_Total_liabilities_Difference,2648,2648,5.937986027759605,17.18749217309128,Y9C balance sheet,Total liabilities,Difference,14,NIE,Difference
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,5.9574119106111185,14.609898206575043,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,15,NIE,Difference
+Balance_Subordinated_debt_LogGrowth,2648,2648,5.9582130975867225,14.623226402096842,Y9C balance sheet,Subordinated debt,LogGrowth,16,NIE,Difference
+Balance_Interest_bearing_balances_US_LogGrowth,2648,2648,5.994325972397013,15.92448645122338,Y9C balance sheet,Interest-bearing balances US,LogGrowth,17,NIE,Difference
+Balance_Interest_bearing_domestic_deposits_Difference,2648,2648,6.000380584629247,14.946213590570448,Y9C balance sheet,Interest-bearing domestic deposits,Difference,18,NIE,Difference
+Balance_Interest_bearing_balances_US_Difference,2648,2648,6.000380584629247,16.19446612779907,Y9C balance sheet,Interest-bearing balances US,Difference,19,NIE,Difference
+Balance_Total_assets_LogGrowth,2648,2648,6.02222195702557,17.822503899997706,Y9C balance sheet,Total assets,LogGrowth,20,NIE,Difference
+Balance_Total_assets_Difference,2648,2648,6.10349158060032,18.785302492940737,Y9C balance sheet,Total assets,Difference,21,NIE,Difference
+Balance_Interest_bearing_domestic_deposits_LogGrowth,2648,2648,6.135315113688949,14.651675989542163,Y9C balance sheet,Interest-bearing domestic deposits,LogGrowth,22,NIE,Difference
+Macro_Real_disposable_income_growth_Level,2794,2794,6.173429781980258,17.22037042291392,Macroeconomic,Real disposable income growth,Level,23,NIE,Difference
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,6.183354769165752,14.700517559438111,Y9C balance sheet,Interest-bearing balances foreign,Difference,24,NIE,Difference
+Balance_Interest_bearing_balances_US_Level,2648,2648,6.54503087263543,16.595878766223763,Y9C balance sheet,Interest-bearing balances US,Level,25,NIE,Difference
+Balance_Trading_assets_LogGrowth,2648,2648,5.249568745745335,14.402037533039906,Y9C balance sheet,Trading assets,LogGrowth,1,NIE,LogDifference
+Balance_Loans_held_for_investment_Difference,2720,2720,5.249568745745335,14.941386265077675,Y9C balance sheet,Loans held for investment,Difference,2,NIE,LogDifference
+Balance_Trading_assets_Difference,2648,2648,5.333642779124257,14.33643097563181,Y9C balance sheet,Trading assets,Difference,3,NIE,LogDifference
+Balance_Other_borrowed_money_Difference,2648,2648,5.98340051323773,14.84610999320873,Y9C balance sheet,Other borrowed money,Difference,4,NIE,LogDifference
+Balance_Other_borrowed_money_LogGrowth,2648,2648,6.034379105282214,15.154497222659113,Y9C balance sheet,Other borrowed money,LogGrowth,5,NIE,LogDifference
+Macro_Commercial_Real_Estate_Price_Index_Level_Difference,2648,2648,6.037276035238855,15.314587993912756,Macroeconomic,Commercial Real Estate Price Index (Level),Difference,6,NIE,LogDifference
+Macro_Real_GDP_growth_Level,2794,2794,6.044412519531408,16.516497546402327,Macroeconomic,Real GDP growth,Level,7,NIE,LogDifference
+Balance_Interest_bearing_balances_US_LogGrowth,2648,2648,6.044652378523369,16.57571816879956,Y9C balance sheet,Interest-bearing balances US,LogGrowth,8,NIE,LogDifference
+Macro_Commercial_Real_Estate_Price_Index_Level_LogGrowth,2648,2648,6.118656515218876,15.442796160947376,Macroeconomic,Commercial Real Estate Price Index (Level),LogGrowth,9,NIE,LogDifference
+Balance_Interest_bearing_balances_US_Difference,2648,2648,6.218012771816069,16.82330910499448,Y9C balance sheet,Interest-bearing balances US,Difference,10,NIE,LogDifference
+Balance_Repos_Difference,2648,2648,6.304868828480761,15.001528795389067,Y9C balance sheet,Repos,Difference,11,NIE,LogDifference
+Balance_Interest_bearing_domestic_deposits_Difference,2648,2648,6.305596734318263,16.46588770039462,Y9C balance sheet,Interest-bearing domestic deposits,Difference,12,NIE,LogDifference
+Macro_Nominal_disposable_income_growth_Level,2794,2794,6.306142665631575,16.59578223031613,Macroeconomic,Nominal disposable income growth,Level,13,NIE,LogDifference
+Macro_BBB_corporate_yield_Level,2720,2720,6.366882639015217,15.44962561872135,Macroeconomic,BBB corporate yield,Level,14,NIE,LogDifference
+Balance_Repos_LogGrowth,2648,2648,6.3809645546056135,15.2554322478022,Y9C balance sheet,Repos,LogGrowth,15,NIE,LogDifference
+Balance_Subordinated_debt_LogGrowth,2648,2648,6.430435646247646,15.352731835584937,Y9C balance sheet,Subordinated debt,LogGrowth,16,NIE,LogDifference
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,6.431757560367769,15.224330254980245,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,17,NIE,LogDifference
+Balance_Subordinated_debt_Difference,2648,2648,6.484509190459388,15.49924927665318,Y9C balance sheet,Subordinated debt,Difference,18,NIE,LogDifference
+Balance_Interest_bearing_domestic_deposits_LogGrowth,2648,2648,6.547019679395852,15.294717475329321,Y9C balance sheet,Interest-bearing domestic deposits,LogGrowth,19,NIE,LogDifference
+Macro_Real_disposable_income_growth_Level,2794,2794,6.6725837411373,17.153446128430925,Macroeconomic,Real disposable income growth,Level,20,NIE,LogDifference
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,6.7425345648332335,15.091976963984791,Y9C balance sheet,Interest-bearing balances foreign,Difference,21,NIE,LogDifference
+Balance_Total_assets_LogGrowth,2648,2648,6.759782446461851,17.473124255261023,Y9C balance sheet,Total assets,LogGrowth,22,NIE,LogDifference
+Balance_Reverse_repos_Difference,2648,2648,6.921904715869975,16.97993958034305,Y9C balance sheet,Reverse repos,Difference,23,NIE,LogDifference
+Macro_10_year_Treasury_yield_Difference,2720,2720,6.9576352259851415,17.733646644391378,Macroeconomic,10-year Treasury yield,Difference,24,NIE,LogDifference
+Macro_CPI_inflation_rate_Difference,2720,2720,6.972137565120708,15.753193254332029,Macroeconomic,CPI inflation rate,Difference,25,NIE,LogDifference

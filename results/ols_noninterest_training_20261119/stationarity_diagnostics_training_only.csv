@@ -1,0 +1,30 @@
+Variable,Training_N,ADF_Lags,ADF_Statistic,ADF_5pct_Critical_Value,ADF_Rejects_Unit_Root,KPSS_p_value,KPSS_Rejects_Stationarity,Screen_Status
+Real_GDP_Growth,62,4,-7.439445729087402,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Rate_3M,62,4,-1.8992304306702885,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Rate_10Y,62,4,-1.8957715266259303,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review series and specification
+BBB_Yield,62,4,-2.107706951289174,-2.89,FALSE,0.09685801822726617,FALSE,Mixed or inconclusive; review series and specification
+VIX,62,4,-3.897898489759129,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Rate_Change,61,4,-3.074930159387084,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Rate_10Y_Change,61,4,-4.838847316434562,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+BBB_Yield_Change,61,4,-4.356976069676845,-2.89,TRUE,0.047726190921437386,TRUE,Mixed or inconclusive; review series and specification
+Total_Assets,62,4,0.4163422987638532,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Trading_Assets,62,4,-1.528651605013817,-2.89,FALSE,0.08171926087377544,FALSE,Mixed or inconclusive; review series and specification
+Loans,62,4,0.3581966050715172,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Total_Liabilities,62,4,0.48218095529251165,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Trading_Liabilities,62,4,-1.7645750430905878,-2.89,FALSE,0.01967795339823269,TRUE,Evidence supports non-stationarity
+Total_Assets_Change,61,4,-5.25601085893206,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Total_Assets_Growth,61,4,-5.300832142887226,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Trading_Assets_Change,61,4,-4.886307179030004,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Trading_Assets_Growth,61,4,-5.1878891184344145,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Loans_Change,61,4,-4.587001648397549,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Loans_Growth,61,4,-2.379028998076356,-2.89,FALSE,0.024038685446717955,TRUE,Evidence supports non-stationarity
+Total_Liabilities_Change,61,4,-5.30436651354165,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Total_Liabilities_Growth,61,4,-5.309889111795644,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Trading_Liabilities_Change,61,4,-3.784650147186734,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Trading_Liabilities_Growth,61,4,-3.7921052363237813,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+NIR,62,4,-0.920029348621033,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+NIR_Difference,61,4,-8.491699321858944,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+NIR_LogDifference_pct,61,4,-9.164784398515232,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+NIE,62,4,-0.018774974507327073,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+NIE_Difference,61,4,-6.738577429239674,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+NIE_LogDifference_pct,61,4,-6.582991577841695,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity

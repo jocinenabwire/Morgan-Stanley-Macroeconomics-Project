@@ -1,0 +1,17 @@
+# Output gaps and labor-market predictors for Morgan Stanley components
+
+## Design
+
+We test interest income (II), interest expense (IE), non-interest income (NIR), non-interest expense (NIE), and Y-9C compensation (BHCK4135) separately. All new forecasts use the same 20 training origins from 2017 Q2 to 2022 Q1 and score nine quarters through 2024 Q2. We compare matched models with and without the driver, persistence, seasonal persistence, and saved project forecasts. Each origin uses up to 32 quarters. Some first windows have fewer complete rows after annual-growth and lag transformations. The score file includes equal weights, double weights on the seven later origins, and the later quarters 7–9.
+
+The predictors include real GDP relative to adapted fixed 1.5% or 2% growth trends, a one-sided Hodrick–Prescott (HP) trend, and revised CBO potential GDP. The fixed-growth paths anchor to the preceding 40 quarters. With that rolling anchor, changing the fixed growth rate shifts the log gap by a constant. The two rates are useful for interpreting the level of the gap, and have the same predictive content in these regressions with intercepts. Real GDP growth less 2% is a separate growth measure. The economic gap measures the difference in **levels**. We also test one-sided HP gaps in commercial and industrial loans and payroll employment, finance-sector wage growth and its deviation from its trailing mean, unemployment relative to CBO's long-term natural rate, and vacancies per unemployed worker.
+
+The recursive forecasts estimate quarter-on-quarter log changes and use a driver path estimated from observations through the quarter before the origin. We test both AR(1) and AR(2) driver paths. Stable AR(2) roots can produce damped oscillation. Persistent or unstable AR(2) paths use the AR(1) fallback. The direct-by-horizon regressions use the lagged driver at the origin and predict changes from the last comparable seasonal observation. Positive or negative gap values are estimates of the current position relative to a trend. They do not imply a fixed cycle length.
+
+The CBO series are revised-vintage sensitivity cases. The one-sided filters block look-ahead in the trend calculation, and the underlying source series are still revised historical data. The exercise is therefore a training backtest rather than a reconstruction of the data vintages available on every forecast date.
+
+For the compensation decomposition, each alternative compensation forecast is added to the same archived non-compensation forecast, the mean of the four preceding quarters. This isolates the effect of changing the compensation equation. The score file also records the unadjusted dollar error of each forecast. The wage-association check fits financial-sector wage growth on its own lag and the lagged labor indicator inside each 32-quarter window. The signs are descriptive because forecast windows overlap.
+
+## Reproduce
+
+Run `source("Run_PPNR_component_output_gaps_training.R")` and `source("Plot_PPNR_component_output_gaps_training.R")` from the project root in RStudio. The FRED source snapshots are in `data_splits/training_macro/output_gap_indicators`. `scores.csv` reports MAPE, dollar MAE, bias and the change from each matched control. `forecasts.csv` has every origin and horizon. `compensation_share.csv` shows the share of NIE from FR Y-9C, and `wage_tightness_checks.csv` records the association diagnostics.

@@ -1,0 +1,17 @@
+"Bridge","Model","Component","Stress_Minus_Baseline_Contribution"
+"2025 baseline bridge","Compact non-interest","NII",-1.75905713102458
+"2025 baseline bridge","Compact non-interest","NIR",-15.3389439358407
+"2025 baseline bridge","Compact non-interest","NIE",-3.61365524721207
+"2025 baseline bridge","Compact non-interest","PPNR",-20.7116563140774
+"Flat bridge sensitivity","Compact non-interest","NII",-1.75905713102458
+"Flat bridge sensitivity","Compact non-interest","NIR",-15.3389439358408
+"Flat bridge sensitivity","Compact non-interest","NIE",-3.61365524721207
+"Flat bridge sensitivity","Compact non-interest","PPNR",-20.7116563140774
+"2025 baseline bridge","Split trading, fees and costs","NII",-1.75905713102458
+"2025 baseline bridge","Split trading, fees and costs","NIR",-6.52883877111135
+"2025 baseline bridge","Split trading, fees and costs","NIE",2.98982366446937
+"2025 baseline bridge","Split trading, fees and costs","PPNR",-5.29807223766658
+"Flat bridge sensitivity","Split trading, fees and costs","NII",-1.75905713102458
+"Flat bridge sensitivity","Split trading, fees and costs","NIR",-6.52883877111135
+"Flat bridge sensitivity","Split trading, fees and costs","NIE",2.98982366446937
+"Flat bridge sensitivity","Split trading, fees and costs","PPNR",-5.29807223766658

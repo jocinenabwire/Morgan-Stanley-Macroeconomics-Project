@@ -1,0 +1,253 @@
+"Group","Model","Series","Cells","MAPE","MAE","Bias"
+"All 20","25% compensation and inflation costs","IE",180,192.532936774109,2.36966660057684,-0.751544733128705
+"All 20","25% compensation cost alternative","IE",180,192.532936774109,2.36966660057684,-0.751544733128705
+"All 20","25% direct net operating contribution","IE",180,192.532936774109,2.36966660057684,-0.751544733128705
+"All 20","25% GLS accounting reconciliation","IE",180,192.600127898859,2.37011250646537,-0.751528767211899
+"All 20","25% scaled seasonal compensation","IE",180,192.532936774109,2.36966660057684,-0.751544733128705
+"All 20","Full compensation and inflation costs","IE",180,192.532936774109,2.36966660057684,-0.751544733128705
+"All 20","GDP-gap average / damped margin","IE",180,192.532936774109,2.36966660057684,-0.751544733128705
+"All 20","GDP-gap average / repeat rates","IE",180,175.061320503761,2.50200555555556,-1.20417222222222
+"All 20","GLS accounting reconciliation","IE",180,192.801701273108,2.37145022413097,-0.751480869461482
+"All 20","25% compensation and inflation costs","II",180,40.6972326254237,2.30980786974888,-0.981934281156353
+"All 20","25% compensation cost alternative","II",180,40.6972326254237,2.30980786974888,-0.981934281156353
+"All 20","25% direct net operating contribution","II",180,40.6972326254237,2.30980786974888,-0.981934281156353
+"All 20","25% GLS accounting reconciliation","II",180,40.6802794459257,2.30916116629761,-0.982054495993813
+"All 20","25% scaled seasonal compensation","II",180,40.6972326254237,2.30980786974888,-0.981934281156353
+"All 20","Full compensation and inflation costs","II",180,40.6972326254237,2.30980786974888,-0.981934281156353
+"All 20","GDP-gap average / damped margin","II",180,40.6972326254237,2.30980786974888,-0.981934281156353
+"All 20","GDP-gap average / repeat rates","II",180,39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20","GLS accounting reconciliation","II",180,40.6294199074317,2.30722105594382,-0.982415140506192
+"All 20","25% compensation and inflation costs","Net_Noninterest",180,76.5770663578672,0.692668344938743,-0.00750506067514126
+"All 20","25% compensation cost alternative","Net_Noninterest",180,78.2439574801512,0.695781957761519,0.0113424240722161
+"All 20","25% direct net operating contribution","Net_Noninterest",180,77.971063202331,0.693839439860917,0.110692402665582
+"All 20","25% GLS accounting reconciliation","Net_Noninterest",180,78.3429314287307,0.713724791033451,0.0542122979650491
+"All 20","25% scaled seasonal compensation","Net_Noninterest",180,74.1017326810691,0.72552647256258,-0.0684571901499776
+"All 20","Full compensation and inflation costs","Net_Noninterest",180,89.2347954603452,0.645547771652258,-0.0068736575038096
+"All 20","GDP-gap average / damped margin","Net_Noninterest",180,77.4284936360686,0.739972346575367,-0.00771552839891848
+"All 20","GDP-gap average / repeat rates","Net_Noninterest",180,77.4284936360686,0.739972346575367,-0.00771552839891848
+"All 20","GLS accounting reconciliation","Net_Noninterest",180,98.5395832632797,0.791183493458229,0.239995777056952
+"All 20","25% compensation and inflation costs","NIE",180,9.26893319179296,0.85600450699185,-0.600518854730266
+"All 20","25% compensation cost alternative","NIE",180,9.32206027214808,0.860716457968893,-0.619366339477624
+"All 20","25% direct net operating contribution","NIE",180,10.0965313659399,0.926965333079136,-0.65951235253874
+"All 20","25% GLS accounting reconciliation","NIE",180,9.94260648105831,0.914437335577083,-0.627294811857267
+"All 20","25% scaled seasonal compensation","NIE",180,9.29356009155763,0.862863677782997,-0.53956672525543
+"All 20","Full compensation and inflation costs","NIE",180,8.27068068301164,0.769112087951657,-0.601150257901598
+"All 20","GDP-gap average / damped margin","NIE",180,10.0122940157658,0.92470520666381,-0.60030838700649
+"All 20","GDP-gap average / repeat rates","NIE",180,10.0122940157658,0.92470520666381,-0.60030838700649
+"All 20","GLS accounting reconciliation","NIE",180,9.87236304016636,0.896197648955014,-0.708254086409601
+"All 20","25% compensation and inflation costs","NII",180,14.9643278774777,0.326922524748446,-0.230389548027648
+"All 20","25% compensation cost alternative","NII",180,14.9643278774777,0.326922524748446,-0.230389548027648
+"All 20","25% direct net operating contribution","NII",180,14.9643278774777,0.326922524748446,-0.230389548027648
+"All 20","25% GLS accounting reconciliation","NII",180,15.0022734045192,0.327786198469502,-0.230525728781913
+"All 20","25% scaled seasonal compensation","NII",180,14.9643278774777,0.326922524748446,-0.230389548027648
+"All 20","Full compensation and inflation costs","NII",180,14.9643278774777,0.326922524748446,-0.230389548027648
+"All 20","GDP-gap average / damped margin","NII",180,14.9643278774777,0.326922524748446,-0.230389548027648
+"All 20","GDP-gap average / repeat rates","NII",180,16.6376313861945,0.36825,-0.28695
+"All 20","GLS accounting reconciliation","NII",180,15.1161099856437,0.330377219632671,-0.23093427104471
+"All 20","25% compensation and inflation costs","NIR",180,11.0048063476983,1.1955948252841,-0.608023915405408
+"All 20","25% compensation cost alternative","NIR",180,11.0048063476983,1.1955948252841,-0.608023915405408
+"All 20","25% direct net operating contribution","NIR",180,11.0300764548603,1.19446397306229,-0.548819949873158
+"All 20","25% GLS accounting reconciliation","NIR",180,11.0522907597213,1.19988776395629,-0.573082513892218
+"All 20","25% scaled seasonal compensation","NIR",180,11.0048063476983,1.1955948252841,-0.608023915405408
+"All 20","Full compensation and inflation costs","NIR",180,11.0048063476983,1.1955948252841,-0.608023915405408
+"All 20","GDP-gap average / damped margin","NIR",180,11.0048063476983,1.1955948252841,-0.608023915405408
+"All 20","GDP-gap average / repeat rates","NIR",180,11.0048063476983,1.1955948252841,-0.608023915405408
+"All 20","GLS accounting reconciliation","NIR",180,11.6931642441438,1.25722314781189,-0.468258309352649
+"All 20","25% compensation and inflation costs","PPNR",180,19.7675089897679,0.713471260277015,-0.237894608702789
+"All 20","25% compensation cost alternative","PPNR",180,19.8617184391747,0.713569425796131,-0.219047123955431
+"All 20","25% direct net operating contribution","PPNR",180,20.2054431316862,0.707089455956086,-0.119697145362065
+"All 20","25% GLS accounting reconciliation","PPNR",180,20.7060731990573,0.734024686376723,-0.176313430816864
+"All 20","25% scaled seasonal compensation","PPNR",180,20.6421024518154,0.755944943346521,-0.298846738177625
+"All 20","Full compensation and inflation costs","PPNR",180,20.5634263982394,0.737267190040106,-0.237263205531457
+"All 20","GDP-gap average / damped margin","PPNR",180,20.9489322876888,0.759236621025485,-0.238105076426566
+"All 20","GDP-gap average / repeat rates","PPNR",180,20.9861536742064,0.766989648941349,-0.294665528398918
+"All 20","GLS accounting reconciliation","PPNR",180,25.6116647216861,0.858157691406014,0.00906150601224187
+"All 20 Q7–9","25% compensation and inflation costs","IE",60,327.917678799516,4.11786137609519,-1.59375412513703
+"All 20 Q7–9","25% compensation cost alternative","IE",60,327.917678799516,4.11786137609519,-1.59375412513703
+"All 20 Q7–9","25% direct net operating contribution","IE",60,327.917678799516,4.11786137609519,-1.59375412513703
+"All 20 Q7–9","25% GLS accounting reconciliation","IE",60,328.012888141749,4.11826039371445,-1.59346414360162
+"All 20 Q7–9","25% scaled seasonal compensation","IE",60,327.917678799516,4.11786137609519,-1.59375412513703
+"All 20 Q7–9","Full compensation and inflation costs","IE",60,327.917678799516,4.11786137609519,-1.59375412513703
+"All 20 Q7–9","GDP-gap average / damped margin","IE",60,327.917678799516,4.11786137609519,-1.59375412513703
+"All 20 Q7–9","GDP-gap average / repeat rates","IE",60,284.867224318708,4.25701666666667,-2.35981666666667
+"All 20 Q7–9","GLS accounting reconciliation","IE",60,328.298516168449,4.11945744657223,-1.59259419899539
+"All 20 Q7–9","25% compensation and inflation costs","II",60,62.1653675409939,3.96399780051633,-1.94592356390646
+"All 20 Q7–9","25% compensation cost alternative","II",60,62.1653675409939,3.96399780051633,-1.94592356390646
+"All 20 Q7–9","25% direct net operating contribution","II",60,62.1653675409939,3.96399780051633,-1.94592356390646
+"All 20 Q7–9","25% GLS accounting reconciliation","II",60,62.134442459835,3.96297415442793,-1.94660794846733
+"All 20 Q7–9","25% scaled seasonal compensation","II",60,62.1653675409939,3.96399780051633,-1.94592356390646
+"All 20 Q7–9","Full compensation and inflation costs","II",60,62.1653675409939,3.96399780051633,-1.94592356390646
+"All 20 Q7–9","GDP-gap average / damped margin","II",60,62.1653675409939,3.96399780051633,-1.94592356390646
+"All 20 Q7–9","GDP-gap average / repeat rates","II",60,58.0552226268051,4.16075,-2.80221666666667
+"All 20 Q7–9","GLS accounting reconciliation","II",60,62.0416672163582,3.95990321616274,-1.94866110214994
+"All 20 Q7–9","25% compensation and inflation costs","Net_Noninterest",60,105.179209626365,0.780872706298974,0.194218488749763
+"All 20 Q7–9","25% compensation cost alternative","Net_Noninterest",60,107.800724443735,0.785533919302088,0.22354017678022
+"All 20 Q7–9","25% direct net operating contribution","Net_Noninterest",60,101.140129277036,0.751122687373816,0.314066772023592
+"All 20 Q7–9","25% GLS accounting reconciliation","Net_Noninterest",60,102.010643967156,0.783466445878643,0.246365102517772
+"All 20 Q7–9","25% scaled seasonal compensation","Net_Noninterest",60,102.954376391172,0.820548164490854,0.165569171860854
+"All 20 Q7–9","Full compensation and inflation costs","Net_Noninterest",60,134.908592362556,0.746838952828444,0.154381421585169
+"All 20 Q7–9","GDP-gap average / damped margin","Net_Noninterest",60,103.769915485798,0.843650007692156,0.207497511137961
+"All 20 Q7–9","GDP-gap average / repeat rates","Net_Noninterest",60,103.769915485798,0.843650007692156,0.207497511137961
+"All 20 Q7–9","GLS accounting reconciliation","Net_Noninterest",60,116.770280960967,0.753340263645723,0.362967876657205
+"All 20 Q7–9","25% compensation and inflation costs","NIE",60,11.6653824074362,1.11275175645028,-0.96685382762749
+"All 20 Q7–9","25% compensation cost alternative","NIE",60,11.799381425847,1.12467841490968,-0.996175515657947
+"All 20 Q7–9","25% direct net operating contribution","NIE",60,12.7719001317532,1.21022470215462,-1.0334174804585
+"All 20 Q7–9","25% GLS accounting reconciliation","NIE",60,12.6713922823349,1.20386745274291,-0.995711045791411
+"All 20 Q7–9","25% scaled seasonal compensation","NIE",60,11.8744161581714,1.13959868503737,-0.938204510738581
+"All 20 Q7–9","Full compensation and inflation costs","NIE",60,10.0223354817201,0.969279180919918,-0.927016760462896
+"All 20 Q7–9","GDP-gap average / damped margin","NIE",60,12.8524165121873,1.22784970861429,-0.980132850015688
+"All 20 Q7–9","GDP-gap average / repeat rates","NIE",60,12.8524165121873,1.22784970861429,-0.980132850015688
+"All 20 Q7–9","GLS accounting reconciliation","NIE",60,12.2855546076585,1.14875521580723,-1.04244563311858
+"All 20 Q7–9","25% compensation and inflation costs","NII",60,17.1154863810898,0.41115635814788,-0.352169438769427
+"All 20 Q7–9","25% compensation cost alternative","NII",60,17.1154863810898,0.41115635814788,-0.352169438769427
+"All 20 Q7–9","25% direct net operating contribution","NII",60,17.1154863810898,0.41115635814788,-0.352169438769427
+"All 20 Q7–9","25% GLS accounting reconciliation","NII",60,17.1817405347959,0.41285948161805,-0.353143804865707
+"All 20 Q7–9","25% scaled seasonal compensation","NII",60,17.1154863810898,0.41115635814788,-0.352169438769427
+"All 20 Q7–9","Full compensation and inflation costs","NII",60,17.1154863810898,0.41115635814788,-0.352169438769427
+"All 20 Q7–9","GDP-gap average / damped margin","NII",60,17.1154863810898,0.41115635814788,-0.352169438769427
+"All 20 Q7–9","GDP-gap average / repeat rates","NII",60,19.7235600703586,0.476333333333333,-0.4424
+"All 20 Q7–9","GLS accounting reconciliation","NII",60,17.3805029959143,0.417968852028561,-0.356066903154547
+"All 20 Q7–9","25% compensation and inflation costs","NIR",60,11.2084225093516,1.26656827254135,-0.772635338877727
+"All 20 Q7–9","25% compensation cost alternative","NIR",60,11.2084225093516,1.26656827254135,-0.772635338877727
+"All 20 Q7–9","25% direct net operating contribution","NIR",60,11.2712130742632,1.27233108017891,-0.719350708434911
+"All 20 Q7–9","25% GLS accounting reconciliation","NIR",60,11.2763182886428,1.27622379077899,-0.749345943273639
+"All 20 Q7–9","25% scaled seasonal compensation","NIR",60,11.2084225093516,1.26656827254135,-0.772635338877727
+"All 20 Q7–9","Full compensation and inflation costs","NIR",60,11.2084225093516,1.26656827254135,-0.772635338877727
+"All 20 Q7–9","GDP-gap average / damped margin","NIR",60,11.2084225093516,1.26656827254135,-0.772635338877727
+"All 20 Q7–9","GDP-gap average / repeat rates","NIR",60,11.2084225093516,1.26656827254135,-0.772635338877727
+"All 20 Q7–9","GLS accounting reconciliation","NIR",60,12.1245755230146,1.36155227913142,-0.679477756461376
+"All 20 Q7–9","25% compensation and inflation costs","PPNR",60,19.4819962091736,0.702863848210286,-0.157950950019664
+"All 20 Q7–9","25% compensation cost alternative","PPNR",60,19.6422452491981,0.70333379141675,-0.128629261989206
+"All 20 Q7–9","25% direct net operating contribution","PPNR",60,19.6406480320592,0.67940090181454,-0.0381026667458347
+"All 20 Q7–9","25% GLS accounting reconciliation","PPNR",60,20.0544300119738,0.708206160239751,-0.106778702347935
+"All 20 Q7–9","25% scaled seasonal compensation","PPNR",60,20.457572349342,0.756625984694921,-0.186600266908573
+"All 20 Q7–9","Full compensation and inflation costs","PPNR",60,23.7295502679686,0.849963179067747,-0.197788017184258
+"All 20 Q7–9","GDP-gap average / damped margin","PPNR",60,20.7706605319287,0.758521351279906,-0.144671927631466
+"All 20 Q7–9","GDP-gap average / repeat rates","PPNR",60,20.6208243097809,0.759787605055376,-0.234902488862039
+"All 20 Q7–9","GLS accounting reconciliation","PPNR",60,25.1214961674135,0.843956666305608,0.00690097350265758
+"Late seven","25% compensation and inflation costs","IE",63,65.8392626702338,4.15170181221143,-4.08808899399757
+"Late seven","25% compensation cost alternative","IE",63,65.8392626702338,4.15170181221143,-4.08808899399757
+"Late seven","25% direct net operating contribution","IE",63,65.8392626702338,4.15170181221143,-4.08808899399757
+"Late seven","25% GLS accounting reconciliation","IE",63,65.8239010744633,4.15198435181495,-4.08847149036587
+"Late seven","25% scaled seasonal compensation","IE",63,65.8392626702338,4.15170181221143,-4.08808899399757
+"Late seven","Full compensation and inflation costs","IE",63,65.8392626702338,4.15170181221143,-4.08808899399757
+"Late seven","GDP-gap average / damped margin","IE",63,65.8392626702338,4.15170181221143,-4.08808899399757
+"Late seven","GDP-gap average / repeat rates","IE",63,70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven","GLS accounting reconciliation","IE",63,65.7778162871518,4.15283197062553,-4.08961897947078
+"Late seven","25% compensation and inflation costs","II",63,41.893775927308,4.30970097928319,-4.27788299508114
+"Late seven","25% compensation cost alternative","II",63,41.893775927308,4.30970097928319,-4.27788299508114
+"Late seven","25% direct net operating contribution","II",63,41.893775927308,4.30970097928319,-4.27788299508114
+"Late seven","25% GLS accounting reconciliation","II",63,41.9000716961807,4.3095362407912,-4.27735349156576
+"Late seven","25% scaled seasonal compensation","II",63,41.893775927308,4.30970097928319,-4.27788299508114
+"Late seven","Full compensation and inflation costs","II",63,41.893775927308,4.30970097928319,-4.27788299508114
+"Late seven","GDP-gap average / damped margin","II",63,41.893775927308,4.30970097928319,-4.27788299508114
+"Late seven","GDP-gap average / repeat rates","II",63,46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven","GLS accounting reconciliation","II",63,41.9189590027988,4.30904202531522,-4.27576498101963
+"Late seven","25% compensation and inflation costs","Net_Noninterest",63,118.876977937183,0.777714142711264,-0.173973185670639
+"Late seven","25% compensation cost alternative","Net_Noninterest",63,122.665287057521,0.781696517225345,-0.146775527247671
+"Late seven","25% direct net operating contribution","Net_Noninterest",63,109.788978244853,0.746780792472652,-0.145708548857082
+"Late seven","25% GLS accounting reconciliation","Net_Noninterest",63,112.819197677577,0.776818175086944,-0.208978797597678
+"Late seven","25% scaled seasonal compensation","Net_Noninterest",63,111.761520383839,0.808104569128273,-0.281618628617209
+"Late seven","Full compensation and inflation costs","Net_Noninterest",63,173.666861027571,0.825758471832525,0.246337160207664
+"Late seven","GDP-gap average / damped margin","Net_Noninterest",63,113.850990234393,0.822180484928883,-0.31407663429674
+"Late seven","GDP-gap average / repeat rates","Net_Noninterest",63,113.850990234393,0.822180484928883,-0.31407663429674
+"Late seven","GLS accounting reconciliation","Net_Noninterest",63,141.293764844195,0.792872706170211,0.10631471249951
+"Late seven","25% compensation and inflation costs","NIE",63,5.68604164376744,0.566525735270349,-0.0833427403424915
+"Late seven","25% compensation cost alternative","NIE",63,5.63115413390449,0.561231916767601,-0.11054039876546
+"Late seven","25% direct net operating contribution","NIE",63,6.11192441117844,0.609793218595054,-0.0274233344362191
+"Late seven","25% GLS accounting reconciliation","NIE",63,6.10693251610594,0.609435401448405,0.00639869053618461
+"Late seven","25% scaled seasonal compensation","NIE",63,5.94817371381935,0.592146024404557,0.024302702604078
+"Late seven","Full compensation and inflation costs","NIE",63,6.4149654163001,0.647409024158337,-0.503653086220795
+"Late seven","GDP-gap average / damped margin","NIE",63,6.36207817890461,0.634811726341587,0.0567607082836094
+"Late seven","GDP-gap average / repeat rates","NIE",63,6.36207817890461,0.634811726341587,0.0567607082836094
+"Late seven","GLS accounting reconciliation","NIE",63,5.56989161462074,0.557625303480482,-0.144687362706091
+"Late seven","25% compensation and inflation costs","NII",63,9.43438968842922,0.252827469735003,-0.189794001083577
+"Late seven","25% compensation cost alternative","NII",63,9.43438968842922,0.252827469735003,-0.189794001083577
+"Late seven","25% direct net operating contribution","NII",63,9.43438968842922,0.252827469735003,-0.189794001083577
+"Late seven","25% GLS accounting reconciliation","NII",63,9.44724743280044,0.253088625583282,-0.188882001199895
+"Late seven","25% scaled seasonal compensation","NII",63,9.43438968842922,0.252827469735003,-0.189794001083577
+"Late seven","Full compensation and inflation costs","NII",63,9.43438968842922,0.252827469735003,-0.189794001083577
+"Late seven","GDP-gap average / damped margin","NII",63,9.43438968842922,0.252827469735003,-0.189794001083577
+"Late seven","GDP-gap average / repeat rates","NII",63,11.0714970458323,0.298349206349206,-0.262952380952381
+"Late seven","GLS accounting reconciliation","NII",63,9.4858206659141,0.253872093128118,-0.186146001548848
+"Late seven","25% compensation and inflation costs","NIR",63,9.56531735215638,1.09337856792785,-0.257315926013131
+"Late seven","25% compensation cost alternative","NIR",63,9.56531735215638,1.09337856792785,-0.257315926013131
+"Late seven","25% direct net operating contribution","NIR",63,9.45823566873912,1.07598210756231,-0.173131883293302
+"Late seven","25% GLS accounting reconciliation","NIR",63,9.56210208089028,1.08947108506145,-0.202580107061493
+"Late seven","25% scaled seasonal compensation","NIR",63,9.56531735215638,1.09337856792785,-0.257315926013131
+"Late seven","Full compensation and inflation costs","NIR",63,9.56531735215638,1.09337856792785,-0.257315926013131
+"Late seven","GDP-gap average / damped margin","NIR",63,9.56531735215638,1.09337856792785,-0.257315926013131
+"Late seven","GDP-gap average / repeat rates","NIR",63,9.56531735215638,1.09337856792785,-0.257315926013131
+"Late seven","GLS accounting reconciliation","NIR",63,9.71185635632138,1.09573508067739,-0.0383726502065809
+"Late seven","25% compensation and inflation costs","PPNR",63,20.290340479374,0.787709826324716,-0.363767186754217
+"Late seven","25% compensation cost alternative","PPNR",63,20.44506131652,0.788070500255634,-0.336569528331248
+"Late seven","25% direct net operating contribution","PPNR",63,18.9713737124277,0.744090433998079,-0.33550254994066
+"Late seven","25% GLS accounting reconciliation","PPNR",63,20.338286553429,0.79714283149067,-0.397860798797573
+"Late seven","25% scaled seasonal compensation","PPNR",63,21.2535485651123,0.840249520521891,-0.471412629700786
+"Late seven","Full compensation and inflation costs","PPNR",63,22.1734677824485,0.77823747771447,0.0565431591240864
+"Late seven","GDP-gap average / damped margin","PPNR",63,21.7476940700329,0.858843563733876,-0.503870635380318
+"Late seven","GDP-gap average / repeat rates","PPNR",63,22.1099644148938,0.881141792638184,-0.577029015249121
+"Late seven","GLS accounting reconciliation","PPNR",63,20.0406705132027,0.739309496813637,-0.0798312890493386
+"Late seven Q7–9","25% compensation and inflation costs","IE",21,86.4815479167553,7.91455575990011,-7.91455575990011
+"Late seven Q7–9","25% compensation cost alternative","IE",21,86.4815479167553,7.91455575990011,-7.91455575990011
+"Late seven Q7–9","25% direct net operating contribution","IE",21,86.4815479167553,7.91455575990011,-7.91455575990011
+"Late seven Q7–9","25% GLS accounting reconciliation","IE",21,86.4768271171279,7.91481636985382,-7.91481636985382
+"Late seven Q7–9","25% scaled seasonal compensation","IE",21,86.4815479167553,7.91455575990011,-7.91455575990011
+"Late seven Q7–9","Full compensation and inflation costs","IE",21,86.4815479167553,7.91455575990011,-7.91455575990011
+"Late seven Q7–9","GDP-gap average / damped margin","IE",21,86.4815479167553,7.91455575990011,-7.91455575990011
+"Late seven Q7–9","GDP-gap average / repeat rates","IE",21,93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven Q7–9","GLS accounting reconciliation","IE",21,86.462664718246,7.91559819971496,-7.91559819971496
+"Late seven Q7–9","25% compensation and inflation costs","II",21,67.7049298273135,8.09274731816146,-8.09274731816146
+"Late seven Q7–9","25% compensation cost alternative","II",21,67.7049298273135,8.09274731816146,-8.09274731816146
+"Late seven Q7–9","25% direct net operating contribution","II",21,67.7049298273135,8.09274731816146,-8.09274731816146
+"Late seven Q7–9","25% GLS accounting reconciliation","II",21,67.7053939029884,8.09239346425459,-8.09239346425459
+"Late seven Q7–9","25% scaled seasonal compensation","II",21,67.7049298273135,8.09274731816146,-8.09274731816146
+"Late seven Q7–9","Full compensation and inflation costs","II",21,67.7049298273135,8.09274731816146,-8.09274731816146
+"Late seven Q7–9","GDP-gap average / damped margin","II",21,67.7049298273135,8.09274731816146,-8.09274731816146
+"Late seven Q7–9","GDP-gap average / repeat rates","II",21,74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven Q7–9","GLS accounting reconciliation","II",21,67.706786130013,8.09133190253397,-8.09133190253397
+"Late seven Q7–9","25% compensation and inflation costs","Net_Noninterest",21,180.220127126478,0.723560704564454,0.162429241120784
+"Late seven Q7–9","25% compensation cost alternative","Net_Noninterest",21,186.215773431033,0.72816003414332,0.20341643119684
+"Late seven Q7–9","25% direct net operating contribution","Net_Noninterest",21,155.692658187271,0.624911256039817,0.195072469517873
+"Late seven Q7–9","25% GLS accounting reconciliation","Net_Noninterest",21,161.537832528763,0.67575919614061,0.0982552817050563
+"Late seven Q7–9","25% scaled seasonal compensation","Net_Noninterest",21,172.083088414951,0.759989364742722,0.0595627288914563
+"Late seven Q7–9","Full compensation and inflation costs","Net_Noninterest",21,289.059368095826,0.926602782271128,0.744551580847507
+"Late seven Q7–9","GDP-gap average / damped margin","Net_Noninterest",21,166.101277120229,0.748272768599284,-0.0316115387881236
+"Late seven Q7–9","GDP-gap average / repeat rates","Net_Noninterest",21,166.101277120229,0.748272768599284,-0.0316115387881236
+"Late seven Q7–9","GLS accounting reconciliation","Net_Noninterest",21,191.891541200117,0.615324837730394,0.487855743184597
+"Late seven Q7–9","25% compensation and inflation costs","NIE",21,4.30960551909252,0.435169985791167,-0.0934730254322922
+"Late seven Q7–9","25% compensation cost alternative","NIE",21,4.26815334311471,0.430909809250727,-0.134460215508348
+"Late seven Q7–9","25% direct net operating contribution","NIE",21,4.70096987773222,0.476387307335162,-0.0127742496763831
+"Late seven Q7–9","25% GLS accounting reconciliation","NIE",21,4.90841135198253,0.498332507175291,0.0384563840667543
+"Late seven Q7–9","25% scaled seasonal compensation","NIE",21,4.68637940910318,0.473736520054137,0.00939348679703557
+"Late seven Q7–9","Full compensation and inflation costs","NIE",21,6.76336231933781,0.695299683144438,-0.675595365159015
+"Late seven Q7–9","GDP-gap average / damped margin","NIE",21,5.31840600333191,0.540670830446433,0.100567754476616
+"Late seven Q7–9","GDP-gap average / repeat rates","NIE",21,5.31840600333191,0.540670830446433,0.100567754476616
+"Late seven Q7–9","GLS accounting reconciliation","NIE",21,4.10918834454843,0.417647473536807,-0.147877727162829
+"Late seven Q7–9","25% compensation and inflation costs","NII",21,10.3046683831492,0.283563887101948,-0.178191558261355
+"Late seven Q7–9","25% compensation cost alternative","NII",21,10.3046683831492,0.283563887101948,-0.178191558261355
+"Late seven Q7–9","25% direct net operating contribution","NII",21,10.3046683831492,0.283563887101948,-0.178191558261355
+"Late seven Q7–9","25% GLS accounting reconciliation","NII",21,10.3391744056813,0.28440918937154,-0.177577094400767
+"Late seven Q7–9","25% scaled seasonal compensation","NII",21,10.3046683831492,0.283563887101948,-0.178191558261355
+"Late seven Q7–9","Full compensation and inflation costs","NII",21,10.3046683831492,0.283563887101948,-0.178191558261355
+"Late seven Q7–9","GDP-gap average / damped margin","NII",21,10.3046683831492,0.283563887101948,-0.178191558261355
+"Late seven Q7–9","GDP-gap average / repeat rates","NII",21,12.1094046225127,0.336666666666666,-0.291714285714285
+"Late seven Q7–9","GLS accounting reconciliation","NII",21,10.4426924732775,0.286945096180317,-0.175733702819003
+"Late seven Q7–9","25% compensation and inflation costs","NIR",21,6.4197395477646,0.713126385444689,0.0689562156884918
+"Late seven Q7–9","25% compensation cost alternative","NIR",21,6.4197395477646,0.713126385444689,0.0689562156884918
+"Late seven Q7–9","25% direct net operating contribution","NIR",21,6.24555438845104,0.688417278321981,0.18229821984149
+"Late seven Q7–9","25% GLS accounting reconciliation","NIR",21,6.34641954779078,0.701973976260532,0.136711665771811
+"Late seven Q7–9","25% scaled seasonal compensation","NIR",21,6.4197395477646,0.713126385444689,0.0689562156884918
+"Late seven Q7–9","Full compensation and inflation costs","NIR",21,6.4197395477646,0.713126385444689,0.0689562156884918
+"Late seven Q7–9","GDP-gap average / damped margin","NIR",21,6.4197395477646,0.713126385444689,0.0689562156884918
+"Late seven Q7–9","GDP-gap average / repeat rates","NIR",21,6.4197395477646,0.713126385444689,0.0689562156884918
+"Late seven Q7–9","GLS accounting reconciliation","NIR",21,6.35104770635923,0.692575213679061,0.339978016021768
+"Late seven Q7–9","25% compensation and inflation costs","PPNR",21,22.0219948367295,0.684194919558789,-0.0157623171405714
+"Late seven Q7–9","25% compensation cost alternative","PPNR",21,22.3163399156364,0.685092505190343,0.0252248729354849
+"Late seven Q7–9","25% direct net operating contribution","PPNR",21,18.6591239038526,0.574317919603709,0.0168809112565177
+"Late seven Q7–9","25% GLS accounting reconciliation","PPNR",21,20.3358378086016,0.636183442861145,-0.0793218126957109
+"Late seven Q7–9","25% scaled seasonal compensation","PPNR",21,23.5841439574135,0.758306094231424,-0.118628829369899
+"Late seven Q7–9","Full compensation and inflation costs","PPNR",21,29.2519283023329,0.826969752353359,0.566360022586152
+"Late seven Q7–9","GDP-gap average / damped margin","PPNR",21,22.9344069495744,0.740129133241308,-0.209803097049479
+"Late seven Q7–9","GDP-gap average / repeat rates","PPNR",21,23.1005464611284,0.759708937889635,-0.323325824502409
+"Late seven Q7–9","GLS accounting reconciliation","PPNR",21,19.2750540436582,0.530077763000321,0.312122040365594

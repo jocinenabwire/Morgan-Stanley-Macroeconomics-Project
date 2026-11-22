@@ -1,0 +1,295 @@
+"Scope","Method","Model","Target","Origins","Count","MAE","MAPE","Last_PPNR_MAPE"
+"All","Projected market","Last observed components","NIR",20,180,1.60287777777778,14.8375094430907,28.6852161031218
+"All","Projected market","Last observed components","NIE",20,180,0.933361111111111,10.0777937569783,28.6852161031218
+"All","Projected market","Last observed components","PPNR",20,180,0.935079334209684,26.2652741606529,28.6852161031218
+"H7–9","Projected market","Last observed components","NIR",20,60,1.97275,17.5071024611709,36.0263426096549
+"H7–9","Projected market","Last observed components","NIE",20,60,1.28685,13.4323292761816,36.0263426096549
+"H7–9","Projected market","Last observed components","PPNR",20,60,1.12509674685801,31.0439046162879,36.0263426096549
+"Early five","Projected market","Last observed components","NIR",5,45,0.863844444444445,9.9093464708911,19.0266197814661
+"Early five","Projected market","Last observed components","NIE",5,45,0.503466666666667,6.63641387986581,19.0266197814661
+"Early five","Projected market","Last observed components","PPNR",5,45,0.524163491114166,19.8771958843453,19.0266197814661
+"Later seven","Projected market","Last observed components","NIR",7,63,1.39049206349206,12.7006934834206,34.1966879114868
+"Later seven","Projected market","Last observed components","NIE",7,63,0.673253968253969,6.68859141984935,34.1966879114868
+"Later seven","Projected market","Last observed components","PPNR",7,63,0.887090562888739,27.1398681065528,34.1966879114868
+"Drawdown quarters","Projected market","Last observed components","NIR",20,63,2.12096825396826,18.9490934539304,31.3888650640686
+"Drawdown quarters","Projected market","Last observed components","NIE",20,63,1.24352380952381,13.2133634181861,31.3888650640686
+"Drawdown quarters","Projected market","Last observed components","PPNR",20,63,1.15924462655021,30.5802881570755,31.3888650640686
+"2019 Q4 replay","Projected market","Last observed components","NIR",1,9,2.60311111111111,21.985786620748,37.1493685762542
+"2019 Q4 replay","Projected market","Last observed components","NIE",1,9,1.38533333333333,14.3069211297114,37.1493685762542
+"2019 Q4 replay","Projected market","Last observed components","PPNR",1,9,1.75705483808821,38.2549706597451,37.1493685762542
+"2022 Q1 replay","Projected market","Last observed components","NIR",1,9,1.48588888888889,14.1091606941042,44.2408509774772
+"2022 Q1 replay","Projected market","Last observed components","NIE",1,9,0.457,4.42710593661453,44.2408509774772
+"2022 Q1 replay","Projected market","Last observed components","PPNR",1,9,0.957937896916282,33.8705742152103,44.2408509774772
+"All","Projected market","Previous compact, half change","NIR",20,180,1.54953889515673,14.319610413832,28.6852161031218
+"All","Projected market","Previous compact, half change","NIE",20,180,0.910613437274848,9.86345849619506,28.6852161031218
+"All","Projected market","Previous compact, half change","PPNR",20,180,0.920392771181486,26.0387302539706,28.6852161031218
+"H7–9","Projected market","Previous compact, half change","NIR",20,60,1.84559289988386,16.2309819506571,36.0263426096549
+"H7–9","Projected market","Previous compact, half change","NIE",20,60,1.21764474172288,12.7640676751329,36.0263426096549
+"H7–9","Projected market","Previous compact, half change","PPNR",20,60,1.05417572446835,29.1501562155059,36.0263426096549
+"Early five","Projected market","Previous compact, half change","NIR",5,45,0.791041720211246,9.29774626371516,19.0266197814661
+"Early five","Projected market","Previous compact, half change","NIE",5,45,0.509710051869258,6.73304678011765,19.0266197814661
+"Early five","Projected market","Previous compact, half change","PPNR",5,45,0.621048740288374,24.628603319118,19.0266197814661
+"Later seven","Projected market","Previous compact, half change","NIR",7,63,1.33338244360973,12.18892608131,34.1966879114868
+"Later seven","Projected market","Previous compact, half change","NIE",7,63,0.604578249792631,6.05045261100563,34.1966879114868
+"Later seven","Projected market","Previous compact, half change","PPNR",7,63,0.765104094435494,22.7781751988888,34.1966879114868
+"Drawdown quarters","Projected market","Previous compact, half change","NIR",20,63,2.09787987026854,18.9388405296821,31.3888650640686
+"Drawdown quarters","Projected market","Previous compact, half change","NIE",20,63,1.23728831530583,13.1542783393963,31.3888650640686
+"Drawdown quarters","Projected market","Previous compact, half change","PPNR",20,63,1.16532662165454,31.7847543249968,31.3888650640686
+"2019 Q4 replay","Projected market","Previous compact, half change","NIR",1,9,2.71062087970347,22.8526191967824,37.1493685762542
+"2019 Q4 replay","Projected market","Previous compact, half change","NIE",1,9,1.40843826939664,14.5042284106214,37.1493685762542
+"2019 Q4 replay","Projected market","Previous compact, half change","PPNR",1,9,1.84145967061726,40.2258778310756,37.1493685762542
+"2022 Q1 replay","Projected market","Previous compact, half change","NIR",1,9,1.47430754969153,13.998138672139,44.2408509774772
+"2022 Q1 replay","Projected market","Previous compact, half change","NIE",1,9,0.321670543353344,3.20376914931962,44.2408509774772
+"2022 Q1 replay","Projected market","Previous compact, half change","PPNR",1,9,0.853146009768068,29.6945378720628,44.2408509774772
+"All","Projected market","Seasonal naive","NIR",20,180,1.74761666666667,15.9197319093282,28.6852161031218
+"All","Projected market","Seasonal naive","NIE",20,180,1.10345,11.8276604400072,28.6852161031218
+"All","Projected market","Seasonal naive","PPNR",20,180,0.982931125469031,26.9605751304291,28.6852161031218
+"H7–9","Projected market","Seasonal naive","NIR",20,60,2.06551666666667,18.3432881128792,36.0263426096549
+"H7–9","Projected market","Seasonal naive","NIE",20,60,1.47835,15.4344852290414,36.0263426096549
+"H7–9","Projected market","Seasonal naive","PPNR",20,60,1.14299173783217,31.3173854471992,36.0263426096549
+"Early five","Projected market","Seasonal naive","NIR",5,45,0.822955555555556,9.24196687833539,19.0266197814661
+"Early five","Projected market","Seasonal naive","NIE",5,45,0.584888888888889,7.61471092111345,19.0266197814661
+"Early five","Projected market","Seasonal naive","PPNR",5,45,0.458489441385043,17.0880698399337,19.0266197814661
+"Later seven","Projected market","Seasonal naive","NIR",7,63,1.52639682539683,13.4418267714917,34.1966879114868
+"Later seven","Projected market","Seasonal naive","NIE",7,63,0.899746031746032,8.94421898073217,34.1966879114868
+"Later seven","Projected market","Seasonal naive","PPNR",7,63,0.958512577682247,27.8027022288753,34.1966879114868
+"Drawdown quarters","Projected market","Seasonal naive","NIR",20,63,2.43636507936508,21.5292247974143,31.3888650640686
+"Drawdown quarters","Projected market","Seasonal naive","NIE",20,63,1.38493650793651,14.4575180166176,31.3888650640686
+"Drawdown quarters","Projected market","Seasonal naive","PPNR",20,63,1.31641858853586,34.6928920755689,31.3888650640686
+"2019 Q4 replay","Projected market","Seasonal naive","NIR",1,9,2.91033333333333,24.6521434454363,37.1493685762542
+"2019 Q4 replay","Projected market","Seasonal naive","NIE",1,9,1.82266666666667,18.6203349587801,37.1493685762542
+"2019 Q4 replay","Projected market","Seasonal naive","PPNR",1,9,1.62961039364377,37.1587292512424,37.1493685762542
+"2022 Q1 replay","Projected market","Seasonal naive","NIR",1,9,1.25344444444445,11.926484086732,44.2408509774772
+"2022 Q1 replay","Projected market","Seasonal naive","NIE",1,9,0.475444444444445,4.5380709222676,44.2408509774772
+"2022 Q1 replay","Projected market","Seasonal naive","PPNR",1,9,0.960630372573932,34.4534361385955,44.2408509774772
+"All","Projected market","Split expense only","NIR",20,180,1.54953889515673,14.319610413832,28.6852161031218
+"All","Projected market","Split expense only","NIE",20,180,1.04402581324067,11.1084669168941,28.6852161031218
+"All","Projected market","Split expense only","PPNR",20,180,1.05310841906634,31.2387685296795,28.6852161031218
+"H7–9","Projected market","Split expense only","NIR",20,60,1.84559289988386,16.2309819506571,36.0263426096549
+"H7–9","Projected market","Split expense only","NIE",20,60,1.48700906850259,15.4411559869872,36.0263426096549
+"H7–9","Projected market","Split expense only","PPNR",20,60,1.29359014788317,37.5165302094698,36.0263426096549
+"Early five","Projected market","Split expense only","NIR",5,45,0.791041720211246,9.29774626371516,19.0266197814661
+"Early five","Projected market","Split expense only","NIE",5,45,0.521794308634468,6.75029187907058,19.0266197814661
+"Early five","Projected market","Split expense only","PPNR",5,45,0.781501984717778,31.0031771921145,19.0266197814661
+"Later seven","Projected market","Split expense only","NIR",7,63,1.33338244360973,12.18892608131,34.1966879114868
+"Later seven","Projected market","Split expense only","NIE",7,63,0.848718308853807,8.41096016672305,34.1966879114868
+"Later seven","Projected market","Split expense only","PPNR",7,63,1.04480264004026,32.2562429918068,34.1966879114868
+"Drawdown quarters","Projected market","Split expense only","NIR",20,63,2.09787987026854,18.9388405296821,31.3888650640686
+"Drawdown quarters","Projected market","Split expense only","NIE",20,63,1.36784581455202,14.3800771565481,31.3888650640686
+"Drawdown quarters","Projected market","Split expense only","PPNR",20,63,1.20548793845094,34.3218162500104,31.3888650640686
+"2019 Q4 replay","Projected market","Split expense only","NIR",1,9,2.71062087970347,22.8526191967824,37.1493685762542
+"2019 Q4 replay","Projected market","Split expense only","NIE",1,9,1.84450074711204,18.9266393585136,37.1493685762542
+"2019 Q4 replay","Projected market","Split expense only","PPNR",1,9,1.40539719290186,31.4862745158544,37.1493685762542
+"2022 Q1 replay","Projected market","Split expense only","NIR",1,9,1.47430754969153,13.998138672139,44.2408509774772
+"2022 Q1 replay","Projected market","Split expense only","NIE",1,9,0.47550362150104,4.53660959787758,44.2408509774772
+"2022 Q1 replay","Projected market","Split expense only","PPNR",1,9,1.11731565822893,38.7491442318004,44.2408509774772
+"All","Projected market","Split income and expense","NIR",20,180,1.55395024603675,13.9838198271061,28.6852161031218
+"All","Projected market","Split income and expense","NIE",20,180,1.04402581324067,11.1084669168941,28.6852161031218
+"All","Projected market","Split income and expense","PPNR",20,180,0.904112173884033,24.7714023121234,28.6852161031218
+"H7–9","Projected market","Split income and expense","NIR",20,60,1.83081248727395,15.9190149164905,36.0263426096549
+"H7–9","Projected market","Split income and expense","NIE",20,60,1.48700906850259,15.4411559869872,36.0263426096549
+"H7–9","Projected market","Split income and expense","PPNR",20,60,1.00753851610879,27.0712718714729,36.0263426096549
+"Early five","Projected market","Split income and expense","NIR",5,45,0.734006881647218,8.09729770759076,19.0266197814661
+"Early five","Projected market","Split income and expense","NIE",5,45,0.521794308634468,6.75029187907058,19.0266197814661
+"Early five","Projected market","Split income and expense","PPNR",5,45,0.434090463708629,16.2806954694564,19.0266197814661
+"Later seven","Projected market","Split income and expense","NIR",7,63,1.34982696215941,12.0640195857932,34.1966879114868
+"Later seven","Projected market","Split income and expense","NIE",7,63,0.848718308853807,8.41096016672305,34.1966879114868
+"Later seven","Projected market","Split income and expense","PPNR",7,63,0.904212784459247,26.652193391934,34.1966879114868
+"Drawdown quarters","Projected market","Split income and expense","NIR",20,63,2.14955356922332,18.8015200378497,31.3888650640686
+"Drawdown quarters","Projected market","Split income and expense","NIE",20,63,1.36784581455202,14.3800771565481,31.3888650640686
+"Drawdown quarters","Projected market","Split income and expense","PPNR",20,63,1.1502982043444,29.7566322757269,31.3888650640686
+"2019 Q4 replay","Projected market","Split income and expense","NIR",1,9,2.89330017215246,24.2945714754092,37.1493685762542
+"2019 Q4 replay","Projected market","Split income and expense","NIE",1,9,1.84450074711204,18.9266393585136,37.1493685762542
+"2019 Q4 replay","Projected market","Split income and expense","PPNR",1,9,1.58807648535086,34.9687301028409,37.1493685762542
+"2022 Q1 replay","Projected market","Split income and expense","NIR",1,9,1.46311889510419,13.8925352292134,44.2408509774772
+"2022 Q1 replay","Projected market","Split income and expense","NIE",1,9,0.47550362150104,4.53660959787758,44.2408509774772
+"2022 Q1 replay","Projected market","Split income and expense","PPNR",1,9,1.09519478413102,38.0748745368016,44.2408509774772
+"All","Projected market","Split income only","NIR",20,180,1.55395024603675,13.9838198271061,28.6852161031218
+"All","Projected market","Split income only","NIE",20,180,0.910613437274848,9.86345849619506,28.6852161031218
+"All","Projected market","Split income only","PPNR",20,180,1.05340037331685,27.6847900164478,28.6852161031218
+"H7–9","Projected market","Split income only","NIR",20,60,1.83081248727395,15.9190149164905,36.0263426096549
+"H7–9","Projected market","Split income only","NIE",20,60,1.21764474172288,12.7640676751329,36.0263426096549
+"H7–9","Projected market","Split income only","PPNR",20,60,1.1244692034231,29.3217516557246,36.0263426096549
+"Early five","Projected market","Split income only","NIR",5,45,0.734006881647218,8.09729770759076,19.0266197814661
+"Early five","Projected market","Split income only","NIE",5,45,0.509710051869258,6.73304678011765,19.0266197814661
+"Early five","Projected market","Split income only","PPNR",5,45,0.51008519820032,18.2024591113265,19.0266197814661
+"Later seven","Projected market","Split income only","NIR",7,63,1.34982696215941,12.0640195857932,34.1966879114868
+"Later seven","Projected market","Split income only","NIE",7,63,0.604578249792631,6.05045261100563,34.1966879114868
+"Later seven","Projected market","Split income only","PPNR",7,63,1.09983102520536,29.5836266849701,34.1966879114868
+"Drawdown quarters","Projected market","Split income only","NIR",20,63,2.14955356922332,18.8015200378497,31.3888650640686
+"Drawdown quarters","Projected market","Split income only","NIE",20,63,1.23728831530583,13.1542783393963,31.3888650640686
+"Drawdown quarters","Projected market","Split income only","PPNR",20,63,1.32759266434128,33.3651223262366,31.3888650640686
+"2019 Q4 replay","Projected market","Split income only","NIR",1,9,2.89330017215246,24.2945714754092,37.1493685762542
+"2019 Q4 replay","Projected market","Split income only","NIE",1,9,1.40843826939664,14.5042284106214,37.1493685762542
+"2019 Q4 replay","Projected market","Split income only","PPNR",1,9,2.02413896306625,43.7083334180621,37.1493685762542
+"2022 Q1 replay","Projected market","Split income only","NIR",1,9,1.46311889510419,13.8925352292134,44.2408509774772
+"2022 Q1 replay","Projected market","Split income only","NIE",1,9,0.321670543353344,3.20376914931962,44.2408509774772
+"2022 Q1 replay","Projected market","Split income only","PPNR",1,9,0.85474171539512,29.5801131115331,44.2408509774772
+"All","Projected market","Trailing four mean","NIR",20,180,1.55477777777778,13.9875715103425,28.6852161031218
+"All","Projected market","Trailing four mean","NIE",20,180,1.03976111111111,11.067979808391,28.6852161031218
+"All","Projected market","Trailing four mean","PPNR",20,180,0.900838406504674,24.6407620774396,28.6852161031218
+"H7–9","Projected market","Trailing four mean","NIR",20,60,1.8496,16.1060235348816,36.0263426096549
+"H7–9","Projected market","Trailing four mean","NIE",20,60,1.48191666666667,15.3922021025437,36.0263426096549
+"H7–9","Projected market","Trailing four mean","PPNR",20,60,1.02460648989169,27.690382091882,36.0263426096549
+"Early five","Projected market","Trailing four mean","NIR",5,45,0.707922222222223,7.85226598356557,19.0266197814661
+"Early five","Projected market","Trailing four mean","NIE",5,45,0.521994444444445,6.75702061066891,19.0266197814661
+"Early five","Projected market","Trailing four mean","PPNR",5,45,0.410294909867773,15.7336726670536,19.0266197814661
+"Later seven","Projected market","Trailing four mean","NIR",7,63,1.30618253968254,11.7179097399068,34.1966879114868
+"Later seven","Projected market","Trailing four mean","NIE",7,63,0.81993253968254,8.11980401397191,34.1966879114868
+"Later seven","Projected market","Trailing four mean","PPNR",7,63,0.882949851451344,26.3832927548731,34.1966879114868
+"Drawdown quarters","Projected market","Trailing four mean","NIR",20,63,2.16042857142857,18.9262031935728,31.3888650640686
+"Drawdown quarters","Projected market","Trailing four mean","NIE",20,63,1.36507142857143,14.3530746747403,31.3888650640686
+"Drawdown quarters","Projected market","Trailing four mean","PPNR",20,63,1.17152394606712,30.5233913960626,31.3888650640686
+"2019 Q4 replay","Projected market","Trailing four mean","NIR",1,9,2.87591666666667,24.1562658685662,37.1493685762542
+"2019 Q4 replay","Projected market","Trailing four mean","NIE",1,9,1.84169444444444,18.8984049342056,37.1493685762542
+"2019 Q4 replay","Projected market","Trailing four mean","PPNR",1,9,1.57349928253266,34.6852370143395,37.1493685762542
+"2022 Q1 replay","Projected market","Trailing four mean","NIR",1,9,1.3175,12.5071698598989,44.2408509774772
+"2022 Q1 replay","Projected market","Trailing four mean","NIE",1,9,0.497166666666667,4.72249745763987,44.2408509774772
+"2022 Q1 replay","Projected market","Trailing four mean","PPNR",1,9,0.97593789691628,34.4219301968613,44.2408509774772
+"All","Realized market diagnostic","Last observed components","NIR",20,180,1.60287777777778,14.8375094430907,28.6852161031218
+"All","Realized market diagnostic","Last observed components","NIE",20,180,0.933361111111111,10.0777937569783,28.6852161031218
+"All","Realized market diagnostic","Last observed components","PPNR",20,180,0.935079334209684,26.2652741606529,28.6852161031218
+"H7–9","Realized market diagnostic","Last observed components","NIR",20,60,1.97275,17.5071024611709,36.0263426096549
+"H7–9","Realized market diagnostic","Last observed components","NIE",20,60,1.28685,13.4323292761816,36.0263426096549
+"H7–9","Realized market diagnostic","Last observed components","PPNR",20,60,1.12509674685801,31.0439046162879,36.0263426096549
+"Early five","Realized market diagnostic","Last observed components","NIR",5,45,0.863844444444445,9.9093464708911,19.0266197814661
+"Early five","Realized market diagnostic","Last observed components","NIE",5,45,0.503466666666667,6.63641387986581,19.0266197814661
+"Early five","Realized market diagnostic","Last observed components","PPNR",5,45,0.524163491114166,19.8771958843453,19.0266197814661
+"Later seven","Realized market diagnostic","Last observed components","NIR",7,63,1.39049206349206,12.7006934834206,34.1966879114868
+"Later seven","Realized market diagnostic","Last observed components","NIE",7,63,0.673253968253969,6.68859141984935,34.1966879114868
+"Later seven","Realized market diagnostic","Last observed components","PPNR",7,63,0.887090562888739,27.1398681065528,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Last observed components","NIR",20,63,2.12096825396826,18.9490934539304,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Last observed components","NIE",20,63,1.24352380952381,13.2133634181861,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Last observed components","PPNR",20,63,1.15924462655021,30.5802881570755,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Last observed components","NIR",1,9,2.60311111111111,21.985786620748,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Last observed components","NIE",1,9,1.38533333333333,14.3069211297114,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Last observed components","PPNR",1,9,1.75705483808821,38.2549706597451,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Last observed components","NIR",1,9,1.48588888888889,14.1091606941042,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Last observed components","NIE",1,9,0.457,4.42710593661453,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Last observed components","PPNR",1,9,0.957937896916282,33.8705742152103,44.2408509774772
+"All","Realized market diagnostic","Previous compact, half change","NIR",20,180,1.45540384712187,13.5936261087358,28.6852161031218
+"All","Realized market diagnostic","Previous compact, half change","NIE",20,180,0.874591794167903,9.46011865489466,28.6852161031218
+"All","Realized market diagnostic","Previous compact, half change","PPNR",20,180,0.807108363488055,23.4719396337449,28.6852161031218
+"H7–9","Realized market diagnostic","Previous compact, half change","NIR",20,60,1.86603993775919,16.5909901606267,36.0263426096549
+"H7–9","Realized market diagnostic","Previous compact, half change","NIE",20,60,1.14142127556338,11.9386763228975,36.0263426096549
+"H7–9","Realized market diagnostic","Previous compact, half change","PPNR",20,60,1.02596902696272,28.3109571218238,36.0263426096549
+"Early five","Realized market diagnostic","Previous compact, half change","NIR",5,45,0.878076695540223,10.2920340544604,19.0266197814661
+"Early five","Realized market diagnostic","Previous compact, half change","NIE",5,45,0.474993761910762,6.2689879615575,19.0266197814661
+"Early five","Realized market diagnostic","Previous compact, half change","PPNR",5,45,0.587238035773969,23.555869359994,19.0266197814661
+"Later seven","Realized market diagnostic","Previous compact, half change","NIR",7,63,1.15226823784487,10.530945364328,34.1966879114868
+"Later seven","Realized market diagnostic","Previous compact, half change","NIE",7,63,0.593098044618694,5.93927402463291,34.1966879114868
+"Later seven","Realized market diagnostic","Previous compact, half change","PPNR",7,63,0.558714701486173,17.6450753740394,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Previous compact, half change","NIR",20,63,2.01672915482027,18.4173328770272,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Previous compact, half change","NIE",20,63,1.21189081338959,12.8848078468943,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Previous compact, half change","PPNR",20,63,1.11140336909115,31.5192084384137,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Previous compact, half change","NIR",1,9,2.25194411827222,18.7938798096302,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Previous compact, half change","NIE",1,9,1.31214379495318,13.5376500274725,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Previous compact, half change","PPNR",1,9,1.54658928514599,33.9597263053166,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Previous compact, half change","NIR",1,9,1.33620636358032,12.6159088814856,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Previous compact, half change","NIE",1,9,0.286955852732439,2.88129094798918,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Previous compact, half change","PPNR",1,9,0.626911061696629,23.5200169918748,44.2408509774772
+"All","Realized market diagnostic","Seasonal naive","NIR",20,180,1.74761666666667,15.9197319093282,28.6852161031218
+"All","Realized market diagnostic","Seasonal naive","NIE",20,180,1.10345,11.8276604400072,28.6852161031218
+"All","Realized market diagnostic","Seasonal naive","PPNR",20,180,0.982931125469031,26.9605751304291,28.6852161031218
+"H7–9","Realized market diagnostic","Seasonal naive","NIR",20,60,2.06551666666667,18.3432881128792,36.0263426096549
+"H7–9","Realized market diagnostic","Seasonal naive","NIE",20,60,1.47835,15.4344852290414,36.0263426096549
+"H7–9","Realized market diagnostic","Seasonal naive","PPNR",20,60,1.14299173783217,31.3173854471992,36.0263426096549
+"Early five","Realized market diagnostic","Seasonal naive","NIR",5,45,0.822955555555556,9.24196687833539,19.0266197814661
+"Early five","Realized market diagnostic","Seasonal naive","NIE",5,45,0.584888888888889,7.61471092111345,19.0266197814661
+"Early five","Realized market diagnostic","Seasonal naive","PPNR",5,45,0.458489441385043,17.0880698399337,19.0266197814661
+"Later seven","Realized market diagnostic","Seasonal naive","NIR",7,63,1.52639682539683,13.4418267714917,34.1966879114868
+"Later seven","Realized market diagnostic","Seasonal naive","NIE",7,63,0.899746031746032,8.94421898073217,34.1966879114868
+"Later seven","Realized market diagnostic","Seasonal naive","PPNR",7,63,0.958512577682247,27.8027022288753,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Seasonal naive","NIR",20,63,2.43636507936508,21.5292247974143,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Seasonal naive","NIE",20,63,1.38493650793651,14.4575180166176,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Seasonal naive","PPNR",20,63,1.31641858853586,34.6928920755689,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Seasonal naive","NIR",1,9,2.91033333333333,24.6521434454363,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Seasonal naive","NIE",1,9,1.82266666666667,18.6203349587801,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Seasonal naive","PPNR",1,9,1.62961039364377,37.1587292512424,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Seasonal naive","NIR",1,9,1.25344444444445,11.926484086732,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Seasonal naive","NIE",1,9,0.475444444444445,4.5380709222676,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Seasonal naive","PPNR",1,9,0.960630372573932,34.4534361385955,44.2408509774772
+"All","Realized market diagnostic","Split expense only","NIR",20,180,1.45540384712187,13.5936261087358,28.6852161031218
+"All","Realized market diagnostic","Split expense only","NIE",20,180,1.08365833294037,11.5898496199262,28.6852161031218
+"All","Realized market diagnostic","Split expense only","PPNR",20,180,1.00700722036022,30.1590556530516,28.6852161031218
+"H7–9","Realized market diagnostic","Split expense only","NIR",20,60,1.86603993775919,16.5909901606267,36.0263426096549
+"H7–9","Realized market diagnostic","Split expense only","NIE",20,60,1.54127119988851,16.0529284521418,36.0263426096549
+"H7–9","Realized market diagnostic","Split expense only","PPNR",20,60,1.2974599775551,37.882151074959,36.0263426096549
+"Early five","Realized market diagnostic","Split expense only","NIR",5,45,0.878076695540223,10.2920340544604,19.0266197814661
+"Early five","Realized market diagnostic","Split expense only","NIE",5,45,0.603445932745838,7.84021214668997,19.0266197814661
+"Early five","Realized market diagnostic","Split expense only","PPNR",5,45,0.745719112759411,29.9400029498119,19.0266197814661
+"Later seven","Realized market diagnostic","Split expense only","NIR",7,63,1.15226823784487,10.530945364328,34.1966879114868
+"Later seven","Realized market diagnostic","Split expense only","NIE",7,63,0.863949599739481,8.56774337498892,34.1966879114868
+"Later seven","Realized market diagnostic","Split expense only","PPNR",7,63,0.990914119464748,30.7947653622717,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Split expense only","NIR",20,63,2.01672915482027,18.4173328770272,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Split expense only","NIE",20,63,1.4231918847347,15.0019746792657,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Split expense only","PPNR",20,63,1.17528045072029,34.0780579014342,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Split expense only","NIR",1,9,2.25194411827222,18.7938798096302,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Split expense only","NIE",1,9,1.81533338591789,18.627309246078,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Split expense only","PPNR",1,9,0.975887792664757,21.081524850005,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Split expense only","NIR",1,9,1.33620636358032,12.6159088814856,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Split expense only","NIE",1,9,0.486340374339796,4.61450816217048,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Split expense only","PPNR",1,9,1.15966711912555,39.8249279755493,44.2408509774772
+"All","Realized market diagnostic","Split income and expense","NIR",20,180,1.92961909558309,18.1129332601487,28.6852161031218
+"All","Realized market diagnostic","Split income and expense","NIE",20,180,1.08365833294037,11.5898496199262,28.6852161031218
+"All","Realized market diagnostic","Split income and expense","PPNR",20,180,1.21326538488969,35.0785140115533,28.6852161031218
+"H7–9","Realized market diagnostic","Split income and expense","NIR",20,60,2.38954893341794,21.5090229890778,36.0263426096549
+"H7–9","Realized market diagnostic","Split income and expense","NIE",20,60,1.54127119988851,16.0529284521418,36.0263426096549
+"H7–9","Realized market diagnostic","Split income and expense","PPNR",20,60,1.49625900330644,41.2854075777021,36.0263426096549
+"Early five","Realized market diagnostic","Split income and expense","NIR",5,45,1.67991939887654,18.8887056775018,19.0266197814661
+"Early five","Realized market diagnostic","Split income and expense","NIE",5,45,0.603445932745838,7.84021214668997,19.0266197814661
+"Early five","Realized market diagnostic","Split income and expense","PPNR",5,45,1.20647044029876,43.733744713898,19.0266197814661
+"Later seven","Realized market diagnostic","Split income and expense","NIR",7,63,1.18905443893268,10.5777978009051,34.1966879114868
+"Later seven","Realized market diagnostic","Split income and expense","NIE",7,63,0.863949599739481,8.56774337498892,34.1966879114868
+"Later seven","Realized market diagnostic","Split income and expense","PPNR",7,63,0.791250885687308,23.9195101526787,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Split income and expense","NIR",20,63,2.78670973186777,25.6005835095405,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Split income and expense","NIE",20,63,1.4231918847347,15.0019746792657,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Split income and expense","PPNR",20,63,1.75743459315634,49.717358802126,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Split income and expense","NIR",1,9,2.71262437079305,22.8175457559408,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Split income and expense","NIE",1,9,1.81533338591789,18.627309246078,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Split income and expense","PPNR",1,9,1.43656804518559,31.8634342522021,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Split income and expense","NIR",1,9,1.07303214553711,10.1745979243943,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Split income and expense","NIE",1,9,0.486340374339796,4.61450816217048,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Split income and expense","PPNR",1,9,0.835138371809732,30.6821070311474,44.2408509774772
+"All","Realized market diagnostic","Split income only","NIR",20,180,1.92961909558309,18.1129332601487,28.6852161031218
+"All","Realized market diagnostic","Split income only","NIE",20,180,0.874591794167903,9.46011865489466,28.6852161031218
+"All","Realized market diagnostic","Split income only","PPNR",20,180,1.46160665344195,40.8882326574581,28.6852161031218
+"H7–9","Realized market diagnostic","Split income only","NIR",20,60,2.38954893341794,21.5090229890778,36.0263426096549
+"H7–9","Realized market diagnostic","Split income only","NIE",20,60,1.14142127556338,11.9386763228975,36.0263426096549
+"H7–9","Realized market diagnostic","Split income only","PPNR",20,60,1.72228497547639,46.0486046805386,36.0263426096549
+"Early five","Realized market diagnostic","Split income only","NIR",5,45,1.67991939887654,18.8887056775018,19.0266197814661
+"Early five","Realized market diagnostic","Split income only","NIE",5,45,0.474993761910762,6.2689879615575,19.0266197814661
+"Early five","Realized market diagnostic","Split income only","PPNR",5,45,1.416870627455,50.1842498145646,19.0266197814661
+"Later seven","Realized market diagnostic","Split income only","NIR",7,63,1.18905443893268,10.5777978009051,34.1966879114868
+"Later seven","Realized market diagnostic","Split income only","NIE",7,63,0.593098044618694,5.93927402463291,34.1966879114868
+"Later seven","Realized market diagnostic","Split income only","PPNR",7,63,1.07070174353948,29.3299367076348,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Split income only","NIR",20,63,2.78670973186777,25.6005835095405,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Split income only","NIE",20,63,1.21189081338959,12.8848078468943,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Split income only","PPNR",20,63,2.04723003650591,56.3939171632727,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Split income only","NIR",1,9,2.71262437079305,22.8175457559408,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Split income only","NIE",1,9,1.31214379495318,13.5376500274725,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Split income only","PPNR",1,9,1.9397576361503,41.9645110050652,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Split income only","NIR",1,9,1.07303214553711,10.1745979243943,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Split income only","NIE",1,9,0.286955852732439,2.88129094798918,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Split income only","PPNR",1,9,0.66592741513431,23.6699345859929,44.2408509774772
+"All","Realized market diagnostic","Trailing four mean","NIR",20,180,1.55477777777778,13.9875715103425,28.6852161031218
+"All","Realized market diagnostic","Trailing four mean","NIE",20,180,1.03976111111111,11.067979808391,28.6852161031218
+"All","Realized market diagnostic","Trailing four mean","PPNR",20,180,0.900838406504674,24.6407620774396,28.6852161031218
+"H7–9","Realized market diagnostic","Trailing four mean","NIR",20,60,1.8496,16.1060235348816,36.0263426096549
+"H7–9","Realized market diagnostic","Trailing four mean","NIE",20,60,1.48191666666667,15.3922021025437,36.0263426096549
+"H7–9","Realized market diagnostic","Trailing four mean","PPNR",20,60,1.02460648989169,27.690382091882,36.0263426096549
+"Early five","Realized market diagnostic","Trailing four mean","NIR",5,45,0.707922222222223,7.85226598356557,19.0266197814661
+"Early five","Realized market diagnostic","Trailing four mean","NIE",5,45,0.521994444444445,6.75702061066891,19.0266197814661
+"Early five","Realized market diagnostic","Trailing four mean","PPNR",5,45,0.410294909867773,15.7336726670536,19.0266197814661
+"Later seven","Realized market diagnostic","Trailing four mean","NIR",7,63,1.30618253968254,11.7179097399068,34.1966879114868
+"Later seven","Realized market diagnostic","Trailing four mean","NIE",7,63,0.81993253968254,8.11980401397191,34.1966879114868
+"Later seven","Realized market diagnostic","Trailing four mean","PPNR",7,63,0.882949851451344,26.3832927548731,34.1966879114868
+"Drawdown quarters","Realized market diagnostic","Trailing four mean","NIR",20,63,2.16042857142857,18.9262031935728,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Trailing four mean","NIE",20,63,1.36507142857143,14.3530746747403,31.3888650640686
+"Drawdown quarters","Realized market diagnostic","Trailing four mean","PPNR",20,63,1.17152394606712,30.5233913960626,31.3888650640686
+"2019 Q4 replay","Realized market diagnostic","Trailing four mean","NIR",1,9,2.87591666666667,24.1562658685662,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Trailing four mean","NIE",1,9,1.84169444444444,18.8984049342056,37.1493685762542
+"2019 Q4 replay","Realized market diagnostic","Trailing four mean","PPNR",1,9,1.57349928253266,34.6852370143395,37.1493685762542
+"2022 Q1 replay","Realized market diagnostic","Trailing four mean","NIR",1,9,1.3175,12.5071698598989,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Trailing four mean","NIE",1,9,0.497166666666667,4.72249745763987,44.2408509774772
+"2022 Q1 replay","Realized market diagnostic","Trailing four mean","PPNR",1,9,0.97593789691628,34.4219301968613,44.2408509774772

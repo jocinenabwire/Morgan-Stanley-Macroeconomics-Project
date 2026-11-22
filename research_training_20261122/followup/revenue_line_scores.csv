@@ -1,0 +1,109 @@
+"Model","Series","Scope","Cells","MAPE","MAE"
+"Carry forward regulatory lines","Fiduciary","All 20",180,NA,0
+"Disaggregated credit-sensitive fees","Fiduciary","All 20",180,NA,7.15277777777777e-05
+"Disaggregated equity-sensitive fees","Fiduciary","All 20",180,NA,7.15277777777777e-05
+"Disaggregated fee trend","Fiduciary","All 20",180,NA,7.15277777777777e-05
+"Carry forward regulatory lines","Investment_banking_advisory_underwriting","All 20",180,17.6773680478007,0.983988888888889
+"Disaggregated credit-sensitive fees","Investment_banking_advisory_underwriting","All 20",180,18.1655834987133,1.0089515346011
+"Disaggregated equity-sensitive fees","Investment_banking_advisory_underwriting","All 20",180,18.4971830220857,1.02577373957417
+"Disaggregated fee trend","Investment_banking_advisory_underwriting","All 20",180,17.6967616964272,0.986363399493578
+"25% weight on Disaggregated credit-sensitive fees","NIR","All 20",180,10.9308700825686,1.1827435081019
+"25% weight on Disaggregated equity-sensitive fees","NIR","All 20",180,10.9823328136499,1.18687099160489
+"25% weight on Disaggregated fee trend","NIR","All 20",180,10.8410065623121,1.17592640658176
+"Carry forward regulatory lines","NIR","All 20",180,14.8375094430907,1.60287777777778
+"Disaggregated credit-sensitive fees","NIR","All 20",180,14.3616635276899,1.57205968818609
+"Disaggregated equity-sensitive fees","NIR","All 20",180,14.6063882954194,1.59644310778459
+"Disaggregated fee trend","NIR","All 20",180,13.9770449664884,1.5339213505305
+"Vintage GDP and operating-cost bridge","NIR","All 20",180,10.5237299867456,1.13263499557893
+"Carry forward regulatory lines","Other_noninterest","All 20",180,101.22272708751,0.368227777777778
+"Disaggregated credit-sensitive fees","Other_noninterest","All 20",180,91.2376258305968,0.317340972222222
+"Disaggregated equity-sensitive fees","Other_noninterest","All 20",180,91.2376258305968,0.317340972222222
+"Disaggregated fee trend","Other_noninterest","All 20",180,91.2376258305968,0.317340972222222
+"25% weight on Disaggregated credit-sensitive fees","PPNR","All 20",180,19.2686414409352,0.674348285083302
+"25% weight on Disaggregated equity-sensitive fees","PPNR","All 20",180,19.4439800385631,0.677701219761624
+"25% weight on Disaggregated fee trend","PPNR","All 20",180,19.0882977989698,0.673496437382459
+"Carry forward regulatory lines","PPNR","All 20",180,26.1053158187806,0.939812214816065
+"Disaggregated credit-sensitive fees","PPNR","All 20",180,26.6530440656219,0.952611665483825
+"Disaggregated equity-sensitive fees","PPNR","All 20",180,27.5624811560724,0.975711300329973
+"Disaggregated fee trend","PPNR","All 20",180,25.4808583213634,0.923963418876283
+"Vintage GDP and operating-cost bridge","PPNR","All 20",180,20.1547817756923,0.711955795517434
+"Carry forward regulatory lines","Securities_brokerage","All 20",180,11.9978542290709,0.236777777777778
+"Disaggregated credit-sensitive fees","Securities_brokerage","All 20",180,11.4911354238974,0.231457638888889
+"Disaggregated equity-sensitive fees","Securities_brokerage","All 20",180,11.4911354238974,0.231457638888889
+"Disaggregated fee trend","Securities_brokerage","All 20",180,11.4911354238974,0.231457638888889
+"Carry forward regulatory lines","Trading","All 20",180,32.0525436598047,0.863394444444444
+"Disaggregated credit-sensitive fees","Trading","All 20",180,21.1326067127559,0.581700694444444
+"Disaggregated equity-sensitive fees","Trading","All 20",180,21.1326067127559,0.581700694444444
+"Disaggregated fee trend","Trading","All 20",180,21.1326067127559,0.581700694444444
+"Carry forward regulatory lines","Fiduciary","All 20 Q7–9",60,NA,0
+"Disaggregated credit-sensitive fees","Fiduciary","All 20 Q7–9",60,NA,6.77083333333334e-05
+"Disaggregated equity-sensitive fees","Fiduciary","All 20 Q7–9",60,NA,6.77083333333334e-05
+"Disaggregated fee trend","Fiduciary","All 20 Q7–9",60,NA,6.77083333333334e-05
+"Carry forward regulatory lines","Investment_banking_advisory_underwriting","All 20 Q7–9",60,22.0956159305278,1.26236666666667
+"Disaggregated credit-sensitive fees","Investment_banking_advisory_underwriting","All 20 Q7–9",60,22.7756445446764,1.29591049248374
+"Disaggregated equity-sensitive fees","Investment_banking_advisory_underwriting","All 20 Q7–9",60,23.3218532961198,1.32322839354084
+"Disaggregated fee trend","Investment_banking_advisory_underwriting","All 20 Q7–9",60,20.5323422558169,1.17294366526235
+"25% weight on Disaggregated credit-sensitive fees","NIR","All 20 Q7–9",60,11.4314686461228,1.28724741546284
+"25% weight on Disaggregated equity-sensitive fees","NIR","All 20 Q7–9",60,11.4898426891106,1.29189512084667
+"25% weight on Disaggregated fee trend","NIR","All 20 Q7–9",60,11.0382127507719,1.24721781898023
+"Carry forward regulatory lines","NIR","All 20 Q7–9",60,17.5071024611709,1.97275
+"Disaggregated credit-sensitive fees","NIR","All 20 Q7–9",60,17.0153555030122,1.92782730474333
+"Disaggregated equity-sensitive fees","NIR","All 20 Q7–9",60,17.2977596604019,1.95743974848759
+"Disaggregated fee trend","NIR","All 20 Q7–9",60,16.0017864488509,1.81569017044905
+"Vintage GDP and operating-cost bridge","NIR","All 20 Q7–9",60,10.5291325301317,1.17840871982742
+"Carry forward regulatory lines","Other_noninterest","All 20 Q7–9",60,122.602107499529,0.400616666666667
+"Disaggregated credit-sensitive fees","Other_noninterest","All 20 Q7–9",60,103.069177550639,0.317426041666667
+"Disaggregated equity-sensitive fees","Other_noninterest","All 20 Q7–9",60,103.069177550639,0.317426041666667
+"Disaggregated fee trend","Other_noninterest","All 20 Q7–9",60,103.069177550639,0.317426041666667
+"25% weight on Disaggregated credit-sensitive fees","PPNR","All 20 Q7–9",60,20.5525542717683,0.701579286846251
+"25% weight on Disaggregated equity-sensitive fees","PPNR","All 20 Q7–9",60,20.7842489762001,0.705101972007627
+"25% weight on Disaggregated fee trend","PPNR","All 20 Q7–9",60,19.49628588319,0.671913999308695
+"Carry forward regulatory lines","PPNR","All 20 Q7–9",60,31.123740199668,1.14435500188369
+"Disaggregated credit-sensitive fees","PPNR","All 20 Q7–9",60,32.8268961981692,1.15161368851329
+"Disaggregated equity-sensitive fees","PPNR","All 20 Q7–9",60,34.299035980992,1.1871307883754
+"Disaggregated fee trend","PPNR","All 20 Q7–9",60,28.2478732132207,1.00891669993206
+"Vintage GDP and operating-cost bridge","PPNR","All 20 Q7–9",60,21.505750620728,0.759620388394403
+"Carry forward regulatory lines","Securities_brokerage","All 20 Q7–9",60,15.1700120181944,0.30745
+"Disaggregated credit-sensitive fees","Securities_brokerage","All 20 Q7–9",60,14.5790082765761,0.299538541666667
+"Disaggregated equity-sensitive fees","Securities_brokerage","All 20 Q7–9",60,14.5790082765761,0.299538541666667
+"Disaggregated fee trend","Securities_brokerage","All 20 Q7–9",60,14.5790082765761,0.299538541666667
+"Carry forward regulatory lines","Trading","All 20 Q7–9",60,26.2287671084792,0.80815
+"Disaggregated credit-sensitive fees","Trading","All 20 Q7–9",60,17.5509242881199,0.5626
+"Disaggregated equity-sensitive fees","Trading","All 20 Q7–9",60,17.5509242881199,0.5626
+"Disaggregated fee trend","Trading","All 20 Q7–9",60,17.5509242881199,0.5626
+"Carry forward regulatory lines","Fiduciary","Later seven",63,NA,0
+"Disaggregated credit-sensitive fees","Fiduciary","Later seven",63,NA,0
+"Disaggregated equity-sensitive fees","Fiduciary","Later seven",63,NA,0
+"Disaggregated fee trend","Fiduciary","Later seven",63,NA,0
+"Carry forward regulatory lines","Investment_banking_advisory_underwriting","Later seven",63,20.8062444325861,1.1504126984127
+"Disaggregated credit-sensitive fees","Investment_banking_advisory_underwriting","Later seven",63,26.9904320831193,1.47597329988012
+"Disaggregated equity-sensitive fees","Investment_banking_advisory_underwriting","Later seven",63,29.0631160589439,1.58502539899914
+"Disaggregated fee trend","Investment_banking_advisory_underwriting","Later seven",63,24.9400040042867,1.39467141270101
+"25% weight on Disaggregated credit-sensitive fees","NIR","Later seven",63,9.57360410982873,1.07588154895395
+"25% weight on Disaggregated equity-sensitive fees","NIR","Later seven",63,9.72306569277123,1.09085814365949
+"25% weight on Disaggregated fee trend","NIR","Later seven",63,9.51798819701138,1.07539348225248
+"Carry forward regulatory lines","NIR","Later seven",63,12.7006934834206,1.39049206349206
+"Disaggregated credit-sensitive fees","NIR","Later seven",63,14.7134062629776,1.60929155159183
+"Disaggregated equity-sensitive fees","NIR","Later seven",63,15.7529151934295,1.722474651776
+"Disaggregated fee trend","NIR","Later seven",63,13.8093918240979,1.52409671520366
+"Vintage GDP and operating-cost bridge","NIR","Later seven",63,9.15694370536073,1.05091986194887
+"Carry forward regulatory lines","Other_noninterest","Later seven",63,172.473506957981,0.374476190476191
+"Disaggregated credit-sensitive fees","Other_noninterest","Later seven",63,168.950856302845,0.39051884920635
+"Disaggregated equity-sensitive fees","Other_noninterest","Later seven",63,168.950856302845,0.39051884920635
+"Disaggregated fee trend","Other_noninterest","Later seven",63,168.950856302845,0.39051884920635
+"25% weight on Disaggregated credit-sensitive fees","PPNR","Later seven",63,20.1820767986132,0.738889861649894
+"25% weight on Disaggregated equity-sensitive fees","PPNR","Later seven",63,20.5382170416802,0.747274974894897
+"25% weight on Disaggregated fee trend","PPNR","Later seven",63,20.2900083455081,0.75477601099672
+"Carry forward regulatory lines","PPNR","Later seven",63,27.3523528980728,0.914451149159233
+"Disaggregated credit-sensitive fees","PPNR","Later seven",63,34.9977590500715,1.14770559078801
+"Disaggregated equity-sensitive fees","PPNR","Later seven",63,37.9139529721591,1.24077716048998
+"Disaggregated fee trend","PPNR","Later seven",63,32.0436943365226,1.08303539737864
+"Vintage GDP and operating-cost bridge","PPNR","Later seven",63,19.767711027415,0.776310132545142
+"Carry forward regulatory lines","Securities_brokerage","Later seven",63,11.6458378205409,0.23368253968254
+"Disaggregated credit-sensitive fees","Securities_brokerage","Later seven",63,10.9288296734646,0.222164682539683
+"Disaggregated equity-sensitive fees","Securities_brokerage","Later seven",63,10.9288296734646,0.222164682539683
+"Disaggregated fee trend","Securities_brokerage","Later seven",63,10.9288296734646,0.222164682539683
+"Carry forward regulatory lines","Trading","Later seven",63,26.1266566634874,0.775761904761905
+"Disaggregated credit-sensitive fees","Trading","Later seven",63,18.8290825658472,0.531926587301587
+"Disaggregated equity-sensitive fees","Trading","Later seven",63,18.8290825658472,0.531926587301587
+"Disaggregated fee trend","Trading","Later seven",63,18.8290825658472,0.531926587301587

@@ -1,0 +1,2 @@
+"Stage","Response_Form","Predictor_Path_Methods","Candidate_Models","Rolling_Origins","Origin_Fits_Per_Path_Method","Origin_Fits_Both_Path_Methods","Stage2_Count","Error_Weighting"
+"Stage 1: full candidate pool, 0–3 terms","II level",2,68982,20,1379640,2759280,"Added after the training-only Stage 1 shortlist is ranked.","Equal weight across every origin and horizon; no recency weighting."

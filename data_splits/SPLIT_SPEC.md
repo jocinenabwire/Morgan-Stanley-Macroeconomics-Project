@@ -17,6 +17,6 @@ Run `source("create_y9c_outcome_split.R")` from the repository root to recreate 
 
 ## Model-readiness limit
 
-These are outcome-only splits. They establish the approved chronology and the complete Y-9C target data, but do not yet contain the macro or balance-sheet predictors required for model estimation and forecast evaluation. The branch's 2025 Historic Domestic macro file contains Actual observations only through 2024Q4; the existing `selection_data.csv` and `selection_expense.csv` stop at 2025Q1 and 2024Q4. Their predictor definitions and timing must be reconciled against the complete Y-9C series before they are used for this holdout.
+These are outcome-only splits. They establish the approved chronology and the complete Y-9C target data, and contain only the outcome series. Modeling scripts join balance-sheet and macro data separately using the forecast origin as the information cutoff. The rolling holdout adds historical Fed macro observations for 2024 Q3–2025 Q3 under `rolling_test_inputs`. The branch's 2025 Historic Domestic macro file contains Actual observations only through 2024Q4; the existing `selection_data.csv` and `selection_expense.csv` stop at 2025Q1 and 2024Q4. Their predictor definitions and timing must be reconciled against the complete Y-9C series before they are used for this holdout.
 
 The chosen 2024Q3–2026Q3 holdout is not the same window as the 2025 Fed stress test's nine-quarter outcome period, 2025Q1–2027Q1. The current company data cover seven quarters of that Fed outcome period, through 2026Q3.

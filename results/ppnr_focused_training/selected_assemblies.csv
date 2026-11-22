@@ -1,0 +1,3 @@
+"Method","II","IE","NIR","NIE","Selection_Scope","Regressions","MAPE","MAE_USD_bn","Max_Component_MAE_Ratio","Gross_Component_MAE_USD_bn","Component_Guard"
+"Damped recent trend","Seasonal","IE_funding_no_lag","NIR_equities_change","NIE_change_trading","All",3,23.351266294703,0.841835715426763,1.07968525106591,7.42838223315236,TRUE
+"Flat rates","Last","IE_funding_and_BBB","NIR_equities_change","Last","Calibration",2,15.2803289667509,0.42512770347452,1.05121119593578,3.24551863381962,TRUE

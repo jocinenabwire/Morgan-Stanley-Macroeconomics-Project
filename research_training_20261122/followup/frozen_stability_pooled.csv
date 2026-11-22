@@ -1,0 +1,3 @@
+"Group","Cells","Origins","Target_quarters","Candidate_MAPE","Benchmark_MAPE","Candidate_MAE","Benchmark_MAE"
+"Equal weight per origin and lead",180,20,28,19.1557144742053,28.6852161031218,0.690385708155217,1.01845555555556
+"Equal weight per calendar quarter",180,20,28,19.356110310636,29.2817489216322,0.677032882718017,0.970918608276644

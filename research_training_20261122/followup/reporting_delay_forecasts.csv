@@ -1,0 +1,685 @@
+"Model","Origin","Latest_input_quarter","Target","Lead","Actual","Forecast"
+"Challenger, origin inputs","2017 Q3","2017 Q3","2017 Q4",1,2.443,2.41953194079152
+"Challenger, origin inputs","2017 Q3","2017 Q3","2018 Q1",2,3.439,2.5824410261625
+"Challenger, origin inputs","2017 Q3","2017 Q3","2018 Q2",3,3.049,2.72023103557216
+"Challenger, origin inputs","2017 Q3","2017 Q3","2018 Q3",4,2.848,2.87982985397323
+"Challenger, origin inputs","2017 Q3","2017 Q3","2018 Q4",5,1.869,3.01593099459914
+"Challenger, origin inputs","2017 Q3","2017 Q3","2019 Q1",6,2.971,3.16599086146513
+"Challenger, origin inputs","2017 Q3","2017 Q3","2019 Q2",7,2.858,3.33248834915124
+"Challenger, origin inputs","2017 Q3","2017 Q3","2019 Q3",8,2.718,3.48341869058215
+"Challenger, origin inputs","2017 Q3","2017 Q3","2019 Q4",9,2.686,3.61151906007077
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2017 Q4",1,2.443,2.54851701543863
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q1",2,3.439,2.65577499750287
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q2",3,3.049,2.73612407183727
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q3",4,2.848,2.80651930972322
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q4",5,1.869,2.8596204171158
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q1",6,2.971,2.91725000239523
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q2",7,2.858,3.0199911419742
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q3",8,2.718,3.07847380776337
+"Challenger, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q4",9,2.686,3.13793917900437
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2017 Q4",1,2.443,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2018 Q1",2,3.439,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2018 Q2",3,3.049,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2018 Q3",4,2.848,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2018 Q4",5,1.869,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2019 Q1",6,2.971,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2019 Q2",7,2.858,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2019 Q3",8,2.718,2.484
+"Repeat last, origin inputs","2017 Q3","2017 Q3","2019 Q4",9,2.686,2.484
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2017 Q4",1,2.443,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q1",2,3.439,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q2",3,3.049,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q3",4,2.848,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2018 Q4",5,1.869,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q1",6,2.971,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q2",7,2.858,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q3",8,2.718,2.635
+"Repeat last, prior-quarter inputs","2017 Q3","2017 Q2","2019 Q4",9,2.686,2.635
+"Challenger, origin inputs","2017 Q4","2017 Q4","2018 Q1",1,3.439,2.50678281629131
+"Challenger, origin inputs","2017 Q4","2017 Q4","2018 Q2",2,3.049,2.52723583152829
+"Challenger, origin inputs","2017 Q4","2017 Q4","2018 Q3",3,2.848,2.64837510661331
+"Challenger, origin inputs","2017 Q4","2017 Q4","2018 Q4",4,1.869,2.75361968887532
+"Challenger, origin inputs","2017 Q4","2017 Q4","2019 Q1",5,2.971,2.85904737724982
+"Challenger, origin inputs","2017 Q4","2017 Q4","2019 Q2",6,2.858,2.96049849529234
+"Challenger, origin inputs","2017 Q4","2017 Q4","2019 Q3",7,2.718,3.06089925767922
+"Challenger, origin inputs","2017 Q4","2017 Q4","2019 Q4",8,2.686,3.15904081540359
+"Challenger, origin inputs","2017 Q4","2017 Q4","2020 Q1",9,2.431,3.24938007152696
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q1",1,3.439,2.5824410261625
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q2",2,3.049,2.72023103557216
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q3",3,2.848,2.87982985397323
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q4",4,1.869,3.01593099459914
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q1",5,2.971,3.16599086146513
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q2",6,2.858,3.33248834915124
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q3",7,2.718,3.48341869058215
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q4",8,2.686,3.61151906007077
+"Challenger, prior-quarter inputs","2017 Q4","2017 Q3","2020 Q1",9,2.431,3.78106473922865
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2018 Q1",1,3.439,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2018 Q2",2,3.049,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2018 Q3",3,2.848,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2018 Q4",4,1.869,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2019 Q1",5,2.971,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2019 Q2",6,2.858,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2019 Q3",7,2.718,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2019 Q4",8,2.686,2.443
+"Repeat last, origin inputs","2017 Q4","2017 Q4","2020 Q1",9,2.431,2.443
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q1",1,3.439,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q2",2,3.049,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q3",3,2.848,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2018 Q4",4,1.869,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q1",5,2.971,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q2",6,2.858,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q3",7,2.718,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2019 Q4",8,2.686,2.484
+"Repeat last, prior-quarter inputs","2017 Q4","2017 Q3","2020 Q1",9,2.431,2.484
+"Challenger, origin inputs","2018 Q1","2018 Q1","2018 Q2",1,3.049,2.9195588922945
+"Challenger, origin inputs","2018 Q1","2018 Q1","2018 Q3",2,2.848,3.00738081188411
+"Challenger, origin inputs","2018 Q1","2018 Q1","2018 Q4",3,1.869,3.18315107339104
+"Challenger, origin inputs","2018 Q1","2018 Q1","2019 Q1",4,2.971,3.32948003344957
+"Challenger, origin inputs","2018 Q1","2018 Q1","2019 Q2",5,2.858,3.49097080715103
+"Challenger, origin inputs","2018 Q1","2018 Q1","2019 Q3",6,2.718,3.62394608102563
+"Challenger, origin inputs","2018 Q1","2018 Q1","2019 Q4",7,2.686,3.75793051892653
+"Challenger, origin inputs","2018 Q1","2018 Q1","2020 Q1",8,2.431,3.89202331446442
+"Challenger, origin inputs","2018 Q1","2018 Q1","2020 Q2",9,4.534,4.02054124905817
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2018 Q2",1,3.049,2.52723583152829
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2018 Q3",2,2.848,2.64837510661331
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2018 Q4",3,1.869,2.75361968887532
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q1",4,2.971,2.85904737724982
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q2",5,2.858,2.96049849529234
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q3",6,2.718,3.06089925767922
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q4",7,2.686,3.15904081540359
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2020 Q1",8,2.431,3.24938007152696
+"Challenger, prior-quarter inputs","2018 Q1","2017 Q4","2020 Q2",9,4.534,3.34796936260704
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2018 Q2",1,3.049,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2018 Q3",2,2.848,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2018 Q4",3,1.869,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2019 Q1",4,2.971,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2019 Q2",5,2.858,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2019 Q3",6,2.718,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2019 Q4",7,2.686,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2020 Q1",8,2.431,3.439
+"Repeat last, origin inputs","2018 Q1","2018 Q1","2020 Q2",9,4.534,3.439
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2018 Q2",1,3.049,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2018 Q3",2,2.848,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2018 Q4",3,1.869,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q1",4,2.971,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q2",5,2.858,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q3",6,2.718,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2019 Q4",7,2.686,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2020 Q1",8,2.431,2.443
+"Repeat last, prior-quarter inputs","2018 Q1","2017 Q4","2020 Q2",9,4.534,2.443
+"Challenger, origin inputs","2018 Q2","2018 Q2","2018 Q3",1,2.848,2.91132464866855
+"Challenger, origin inputs","2018 Q2","2018 Q2","2018 Q4",2,1.869,3.0274317093766
+"Challenger, origin inputs","2018 Q2","2018 Q2","2019 Q1",3,2.971,3.17210145033684
+"Challenger, origin inputs","2018 Q2","2018 Q2","2019 Q2",4,2.858,3.34548953760508
+"Challenger, origin inputs","2018 Q2","2018 Q2","2019 Q3",5,2.718,3.48744040098152
+"Challenger, origin inputs","2018 Q2","2018 Q2","2019 Q4",6,2.686,3.63255634578451
+"Challenger, origin inputs","2018 Q2","2018 Q2","2020 Q1",7,2.431,3.77491699838991
+"Challenger, origin inputs","2018 Q2","2018 Q2","2020 Q2",8,4.534,3.91745659216344
+"Challenger, origin inputs","2018 Q2","2018 Q2","2020 Q3",9,3.485,4.04254662295052
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2018 Q3",1,2.848,3.00738081188411
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2018 Q4",2,1.869,3.18315107339104
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q1",3,2.971,3.32948003344957
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q2",4,2.858,3.49097080715103
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q3",5,2.718,3.62394608102563
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q4",6,2.686,3.75793051892653
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2020 Q1",7,2.431,3.89202331446442
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2020 Q2",8,4.534,4.02054124905817
+"Challenger, prior-quarter inputs","2018 Q2","2018 Q1","2020 Q3",9,3.485,4.13812193077971
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2018 Q3",1,2.848,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2018 Q4",2,1.869,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2019 Q1",3,2.971,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2019 Q2",4,2.858,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2019 Q3",5,2.718,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2019 Q4",6,2.686,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2020 Q1",7,2.431,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2020 Q2",8,4.534,3.049
+"Repeat last, origin inputs","2018 Q2","2018 Q2","2020 Q3",9,3.485,3.049
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2018 Q3",1,2.848,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2018 Q4",2,1.869,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q1",3,2.971,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q2",4,2.858,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q3",5,2.718,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2019 Q4",6,2.686,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2020 Q1",7,2.431,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2020 Q2",8,4.534,3.439
+"Repeat last, prior-quarter inputs","2018 Q2","2018 Q1","2020 Q3",9,3.485,3.439
+"Challenger, origin inputs","2018 Q3","2018 Q3","2018 Q4",1,1.869,2.83165826449362
+"Challenger, origin inputs","2018 Q3","2018 Q3","2019 Q1",2,2.971,2.95487214958072
+"Challenger, origin inputs","2018 Q3","2018 Q3","2019 Q2",3,2.858,2.99074142127812
+"Challenger, origin inputs","2018 Q3","2018 Q3","2019 Q3",4,2.718,3.08986905698467
+"Challenger, origin inputs","2018 Q3","2018 Q3","2019 Q4",5,2.686,3.1446072711905
+"Challenger, origin inputs","2018 Q3","2018 Q3","2020 Q1",6,2.431,3.22536601834826
+"Challenger, origin inputs","2018 Q3","2018 Q3","2020 Q2",7,4.534,3.29825623320848
+"Challenger, origin inputs","2018 Q3","2018 Q3","2020 Q3",8,3.485,3.37739938713053
+"Challenger, origin inputs","2018 Q3","2018 Q3","2020 Q4",9,4.297,3.43611223891486
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2018 Q4",1,1.869,3.0274317093766
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q1",2,2.971,3.17210145033684
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q2",3,2.858,3.34548953760508
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q3",4,2.718,3.48744040098152
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q4",5,2.686,3.63255634578451
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q1",6,2.431,3.77491699838991
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q2",7,4.534,3.91745659216344
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q3",8,3.485,4.04254662295052
+"Challenger, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q4",9,4.297,4.16708786184924
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2018 Q4",1,1.869,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2019 Q1",2,2.971,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2019 Q2",3,2.858,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2019 Q3",4,2.718,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2019 Q4",5,2.686,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2020 Q1",6,2.431,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2020 Q2",7,4.534,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2020 Q3",8,3.485,2.848
+"Repeat last, origin inputs","2018 Q3","2018 Q3","2020 Q4",9,4.297,2.848
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2018 Q4",1,1.869,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q1",2,2.971,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q2",3,2.858,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q3",4,2.718,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2019 Q4",5,2.686,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q1",6,2.431,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q2",7,4.534,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q3",8,3.485,3.049
+"Repeat last, prior-quarter inputs","2018 Q3","2018 Q2","2020 Q4",9,4.297,3.049
+"Challenger, origin inputs","2018 Q4","2018 Q4","2019 Q1",1,2.971,2.33393068737974
+"Challenger, origin inputs","2018 Q4","2018 Q4","2019 Q2",2,2.858,2.4240745098806
+"Challenger, origin inputs","2018 Q4","2018 Q4","2019 Q3",3,2.718,2.52386425264664
+"Challenger, origin inputs","2018 Q4","2018 Q4","2019 Q4",4,2.686,2.66473312526332
+"Challenger, origin inputs","2018 Q4","2018 Q4","2020 Q1",5,2.431,2.7782005401647
+"Challenger, origin inputs","2018 Q4","2018 Q4","2020 Q2",6,4.534,2.91406991275191
+"Challenger, origin inputs","2018 Q4","2018 Q4","2020 Q3",7,3.485,3.02895869802757
+"Challenger, origin inputs","2018 Q4","2018 Q4","2020 Q4",8,4.297,3.13727522903675
+"Challenger, origin inputs","2018 Q4","2018 Q4","2021 Q1",9,5.127,3.24099207513534
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q1",1,2.971,2.95487214958072
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q2",2,2.858,2.99074142127812
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q3",3,2.718,3.08986905698467
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q4",4,2.686,3.1446072711905
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q1",5,2.431,3.22536601834826
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q2",6,4.534,3.29825623320848
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q3",7,3.485,3.37739938713053
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q4",8,4.297,3.43611223891486
+"Challenger, prior-quarter inputs","2018 Q4","2018 Q3","2021 Q1",9,5.127,3.50751821929362
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2019 Q1",1,2.971,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2019 Q2",2,2.858,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2019 Q3",3,2.718,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2019 Q4",4,2.686,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2020 Q1",5,2.431,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2020 Q2",6,4.534,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2020 Q3",7,3.485,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2020 Q4",8,4.297,1.869
+"Repeat last, origin inputs","2018 Q4","2018 Q4","2021 Q1",9,5.127,1.869
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q1",1,2.971,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q2",2,2.858,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q3",3,2.718,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2019 Q4",4,2.686,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q1",5,2.431,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q2",6,4.534,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q3",7,3.485,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2020 Q4",8,4.297,2.848
+"Repeat last, prior-quarter inputs","2018 Q4","2018 Q3","2021 Q1",9,5.127,2.848
+"Challenger, origin inputs","2019 Q1","2019 Q1","2019 Q2",1,2.858,2.78424113365398
+"Challenger, origin inputs","2019 Q1","2019 Q1","2019 Q3",2,2.718,2.89067654989908
+"Challenger, origin inputs","2019 Q1","2019 Q1","2019 Q4",3,2.686,3.14317835600079
+"Challenger, origin inputs","2019 Q1","2019 Q1","2020 Q1",4,2.431,3.35279743081637
+"Challenger, origin inputs","2019 Q1","2019 Q1","2020 Q2",5,4.534,3.60133079884642
+"Challenger, origin inputs","2019 Q1","2019 Q1","2020 Q3",6,3.485,3.81645015065938
+"Challenger, origin inputs","2019 Q1","2019 Q1","2020 Q4",7,4.297,4.02778929660999
+"Challenger, origin inputs","2019 Q1","2019 Q1","2021 Q1",8,5.127,4.23406272885643
+"Challenger, origin inputs","2019 Q1","2019 Q1","2021 Q2",9,4.592,4.43919217574774
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2019 Q2",1,2.858,2.4240745098806
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2019 Q3",2,2.718,2.52386425264664
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2019 Q4",3,2.686,2.66473312526332
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q1",4,2.431,2.7782005401647
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q2",5,4.534,2.91406991275191
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q3",6,3.485,3.02895869802757
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q4",7,4.297,3.13727522903675
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2021 Q1",8,5.127,3.24099207513534
+"Challenger, prior-quarter inputs","2019 Q1","2018 Q4","2021 Q2",9,4.592,3.35070936088048
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2019 Q2",1,2.858,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2019 Q3",2,2.718,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2019 Q4",3,2.686,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2020 Q1",4,2.431,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2020 Q2",5,4.534,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2020 Q3",6,3.485,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2020 Q4",7,4.297,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2021 Q1",8,5.127,2.971
+"Repeat last, origin inputs","2019 Q1","2019 Q1","2021 Q2",9,4.592,2.971
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2019 Q2",1,2.858,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2019 Q3",2,2.718,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2019 Q4",3,2.686,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q1",4,2.431,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q2",5,4.534,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q3",6,3.485,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2020 Q4",7,4.297,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2021 Q1",8,5.127,1.869
+"Repeat last, prior-quarter inputs","2019 Q1","2018 Q4","2021 Q2",9,4.592,1.869
+"Challenger, origin inputs","2019 Q2","2019 Q2","2019 Q3",1,2.718,3.24639274925031
+"Challenger, origin inputs","2019 Q2","2019 Q2","2019 Q4",2,2.686,3.55383532730952
+"Challenger, origin inputs","2019 Q2","2019 Q2","2020 Q1",3,2.431,3.84844997176766
+"Challenger, origin inputs","2019 Q2","2019 Q2","2020 Q2",4,4.534,4.1943760866218
+"Challenger, origin inputs","2019 Q2","2019 Q2","2020 Q3",5,3.485,4.54081960454426
+"Challenger, origin inputs","2019 Q2","2019 Q2","2020 Q4",6,4.297,4.89581977473245
+"Challenger, origin inputs","2019 Q2","2019 Q2","2021 Q1",7,5.127,5.21102999560542
+"Challenger, origin inputs","2019 Q2","2019 Q2","2021 Q2",8,4.592,5.54334643448411
+"Challenger, origin inputs","2019 Q2","2019 Q2","2021 Q3",9,4.93,5.84223631990124
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2019 Q3",1,2.718,2.89067654989908
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2019 Q4",2,2.686,3.14317835600079
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q1",3,2.431,3.35279743081637
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q2",4,4.534,3.60133079884642
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q3",5,3.485,3.81645015065938
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q4",6,4.297,4.02778929660999
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2021 Q1",7,5.127,4.23406272885643
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2021 Q2",8,4.592,4.43919217574774
+"Challenger, prior-quarter inputs","2019 Q2","2019 Q1","2021 Q3",9,4.93,4.63579545799474
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2019 Q3",1,2.718,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2019 Q4",2,2.686,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2020 Q1",3,2.431,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2020 Q2",4,4.534,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2020 Q3",5,3.485,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2020 Q4",6,4.297,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2021 Q1",7,5.127,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2021 Q2",8,4.592,2.858
+"Repeat last, origin inputs","2019 Q2","2019 Q2","2021 Q3",9,4.93,2.858
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2019 Q3",1,2.718,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2019 Q4",2,2.686,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q1",3,2.431,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q2",4,4.534,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q3",5,3.485,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2020 Q4",6,4.297,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2021 Q1",7,5.127,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2021 Q2",8,4.592,2.971
+"Repeat last, prior-quarter inputs","2019 Q2","2019 Q1","2021 Q3",9,4.93,2.971
+"Challenger, origin inputs","2019 Q3","2019 Q3","2019 Q4",1,2.686,3.21826336740638
+"Challenger, origin inputs","2019 Q3","2019 Q3","2020 Q1",2,2.431,3.53931467572474
+"Challenger, origin inputs","2019 Q3","2019 Q3","2020 Q2",3,4.534,3.89574224996521
+"Challenger, origin inputs","2019 Q3","2019 Q3","2020 Q3",4,3.485,4.24682779163088
+"Challenger, origin inputs","2019 Q3","2019 Q3","2020 Q4",5,4.297,4.59436677126427
+"Challenger, origin inputs","2019 Q3","2019 Q3","2021 Q1",6,5.127,4.83986870200245
+"Challenger, origin inputs","2019 Q3","2019 Q3","2021 Q2",7,4.592,5.18376848587463
+"Challenger, origin inputs","2019 Q3","2019 Q3","2021 Q3",8,4.93,5.46414825195577
+"Challenger, origin inputs","2019 Q3","2019 Q3","2021 Q4",9,4.891,5.73845094711222
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2019 Q4",1,2.686,3.55383532730952
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q1",2,2.431,3.84844997176766
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q2",3,4.534,4.1943760866218
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q3",4,3.485,4.54081960454426
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q4",5,4.297,4.89581977473245
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q1",6,5.127,5.21102999560542
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q2",7,4.592,5.54334643448411
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q3",8,4.93,5.84223631990124
+"Challenger, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q4",9,4.891,6.11911591539453
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2019 Q4",1,2.686,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2020 Q1",2,2.431,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2020 Q2",3,4.534,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2020 Q3",4,3.485,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2020 Q4",5,4.297,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2021 Q1",6,5.127,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2021 Q2",7,4.592,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2021 Q3",8,4.93,2.718
+"Repeat last, origin inputs","2019 Q3","2019 Q3","2021 Q4",9,4.891,2.718
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2019 Q4",1,2.686,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q1",2,2.431,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q2",3,4.534,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q3",4,3.485,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2020 Q4",5,4.297,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q1",6,5.127,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q2",7,4.592,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q3",8,4.93,2.858
+"Repeat last, prior-quarter inputs","2019 Q3","2019 Q2","2021 Q4",9,4.891,2.858
+"Challenger, origin inputs","2019 Q4","2019 Q4","2020 Q1",1,2.431,2.88305385062632
+"Challenger, origin inputs","2019 Q4","2019 Q4","2020 Q2",2,4.534,2.90041739020609
+"Challenger, origin inputs","2019 Q4","2019 Q4","2020 Q3",3,3.485,3.11430406780271
+"Challenger, origin inputs","2019 Q4","2019 Q4","2020 Q4",4,4.297,3.23705022426049
+"Challenger, origin inputs","2019 Q4","2019 Q4","2021 Q1",5,5.127,3.36907033616344
+"Challenger, origin inputs","2019 Q4","2019 Q4","2021 Q2",6,4.592,3.50874302990331
+"Challenger, origin inputs","2019 Q4","2019 Q4","2021 Q3",7,4.93,3.63344775008783
+"Challenger, origin inputs","2019 Q4","2019 Q4","2021 Q4",8,4.891,3.73695353544708
+"Challenger, origin inputs","2019 Q4","2019 Q4","2022 Q1",9,4.709,3.82553435660081
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q1",1,2.431,3.53931467572474
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q2",2,4.534,3.89574224996521
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q3",3,3.485,4.24682779163088
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q4",4,4.297,4.59436677126427
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q1",5,5.127,4.83986870200245
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q2",6,4.592,5.18376848587463
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q3",7,4.93,5.46414825195577
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q4",8,4.891,5.73845094711222
+"Challenger, prior-quarter inputs","2019 Q4","2019 Q3","2022 Q1",9,4.709,5.99348593245938
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2020 Q1",1,2.431,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2020 Q2",2,4.534,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2020 Q3",3,3.485,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2020 Q4",4,4.297,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2021 Q1",5,5.127,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2021 Q2",6,4.592,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2021 Q3",7,4.93,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2021 Q4",8,4.891,2.686
+"Repeat last, origin inputs","2019 Q4","2019 Q4","2022 Q1",9,4.709,2.686
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q1",1,2.431,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q2",2,4.534,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q3",3,3.485,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2020 Q4",4,4.297,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q1",5,5.127,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q2",6,4.592,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q3",7,4.93,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2021 Q4",8,4.891,2.718
+"Repeat last, prior-quarter inputs","2019 Q4","2019 Q3","2022 Q1",9,4.709,2.718
+"Challenger, origin inputs","2020 Q1","2020 Q1","2020 Q2",1,4.534,2.55415636631205
+"Challenger, origin inputs","2020 Q1","2020 Q1","2020 Q3",2,3.485,2.8053796786505
+"Challenger, origin inputs","2020 Q1","2020 Q1","2020 Q4",3,4.297,2.89258189503398
+"Challenger, origin inputs","2020 Q1","2020 Q1","2021 Q1",4,5.127,3.05365864835907
+"Challenger, origin inputs","2020 Q1","2020 Q1","2021 Q2",5,4.592,3.17626670127171
+"Challenger, origin inputs","2020 Q1","2020 Q1","2021 Q3",6,4.93,3.30818855135048
+"Challenger, origin inputs","2020 Q1","2020 Q1","2021 Q4",7,4.891,3.41180792296869
+"Challenger, origin inputs","2020 Q1","2020 Q1","2022 Q1",8,4.709,3.51672340641505
+"Challenger, origin inputs","2020 Q1","2020 Q1","2022 Q2",9,3.533,3.62119525353417
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2020 Q2",1,4.534,2.90041739020609
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2020 Q3",2,3.485,3.11430406780271
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2020 Q4",3,4.297,3.23705022426049
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q1",4,5.127,3.36907033616344
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q2",5,4.592,3.50874302990331
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q3",6,4.93,3.63344775008783
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q4",7,4.891,3.73695353544708
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2022 Q1",8,4.709,3.82553435660081
+"Challenger, prior-quarter inputs","2020 Q1","2019 Q4","2022 Q2",9,3.533,3.95001558676429
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2020 Q2",1,4.534,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2020 Q3",2,3.485,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2020 Q4",3,4.297,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2021 Q1",4,5.127,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2021 Q2",5,4.592,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2021 Q3",6,4.93,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2021 Q4",7,4.891,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2022 Q1",8,4.709,2.431
+"Repeat last, origin inputs","2020 Q1","2020 Q1","2022 Q2",9,3.533,2.431
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2020 Q2",1,4.534,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2020 Q3",2,3.485,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2020 Q4",3,4.297,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q1",4,5.127,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q2",5,4.592,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q3",6,4.93,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2021 Q4",7,4.891,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2022 Q1",8,4.709,2.686
+"Repeat last, prior-quarter inputs","2020 Q1","2019 Q4","2022 Q2",9,3.533,2.686
+"Challenger, origin inputs","2020 Q2","2020 Q2","2020 Q3",1,3.485,3.81851604651138
+"Challenger, origin inputs","2020 Q2","2020 Q2","2020 Q4",2,4.297,4.02128059081238
+"Challenger, origin inputs","2020 Q2","2020 Q2","2021 Q1",3,5.127,4.46930621760661
+"Challenger, origin inputs","2020 Q2","2020 Q2","2021 Q2",4,4.592,4.5746822070929
+"Challenger, origin inputs","2020 Q2","2020 Q2","2021 Q3",5,4.93,4.77106284854545
+"Challenger, origin inputs","2020 Q2","2020 Q2","2021 Q4",6,4.891,4.87958712456433
+"Challenger, origin inputs","2020 Q2","2020 Q2","2022 Q1",7,4.709,5.0241686888714
+"Challenger, origin inputs","2020 Q2","2020 Q2","2022 Q2",8,3.533,4.92845074672446
+"Challenger, origin inputs","2020 Q2","2020 Q2","2022 Q3",9,3.419,4.96505881132535
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2020 Q3",1,3.485,2.8053796786505
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2020 Q4",2,4.297,2.89258189503398
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q1",3,5.127,3.05365864835907
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q2",4,4.592,3.17626670127171
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q3",5,4.93,3.30818855135048
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q4",6,4.891,3.41180792296869
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2022 Q1",7,4.709,3.51672340641505
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2022 Q2",8,3.533,3.62119525353417
+"Challenger, prior-quarter inputs","2020 Q2","2020 Q1","2022 Q3",9,3.419,3.71489222148124
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2020 Q3",1,3.485,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2020 Q4",2,4.297,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2021 Q1",3,5.127,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2021 Q2",4,4.592,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2021 Q3",5,4.93,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2021 Q4",6,4.891,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2022 Q1",7,4.709,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2022 Q2",8,3.533,4.534
+"Repeat last, origin inputs","2020 Q2","2020 Q2","2022 Q3",9,3.419,4.534
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2020 Q3",1,3.485,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2020 Q4",2,4.297,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q1",3,5.127,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q2",4,4.592,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q3",5,4.93,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2021 Q4",6,4.891,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2022 Q1",7,4.709,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2022 Q2",8,3.533,2.431
+"Repeat last, prior-quarter inputs","2020 Q2","2020 Q1","2022 Q3",9,3.419,2.431
+"Challenger, origin inputs","2020 Q3","2020 Q3","2020 Q4",1,4.297,3.10769719599788
+"Challenger, origin inputs","2020 Q3","2020 Q3","2021 Q1",2,5.127,3.23018736741211
+"Challenger, origin inputs","2020 Q3","2020 Q3","2021 Q2",3,4.592,3.31049428952683
+"Challenger, origin inputs","2020 Q3","2020 Q3","2021 Q3",4,4.93,3.49223542458001
+"Challenger, origin inputs","2020 Q3","2020 Q3","2021 Q4",5,4.891,3.61285033256585
+"Challenger, origin inputs","2020 Q3","2020 Q3","2022 Q1",6,4.709,3.77947992745576
+"Challenger, origin inputs","2020 Q3","2020 Q3","2022 Q2",7,3.533,3.92270283561051
+"Challenger, origin inputs","2020 Q3","2020 Q3","2022 Q3",8,3.419,4.03137269491102
+"Challenger, origin inputs","2020 Q3","2020 Q3","2022 Q4",9,2.907,4.10726847040474
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2020 Q4",1,4.297,4.02128059081238
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q1",2,5.127,4.46930621760661
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q2",3,4.592,4.5746822070929
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q3",4,4.93,4.77106284854545
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q4",5,4.891,4.87958712456433
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q1",6,4.709,5.0241686888714
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q2",7,3.533,4.92845074672446
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q3",8,3.419,4.96505881132535
+"Challenger, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q4",9,2.907,5.00267139586158
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2020 Q4",1,4.297,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2021 Q1",2,5.127,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2021 Q2",3,4.592,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2021 Q3",4,4.93,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2021 Q4",5,4.891,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2022 Q1",6,4.709,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2022 Q2",7,3.533,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2022 Q3",8,3.419,3.485
+"Repeat last, origin inputs","2020 Q3","2020 Q3","2022 Q4",9,2.907,3.485
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2020 Q4",1,4.297,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q1",2,5.127,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q2",3,4.592,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q3",4,4.93,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2021 Q4",5,4.891,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q1",6,4.709,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q2",7,3.533,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q3",8,3.419,4.534
+"Repeat last, prior-quarter inputs","2020 Q3","2020 Q2","2022 Q4",9,2.907,4.534
+"Challenger, origin inputs","2020 Q4","2020 Q4","2021 Q1",1,5.127,3.57803225493442
+"Challenger, origin inputs","2020 Q4","2020 Q4","2021 Q2",2,4.592,3.38907390412889
+"Challenger, origin inputs","2020 Q4","2020 Q4","2021 Q3",3,4.93,3.39620951820088
+"Challenger, origin inputs","2020 Q4","2020 Q4","2021 Q4",4,4.891,3.27401568257252
+"Challenger, origin inputs","2020 Q4","2020 Q4","2022 Q1",5,4.709,3.23730449561452
+"Challenger, origin inputs","2020 Q4","2020 Q4","2022 Q2",6,3.533,3.15932327953153
+"Challenger, origin inputs","2020 Q4","2020 Q4","2022 Q3",7,3.419,3.06576257780061
+"Challenger, origin inputs","2020 Q4","2020 Q4","2022 Q4",8,2.907,3.01450243048259
+"Challenger, origin inputs","2020 Q4","2020 Q4","2023 Q1",9,4.025,2.9397876085531
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q1",1,5.127,3.23018736741211
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q2",2,4.592,3.31049428952683
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q3",3,4.93,3.49223542458001
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q4",4,4.891,3.61285033256585
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q1",5,4.709,3.77947992745576
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q2",6,3.533,3.92270283561051
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q3",7,3.419,4.03137269491102
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q4",8,2.907,4.10726847040474
+"Challenger, prior-quarter inputs","2020 Q4","2020 Q3","2023 Q1",9,4.025,4.18618911925631
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2021 Q1",1,5.127,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2021 Q2",2,4.592,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2021 Q3",3,4.93,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2021 Q4",4,4.891,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2022 Q1",5,4.709,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2022 Q2",6,3.533,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2022 Q3",7,3.419,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2022 Q4",8,2.907,4.297
+"Repeat last, origin inputs","2020 Q4","2020 Q4","2023 Q1",9,4.025,4.297
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q1",1,5.127,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q2",2,4.592,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q3",3,4.93,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2021 Q4",4,4.891,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q1",5,4.709,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q2",6,3.533,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q3",7,3.419,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2022 Q4",8,2.907,3.485
+"Repeat last, prior-quarter inputs","2020 Q4","2020 Q3","2023 Q1",9,4.025,3.485
+"Challenger, origin inputs","2021 Q1","2021 Q1","2021 Q2",1,4.592,3.98929534379104
+"Challenger, origin inputs","2021 Q1","2021 Q1","2021 Q3",2,4.93,3.59930209612732
+"Challenger, origin inputs","2021 Q1","2021 Q1","2021 Q4",3,4.891,3.7001013806558
+"Challenger, origin inputs","2021 Q1","2021 Q1","2022 Q1",4,4.709,3.64285609481679
+"Challenger, origin inputs","2021 Q1","2021 Q1","2022 Q2",5,3.533,3.5973404112005
+"Challenger, origin inputs","2021 Q1","2021 Q1","2022 Q3",6,3.419,3.14180982683161
+"Challenger, origin inputs","2021 Q1","2021 Q1","2022 Q4",7,2.907,3.27087466286642
+"Challenger, origin inputs","2021 Q1","2021 Q1","2023 Q1",8,4.025,3.24797374172757
+"Challenger, origin inputs","2021 Q1","2021 Q1","2023 Q2",9,2.948,3.03886716982555
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2021 Q2",1,4.592,3.38907390412889
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2021 Q3",2,4.93,3.39620951820088
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2021 Q4",3,4.891,3.27401568257252
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q1",4,4.709,3.23730449561452
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q2",5,3.533,3.15932327953153
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q3",6,3.419,3.06576257780061
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q4",7,2.907,3.01450243048259
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2023 Q1",8,4.025,2.9397876085531
+"Challenger, prior-quarter inputs","2021 Q1","2020 Q4","2023 Q2",9,2.948,2.88482879085538
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2021 Q2",1,4.592,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2021 Q3",2,4.93,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2021 Q4",3,4.891,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2022 Q1",4,4.709,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2022 Q2",5,3.533,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2022 Q3",6,3.419,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2022 Q4",7,2.907,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2023 Q1",8,4.025,5.127
+"Repeat last, origin inputs","2021 Q1","2021 Q1","2023 Q2",9,2.948,5.127
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2021 Q2",1,4.592,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2021 Q3",2,4.93,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2021 Q4",3,4.891,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q1",4,4.709,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q2",5,3.533,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q3",6,3.419,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2022 Q4",7,2.907,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2023 Q1",8,4.025,4.297
+"Repeat last, prior-quarter inputs","2021 Q1","2020 Q4","2023 Q2",9,2.948,4.297
+"Challenger, origin inputs","2021 Q2","2021 Q2","2021 Q3",1,4.93,3.28331660446986
+"Challenger, origin inputs","2021 Q2","2021 Q2","2021 Q4",2,4.891,3.51431288746005
+"Challenger, origin inputs","2021 Q2","2021 Q2","2022 Q1",3,4.709,3.5211340173817
+"Challenger, origin inputs","2021 Q2","2021 Q2","2022 Q2",4,3.533,3.46888429096429
+"Challenger, origin inputs","2021 Q2","2021 Q2","2022 Q3",5,3.419,2.82174672789811
+"Challenger, origin inputs","2021 Q2","2021 Q2","2022 Q4",6,2.907,2.95109133425368
+"Challenger, origin inputs","2021 Q2","2021 Q2","2023 Q1",7,4.025,2.86790678314102
+"Challenger, origin inputs","2021 Q2","2021 Q2","2023 Q2",8,2.948,2.7845208810883
+"Challenger, origin inputs","2021 Q2","2021 Q2","2023 Q3",9,3.293,2.67914826136677
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2021 Q3",1,4.93,3.59930209612732
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2021 Q4",2,4.891,3.7001013806558
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q1",3,4.709,3.64285609481679
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q2",4,3.533,3.5973404112005
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q3",5,3.419,3.14180982683161
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q4",6,2.907,3.27087466286642
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2023 Q1",7,4.025,3.24797374172757
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2023 Q2",8,2.948,3.03886716982555
+"Challenger, prior-quarter inputs","2021 Q2","2021 Q1","2023 Q3",9,3.293,3.00048474358662
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2021 Q3",1,4.93,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2021 Q4",2,4.891,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2022 Q1",3,4.709,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2022 Q2",4,3.533,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2022 Q3",5,3.419,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2022 Q4",6,2.907,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2023 Q1",7,4.025,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2023 Q2",8,2.948,4.592
+"Repeat last, origin inputs","2021 Q2","2021 Q2","2023 Q3",9,3.293,4.592
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2021 Q3",1,4.93,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2021 Q4",2,4.891,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q1",3,4.709,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q2",4,3.533,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q3",5,3.419,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2022 Q4",6,2.907,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2023 Q1",7,4.025,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2023 Q2",8,2.948,5.127
+"Repeat last, prior-quarter inputs","2021 Q2","2021 Q1","2023 Q3",9,3.293,5.127
+"Challenger, origin inputs","2021 Q3","2021 Q3","2021 Q4",1,4.891,4.19062293283969
+"Challenger, origin inputs","2021 Q3","2021 Q3","2022 Q1",2,4.709,4.26362982076406
+"Challenger, origin inputs","2021 Q3","2021 Q3","2022 Q2",3,3.533,4.13932736460267
+"Challenger, origin inputs","2021 Q3","2021 Q3","2022 Q3",4,3.419,3.69158247997145
+"Challenger, origin inputs","2021 Q3","2021 Q3","2022 Q4",5,2.907,3.72569079913229
+"Challenger, origin inputs","2021 Q3","2021 Q3","2023 Q1",6,4.025,3.65289273309022
+"Challenger, origin inputs","2021 Q3","2021 Q3","2023 Q2",7,2.948,3.52955420165715
+"Challenger, origin inputs","2021 Q3","2021 Q3","2023 Q3",8,3.293,3.47703658338705
+"Challenger, origin inputs","2021 Q3","2021 Q3","2023 Q4",9,2.107,3.34069555169145
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2021 Q4",1,4.891,3.51431288746005
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q1",2,4.709,3.5211340173817
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q2",3,3.533,3.46888429096429
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q3",4,3.419,2.82174672789811
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q4",5,2.907,2.95109133425368
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q1",6,4.025,2.86790678314102
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q2",7,2.948,2.7845208810883
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q3",8,3.293,2.67914826136677
+"Challenger, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q4",9,2.107,2.56214342890444
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2021 Q4",1,4.891,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2022 Q1",2,4.709,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2022 Q2",3,3.533,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2022 Q3",4,3.419,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2022 Q4",5,2.907,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2023 Q1",6,4.025,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2023 Q2",7,2.948,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2023 Q3",8,3.293,4.93
+"Repeat last, origin inputs","2021 Q3","2021 Q3","2023 Q4",9,2.107,4.93
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2021 Q4",1,4.891,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q1",2,4.709,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q2",3,3.533,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q3",4,3.419,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2022 Q4",5,2.907,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q1",6,4.025,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q2",7,2.948,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q3",8,3.293,4.592
+"Repeat last, prior-quarter inputs","2021 Q3","2021 Q2","2023 Q4",9,2.107,4.592
+"Challenger, origin inputs","2021 Q4","2021 Q4","2022 Q1",1,4.709,4.19555313430016
+"Challenger, origin inputs","2021 Q4","2021 Q4","2022 Q2",2,3.533,3.95140207221874
+"Challenger, origin inputs","2021 Q4","2021 Q4","2022 Q3",3,3.419,3.48759449081089
+"Challenger, origin inputs","2021 Q4","2021 Q4","2022 Q4",4,2.907,3.43933360284552
+"Challenger, origin inputs","2021 Q4","2021 Q4","2023 Q1",5,4.025,3.28029744826167
+"Challenger, origin inputs","2021 Q4","2021 Q4","2023 Q2",6,2.948,3.11589401098961
+"Challenger, origin inputs","2021 Q4","2021 Q4","2023 Q3",7,3.293,3.02895583491822
+"Challenger, origin inputs","2021 Q4","2021 Q4","2023 Q4",8,2.107,2.92072869451821
+"Challenger, origin inputs","2021 Q4","2021 Q4","2024 Q1",9,4.338,2.78278883376927
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q1",1,4.709,4.26362982076406
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q2",2,3.533,4.13932736460267
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q3",3,3.419,3.69158247997145
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q4",4,2.907,3.72569079913229
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q1",5,4.025,3.65289273309022
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q2",6,2.948,3.52955420165715
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q3",7,3.293,3.47703658338705
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q4",8,2.107,3.34069555169145
+"Challenger, prior-quarter inputs","2021 Q4","2021 Q3","2024 Q1",9,4.338,3.23811569467088
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2022 Q1",1,4.709,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2022 Q2",2,3.533,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2022 Q3",3,3.419,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2022 Q4",4,2.907,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2023 Q1",5,4.025,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2023 Q2",6,2.948,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2023 Q3",7,3.293,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2023 Q4",8,2.107,4.891
+"Repeat last, origin inputs","2021 Q4","2021 Q4","2024 Q1",9,4.338,4.891
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q1",1,4.709,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q2",2,3.533,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q3",3,3.419,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2022 Q4",4,2.907,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q1",5,4.025,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q2",6,2.948,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q3",7,3.293,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2023 Q4",8,2.107,4.93
+"Repeat last, prior-quarter inputs","2021 Q4","2021 Q3","2024 Q1",9,4.338,4.93
+"Challenger, origin inputs","2022 Q1","2022 Q1","2022 Q2",1,3.533,4.26944743266283
+"Challenger, origin inputs","2022 Q1","2022 Q1","2022 Q3",2,3.419,3.65711804804063
+"Challenger, origin inputs","2022 Q1","2022 Q1","2022 Q4",3,2.907,3.63984995009448
+"Challenger, origin inputs","2022 Q1","2022 Q1","2023 Q1",4,4.025,3.49749197699578
+"Challenger, origin inputs","2022 Q1","2022 Q1","2023 Q2",5,2.948,3.26555040949469
+"Challenger, origin inputs","2022 Q1","2022 Q1","2023 Q3",6,3.293,3.15302666400125
+"Challenger, origin inputs","2022 Q1","2022 Q1","2023 Q4",7,2.107,2.99025890757555
+"Challenger, origin inputs","2022 Q1","2022 Q1","2024 Q1",8,4.338,2.86377477614035
+"Challenger, origin inputs","2022 Q1","2022 Q1","2024 Q2",9,4.153,2.71274930722846
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2022 Q2",1,3.533,3.95140207221874
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2022 Q3",2,3.419,3.48759449081089
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2022 Q4",3,2.907,3.43933360284552
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q1",4,4.025,3.28029744826167
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q2",5,2.948,3.11589401098961
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q3",6,3.293,3.02895583491822
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q4",7,2.107,2.92072869451821
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2024 Q1",8,4.338,2.78278883376927
+"Challenger, prior-quarter inputs","2022 Q1","2021 Q4","2024 Q2",9,4.153,2.68767498000638
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2022 Q2",1,3.533,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2022 Q3",2,3.419,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2022 Q4",3,2.907,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2023 Q1",4,4.025,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2023 Q2",5,2.948,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2023 Q3",6,3.293,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2023 Q4",7,2.107,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2024 Q1",8,4.338,4.709
+"Repeat last, origin inputs","2022 Q1","2022 Q1","2024 Q2",9,4.153,4.709
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2022 Q2",1,3.533,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2022 Q3",2,3.419,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2022 Q4",3,2.907,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q1",4,4.025,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q2",5,2.948,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q3",6,3.293,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2023 Q4",7,2.107,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2024 Q1",8,4.338,4.891
+"Repeat last, prior-quarter inputs","2022 Q1","2021 Q4","2024 Q2",9,4.153,4.891

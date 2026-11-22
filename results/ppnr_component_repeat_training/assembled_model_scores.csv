@@ -1,0 +1,631 @@
+"Scope","Strategy","Reference","Origins","Cells","Component","MAPE","MAE","Bias"
+"All 20, H1–9","Repeat last PPNR","Repeat last PPNR",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Repeat last PPNR","Repeat last PPNR",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Repeat last PPNR","Repeat last PPNR",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Repeat last PPNR","Repeat last PPNR",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Repeat last PPNR","Repeat last PPNR",20,180,"NII",16.6376313861945,0.36825,-0.28695
+"All 20, H1–9","Repeat last PPNR","Repeat last PPNR",20,180,"PPNR",28.6852161031218,1.01845555555556,-0.157466666666666
+"All 20, H1–9","Corrected OLS AR1","Corrected OLS AR1",20,180,"II",64.3183181142825,3.03882834380863,0.152748938010729
+"All 20, H1–9","Corrected OLS AR1","Corrected OLS AR1",20,180,"IE",265.051193767037,2.99500969450535,-0.0418177293211661
+"All 20, H1–9","Corrected OLS AR1","Corrected OLS AR1",20,180,"NIR",15.6245101303925,1.65585767071423,0.0296494215502005
+"All 20, H1–9","Corrected OLS AR1","Corrected OLS AR1",20,180,"NIE",11.1703848445799,1.04086117751183,-0.492322921670356
+"All 20, H1–9","Corrected OLS AR1","Corrected OLS AR1",20,180,"NII",23.1974230625304,0.471307711310448,0.194566667331894
+"All 20, H1–9","Corrected OLS AR1","Corrected OLS AR1",20,180,"PPNR",37.8951234713566,1.19390761891227,0.716539010552451
+"All 20, H1–9","Direct NII macro + compact","Direct NII macro + compact",20,180,"II",37.8815393453774,2.38935236105917,-1.5265956069767
+"All 20, H1–9","Direct NII macro + compact","Direct NII macro + compact",20,180,"IE",181.376493571365,2.43373616019541,-1.15821284992986
+"All 20, H1–9","Direct NII macro + compact","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Direct NII macro + compact","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Direct NII macro + compact","Direct NII macro + compact",20,180,"NII",20.469971010432,0.471097576362532,-0.368382757046838
+"All 20, H1–9","Direct NII macro + compact","Direct NII macro + compact",20,180,"PPNR",27.7663687455201,0.972552772480485,-0.216391561674095
+"All 20, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",20,180,"II",42.1058342386989,2.46570029475655,-1.16602229487721
+"All 20, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",20,180,"IE",209.145854721688,2.48419202151842,-0.816921651887535
+"All 20, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",20,180,"NIR",13.9875715103425,1.55477777777778,-0.931802777777778
+"All 20, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",20,180,"NIE",11.067979808391,1.03976111111111,-0.984511111111111
+"All 20, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",20,180,"NII",19.9506423841956,0.457332491081475,-0.349100642989677
+"All 20, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",20,180,"PPNR",24.6407620774396,0.900838406504674,-0.296392309656344
+"All 20, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",20,180,"IE",265.051193767037,2.99500969450535,-0.0418177293211661
+"All 20, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",20,180,"NIR",15.6245101303925,1.65585767071423,0.0296494215502005
+"All 20, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",20,180,"NIE",11.1703848445799,1.04086117751183,-0.492322921670356
+"All 20, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",20,180,"NII",75.1422540135251,1.46585668681776,-1.44930449290106
+"All 20, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",20,180,"PPNR",45.5279954181903,1.54913071213093,-0.9273321496805
+"All 20, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",20,180,"II",64.3183181142825,3.03882834380863,0.152748938010729
+"All 20, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",20,180,"NIR",15.6245101303925,1.65585767071423,0.0296494215502005
+"All 20, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",20,180,"NIE",11.1703848445799,1.04086117751183,-0.492322921670356
+"All 20, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",20,180,"NII",80.5033889064049,1.51451275620391,1.35692116023295
+"All 20, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",20,180,"PPNR",73.0968622453654,2.25123254752582,1.87889350345351
+"All 20, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",20,180,"II",64.3183181142825,3.03882834380863,0.152748938010729
+"All 20, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",20,180,"IE",265.051193767037,2.99500969450535,-0.0418177293211661
+"All 20, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",20,180,"NIE",11.1703848445799,1.04086117751183,-0.492322921670356
+"All 20, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",20,180,"NII",23.1974230625304,0.471307711310448,0.194566667331894
+"All 20, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",20,180,"PPNR",27.4268258703041,0.934573794344813,0.066011811224472
+"All 20, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",20,180,"II",64.3183181142825,3.03882834380863,0.152748938010729
+"All 20, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",20,180,"IE",265.051193767037,2.99500969450535,-0.0418177293211661
+"All 20, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",20,180,"NIR",15.6245101303925,1.65585767071423,0.0296494215502005
+"All 20, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",20,180,"NII",23.1974230625304,0.471307711310448,0.194566667331894
+"All 20, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",20,180,"PPNR",47.0152466822125,1.49657156176861,0.974577199993206
+"All 20, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",20,180,"NII",16.6376313861945,0.36825,-0.28695
+"All 20, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",20,180,"PPNR",28.6852161031218,1.01845555555556,-0.157466666666666
+"All 20, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",20,180,"II",64.3183181142825,3.03882834380863,0.152748938010729
+"All 20, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",20,180,"IE",265.051193767037,2.99500969450535,-0.0418177293211661
+"All 20, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",20,180,"NII",23.1974230625304,0.471307711310448,0.194566667331894
+"All 20, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",20,180,"PPNR",35.3620251948404,1.18027337548029,0.324050000665228
+"All 20, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",20,180,"IE",181.376493571365,2.43373616019541,-1.15821284992986
+"All 20, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",20,180,"NII",26.89211882248,0.611205512020167,-0.332909372292362
+"All 20, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",20,180,"PPNR",32.1590539937913,1.10923731237813,-0.180918176919619
+"All 20, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",20,180,"II",37.8815393453774,2.38935236105917,-1.5265956069767
+"All 20, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",20,180,"NII",21.1469376717077,0.456641021699071,-0.322423384754476
+"All 20, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",20,180,"PPNR",28.1802888037772,0.990637741598696,-0.170432189381733
+"All 20, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",20,180,"II",37.8815393453774,2.38935236105917,-1.5265956069767
+"All 20, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",20,180,"IE",181.376493571365,2.43373616019541,-1.15821284992986
+"All 20, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",20,180,"NII",20.469971010432,0.471097576362532,-0.368382757046838
+"All 20, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",20,180,"PPNR",24.901671156679,0.914097408270296,-0.388952147818126
+"All 20, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",20,180,"II",37.8815393453774,2.38935236105917,-1.5265956069767
+"All 20, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",20,180,"IE",181.376493571365,2.43373616019541,-1.15821284992986
+"All 20, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",20,180,"NII",20.469971010432,0.471097576362532,-0.368382757046838
+"All 20, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",20,180,"PPNR",30.8262426320606,1.05718559534295,-0.0663388375694735
+"All 20, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",20,180,"NII",16.6376313861945,0.36825,-0.28695
+"All 20, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",20,180,"PPNR",28.6852161031218,1.01845555555556,-0.157466666666666
+"All 20, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",20,180,"II",37.8815393453774,2.38935236105917,-1.5265956069767
+"All 20, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",20,180,"NII",21.1469376717077,0.456641021699071,-0.322423384754476
+"All 20, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",20,180,"PPNR",28.1802888037772,0.990637741598696,-0.170432189381733
+"All 20, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",20,180,"NII",16.6376313861945,0.36825,-0.28695
+"All 20, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",20,180,"PPNR",28.3526877723642,0.983616656844892,-0.134958804627257
+"All 20, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",20,180,"II",37.8815393453774,2.38935236105917,-1.5265956069767
+"All 20, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",20,180,"IE",181.376493571365,2.43373616019541,-1.15821284992986
+"All 20, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",20,180,"NIR",14.8375094430907,1.60287777777778,-0.620877777777778
+"All 20, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",20,180,"NIE",10.0777937569783,0.933361111111111,-0.750361111111111
+"All 20, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",20,180,"NII",20.469971010432,0.471097576362532,-0.368382757046838
+"All 20, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",20,180,"PPNR",26.1828433813612,0.935736529361459,-0.238899423713505
+"All 20, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",20,180,"NIR",14.5653842342304,1.56447645887582,-0.448317191633747
+"All 20, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",20,180,"NIE",10.0122940157658,0.924705206663812,-0.60030838700649
+"All 20, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",20,180,"NII",16.6376313861945,0.36825,-0.28695
+"All 20, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",20,180,"PPNR",28.3526877723642,0.983616656844892,-0.134958804627257
+"All 20, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",20,180,"II",39.8495343242325,2.45486666666667,-1.49112222222222
+"All 20, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",20,180,"IE",175.061320503761,2.50200555555556,-1.20417222222222
+"All 20, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",20,180,"NIR",16.7631330584437,1.81112324168129,-0.393354536096491
+"All 20, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",20,180,"NIE",11.0777575023936,1.03375331097101,-0.612124481458938
+"All 20, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",20,180,"NII",16.6376313861945,0.36825,-0.28695
+"All 20, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",20,180,"PPNR",32.0816701497978,1.12738434133143,-0.0681800546375523
+"All 20, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",20,180,"II",39.577042149279,2.43804315732745,-1.45659639461042
+"All 20, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",20,180,"IE",183.450226583585,2.43881887854182,-1.05761297600865
+"All 20, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",20,180,"NIR",14.7319032546885,1.59011103352007,-0.627587825853251
+"All 20, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",20,180,"NIE",10.1523347432753,0.941053904349602,-0.741919299942516
+"All 20, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",20,180,"NII",20.3503861280775,0.467894529712876,-0.398983418601765
+"All 20, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",20,180,"PPNR",25.6487206255989,0.921690019756893,-0.2846519445125
+"Early five, H1–9","Repeat last PPNR","Repeat last PPNR",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Repeat last PPNR","Repeat last PPNR",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Repeat last PPNR","Repeat last PPNR",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Repeat last PPNR","Repeat last PPNR",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Repeat last PPNR","Repeat last PPNR",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Repeat last PPNR","Repeat last PPNR",5,45,"PPNR",19.0266197814661,0.514066666666667,-0.00762222222222148
+"Early five, H1–9","Corrected OLS AR1","Corrected OLS AR1",5,45,"II",66.8532471579332,2.48759446652245,2.41383246554331
+"Early five, H1–9","Corrected OLS AR1","Corrected OLS AR1",5,45,"IE",136.113459556899,1.95921489599158,1.94929520753746
+"Early five, H1–9","Corrected OLS AR1","Corrected OLS AR1",5,45,"NIR",11.3567728673481,0.953864155079637,0.423016583302029
+"Early five, H1–9","Corrected OLS AR1","Corrected OLS AR1",5,45,"NIE",7.00271088043603,0.528358588990281,-0.249739765958562
+"Early five, H1–9","Corrected OLS AR1","Corrected OLS AR1",5,45,"NII",40.9930367496698,0.671553510324704,0.464537258005846
+"Early five, H1–9","Corrected OLS AR1","Corrected OLS AR1",5,45,"PPNR",47.3417349470226,1.22826052684327,1.13729360726644
+"Early five, H1–9","Direct NII macro + compact","Direct NII macro + compact",5,45,"II",27.8539470305869,1.24220807833897,-1.12942864272158
+"Early five, H1–9","Direct NII macro + compact","Direct NII macro + compact",5,45,"IE",50.381880462852,1.26637581665598,-1.14994606054548
+"Early five, H1–9","Direct NII macro + compact","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Direct NII macro + compact","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Direct NII macro + compact","Direct NII macro + compact",5,45,"NII",14.3123807777443,0.227190017010234,0.0205174178238942
+"Early five, H1–9","Direct NII macro + compact","Direct NII macro + compact",5,45,"PPNR",34.1868661751397,0.860270983487589,0.772857798564146
+"Early five, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",5,45,"II",22.8308797853858,0.95394675921619,-0.581529645700196
+"Early five, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",5,45,"IE",46.5664113090042,0.932133624111378,-0.61804639131636
+"Early five, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",5,45,"NIR",7.85226598356557,0.707922222222222,-0.399044444444444
+"Early five, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",5,45,"NIE",6.7570206106689,0.521994444444445,-0.444316666666667
+"Early five, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",5,45,"NII",14.5350955957199,0.229825966093984,0.036516745616164
+"Early five, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",5,45,"PPNR",15.7336726670536,0.410294909867774,0.0817889678383863
+"Early five, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,45,"IE",136.113459556899,1.95921489599158,1.94929520753746
+"Early five, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,45,"NIR",11.3567728673481,0.953864155079637,0.423016583302029
+"Early five, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,45,"NIE",7.00271088043603,0.528358588990281,-0.249739765958562
+"Early five, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,45,"NII",168.121580987711,2.87334541654759,-2.87300631864857
+"Early five, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,45,"PPNR",77.7196120847176,2.27287562240874,-2.20024996938798
+"Early five, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,45,"II",66.8532471579332,2.48759446652245,2.41383246554331
+"Early five, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,45,"NIR",11.3567728673481,0.953864155079637,0.423016583302029
+"Early five, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,45,"NIE",7.00271088043603,0.528358588990281,-0.249739765958562
+"Early five, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,45,"NII",194.786740362506,3.25949913220997,3.25949913220997
+"Early five, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,45,"PPNR",144.618395400248,3.94617612883679,3.93225548147057
+"Early five, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,45,"II",66.8532471579332,2.48759446652245,2.41383246554331
+"Early five, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,45,"IE",136.113459556899,1.95921489599158,1.94929520753746
+"Early five, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,45,"NIE",7.00271088043603,0.528358588990281,-0.249739765958562
+"Early five, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,45,"NII",40.9930367496698,0.671553510324704,0.464537258005846
+"Early five, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,45,"PPNR",30.1168638188244,0.775207841847298,0.538032579519964
+"Early five, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,45,"II",66.8532471579332,2.48759446652245,2.41383246554331
+"Early five, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,45,"IE",136.113459556899,1.95921489599158,1.94929520753746
+"Early five, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,45,"NIR",11.3567728673481,0.953864155079637,0.423016583302029
+"Early five, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,45,"NII",40.9930367496698,0.671553510324704,0.464537258005846
+"Early five, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,45,"PPNR",48.263250601592,1.26085498647342,1.13422050797454
+"Early five, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,45,"PPNR",19.0266197814661,0.514066666666667,-0.00762222222222148
+"Early five, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,45,"II",66.8532471579332,2.48759446652245,2.41383246554331
+"Early five, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,45,"IE",136.113459556899,1.95921489599158,1.94929520753746
+"Early five, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,45,"NII",40.9930367496698,0.671553510324704,0.464537258005846
+"Early five, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,45,"PPNR",32.691367344369,0.851929151620697,0.534959480228068
+"Early five, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",5,45,"IE",50.381880462852,1.26637581665598,-1.14994606054548
+"Early five, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",5,45,"NII",20.534074293126,0.3197891585262,0.226234949434368
+"Early five, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",5,45,"PPNR",41.162945322102,1.04904464574693,0.978575330174619
+"Early five, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,45,"II",27.8539470305869,1.24220807833897,-1.12942864272158
+"Early five, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,45,"NII",19.674062998874,0.348203995784509,-0.283761976054918
+"Early five, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,45,"PPNR",25.1538430239605,0.635034132814723,0.468578404685334
+"Early five, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,45,"II",27.8539470305869,1.24220807833897,-1.12942864272158
+"Early five, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,45,"IE",50.381880462852,1.26637581665598,-1.14994606054548
+"Early five, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,45,"NII",14.3123807777443,0.227190017010234,0.0205174178238942
+"Early five, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,45,"PPNR",19.9898223298228,0.532247642678055,0.0907926951291033
+"Early five, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,45,"II",27.8539470305869,1.24220807833897,-1.12942864272158
+"Early five, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,45,"IE",50.381880462852,1.26637581665598,-1.14994606054548
+"Early five, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,45,"NII",14.3123807777443,0.227190017010234,0.0205174178238942
+"Early five, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,45,"PPNR",34.2471933456658,0.863828833828583,0.773004743481159
+"Early five, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,45,"PPNR",19.0266197814661,0.514066666666667,-0.00762222222222148
+"Early five, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,45,"II",27.8539470305869,1.24220807833897,-1.12942864272158
+"Early five, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,45,"NII",19.674062998874,0.348203995784509,-0.283761976054918
+"Early five, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,45,"PPNR",25.1538430239605,0.635034132814723,0.468578404685334
+"Early five, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,45,"PPNR",31.3150268321714,0.789603907337122,0.674295936295808
+"Early five, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",5,45,"II",27.8539470305869,1.24220807833897,-1.12942864272158
+"Early five, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",5,45,"IE",50.381880462852,1.26637581665598,-1.14994606054548
+"Early five, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",5,45,"NII",14.3123807777443,0.227190017010234,0.0205174178238942
+"Early five, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",5,45,"PPNR",19.725947055166,0.521889174084154,0.0909396400461165
+"Early five, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",5,45,"NIR",10.9021586435325,0.908082951546925,0.505820658990598
+"Early five, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",5,45,"NIE",6.93690639626427,0.52368278140279,-0.246519721749653
+"Early five, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",5,45,"PPNR",31.3150268321714,0.789603907337122,0.674295936295808
+"Early five, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,45,"PPNR",19.0266197814661,0.514066666666667,-0.00762222222222148
+"Early five, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,45,"II",25.6278342082809,1.11508888888889,-0.923711111111111
+"Early five, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,45,"IE",47.8494623976641,1.05971111111111,-0.845666666666667
+"Early five, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,45,"NIR",9.90934647089108,0.863844444444444,-0.176244444444444
+"Early five, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,45,"NIE",6.63641387986581,0.503466666666667,-0.246666666666667
+"Early five, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,45,"NII",14.5001257669602,0.240533333333333,-0.0780444444444443
+"Early five, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,45,"PPNR",19.0266197814661,0.514066666666667,-0.00762222222222148
+"Late seven, H1–9","Repeat last PPNR","Repeat last PPNR",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Repeat last PPNR","Repeat last PPNR",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Repeat last PPNR","Repeat last PPNR",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Repeat last PPNR","Repeat last PPNR",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Repeat last PPNR","Repeat last PPNR",7,63,"NII",11.0714970458323,0.298349206349207,-0.26295238095238
+"Late seven, H1–9","Repeat last PPNR","Repeat last PPNR",7,63,"PPNR",34.1966879114868,1.10638095238095,0.750761904761906
+"Late seven, H1–9","Corrected OLS AR1","Corrected OLS AR1",7,63,"II",40.7759077312092,4.14738496418546,-3.89202059581905
+"Late seven, H1–9","Corrected OLS AR1","Corrected OLS AR1",7,63,"IE",69.5134924057724,4.3256997381554,-4.23835193335265
+"Late seven, H1–9","Corrected OLS AR1","Corrected OLS AR1",7,63,"NIR",17.5932338246613,1.90595841128824,1.44247455454214
+"Late seven, H1–9","Corrected OLS AR1","Corrected OLS AR1",7,63,"NIE",8.86165500400212,0.887434513879265,0.431324309772337
+"Late seven, H1–9","Corrected OLS AR1","Corrected OLS AR1",7,63,"NII",16.4486139188112,0.429156361907693,0.346331337533602
+"Late seven, H1–9","Corrected OLS AR1","Corrected OLS AR1",7,63,"PPNR",45.9043305841076,1.47723430062297,1.3574815823034
+"Late seven, H1–9","Direct NII macro + compact","Direct NII macro + compact",7,63,"II",44.7783282509174,4.65888013815473,-4.53538591304126
+"Late seven, H1–9","Direct NII macro + compact","Direct NII macro + compact",7,63,"IE",107.722337365545,4.33676279400526,-3.92416155429071
+"Late seven, H1–9","Direct NII macro + compact","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Direct NII macro + compact","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Direct NII macro + compact","Direct NII macro + compact",7,63,"NII",22.750404514823,0.611224358750545,-0.611224358750545
+"Late seven, H1–9","Direct NII macro + compact","Direct NII macro + compact",7,63,"PPNR",19.4765128269581,0.690435217547386,-0.0225819406044005
+"Late seven, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",7,63,"II",44.3482250294116,4.62919357461108,-4.49975370885036
+"Late seven, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",7,63,"IE",106.192606836136,4.31765655398485,-3.91650327726181
+"Late seven, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",7,63,"NIR",11.7179097399068,1.30618253968254,0.122111111111111
+"Late seven, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",7,63,"NIE",8.1198040139719,0.81993253968254,-0.743567460317461
+"Late seven, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",7,63,"NII",21.6808788305552,0.58325043158855,-0.58325043158855
+"Late seven, H1–9","Anchored NII + trailing four","Anchored NII + trailing four",7,63,"PPNR",26.3832927548731,0.882949851451344,0.282428139840022
+"Late seven, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,63,"IE",69.5134924057724,4.3256997381554,-4.23835193335265
+"Late seven, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,63,"NIR",17.5932338246613,1.90595841128824,1.44247455454214
+"Late seven, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,63,"NIE",8.86165500400212,0.887434513879265,0.431324309772337
+"Late seven, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,63,"NII",19.4353755715936,0.524093168533961,-0.51087028886957
+"Late seven, H1–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,63,"PPNR",27.9390988028961,0.915925421450437,0.500279955900231
+"Late seven, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,63,"II",40.7759077312092,4.14738496418546,-3.89202059581905
+"Late seven, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,63,"NIR",17.5932338246613,1.90595841128824,1.44247455454214
+"Late seven, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,63,"NIE",8.86165500400212,0.887434513879265,0.431324309772337
+"Late seven, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,63,"NII",24.3757656224406,0.634950845599369,0.594249245450792
+"Late seven, H1–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,63,"PPNR",53.3954677733746,1.72587304287341,1.60539949022059
+"Late seven, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,63,"II",40.7759077312092,4.14738496418546,-3.89202059581905
+"Late seven, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,63,"IE",69.5134924057724,4.3256997381554,-4.23835193335265
+"Late seven, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,63,"NIE",8.86165500400212,0.887434513879265,0.431324309772337
+"Late seven, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,63,"NII",16.4486139188112,0.429156361907693,0.346331337533602
+"Late seven, H1–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,63,"PPNR",27.1640608418022,0.902290809178789,0.529118138872376
+"Late seven, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,63,"II",40.7759077312092,4.14738496418546,-3.89202059581905
+"Late seven, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,63,"IE",69.5134924057724,4.3256997381554,-4.23835193335265
+"Late seven, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,63,"NIR",17.5932338246613,1.90595841128824,1.44247455454214
+"Late seven, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,63,"NII",16.4486139188112,0.429156361907693,0.346331337533602
+"Late seven, H1–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,63,"PPNR",69.0288956266312,2.22027188545486,2.18840906667891
+"Late seven, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,63,"NII",11.0714970458323,0.298349206349207,-0.26295238095238
+"Late seven, H1–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,63,"PPNR",34.1966879114868,1.10638095238095,0.750761904761906
+"Late seven, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,63,"II",40.7759077312092,4.14738496418546,-3.89202059581905
+"Late seven, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,63,"IE",69.5134924057724,4.3256997381554,-4.23835193335265
+"Late seven, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,63,"NII",16.4486139188112,0.429156361907693,0.346331337533602
+"Late seven, H1–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,63,"PPNR",48.1097706156337,1.55041600058789,1.36004562324789
+"Late seven, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,63,"IE",107.722337365545,4.33676279400526,-3.92416155429071
+"Late seven, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,63,"NII",30.8512414140473,0.825164156172142,-0.82506066793151
+"Late seven, H1–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,63,"PPNR",24.5496835426951,0.892564261196626,-0.236418249785366
+"Late seven, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,63,"II",44.7783282509174,4.65888013815473,-4.53538591304126
+"Late seven, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,63,"NII",10.6354243763724,0.286745099850957,-0.0491160717714147
+"Late seven, H1–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,63,"PPNR",25.2808260686912,0.809091489011474,0.53952634637473
+"Late seven, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,63,"II",44.7783282509174,4.65888013815473,-4.53538591304126
+"Late seven, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,63,"IE",107.722337365545,4.33676279400526,-3.92416155429071
+"Late seven, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,63,"NII",22.750404514823,0.611224358750545,-0.611224358750545
+"Late seven, H1–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,63,"PPNR",22.2462022281638,0.794200442904506,-0.0538739559230446
+"Late seven, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,63,"II",44.7783282509174,4.65888013815473,-4.53538591304126
+"Late seven, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,63,"IE",107.722337365545,4.33676279400526,-3.92416155429071
+"Late seven, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,63,"NII",22.750404514823,0.611224358750545,-0.611224358750545
+"Late seven, H1–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,63,"PPNR",27.1524211552847,0.885074833159355,0.433781942282385
+"Late seven, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,63,"NII",11.0714970458323,0.298349206349207,-0.26295238095238
+"Late seven, H1–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,63,"PPNR",34.1966879114868,1.10638095238095,0.750761904761906
+"Late seven, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,63,"II",44.7783282509174,4.65888013815473,-4.53538591304126
+"Late seven, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,63,"NII",10.6354243763724,0.286745099850957,-0.0491160717714147
+"Late seven, H1–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,63,"PPNR",25.2808260686912,0.809091489011474,0.53952634637473
+"Late seven, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,63,"NII",11.0714970458323,0.298349206349207,-0.26295238095238
+"Late seven, H1–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,63,"PPNR",23.6584995034259,0.782447952593912,0.325690037193764
+"Late seven, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,63,"II",44.7783282509174,4.65888013815473,-4.53538591304126
+"Late seven, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,63,"IE",107.722337365545,4.33676279400526,-3.92416155429071
+"Late seven, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,63,"NIR",12.7006934834206,1.39049206349206,0.614111111111111
+"Late seven, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,63,"NIE",6.68859141984935,0.673253968253968,-0.399603174603175
+"Late seven, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,63,"NII",22.750404514823,0.611224358750545,-0.611224358750545
+"Late seven, H1–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,63,"PPNR",26.8808243120328,0.882211943587038,0.402489926963741
+"Late seven, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,63,"NIR",11.960775479278,1.30614929646962,0.645403126429756
+"Late seven, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,63,"NIE",6.36207817890462,0.634811726341589,0.0567607082836109
+"Late seven, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,63,"NII",11.0714970458323,0.298349206349207,-0.26295238095238
+"Late seven, H1–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,63,"PPNR",23.6584995034259,0.782447952593912,0.325690037193764
+"Late seven, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,63,"II",46.1295231530102,4.76560317460317,-4.74922222222222
+"Late seven, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,63,"IE",70.0429081328767,4.53966666666667,-4.48626984126984
+"Late seven, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,63,"NIR",18.2024752415719,1.98547910321637,1.26417751591479
+"Late seven, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,63,"NIE",9.54563069246474,0.960088824996549,-0.00464137559696628
+"Late seven, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,63,"NII",11.0714970458323,0.298349206349207,-0.26295238095238
+"Late seven, H1–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,63,"PPNR",43.9008423305612,1.41760605459772,1.00586651055937
+"Late seven, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,63,"II",45.3509740817145,4.71753600506254,-4.65057700047421
+"Late seven, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,63,"IE",94.0112112180877,4.35913330377029,-4.0675291378025
+"Late seven, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,63,"NIR",12.3989615165572,1.35401565132718,0.594939545181189
+"Late seven, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,63,"NIE",6.90156566641238,0.695233377506801,-0.375483714121474
+"Late seven, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,63,"NII",21.6793677369264,0.58304786267171,-0.58304786267171
+"Late seven, H1–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,63,"PPNR",25.5209865471357,0.829907992956201,0.387375396630952
+"Late seven, H7–9","Repeat last PPNR","Repeat last PPNR",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Repeat last PPNR","Repeat last PPNR",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Repeat last PPNR","Repeat last PPNR",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Repeat last PPNR","Repeat last PPNR",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Repeat last PPNR","Repeat last PPNR",7,21,"NII",12.1094046225128,0.336666666666668,-0.291714285714284
+"Late seven, H7–9","Repeat last PPNR","Repeat last PPNR",7,21,"PPNR",46.6739032771898,1.29280952380953,1.2882380952381
+"Late seven, H7–9","Corrected OLS AR1","Corrected OLS AR1",7,21,"II",61.755374184796,7.59291256153189,-7.59291256153189
+"Late seven, H7–9","Corrected OLS AR1","Corrected OLS AR1",7,21,"IE",88.522986911084,8.22536451098343,-8.22536451098343
+"Late seven, H7–9","Corrected OLS AR1","Corrected OLS AR1",7,21,"NIR",19.9571029626351,2.1476800211492,2.1476800211492
+"Late seven, H7–9","Corrected OLS AR1","Corrected OLS AR1",7,21,"NIE",10.1586969087234,1.0398517399638,0.835888909762301
+"Late seven, H7–9","Corrected OLS AR1","Corrected OLS AR1",7,21,"NII",27.6968961734484,0.729025553413814,0.632451949451543
+"Late seven, H7–9","Corrected OLS AR1","Corrected OLS AR1",7,21,"PPNR",67.3365645481026,1.94424306083845,1.94424306083845
+"Late seven, H7–9","Direct NII macro + compact","Direct NII macro + compact",7,21,"II",68.871825536852,8.51819371233856,-8.51819371233856
+"Late seven, H7–9","Direct NII macro + compact","Direct NII macro + compact",7,21,"IE",81.8839505483804,7.88187213358889,-7.84319456185418
+"Late seven, H7–9","Direct NII macro + compact","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Direct NII macro + compact","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Direct NII macro + compact","Direct NII macro + compact",7,21,"NII",24.7122961254141,0.674999150484377,-0.674999150484377
+"Late seven, H7–9","Direct NII macro + compact","Direct NII macro + compact",7,21,"PPNR",22.1457282435828,0.621989617235937,0.225063946897403
+"Late seven, H7–9","Anchored NII + trailing four","Anchored NII + trailing four",7,21,"II",68.9616280757237,8.51097059865862,-8.51097059865862
+"Late seven, H7–9","Anchored NII + trailing four","Anchored NII + trailing four",7,21,"IE",82.1717558266097,7.89297768054132,-7.8582279865783
+"Late seven, H7–9","Anchored NII + trailing four","Anchored NII + trailing four",7,21,"NIR",8.23896677813078,0.886666666666667,0.444952380952381
+"Late seven, H7–9","Anchored NII + trailing four","Anchored NII + trailing four",7,21,"NIE",9.64460686103887,0.988154761904762,-0.986964285714286
+"Late seven, H7–9","Anchored NII + trailing four","Anchored NII + trailing four",7,21,"NII",23.8724632104671,0.652742612080322,-0.652742612080322
+"Late seven, H7–9","Anchored NII + trailing four","Anchored NII + trailing four",7,21,"PPNR",32.1800931389721,0.847229295752123,0.779174054586345
+"Late seven, H7–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,21,"IE",88.522986911084,8.22536451098343,-8.22536451098343
+"Late seven, H7–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,21,"NIR",19.9571029626351,2.1476800211492,2.1476800211492
+"Late seven, H7–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,21,"NIE",10.1586969087234,1.0398517399638,0.835888909762301
+"Late seven, H7–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,21,"NII",24.9154577697622,0.680730727111807,-0.680730727111807
+"Late seven, H7–9","Corrected OLS AR1 repeat II","Corrected OLS AR1",7,21,"PPNR",36.578409770745,1.04469101862761,0.631060384275097
+"Late seven, H7–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,21,"II",61.755374184796,7.59291256153189,-7.59291256153189
+"Late seven, H7–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,21,"NIR",19.9571029626351,2.1476800211492,2.1476800211492
+"Late seven, H7–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,21,"NIE",10.1586969087234,1.0398517399638,0.835888909762301
+"Late seven, H7–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,21,"NII",39.9749467613309,1.04203376798863,1.02146839084907
+"Late seven, H7–9","Corrected OLS AR1 repeat IE","Corrected OLS AR1",7,21,"PPNR",79.682011263796,2.33325950223597,2.33325950223597
+"Late seven, H7–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,21,"II",61.755374184796,7.59291256153189,-7.59291256153189
+"Late seven, H7–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,21,"IE",88.522986911084,8.22536451098343,-8.22536451098343
+"Late seven, H7–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,21,"NIE",10.1586969087234,1.0398517399638,0.835888909762301
+"Late seven, H7–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,21,"NII",27.6968961734484,0.729025553413814,0.632451949451543
+"Late seven, H7–9","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",7,21,"PPNR",32.0800136436202,0.87823692058552,0.733515420641624
+"Late seven, H7–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,21,"II",61.755374184796,7.59291256153189,-7.59291256153189
+"Late seven, H7–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,21,"IE",88.522986911084,8.22536451098343,-8.22536451098343
+"Late seven, H7–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,21,"NIR",19.9571029626351,2.1476800211492,2.1476800211492
+"Late seven, H7–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,21,"NII",27.6968961734484,0.729025553413814,0.632451949451543
+"Late seven, H7–9","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",7,21,"PPNR",114.517018034031,3.42313197060075,3.42313197060075
+"Late seven, H7–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,21,"NII",12.1094046225128,0.336666666666668,-0.291714285714284
+"Late seven, H7–9","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",7,21,"PPNR",46.6739032771898,1.29280952380953,1.2882380952381
+"Late seven, H7–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,21,"II",61.755374184796,7.59291256153189,-7.59291256153189
+"Late seven, H7–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,21,"IE",88.522986911084,8.22536451098343,-8.22536451098343
+"Late seven, H7–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,21,"NII",27.6968961734484,0.729025553413814,0.632451949451543
+"Late seven, H7–9","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",7,21,"PPNR",75.676868601554,2.21240433040392,2.21240433040392
+"Late seven, H7–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,21,"IE",81.8839505483804,7.88187213358889,-7.84319456185418
+"Late seven, H7–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,21,"NII",38.7182640588097,1.06321114096295,-1.06290067624106
+"Late seven, H7–9","Direct NII macro + compact repeat II","Direct NII macro + compact",7,21,"PPNR",27.9575566957853,0.828190599274597,-0.162837578859279
+"Late seven, H7–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,21,"II",68.871825536852,8.51819371233856,-8.51819371233856
+"Late seven, H7–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,21,"NII",10.7451329658563,0.295938630341502,0.0961872400423977
+"Late seven, H7–9","Direct NII macro + compact repeat IE","Direct NII macro + compact",7,21,"PPNR",39.4465830826553,1.12813062891937,0.996250337424178
+"Late seven, H7–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,21,"II",68.871825536852,8.51819371233856,-8.51819371233856
+"Late seven, H7–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,21,"IE",81.8839505483804,7.88187213358889,-7.84319456185418
+"Late seven, H7–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,21,"NII",24.7122961254141,0.674999150484377,-0.674999150484377
+"Late seven, H7–9","Direct NII macro + compact repeat NIR","Direct NII macro + compact",7,21,"PPNR",26.6376809788858,0.772550285998902,0.161385475991389
+"Late seven, H7–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,21,"II",68.871825536852,8.51819371233856,-8.51819371233856
+"Late seven, H7–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,21,"IE",81.8839505483804,7.88187213358889,-7.84319456185418
+"Late seven, H7–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,21,"NII",24.7122961254141,0.674999150484377,-0.674999150484377
+"Late seven, H7–9","Direct NII macro + compact repeat NIE","Direct NII macro + compact",7,21,"PPNR",37.2799931577864,1.00709477773882,0.968631701374018
+"Late seven, H7–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,21,"NII",12.1094046225128,0.336666666666668,-0.291714285714284
+"Late seven, H7–9","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",7,21,"PPNR",46.6739032771898,1.29280952380953,1.2882380952381
+"Late seven, H7–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,21,"II",68.871825536852,8.51819371233856,-8.51819371233856
+"Late seven, H7–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,21,"NII",10.7451329658563,0.295938630341502,0.0961872400423977
+"Late seven, H7–9","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",7,21,"PPNR",39.4465830826553,1.12813062891937,0.996250337424178
+"Late seven, H7–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,21,"NII",12.1094046225128,0.336666666666668,-0.291714285714284
+"Late seven, H7–9","Repeat both interest lines + compact non-interest","Direct NII macro + compact",7,21,"PPNR",27.8086975582886,0.742584436276457,0.608348811667496
+"Late seven, H7–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,21,"II",68.871825536852,8.51819371233856,-8.51819371233856
+"Late seven, H7–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,21,"IE",81.8839505483804,7.88187213358889,-7.84319456185418
+"Late seven, H7–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,21,"NIR",11.1499322782194,1.18952380952381,0.936952380952381
+"Late seven, H7–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,21,"NIE",6.95508075874702,0.711571428571429,-0.643
+"Late seven, H7–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,21,"NII",24.7122961254141,0.674999150484377,-0.674999150484377
+"Late seven, H7–9","Direct net interest early-fixed mix","Direct NII macro + compact",7,21,"PPNR",35.106009370155,0.935144978765,0.904953230468004
+"Late seven, H7–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,21,"NIR",10.6408303101694,1.1397519582558,1.0006308518584
+"Late seven, H7–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,21,"NIE",5.31840600333191,0.540670830446433,0.100567754476615
+"Late seven, H7–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,21,"NII",12.1094046225128,0.336666666666668,-0.291714285714284
+"Late seven, H7–9","Direct net interest late-selected in training mix","Direct NII macro + compact",7,21,"PPNR",27.8086975582886,0.742584436276457,0.608348811667496
+"Late seven, H7–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,21,"II",74.058039767397,8.90609523809524,-8.90609523809524
+"Late seven, H7–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,21,"IE",93.3399703769378,8.61438095238095,-8.61438095238095
+"Late seven, H7–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,21,"NIR",19.6365104147359,2.11942942434319,1.92923894815271
+"Late seven, H7–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,21,"NIE",11.5798053225121,1.18624044653632,0.131139915636501
+"Late seven, H7–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,21,"NII",12.1094046225128,0.336666666666668,-0.291714285714284
+"Late seven, H7–9","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",7,21,"PPNR",60.8345605138371,1.71803915328556,1.50638474680192
+"Late seven, H7–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,21,"II",70.758840528101,8.68397653518378,-8.68397653518378
+"Late seven, H7–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,21,"IE",85.391190608785,8.08043165445649,-8.04175408272177
+"Late seven, H7–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,21,"NIR",11.0775717197537,1.1826940607129,0.930122632141467
+"Late seven, H7–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,21,"NIE",7.25663358971515,0.743498683669182,-0.536608494668706
+"Late seven, H7–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,21,"NII",23.533246743874,0.642222452462006,-0.642222452462006
+"Late seven, H7–9","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",7,21,"PPNR",32.880798084342,0.867399965796978,0.824508674348166
+"Hike-era five, H1–4","Repeat last PPNR","Repeat last PPNR",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Repeat last PPNR","Repeat last PPNR",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Repeat last PPNR","Repeat last PPNR",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Repeat last PPNR","Repeat last PPNR",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Repeat last PPNR","Repeat last PPNR",5,20,"NII",7.5081078926566,0.196500000000001,0.113100000000001
+"Hike-era five, H1–4","Repeat last PPNR","Repeat last PPNR",5,20,"PPNR",22.8360959120423,0.684900000000002,0.0953000000000012
+"Hike-era five, H1–4","Corrected OLS AR1","Corrected OLS AR1",5,20,"II",25.8422839229993,3.07369764512852,-2.3264958720897
+"Hike-era five, H1–4","Corrected OLS AR1","Corrected OLS AR1",5,20,"IE",33.761589876401,3.05805171848704,-2.56847736411043
+"Hike-era five, H1–4","Corrected OLS AR1","Corrected OLS AR1",5,20,"NIR",8.17874471974098,0.929939563370069,-0.670016112060569
+"Hike-era five, H1–4","Corrected OLS AR1","Corrected OLS AR1",5,20,"NIE",3.86555181056454,0.401987503856597,-0.228581601194957
+"Hike-era five, H1–4","Corrected OLS AR1","Corrected OLS AR1",5,20,"NII",17.8674122071456,0.460152106995476,0.241981492020732
+"Hike-era five, H1–4","Corrected OLS AR1","Corrected OLS AR1",5,20,"PPNR",30.9425219654668,0.98517062135126,-0.19945301884488
+"Hike-era five, H1–4","Direct NII macro + compact","Direct NII macro + compact",5,20,"II",40.5087542293569,5.00798736445491,-5.00798736445491
+"Hike-era five, H1–4","Direct NII macro + compact","Direct NII macro + compact",5,20,"IE",49.9491119415124,4.81917855243473,-4.81917855243473
+"Hike-era five, H1–4","Direct NII macro + compact","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct NII macro + compact","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Direct NII macro + compact","Direct NII macro + compact",5,20,"NII",10.9358170028505,0.295128233420411,-0.188808812020177
+"Hike-era five, H1–4","Direct NII macro + compact","Direct NII macro + compact",5,20,"PPNR",20.3047428126617,0.693090096504054,-0.442398202340736
+"Hike-era five, H1–4","Anchored NII + trailing four","Anchored NII + trailing four",5,20,"II",37.788520319154,4.64712438176983,-4.64712438176983
+"Hike-era five, H1–4","Anchored NII + trailing four","Anchored NII + trailing four",5,20,"IE",46.6827674874803,4.47631107778284,-4.47631107778284
+"Hike-era five, H1–4","Anchored NII + trailing four","Anchored NII + trailing four",5,20,"NIR",6.25040481046532,0.695875,0.0199500000000004
+"Hike-era five, H1–4","Anchored NII + trailing four","Anchored NII + trailing four",5,20,"NIE",4.93990302005351,0.521875,-0.4848
+"Hike-era five, H1–4","Anchored NII + trailing four","Anchored NII + trailing four",5,20,"NII",10.9885763907593,0.295402713224357,-0.17081330398699
+"Hike-era five, H1–4","Anchored NII + trailing four","Anchored NII + trailing four",5,20,"PPNR",24.2795364991396,0.706105978839761,0.33393669601301
+"Hike-era five, H1–4","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,20,"IE",33.761589876401,3.05805171848704,-2.56847736411043
+"Hike-era five, H1–4","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,20,"NIR",8.17874471974098,0.929939563370069,-0.670016112060569
+"Hike-era five, H1–4","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,20,"NIE",3.86555181056454,0.401987503856597,-0.228581601194957
+"Hike-era five, H1–4","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,20,"NII",44.5241115739331,1.17252263588957,-1.17252263588957
+"Hike-era five, H1–4","Corrected OLS AR1 repeat II","Corrected OLS AR1",5,20,"PPNR",46.3516004388069,1.61421080665236,-1.61395714675518
+"Hike-era five, H1–4","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,20,"II",25.8422839229993,3.07369764512852,-2.3264958720897
+"Hike-era five, H1–4","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,20,"NIR",8.17874471974098,0.929939563370069,-0.670016112060569
+"Hike-era five, H1–4","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,20,"NIE",3.86555181056454,0.401987503856597,-0.228581601194957
+"Hike-era five, H1–4","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,20,"NII",59.7665813232056,1.5276041279103,1.5276041279103
+"Hike-era five, H1–4","Corrected OLS AR1 repeat IE","Corrected OLS AR1",5,20,"PPNR",49.8003241989637,1.43917005031614,1.08616961704469
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,20,"II",25.8422839229993,3.07369764512852,-2.3264958720897
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,20,"IE",33.761589876401,3.05805171848704,-2.56847736411043
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,20,"NIE",3.86555181056454,0.401987503856597,-0.228581601194957
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,20,"NII",17.8674122071456,0.460152106995476,0.241981492020732
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIR","Corrected OLS AR1",5,20,"PPNR",32.1690212387761,0.986063238139473,0.103963093215689
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,20,"II",25.8422839229993,3.07369764512852,-2.3264958720897
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,20,"IE",33.761589876401,3.05805171848704,-2.56847736411043
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,20,"NIR",8.17874471974098,0.929939563370069,-0.670016112060569
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,20,"NII",17.8674122071456,0.460152106995476,0.241981492020732
+"Hike-era five, H1–4","Corrected OLS AR1 repeat NIE","Corrected OLS AR1",5,20,"PPNR",29.2172288523987,0.924602866679107,-0.0792346200398368
+"Hike-era five, H1–4","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,20,"NII",7.5081078926566,0.196500000000001,0.113100000000001
+"Hike-era five, H1–4","Corrected OLS AR1 early-fixed gross mix","Corrected OLS AR1",5,20,"PPNR",22.8360959120423,0.684900000000002,0.0953000000000012
+"Hike-era five, H1–4","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,20,"II",25.8422839229993,3.07369764512852,-2.3264958720897
+"Hike-era five, H1–4","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,20,"IE",33.761589876401,3.05805171848704,-2.56847736411043
+"Hike-era five, H1–4","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,20,"NII",17.8674122071456,0.460152106995476,0.241981492020732
+"Hike-era five, H1–4","Corrected OLS AR1 late-selected in training gross mix","Corrected OLS AR1",5,20,"PPNR",31.5927509279923,0.959529310055775,0.224181492020732
+"Hike-era five, H1–4","Direct NII macro + compact repeat II","Direct NII macro + compact",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Direct NII macro + compact repeat II","Direct NII macro + compact",5,20,"IE",49.9491119415124,4.81917855243473,-4.81917855243473
+"Hike-era five, H1–4","Direct NII macro + compact repeat II","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct NII macro + compact repeat II","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Direct NII macro + compact repeat II","Direct NII macro + compact",5,20,"NII",43.7686727269705,1.12054164867059,1.07817855243473
+"Hike-era five, H1–4","Direct NII macro + compact repeat II","Direct NII macro + compact",5,20,"PPNR",35.7266089498512,0.976115436581642,0.824589162114175
+"Hike-era five, H1–4","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,20,"II",40.5087542293569,5.00798736445491,-5.00798736445491
+"Hike-era five, H1–4","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,20,"NII",43.8510689885155,1.15388736445491,-1.15388736445491
+"Hike-era five, H1–4","Direct NII macro + compact repeat IE","Direct NII macro + compact",5,20,"PPNR",42.1103741161644,1.4519412042563,-1.40747675477547
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,20,"II",40.5087542293569,5.00798736445491,-5.00798736445491
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,20,"IE",49.9491119415124,4.81917855243473,-4.81917855243473
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,20,"NII",10.9358170028505,0.295128233420411,-0.188808812020177
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIR","Direct NII macro + compact",5,20,"PPNR",26.7575794768424,0.88761114419827,-0.511177354472746
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,20,"II",40.5087542293569,5.00798736445491,-5.00798736445491
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,20,"IE",49.9491119415124,4.81917855243473,-4.81917855243473
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,20,"NII",10.9358170028505,0.295128233420411,-0.188808812020177
+"Hike-era five, H1–4","Direct NII macro + compact repeat NIE","Direct NII macro + compact",5,20,"PPNR",19.5764074033036,0.622182024211814,-0.137829659888168
+"Hike-era five, H1–4","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,20,"NII",7.5081078926566,0.196500000000001,0.113100000000001
+"Hike-era five, H1–4","Direct NII macro + compact early-fixed gross mix","Direct NII macro + compact",5,20,"PPNR",22.8360959120423,0.684900000000002,0.0953000000000012
+"Hike-era five, H1–4","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,20,"II",40.5087542293569,5.00798736445491,-5.00798736445491
+"Hike-era five, H1–4","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,20,"NII",43.8510689885155,1.15388736445491,-1.15388736445491
+"Hike-era five, H1–4","Direct NII macro + compact late-selected in training gross mix","Direct NII macro + compact",5,20,"PPNR",42.1103741161644,1.4519412042563,-1.40747675477547
+"Hike-era five, H1–4","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,20,"NII",7.5081078926566,0.196500000000001,0.113100000000001
+"Hike-era five, H1–4","Repeat both interest lines + compact non-interest","Direct NII macro + compact",5,20,"PPNR",20.4749538587831,0.668274300561935,-0.140489390320558
+"Hike-era five, H1–4","Direct net interest early-fixed mix","Direct NII macro + compact",5,20,"II",40.5087542293569,5.00798736445491,-5.00798736445491
+"Hike-era five, H1–4","Direct net interest early-fixed mix","Direct NII macro + compact",5,20,"IE",49.9491119415124,4.81917855243473,-4.81917855243473
+"Hike-era five, H1–4","Direct net interest early-fixed mix","Direct NII macro + compact",5,20,"NIR",7.14566290446768,0.8074,-0.3666
+"Hike-era five, H1–4","Direct net interest early-fixed mix","Direct NII macro + compact",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Direct net interest early-fixed mix","Direct NII macro + compact",5,20,"NII",10.9358170028505,0.295128233420411,-0.188808812020177
+"Hike-era five, H1–4","Direct net interest early-fixed mix","Direct NII macro + compact",5,20,"PPNR",22.2427507779778,0.700838926888647,-0.206608812020177
+"Hike-era five, H1–4","Direct net interest late-selected in training mix","Direct NII macro + compact",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Direct net interest late-selected in training mix","Direct NII macro + compact",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Direct net interest late-selected in training mix","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct net interest late-selected in training mix","Direct NII macro + compact",5,20,"NIE",3.27312181515822,0.338225984342642,-0.0442314575474313
+"Hike-era five, H1–4","Direct net interest late-selected in training mix","Direct NII macro + compact",5,20,"NII",7.5081078926566,0.196500000000001,0.113100000000001
+"Hike-era five, H1–4","Direct net interest late-selected in training mix","Direct NII macro + compact",5,20,"PPNR",20.4749538587831,0.668274300561935,-0.140489390320558
+"Hike-era five, H1–4","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,20,"II",30.8850080679155,3.741,-3.741
+"Hike-era five, H1–4","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,20,"IE",41.4889946050692,3.8541,-3.8541
+"Hike-era five, H1–4","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,20,"NIR",8.17874471974098,0.929939563370069,-0.670016112060569
+"Hike-era five, H1–4","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,20,"NIE",4.46756069571193,0.4663,-0.3488
+"Hike-era five, H1–4","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,20,"NII",7.5081078926566,0.196500000000001,0.113100000000001
+"Hike-era five, H1–4","Corrected OLS AR1 origin-selected mix","Corrected OLS AR1",5,20,"PPNR",21.0085356033613,0.688097144024728,-0.208116112060568
+"Hike-era five, H1–4","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,20,"II",33.3987028880677,4.02381572319856,-4.02381572319856
+"Hike-era five, H1–4","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,20,"IE",41.7610983973382,3.89868748007966,-3.89868748007966
+"Hike-era five, H1–4","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,20,"NIR",7.13552200961907,0.80092779338665,-0.29782084786799
+"Hike-era five, H1–4","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,20,"NIE",3.88227320475531,0.400572175507883,-0.114853347938543
+"Hike-era five, H1–4","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,20,"NII",11.6019087786818,0.309228243118899,-0.125128243118896
+"Hike-era five, H1–4","Direct NII macro + compact origin-selected mix","Direct NII macro + compact",5,20,"PPNR",19.0048796744124,0.635627296431853,-0.308095743048344

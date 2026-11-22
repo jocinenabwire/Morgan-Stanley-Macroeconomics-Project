@@ -1,0 +1,17 @@
+"Method","Side","Bucket","Nine_quarter_USD_bn"
+"Estimated bucket slopes","II","Reverse_repo",6.29995933779627
+"Estimated bucket slopes","II","Cash",0.783412258066674
+"Estimated bucket slopes","II","Trading_assets",1.26932138319349
+"Estimated bucket slopes","II","Other_income",7.18749481684849
+"Estimated bucket slopes","IE","Repo",3.45281692786387
+"Estimated bucket slopes","IE","Wholesale",9.4148713615503
+"Estimated bucket slopes","IE","Sub_debt",0
+"Estimated bucket slopes","IE","Deposits",3.5301382415627
+"Illustrative pass-through","II","Reverse_repo",5.4364275
+"Illustrative pass-through","II","Cash",1.501065
+"Illustrative pass-through","II","Trading_assets",1.898566875
+"Illustrative pass-through","II","Other_income",3.187074375
+"Illustrative pass-through","IE","Repo",1.8619875
+"Illustrative pass-through","IE","Wholesale",2.372034375
+"Illustrative pass-through","IE","Sub_debt",0
+"Illustrative pass-through","IE","Deposits",1.941474375

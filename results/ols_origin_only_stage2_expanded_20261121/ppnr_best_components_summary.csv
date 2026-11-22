@@ -1,0 +1,2 @@
+"Origins","Origin_Horizon_Forecasts","Mean_MAPE_pct","Mean_MAE_Billions","Maximum_Accounting_Reconciliation_Error","Selection_Scope","Holdout_Loaded"
+20,180,40.8818612391207,1.332446935507,0,"Four component champions selected separately on the same training rolling-origin results; this is not a joint PPNR model search.",FALSE

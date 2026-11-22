@@ -1,0 +1,13 @@
+"Scope","Component","Model","MAPE","MAE_USD_bn"
+"Later seven","COMP","Require improvement vs benchmark",8.4418619674459,0.508335726705416
+"Later seven","NIE","Require improvement vs benchmark",9.40970736761583,0.945612147465815
+"Later seven","NIR","Require improvement vs benchmark",12.0217733838625,1.36302730979622
+"Later seven","COMP","Select challenger",8.4418619674459,0.508335726705416
+"Later seven","NIE","Select challenger",9.40970736761583,0.945612147465815
+"Later seven","NIR","Select challenger",12.0217733838625,1.36302730979622
+"Later seven Q7–9","COMP","Require improvement vs benchmark",6.65061303364202,0.404472361638623
+"Later seven Q7–9","NIE","Require improvement vs benchmark",10.2510069346951,1.0431622642919
+"Later seven Q7–9","NIR","Require improvement vs benchmark",9.50531708326664,1.03139740528997
+"Later seven Q7–9","COMP","Select challenger",6.65061303364202,0.404472361638623
+"Later seven Q7–9","NIE","Select challenger",10.2510069346951,1.0431622642919
+"Later seven Q7–9","NIR","Select challenger",9.50531708326664,1.03139740528997

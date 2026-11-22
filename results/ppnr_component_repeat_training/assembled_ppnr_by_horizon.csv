@@ -1,0 +1,190 @@
+"Strategy","Lead","Origins","MAPE","MAE"
+"Anchored NII + trailing four",1,7,13.7705212127873,0.607225835534513
+"Corrected OLS AR1",1,7,15.2348735617763,0.63539945091285
+"Corrected OLS AR1 early-fixed gross mix",1,7,13.0772673315359,0.558857142857143
+"Corrected OLS AR1 late-selected in training gross mix",1,7,15.7830324420614,0.665513527595325
+"Corrected OLS AR1 origin-selected mix",1,7,13.7206906949537,0.582915293816768
+"Corrected OLS AR1 repeat IE",1,7,17.1005197014825,0.71055729436273
+"Corrected OLS AR1 repeat II",1,7,9.46760391951403,0.389882504779712
+"Corrected OLS AR1 repeat NIE",1,7,14.2338419132235,0.597970901948361
+"Corrected OLS AR1 repeat NIR",1,7,17.868489353436,0.752545682859789
+"Direct net interest early-fixed mix",1,7,12.8647930852694,0.566929514264864
+"Direct net interest late-selected in training mix",1,7,11.3617279450226,0.48963175686424
+"Direct NII macro + compact",1,7,12.1971614985231,0.547365134372992
+"Direct NII macro + compact early-fixed gross mix",1,7,13.0772673315359,0.558857142857143
+"Direct NII macro + compact late-selected in training gross mix",1,7,10.2806443829582,0.447553353914759
+"Direct NII macro + compact origin-selected mix",1,7,9.24123573756822,0.388028467558581
+"Direct NII macro + compact repeat IE",1,7,10.2806443829582,0.447553353914759
+"Direct NII macro + compact repeat II",1,7,13.1506276961567,0.583151240968082
+"Direct NII macro + compact repeat NIE",1,7,10.8501414631339,0.492669856612951
+"Direct NII macro + compact repeat NIR",1,7,17.6504759367886,0.778565584834581
+"Repeat both interest lines + compact non-interest",1,7,11.3617279450226,0.48963175686424
+"Repeat last PPNR",1,7,13.0772673315359,0.558857142857143
+"Anchored NII + trailing four",2,7,20.0448247995953,0.870166664762058
+"Corrected OLS AR1",2,7,23.059806989957,0.93407503743948
+"Corrected OLS AR1 early-fixed gross mix",2,7,18.4887163554937,0.757428571428572
+"Corrected OLS AR1 late-selected in training gross mix",2,7,21.17151331835,0.854213659531195
+"Corrected OLS AR1 origin-selected mix",2,7,21.9032645964436,0.88838069371738
+"Corrected OLS AR1 repeat IE",2,7,26.2513358705242,1.05813134310693
+"Corrected OLS AR1 repeat II",2,7,15.0462538637827,0.614419809253239
+"Corrected OLS AR1 repeat NIE",2,7,26.8029447514274,1.08607316010925
+"Corrected OLS AR1 repeat NIR",2,7,19.8991059207667,0.823058958959136
+"Direct net interest early-fixed mix",2,7,17.7504482801412,0.759036087153782
+"Direct net interest late-selected in training mix",2,7,17.3251092792639,0.717387667912424
+"Direct NII macro + compact",2,7,19.0694366322234,0.838423755066206
+"Direct NII macro + compact early-fixed gross mix",2,7,18.4887163554937,0.757428571428572
+"Direct NII macro + compact late-selected in training gross mix",2,7,14.4671437902801,0.598501575027281
+"Direct NII macro + compact origin-selected mix",2,7,17.2618201671554,0.737765768023809
+"Direct NII macro + compact repeat IE",2,7,14.4671437902801,0.598501575027281
+"Direct NII macro + compact repeat II",2,7,21.9274021212072,0.957309847951349
+"Direct NII macro + compact repeat NIE",2,7,18.0518977123593,0.766437635541496
+"Direct NII macro + compact repeat NIR",2,7,18.7679872000053,0.831022206678492
+"Repeat both interest lines + compact non-interest",2,7,17.3251092792639,0.717387667912424
+"Repeat last PPNR",2,7,18.4887163554937,0.757428571428572
+"Anchored NII + trailing four",3,7,26.5343147254949,1.02191113556475
+"Corrected OLS AR1",3,7,32.001342461168,1.14078847578592
+"Corrected OLS AR1 early-fixed gross mix",3,7,26.9771410305949,0.966285714285715
+"Corrected OLS AR1 late-selected in training gross mix",3,7,29.3020963091449,1.02170968978735
+"Corrected OLS AR1 origin-selected mix",3,7,35.5751046688456,1.28688741096595
+"Corrected OLS AR1 repeat IE",3,7,36.6049463084089,1.30502490376993
+"Corrected OLS AR1 repeat II",3,7,25.1776093483123,0.926791562066179
+"Corrected OLS AR1 repeat NIE",3,7,38.9958222471192,1.39785197495929
+"Corrected OLS AR1 repeat NIR",3,7,26.3578996364876,0.955220626081936
+"Direct net interest early-fixed mix",3,7,24.9011549472763,0.937473803150996
+"Direct net interest late-selected in training mix",3,7,23.1631047738447,0.851731817832335
+"Direct NII macro + compact",3,7,22.4657441542058,0.890348478126188
+"Direct NII macro + compact early-fixed gross mix",3,7,26.9771410305949,0.966285714285715
+"Direct NII macro + compact late-selected in training gross mix",3,7,18.0611389437512,0.639580480870688
+"Direct NII macro + compact origin-selected mix",3,7,23.8381552808381,0.889189386009996
+"Direct NII macro + compact repeat IE",3,7,18.0611389437512,0.639580480870688
+"Direct NII macro + compact repeat II",3,7,27.5677099842993,1.10249981508784
+"Direct NII macro + compact repeat NIE",3,7,24.4288609261947,0.925426889423053
+"Direct NII macro + compact repeat NIR",3,7,22.9380381752873,0.902395391854131
+"Repeat both interest lines + compact non-interest",3,7,23.1631047738447,0.851731817832335
+"Repeat last PPNR",3,7,26.9771410305949,0.966285714285715
+"Anchored NII + trailing four",4,7,24.5342049497061,0.944775908631546
+"Corrected OLS AR1",4,7,37.8703567893481,1.31912593809201
+"Corrected OLS AR1 early-fixed gross mix",4,7,29.9633281857331,1.09928571428571
+"Corrected OLS AR1 late-selected in training gross mix",4,7,35.4108761635168,1.26886742589088
+"Corrected OLS AR1 origin-selected mix",4,7,42.1064533707073,1.49532209283551
+"Corrected OLS AR1 repeat IE",4,7,43.2101373781514,1.5201940872214
+"Corrected OLS AR1 repeat II",4,7,29.2376074256114,1.04839002302819
+"Corrected OLS AR1 repeat NIE",4,7,50.2961336659675,1.75092455752747
+"Corrected OLS AR1 repeat NIR",4,7,22.9850992868974,0.837068806455427
+"Direct net interest early-fixed mix",4,7,22.0203371910831,0.821122795752809
+"Direct net interest late-selected in training mix",4,7,23.6115613004504,0.882259327626117
+"Direct NII macro + compact",4,7,18.7283988098134,0.744601956551143
+"Direct NII macro + compact early-fixed gross mix",4,7,29.9633281857331,1.09928571428571
+"Direct NII macro + compact late-selected in training gross mix",4,7,17.0866547753976,0.594596780396793
+"Direct NII macro + compact origin-selected mix",4,7,24.271660978193,0.911231040377928
+"Direct NII macro + compact repeat IE",4,7,17.0866547753976,0.594596780396793
+"Direct NII macro + compact repeat II",4,7,25.4462381310106,1.04493148594695
+"Direct NII macro + compact repeat NIE",4,7,24.4515182624962,0.911108115095681
+"Direct NII macro + compact repeat NIR",4,7,18.0950919624374,0.717296485368605
+"Repeat both interest lines + compact non-interest",4,7,23.6115613004504,0.882259327626117
+"Repeat last PPNR",4,7,29.9633281857331,1.09928571428571
+"Anchored NII + trailing four",5,7,28.5112313626841,1.02197094093051
+"Corrected OLS AR1",5,7,47.3711606023078,1.62288551118735
+"Corrected OLS AR1 early-fixed gross mix",5,7,38.2518867820616,1.31928571428571
+"Corrected OLS AR1 late-selected in training gross mix",5,7,47.4309254221291,1.61907254387629
+"Corrected OLS AR1 origin-selected mix",5,7,49.0272124771578,1.6927346646397
+"Corrected OLS AR1 repeat IE",5,7,54.3165821239429,1.85905219168822
+"Corrected OLS AR1 repeat II",5,7,31.5025021213221,1.09897770224086
+"Corrected OLS AR1 repeat NIE",5,7,65.4591539187523,2.21835720126638
+"Corrected OLS AR1 repeat NIR",5,7,29.3429321056846,1.02360085379726
+"Direct net interest early-fixed mix",5,7,29.1614253962251,1.0291404473639
+"Direct net interest late-selected in training mix",5,7,28.2317344815645,1.01116710855128
+"Direct NII macro + compact",5,7,19.141273095728,0.721021841629465
+"Direct NII macro + compact early-fixed gross mix",5,7,38.2518867820616,1.31928571428571
+"Direct NII macro + compact late-selected in training gross mix",5,7,22.4682499642446,0.749503257769446
+"Direct NII macro + compact origin-selected mix",5,7,27.4029665798024,0.95859067022483
+"Direct NII macro + compact repeat IE",5,7,22.4682499642446,0.749503257769446
+"Direct NII macro + compact repeat II",5,7,24.904757613048,0.982685692411299
+"Direct NII macro + compact repeat NIE",5,7,28.3173812507918,0.988590658611328
+"Direct NII macro + compact repeat NIR",5,7,22.2667785050117,0.839574790993077
+"Repeat both interest lines + compact non-interest",5,7,28.2317344815645,1.01116710855128
+"Repeat last PPNR",5,7,38.2518867820616,1.31928571428571
+"Anchored NII + trailing four",6,7,27.5142583266735,0.938810290382356
+"Corrected OLS AR1",6,7,55.5917412081034,1.81010510967376
+"Corrected OLS AR1 early-fixed gross mix",6,7,40.9901416863922,1.37785714285714
+"Corrected OLS AR1 late-selected in training gross mix",6,7,56.8588860808387,1.88715416739815
+"Corrected OLS AR1 origin-selected mix",6,7,50.2711736254313,1.65809687554752
+"Corrected OLS AR1 repeat IE",6,7,64.0296547864731,2.0801190590036
+"Corrected OLS AR1 repeat II",6,7,31.2850832352871,1.03079413580291
+"Corrected OLS AR1 repeat NIE",6,7,81.9211100410966,2.66187326148075
+"Corrected OLS AR1 repeat NIR",6,7,31.7829803420867,1.09441159269899
+"Direct net interest early-fixed mix",6,7,29.9112317978355,1.02076990830199
+"Direct net interest late-selected in training mix",6,7,25.8071650758211,0.86210058572944
+"Direct NII macro + compact",6,7,17.2494165213803,0.606186940472671
+"Direct NII macro + compact early-fixed gross mix",6,7,40.9901416863922,1.37785714285714
+"Direct NII macro + compact late-selected in training gross mix",6,7,26.823853513623,0.867696066366198
+"Direct NII macro + compact origin-selected mix",6,7,29.0306459276376,0.982166707019734
+"Direct NII macro + compact repeat IE",6,7,26.823853513623,0.867696066366198
+"Direct NII macro + compact repeat II",6,7,24.0777462511785,0.877928470580324
+"Direct NII macro + compact repeat NIE",6,7,26.4320113092268,0.860156009933221
+"Direct NII macro + compact repeat NIR",6,7,20.5844053372868,0.761298668414959
+"Repeat both interest lines + compact non-interest",6,7,25.8071650758211,0.86210058572944
+"Repeat last PPNR",6,7,40.9901416863922,1.37785714285714
+"Anchored NII + trailing four",7,7,36.8696488218993,0.989551676718392
+"Corrected OLS AR1",7,7,68.8415169375375,2.05894210209673
+"Corrected OLS AR1 early-fixed gross mix",7,7,50.963615210042,1.41357142857143
+"Corrected OLS AR1 late-selected in training gross mix",7,7,75.4773143466797,2.19363605685661
+"Corrected OLS AR1 origin-selected mix",7,7,59.0253106884802,1.67346737021413
+"Corrected OLS AR1 repeat IE",7,7,80.8866126977022,2.40569656985979
+"Corrected OLS AR1 repeat II",7,7,32.7315753431646,0.947980993223339
+"Corrected OLS AR1 repeat NIE",7,7,108.033781892568,3.27828957871295
+"Corrected OLS AR1 repeat NIR",7,7,40.7183987304336,1.14564991258611
+"Direct net interest early-fixed mix",7,7,40.6290615961324,1.1088300989486
+"Direct net interest late-selected in training mix",7,7,31.0372803852708,0.826703526296031
+"Direct NII macro + compact",7,7,24.7193707919462,0.683632118501741
+"Direct NII macro + compact early-fixed gross mix",7,7,50.963615210042,1.41357142857143
+"Direct NII macro + compact late-selected in training gross mix",7,7,40.2017980105696,1.15216358079568
+"Direct NII macro + compact origin-selected mix",7,7,36.7236191711821,0.995030326962702
+"Direct NII macro + compact repeat IE",7,7,40.2017980105696,1.15216358079568
+"Direct NII macro + compact repeat II",7,7,32.4505520334004,0.945199546122683
+"Direct NII macro + compact repeat NIE",7,7,39.2838295841121,1.07234193449066
+"Direct NII macro + compact repeat NIR",7,7,32.1836925587245,0.941820965325056
+"Repeat both interest lines + compact non-interest",7,7,31.0372803852708,0.826703526296031
+"Repeat last PPNR",7,7,50.963615210042,1.41357142857143
+"Anchored NII + trailing four",8,7,31.5016104692049,0.818010844447438
+"Corrected OLS AR1",8,7,71.112862993184,1.94388935967654
+"Corrected OLS AR1 early-fixed gross mix",8,7,46.1837627655906,1.28485714285714
+"Corrected OLS AR1 late-selected in training gross mix",8,7,76.0375015162526,2.20576283294127
+"Corrected OLS AR1 origin-selected mix",8,7,64.9193533942321,1.76261778511694
+"Corrected OLS AR1 repeat IE",8,7,83.5287237786552,2.33352273413114
+"Corrected OLS AR1 repeat II",8,7,43.5503038055958,1.23678732989377
+"Corrected OLS AR1 repeat NIE",8,7,118.182965113753,3.41617019768346
+"Corrected OLS AR1 repeat NIR",8,7,31.6126504572579,0.840647871684428
+"Direct net interest early-fixed mix",8,7,33.9719998279172,0.90226119816172
+"Direct net interest late-selected in training mix",8,7,27.7891529964236,0.72672101250583
+"Direct NII macro + compact",8,7,20.5771701468576,0.549619440748638
+"Direct NII macro + compact early-fixed gross mix",8,7,46.1837627655906,1.28485714285714
+"Direct NII macro + compact late-selected in training gross mix",8,7,41.365323639578,1.18392833215138
+"Direct NII macro + compact origin-selected mix",8,7,34.4147673868745,0.902502627854905
+"Direct NII macro + compact repeat IE",8,7,41.365323639578,1.18392833215138
+"Direct NII macro + compact repeat II",8,7,27.7548047580025,0.790938725952048
+"Direct NII macro + compact repeat NIE",8,7,36.315951130021,0.964883250210693
+"Direct NII macro + compact repeat NIR",8,7,24.2023846884163,0.67420867143465
+"Repeat both interest lines + compact non-interest",8,7,27.7891529964236,0.72672101250583
+"Repeat last PPNR",8,7,46.1837627655906,1.28485714285714
+"Anchored NII + trailing four",9,7,28.169020125812,0.734125366090541
+"Corrected OLS AR1",9,7,62.0553137135863,1.82989772074207
+"Corrected OLS AR1 early-fixed gross mix",9,7,42.8743318559369,1.18
+"Corrected OLS AR1 late-selected in training gross mix",9,7,75.5157899417299,2.2378141014139
+"Corrected OLS AR1 origin-selected mix",9,7,58.5590174587991,1.71803230452562
+"Corrected OLS AR1 repeat IE",9,7,74.6306973150305,2.26055920271698
+"Corrected OLS AR1 repeat II",9,7,33.4533501634745,0.949304732765725
+"Corrected OLS AR1 repeat NIE",9,7,117.334307095774,3.57493613540584
+"Corrected OLS AR1 repeat NIR",9,7,23.908991743169,0.648412977486017
+"Direct net interest early-fixed mix",9,7,30.7169666864154,0.794343639184683
+"Direct net interest late-selected in training mix",9,7,24.5996592931713,0.67432877002751
+"Direct NII macro + compact",9,7,21.1406437919447,0.632717292457433
+"Direct NII macro + compact early-fixed gross mix",9,7,42.8743318559369,1.18
+"Direct NII macro + compact late-selected in training gross mix",9,7,36.7726275978185,1.04829997381104
+"Direct NII macro + compact origin-selected mix",9,7,27.5040076949694,0.704666942573326
+"Direct NII macro + compact repeat IE",9,7,36.7726275978185,1.04829997381104
+"Direct NII macro + compact repeat II",9,7,23.6673132959529,0.748433525749061
+"Direct NII macro + compact repeat NIE",9,7,36.2401987592261,0.984059148515109
+"Direct NII macro + compact repeat NIR",9,7,23.5269656895165,0.701621221236999
+"Repeat both interest lines + compact non-interest",9,7,24.5996592931713,0.67432877002751
+"Repeat last PPNR",9,7,42.8743318559369,1.18

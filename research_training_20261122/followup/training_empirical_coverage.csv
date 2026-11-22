@@ -1,0 +1,25 @@
+"Model","Nominal","Type","Origins","Observations","Coverage","Mean_half_width_USD_bn"
+"Direct operating margin",0.8,"Cumulative 9Q",7,7,0.428571428571429,5.49480448837137
+"Direct operating margin",0.9,"Cumulative 9Q",3,3,1,6.91531541231303
+"Equal cost and operating-margin forecasts",0.8,"Cumulative 9Q",7,7,0.714285714285714,5.70437141591097
+"Equal cost and operating-margin forecasts",0.9,"Cumulative 9Q",3,3,1,7.95151445900592
+"GDP-gap revenue average",0.8,"Cumulative 9Q",7,7,0.428571428571429,6.34501747099128
+"GDP-gap revenue average",0.9,"Cumulative 9Q",3,3,1,9.09213817009385
+"GDP, credit and labor vintages",0.8,"Cumulative 9Q",7,7,0.714285714285714,5.55833982987012
+"GDP, credit and labor vintages",0.9,"Cumulative 9Q",3,3,1,8.06954628771229
+"Operating-cost bridge",0.8,"Cumulative 9Q",7,7,0.714285714285714,5.91393834345058
+"Operating-cost bridge",0.9,"Cumulative 9Q",3,3,1,8.98771350569882
+"Repeat last PPNR",0.8,"Cumulative 9Q",7,7,0.571428571428571,10.6315714285714
+"Repeat last PPNR",0.9,"Cumulative 9Q",3,3,1,14.4646666666667
+"Direct operating margin",0.8,"Quarterly",7,63,0.714285714285714,1.16628263697858
+"Direct operating margin",0.9,"Quarterly",3,27,1,1.43772694090361
+"Equal cost and operating-margin forecasts",0.8,"Quarterly",7,63,0.666666666666667,1.1468632337568
+"Equal cost and operating-margin forecasts",0.9,"Quarterly",3,27,1,1.46220045677568
+"GDP-gap revenue average",0.8,"Quarterly",7,63,0.666666666666667,1.16423931554198
+"GDP-gap revenue average",0.9,"Quarterly",3,27,1,1.55760300338259
+"GDP, credit and labor vintages",0.8,"Quarterly",7,63,0.682539682539683,1.14112397826727
+"GDP, credit and labor vintages",0.9,"Quarterly",3,27,0.962962962962963,1.41041577175953
+"Operating-cost bridge",0.8,"Quarterly",7,63,0.698412698412698,1.14499557755719
+"Operating-cost bridge",0.9,"Quarterly",3,27,1,1.50703686233045
+"Repeat last PPNR",0.8,"Quarterly",7,63,0.666666666666667,1.47861904761905
+"Repeat last PPNR",0.9,"Quarterly",3,27,0.777777777777778,2.04396296296296

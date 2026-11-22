@@ -1,0 +1,9 @@
+Source,Variable,Reason
+Morgan_Stanley_Y9C_Balance_Sheet,Held-to-maturity securities,38 usable quarters are insufficient for one W32/H9 rolling forecast (at least 41 are required).
+Morgan_Stanley_Y9C_Outcomes,Total interest income,Excluded as a future predictor to prevent leakage; the selected target's own transformed lag is the optional AR term.
+Morgan_Stanley_Y9C_Outcomes,Total interest expense,Excluded as a future predictor to prevent leakage; the selected target's own transformed lag is the optional AR term.
+Morgan_Stanley_Y9C_Outcomes,Total noninterest income,Excluded as a future predictor to prevent leakage; the selected target's own transformed lag is the optional AR term.
+Morgan_Stanley_Y9C_Outcomes,Total noninterest expense,Excluded as a future predictor to prevent leakage; the selected target's own transformed lag is the optional AR term.
+Morgan_Stanley_Y9C_Outcomes,Net interest income,Excluded as a future predictor to prevent leakage; the selected target's own transformed lag is the optional AR term.
+Morgan_Stanley_Y9C_Outcomes,PPNR,Excluded as a future predictor to prevent leakage; the selected target's own transformed lag is the optional AR term.
+selection_data.csv / selection_expense.csv,"Legacy macro, balance-sheet, interaction and outcome columns",Not loaded as independent values. Current Fed/Y-9C series and the six historical interactions are rebuilt above; overlapping legacy macro values differ from the current source vintage.

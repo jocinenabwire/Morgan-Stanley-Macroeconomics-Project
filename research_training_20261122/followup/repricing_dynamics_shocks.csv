@@ -1,0 +1,17 @@
+"Model","Shock_bp","First_four_quarters_bn","Nine_quarters_bn"
+"Damped margin",-200,-0.00120861025892305,-0.00263225666309674
+"Delayed rate changes",-200,0.12110831931283,0.306302217025713
+"Separate rising and falling slopes",-200,0.0846666797167241,0.184392349849032
+"Damped margin",-100,-0.000604305129461746,-0.00131612833154859
+"Delayed rate changes",-100,0.060554159656415,0.153151108512856
+"Separate rising and falling slopes",-100,0.0423333398583621,0.0921961749245161
+"Damped margin",100,0.000604305129461746,0.00131612833154904
+"Delayed rate changes",100,-0.0605541596564145,-0.153151108512856
+"Separate rising and falling slopes",100,0.0192639893315421,0.0419543115685466
+"Damped margin",200,0.00120861025892305,0.00263225666309808
+"Delayed rate changes",200,-0.12110831931283,-0.306302217025713
+"Separate rising and falling slopes",200,0.045372126350852,0.0988142327474342
+"Reported Wealth Management sensitivity",-200,-1.048,NA
+"Reported Wealth Management sensitivity",-100,-0.494,NA
+"Reported Wealth Management sensitivity",100,0.462,NA
+"Reported Wealth Management sensitivity",200,0.869,NA

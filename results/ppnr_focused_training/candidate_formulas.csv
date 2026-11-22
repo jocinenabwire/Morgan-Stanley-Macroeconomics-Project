@@ -1,0 +1,36 @@
+"Model","Target","Response","Predictors","Predictor_Lag"
+"IE_AR_log","IE","LogLevel","Lag",0
+"IE_AR_level","IE","Level","Lag",0
+"IE_rate","IE","Level","Lag + Rate_3M",0
+"IE_funding_exposure","IE","Level","Lag + Funding_Exposure",0
+"IE_borrowing_exposure","IE","Level","Lag + Borrowing_Exposure",0
+"IE_funding_and_rate","IE","Level","Lag + Rate_3M + Funding_Balance",0
+"IE_funding_and_BBB","IE","Level","Lag + BBB + Funding_Exposure",0
+"IE_rate_deposits","IE","LogLevel","Lag + Rate_3M + Interest_Bearing_Deposits",0
+"IE_change_rate","IE","Difference","Lag + Change_3M",0
+"IE_change_exposure","IE","Difference","Lag + Change_Funding_Exposure",0
+"IE_funding_no_lag","IE","Level","Funding_Exposure",0
+"II_AR_log","II","LogLevel","Lag",0
+"II_AR_level","II","Level","Lag",0
+"II_rate_lagged","II","Level","Lag + Rate_3M",1
+"II_lending_exposure","II","Level","Lag + Lending_Exposure",0
+"II_lending_and_rate","II","Level","Lag + Rate_3M + Lending_Balance",0
+"II_lending_and_rate_lagged","II","Level","Lag + Rate_3M + Lending_Balance",1
+"II_liquid_and_rate","II","LogLevel","Lag + Rate_3M + Liquid_Balance",0
+"II_change_rate","II","Difference","Lag + Change_3M",0
+"II_change_exposure","II","Difference","Lag + Change_Lending_Exposure",0
+"II_lending_no_lag","II","Level","Lending_Exposure",0
+"NIR_AR_level","NIR","Level","Lag",0
+"NIR_AR_log","NIR","LogLevel","Lag",0
+"NIR_equities","NIR","LogLevel","Lag + Growth_Equities",0
+"NIR_volatility","NIR","LogLevel","Lag + VIX",1
+"NIR_activity","NIR","Level","Lag + Real_GDP_Growth",1
+"NIR_equities_and_GDP","NIR","LogLevel","Lag + Growth_Equities + Real_GDP_Growth",1
+"NIR_equities_change","NIR","Difference","Lag + Growth_Equities",0
+"NIR_volatility_change","NIR","Difference","Lag + Change_VIX",1
+"NIE_AR_level","NIE","Level","Lag",0
+"NIE_AR_log","NIE","LogLevel","Lag",0
+"NIE_assets","NIE","LogLevel","Lag + Assets",1
+"NIE_activity","NIE","Level","Lag + Real_GDP_Growth",1
+"NIE_change_assets","NIE","Difference","Lag + Asset_Growth",1
+"NIE_change_trading","NIE","Difference","Lag + Change_Trading_Assets",1

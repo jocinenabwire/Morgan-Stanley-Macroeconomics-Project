@@ -1,0 +1,214 @@
+Source,Variable,Form,N,Start,End,ADF_Lags,ADF_Statistic,ADF_5pct_Critical,ADF_Rejects_Unit_Root,KPSS_p_value,KPSS_Rejects_Stationarity,Status
+Fed_Historic_Domestic_Actual,Real GDP growth,Level,62,2009 Q1,2024 Q2,4,-7.439445729087402,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Real GDP growth,First_Difference,61,2009 Q2,2024 Q2,4,-7.528874893238683,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Real GDP growth,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Fed_Historic_Domestic_Actual,Nominal GDP growth,Level,62,2009 Q1,2024 Q2,4,-5.774688258686606,-2.89,TRUE,0.06227211180616837,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Nominal GDP growth,First_Difference,61,2009 Q2,2024 Q2,4,-6.984753880993243,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Nominal GDP growth,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Fed_Historic_Domestic_Actual,Real disposable income growth,Level,62,2009 Q1,2024 Q2,4,-4.098681877591286,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Real disposable income growth,First_Difference,61,2009 Q2,2024 Q2,4,-15.375826733105082,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Real disposable income growth,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Fed_Historic_Domestic_Actual,Nominal disposable income growth,Level,62,2009 Q1,2024 Q2,4,-4.370792449908642,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Nominal disposable income growth,First_Difference,61,2009 Q2,2024 Q2,4,-6.627354340283031,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Nominal disposable income growth,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Fed_Historic_Domestic_Actual,Unemployment rate,Level,62,2009 Q1,2024 Q2,4,-2.31694369984525,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,Unemployment rate,First_Difference,61,2009 Q2,2024 Q2,4,-6.952031693130844,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Unemployment rate,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-6.238701996002939,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,CPI inflation rate,Level,62,2009 Q1,2024 Q2,4,-2.759928596276253,-2.89,FALSE,0.030025811371729712,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,CPI inflation rate,First_Difference,61,2009 Q2,2024 Q2,4,-7.330480620084318,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,CPI inflation rate,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Fed_Historic_Domestic_Actual,3-month Treasury rate,Level,62,2009 Q1,2024 Q2,4,-1.8992304306702885,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,3-month Treasury rate,First_Difference,61,2009 Q2,2024 Q2,4,-3.074930159387084,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,3-month Treasury rate,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Fed_Historic_Domestic_Actual,5-year Treasury yield,Level,62,2009 Q1,2024 Q2,4,-1.8251079122284801,-2.89,FALSE,0.0743334928351756,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,5-year Treasury yield,First_Difference,61,2009 Q2,2024 Q2,4,-2.8716769333750576,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,5-year Treasury yield,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-4.67261153826681,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,10-year Treasury yield,Level,62,2009 Q1,2024 Q2,4,-1.8957715266259303,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,10-year Treasury yield,First_Difference,61,2009 Q2,2024 Q2,4,-4.838847316434562,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,10-year Treasury yield,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-5.527766314258619,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,BBB corporate yield,Level,62,2009 Q1,2024 Q2,4,-2.107706951289174,-2.89,FALSE,0.09685801822726617,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,BBB corporate yield,First_Difference,61,2009 Q2,2024 Q2,4,-4.356976069676845,-2.89,TRUE,0.047726190921437386,TRUE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,BBB corporate yield,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-4.520879446910399,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Mortgage rate,Level,62,2009 Q1,2024 Q2,4,-0.890259037481141,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,Mortgage rate,First_Difference,61,2009 Q2,2024 Q2,4,-3.8854038324115985,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Mortgage rate,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-3.962580888221921,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Prime rate,Level,62,2009 Q1,2024 Q2,4,-1.7978896258180526,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,Prime rate,First_Difference,61,2009 Q2,2024 Q2,4,-3.4666931379853736,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Prime rate,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-3.1631765240698155,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Dow Jones Total Stock Market Index (Level),Level,62,2009 Q1,2024 Q2,4,0.3928489664729717,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,Dow Jones Total Stock Market Index (Level),First_Difference,61,2009 Q2,2024 Q2,4,-5.0180794253586685,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Dow Jones Total Stock Market Index (Level),Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-6.131358591175715,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,House Price Index (Level),Level,62,2009 Q1,2024 Q2,4,0.24421936851703557,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,House Price Index (Level),First_Difference,61,2009 Q2,2024 Q2,4,-2.580085737363683,-2.89,FALSE,0.015017419784731015,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,House Price Index (Level),Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-2.4097301336425567,-2.89,FALSE,0.056339026358844996,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,Commercial Real Estate Price Index (Level),Level,62,2009 Q1,2024 Q2,4,-1.6680266881349035,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Fed_Historic_Domestic_Actual,Commercial Real Estate Price Index (Level),First_Difference,61,2009 Q2,2024 Q2,4,-2.672624469707761,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Fed_Historic_Domestic_Actual,Commercial Real Estate Price Index (Level),Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-2.9029835579108902,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Market Volatility Index (Level),Level,62,2009 Q1,2024 Q2,4,-3.897898489759129,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Market Volatility Index (Level),First_Difference,61,2009 Q2,2024 Q2,4,-6.099295033832382,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Fed_Historic_Domestic_Actual,Market Volatility Index (Level),Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-5.659122371633296,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing balances US,Level,62,2009 Q1,2024 Q2,4,-2.38832715553911,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing balances US,First_Difference,61,2009 Q2,2024 Q2,4,-7.642289657460922,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing balances US,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-6.912001223343953,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing balances foreign,Level,62,2009 Q1,2024 Q2,4,-1.229958751245073,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing balances foreign,First_Difference,61,2009 Q2,2024 Q2,4,-6.359858334738813,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing balances foreign,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-4.84024664153671,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Available-for-sale securities,Level,62,2009 Q1,2024 Q2,4,-1.5468389982598405,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Available-for-sale securities,First_Difference,61,2009 Q2,2024 Q2,4,-3.499326338244443,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Available-for-sale securities,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Morgan_Stanley_Y9C_Balance_Sheet,Reverse repos,Level,62,2009 Q1,2024 Q2,4,-2.4774471968792207,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Reverse repos,First_Difference,61,2009 Q2,2024 Q2,4,-7.642533633607638,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Reverse repos,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-7.420459384395496,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Loans held for investment,Level,62,2009 Q1,2024 Q2,4,0.3581966050715172,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Loans held for investment,First_Difference,61,2009 Q2,2024 Q2,4,-4.587001648397549,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Loans held for investment,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-2.379028998076356,-2.89,FALSE,0.024038685446717955,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Trading assets,Level,62,2009 Q1,2024 Q2,4,-1.528651605013817,-2.89,FALSE,0.08171926087377544,FALSE,Mixed or inconclusive; review
+Morgan_Stanley_Y9C_Balance_Sheet,Trading assets,First_Difference,61,2009 Q2,2024 Q2,4,-4.886307179030004,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Trading assets,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-5.1878891184344145,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing domestic deposits,Level,62,2009 Q1,2024 Q2,4,-0.26717524610955073,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing domestic deposits,First_Difference,61,2009 Q2,2024 Q2,4,-3.140635400988075,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing domestic deposits,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-3.255476325355581,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing foreign deposits,Level,62,2009 Q1,2024 Q2,4,-1.4725523120359916,-2.89,FALSE,0.08011025172471588,FALSE,Mixed or inconclusive; review
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing foreign deposits,First_Difference,61,2009 Q2,2024 Q2,4,-4.8130529391655985,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Interest-bearing foreign deposits,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-4.4530733156779565,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Repos,Level,62,2009 Q1,2024 Q2,4,-2.2839146855108203,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Repos,First_Difference,61,2009 Q2,2024 Q2,4,-4.640768236105532,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Repos,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-5.279031704547636,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Other borrowed money,Level,62,2009 Q1,2024 Q2,4,0.7687716601247259,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Other borrowed money,First_Difference,61,2009 Q2,2024 Q2,4,-4.196168765602609,-2.89,TRUE,0.09321172647292796,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Other borrowed money,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-4.186661342442851,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Subordinated debt,Level,62,2009 Q1,2024 Q2,4,-1.1181368948384895,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Subordinated debt,First_Difference,61,2009 Q2,2024 Q2,4,-4.088283476461164,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Subordinated debt,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-6.22724042758161,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Trading liabilities,Level,62,2009 Q1,2024 Q2,4,-1.7645750430905878,-2.89,FALSE,0.01967795339823269,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Trading liabilities,First_Difference,61,2009 Q2,2024 Q2,4,-3.784650147186734,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Trading liabilities,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-3.7921052363237813,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Total assets,Level,62,2009 Q1,2024 Q2,4,0.4163422987638532,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Total assets,First_Difference,61,2009 Q2,2024 Q2,4,-5.25601085893206,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Total assets,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-5.300832142887226,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Total liabilities,Level,62,2009 Q1,2024 Q2,4,0.48218095529251165,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Total liabilities,First_Difference,61,2009 Q2,2024 Q2,4,-5.30436651354165,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Total liabilities,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-5.309889111795644,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Held-to-maturity securities,Level,38,2015 Q1,2024 Q2,4,-1.44918007119152,-2.93,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Held-to-maturity securities,First_Difference,37,2015 Q2,2024 Q2,4,-3.7953329834305887,-2.93,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Balance_Sheet,Held-to-maturity securities,Percent_Log_Growth,37,2015 Q2,2024 Q2,4,-3.281456600496299,-2.93,TRUE,0.016246394356753548,TRUE,Mixed or inconclusive; review
+Morgan_Stanley_Y9C_Outcomes,Total interest income,Level,62,2009 Q1,2024 Q2,4,0.43341932645421705,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Outcomes,Total interest income,First_Difference,61,2009 Q2,2024 Q2,4,-2.9111862034766403,-2.89,TRUE,0.059891602564837006,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Total interest income,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-3.8436687456292273,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Total interest expense,Level,62,2009 Q1,2024 Q2,4,-1.0500216364882706,-2.89,FALSE,0.025928437214335076,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Outcomes,Total interest expense,First_Difference,61,2009 Q2,2024 Q2,4,-2.7414894554347002,-2.89,FALSE,0.09232936887254375,FALSE,Mixed or inconclusive; review
+Morgan_Stanley_Y9C_Outcomes,Total interest expense,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-2.8811490560494963,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Morgan_Stanley_Y9C_Outcomes,Total noninterest income,Level,62,2009 Q1,2024 Q2,4,-0.9200293486210335,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Outcomes,Total noninterest income,First_Difference,61,2009 Q2,2024 Q2,4,-8.491699321858947,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Total noninterest income,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-9.164784398515229,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Total noninterest expense,Level,62,2009 Q1,2024 Q2,4,-0.018774974507327697,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Outcomes,Total noninterest expense,First_Difference,61,2009 Q2,2024 Q2,4,-6.738577429239674,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Total noninterest expense,Percent_Log_Growth,61,2009 Q2,2024 Q2,4,-6.582991577841695,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Net interest income,Level,62,2009 Q1,2024 Q2,4,0.4288202074080595,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Outcomes,Net interest income,First_Difference,61,2009 Q2,2024 Q2,4,-7.330866054979774,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,Net interest income,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Morgan_Stanley_Y9C_Outcomes,PPNR,Level,62,2009 Q1,2024 Q2,4,-1.208786381250331,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Morgan_Stanley_Y9C_Outcomes,PPNR,First_Difference,61,2009 Q2,2024 Q2,4,-6.471203614359205,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Morgan_Stanley_Y9C_Outcomes,PPNR,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Income_Selection_Panel,II,Level,61,2009 Q2,2024 Q2,4,0.39570846735248627,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,II,First_Difference,60,2009 Q3,2024 Q2,4,-2.855772557466769,-2.89,FALSE,0.08453766836215759,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Income_Selection_Panel,II,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-3.763701688923126,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,II_lag,Level,61,2009 Q2,2024 Q2,4,-1.4898080513093106,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,II_lag,First_Difference,60,2009 Q3,2024 Q2,4,-2.861666974082948,-2.89,FALSE,0.08616515220079791,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Income_Selection_Panel,II_lag,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-3.7864585967707436,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Rate_3M,Level,61,2009 Q2,2024 Q2,4,-2.214691670898315,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,Rate_3M,First_Difference,60,2009 Q3,2024 Q2,4,-3.0281612490896808,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Rate_3M,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Income_Selection_Panel,Rate_10Y,Level,61,2009 Q2,2024 Q2,4,-3.1492997484661296,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Rate_10Y,First_Difference,60,2009 Q3,2024 Q2,4,-4.868278674383126,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Rate_10Y,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.502578300897533,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,GDP,Level,61,2009 Q2,2024 Q2,4,-7.369900258169845,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,GDP,First_Difference,60,2009 Q3,2024 Q2,4,-7.454830878906598,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,GDP,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Income_Selection_Panel,VIX,Level,61,2009 Q2,2024 Q2,4,-3.87572363374006,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,VIX,First_Difference,60,2009 Q3,2024 Q2,4,-6.023156585109443,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,VIX,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.5638662411739235,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Trading,Level,61,2009 Q2,2024 Q2,4,-1.2334561809239617,-2.89,FALSE,0.09702162453510471,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Income_Selection_Panel,Trading,First_Difference,60,2009 Q3,2024 Q2,4,-4.672014555571695,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Trading,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.036751334692369,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Loans,Level,61,2009 Q2,2024 Q2,4,-0.1039059806029277,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,Loans,First_Difference,60,2009 Q3,2024 Q2,4,-4.644254712391167,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Loans,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-2.255543321992591,-2.89,FALSE,0.02208087311606605,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,Reverse_Repos,Level,61,2009 Q2,2024 Q2,4,-2.4587584727544862,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,Reverse_Repos,First_Difference,60,2009 Q3,2024 Q2,4,-7.396945598161581,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Reverse_Repos,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-7.181192758351736,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Securities,Level,61,2009 Q2,2024 Q2,4,-1.618203955935448,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,Securities,First_Difference,60,2009 Q3,2024 Q2,4,-3.4981804889236092,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Securities,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Income_Selection_Panel,Balances,Level,61,2009 Q2,2024 Q2,4,-1.9133180456665553,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Income_Selection_Panel,Balances,First_Difference,60,2009 Q3,2024 Q2,4,-7.757319580508452,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Income_Selection_Panel,Balances,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-6.9688058154691195,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,IE,Level,61,2009 Q2,2024 Q2,4,-1.0467390643278551,-2.89,FALSE,0.024570657823289557,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,IE,First_Difference,60,2009 Q3,2024 Q2,4,-2.713000596880494,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,IE,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-2.831117162027511,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,IE_lag,Level,61,2009 Q2,2024 Q2,4,-3.913573659723077,-2.89,TRUE,0.03956844262329217,TRUE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,IE_lag,First_Difference,60,2009 Q3,2024 Q2,4,-3.921865007915693,-2.89,TRUE,0.09518770559541899,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,IE_lag,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-2.8500906285816474,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,Deposits_US,Level,61,2009 Q2,2024 Q2,4,-0.34030087827398625,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Deposits_US,First_Difference,60,2009 Q3,2024 Q2,4,-3.1196982742345813,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Deposits_US,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-3.2195256424153964,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Deposits_Foreign,Level,61,2009 Q2,2024 Q2,4,-1.492362171476389,-2.89,FALSE,0.09503363797526333,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,Deposits_Foreign,First_Difference,60,2009 Q3,2024 Q2,4,-4.774262438640324,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Deposits_Foreign,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-4.61623083214005,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Repos,Level,61,2009 Q2,2024 Q2,4,-2.656184589212746,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Repos,First_Difference,60,2009 Q3,2024 Q2,4,-3.6994572889801844,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Repos,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.127604531474043,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Other_Borrowing,Level,61,2009 Q2,2024 Q2,4,0.7273379822485793,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Other_Borrowing,First_Difference,60,2009 Q3,2024 Q2,4,-3.9969745161491326,-2.89,TRUE,0.08406954504000663,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Other_Borrowing,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-3.9759810736684824,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Subordinated_Debt,Level,61,2009 Q2,2024 Q2,4,-1.1512647067952486,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Subordinated_Debt,First_Difference,60,2009 Q3,2024 Q2,4,-4.050339628400604,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Subordinated_Debt,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-6.168483175212273,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Trading_Liabilities,Level,61,2009 Q2,2024 Q2,4,-1.7265133405351805,-2.89,FALSE,0.022065621956638647,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Trading_Liabilities,First_Difference,60,2009 Q3,2024 Q2,4,-4.264973058128445,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Trading_Liabilities,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-4.039893379966105,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Total_Liabilities,Level,61,2009 Q2,2024 Q2,4,0.41462019144032547,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Total_Liabilities,First_Difference,60,2009 Q3,2024 Q2,4,-5.297305131755282,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Total_Liabilities,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.318866018125569,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_3M,Level,61,2009 Q2,2024 Q2,4,-1.8941434103646497,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_3M,First_Difference,60,2009 Q3,2024 Q2,4,-3.035258555823253,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_3M,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Expense_Selection_Panel,Rate_10Y,Level,61,2009 Q2,2024 Q2,4,-1.6888192839114908,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,Rate_10Y,First_Difference,60,2009 Q3,2024 Q2,4,-4.975084594704453,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_10Y,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.539472490079047,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,BBB_Yield,Level,61,2009 Q2,2024 Q2,4,-2.0524720690287226,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,BBB_Yield,First_Difference,60,2009 Q3,2024 Q2,4,-4.4927105160511775,-2.89,TRUE,0.06811087846082775,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,BBB_Yield,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-4.5817104966029625,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,VIX,Level,61,2009 Q2,2024 Q2,4,-3.9951024022705064,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,VIX,First_Difference,60,2009 Q3,2024 Q2,4,-6.0533819857086115,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,VIX,Percent_Log_Growth,60,2009 Q3,2024 Q2,4,-5.616448469700112,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Change,Level,61,2009 Q2,2024 Q2,4,-3.0749301593870824,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Change,First_Difference,60,2009 Q3,2024 Q2,4,-5.5329335770514,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Change,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Expense_Selection_Panel,Rate_Deposits,Level,61,2009 Q2,2024 Q2,4,-1.6096962905035057,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Deposits,First_Difference,60,2009 Q3,2024 Q2,4,-3.044952102020286,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Deposits,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Expense_Selection_Panel,Rate_Repos,Level,61,2009 Q2,2024 Q2,4,-1.6746477763125538,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Repos,First_Difference,60,2009 Q3,2024 Q2,4,-2.5296303525147175,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,Rate_Repos,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Legacy_Interest_Expense_Selection_Panel,Rate_Borrowing,Level,61,2009 Q2,2024 Q2,4,-1.5528995593654946,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Legacy_Interest_Expense_Selection_Panel,Rate_Borrowing,First_Difference,60,2009 Q3,2024 Q2,4,-2.8758025416712063,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Legacy_Interest_Expense_Selection_Panel,Rate_Borrowing,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Existing_Rate_Balance_Interactions,Rate3M_x_TradingAssets,Level,62,2009 Q1,2024 Q2,4,-2.3735651006843748,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_TradingAssets,First_Difference,61,2009 Q2,2024 Q2,4,-2.7738569518865295,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Existing_Rate_Balance_Interactions,Rate3M_x_TradingAssets,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Existing_Rate_Balance_Interactions,Rate3M_x_ReverseRepos,Level,62,2009 Q1,2024 Q2,4,-1.9052247618748224,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_ReverseRepos,First_Difference,61,2009 Q2,2024 Q2,4,-3.3930923073311434,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_ReverseRepos,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Existing_Rate_Balance_Interactions,Rate3M_x_Loans,Level,62,2009 Q1,2024 Q2,4,0.26139355066313386,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_Loans,First_Difference,61,2009 Q2,2024 Q2,4,-3.1454793859681085,-2.89,TRUE,0.09407213365844755,FALSE,Evidence supports stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_Loans,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Existing_Rate_Balance_Interactions,Rate3M_x_DomesticDeposits,Level,62,2009 Q1,2024 Q2,4,-1.6150529155252755,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_DomesticDeposits,First_Difference,61,2009 Q2,2024 Q2,4,-3.0751600110461186,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_DomesticDeposits,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Existing_Rate_Balance_Interactions,Rate3M_x_Repos,Level,62,2009 Q1,2024 Q2,4,-1.695124538692164,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_Repos,First_Difference,61,2009 Q2,2024 Q2,4,-2.565407611005478,-2.89,FALSE,0.1,FALSE,Mixed or inconclusive; review
+Existing_Rate_Balance_Interactions,Rate3M_x_Repos,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values
+Existing_Rate_Balance_Interactions,Rate3M_x_OtherBorrowing,Level,62,2009 Q1,2024 Q2,4,-1.5564407493805128,-2.89,FALSE,0.01,TRUE,Evidence supports non-stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_OtherBorrowing,First_Difference,61,2009 Q2,2024 Q2,4,-2.9163886761785216,-2.89,TRUE,0.1,FALSE,Evidence supports stationarity
+Existing_Rate_Balance_Interactions,Rate3M_x_OtherBorrowing,Percent_Log_Growth,0,NA,NA,NA,NA,NA,NA,NA,NA,Not defined: source series contains non-positive values

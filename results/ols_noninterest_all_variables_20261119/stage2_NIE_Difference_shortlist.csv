@@ -1,0 +1,26 @@
+Predictor,Models_Containing_Predictor,Valid_Models_Containing_Predictor,Best_Stage1_MAPE_pct,Median_Stage1_MAPE_pct,Source_Class,Original_Variable,Form,Shortlist_Rank,Target,Target_Transform
+Balance_Loans_held_for_investment_Difference,2720,2720,5.081731565002667,12.26127193266112,Y9C balance sheet,Loans held for investment,Difference,1,NIE,Difference
+Balance_Trading_assets_LogGrowth,2648,2648,5.081731565002667,14.010700489113049,Y9C balance sheet,Trading assets,LogGrowth,2,NIE,Difference
+Balance_Trading_assets_Difference,2648,2648,5.085902767043141,13.881208608937362,Y9C balance sheet,Trading assets,Difference,3,NIE,Difference
+Macro_Nominal_disposable_income_growth_Level,2794,2794,5.592154272699275,16.012510243462124,Macroeconomic,Nominal disposable income growth,Level,4,NIE,Difference
+Balance_Other_borrowed_money_Difference,2648,2648,5.665007871314005,14.397445971379828,Y9C balance sheet,Other borrowed money,Difference,5,NIE,Difference
+Macro_Commercial_Real_Estate_Price_Index_Level_Difference,2648,2648,5.748272715254514,14.656768903134495,Macroeconomic,Commercial Real Estate Price Index (Level),Difference,6,NIE,Difference
+Balance_Other_borrowed_money_LogGrowth,2648,2648,5.769535063572671,14.60276400988209,Y9C balance sheet,Other borrowed money,LogGrowth,7,NIE,Difference
+Macro_Commercial_Real_Estate_Price_Index_Level_LogGrowth,2648,2648,5.777778468049474,14.794467841133013,Macroeconomic,Commercial Real Estate Price Index (Level),LogGrowth,8,NIE,Difference
+Balance_Repos_Difference,2648,2648,5.839253125358442,14.087434351915137,Y9C balance sheet,Repos,Difference,9,NIE,Difference
+Macro_Real_GDP_growth_Level,2794,2794,5.841362166195317,16.307434276673774,Macroeconomic,Real GDP growth,Level,10,NIE,Difference
+Balance_Repos_LogGrowth,2648,2648,5.854891505827718,14.309638847563777,Y9C balance sheet,Repos,LogGrowth,11,NIE,Difference
+Balance_Total_liabilities_LogGrowth,2648,2648,5.856238365141368,16.601831641086267,Y9C balance sheet,Total liabilities,LogGrowth,12,NIE,Difference
+Balance_Subordinated_debt_Difference,2648,2648,5.900179165986214,14.717502484721587,Y9C balance sheet,Subordinated debt,Difference,13,NIE,Difference
+Balance_Total_liabilities_Difference,2648,2648,5.937986027759605,17.18749217309128,Y9C balance sheet,Total liabilities,Difference,14,NIE,Difference
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,5.9574119106111185,14.609898206575043,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,15,NIE,Difference
+Balance_Subordinated_debt_LogGrowth,2648,2648,5.9582130975867225,14.623226402096842,Y9C balance sheet,Subordinated debt,LogGrowth,16,NIE,Difference
+Balance_Interest_bearing_balances_US_LogGrowth,2648,2648,5.994325972397013,15.92448645122338,Y9C balance sheet,Interest-bearing balances US,LogGrowth,17,NIE,Difference
+Balance_Interest_bearing_domestic_deposits_Difference,2648,2648,6.000380584629247,14.946213590570448,Y9C balance sheet,Interest-bearing domestic deposits,Difference,18,NIE,Difference
+Balance_Interest_bearing_balances_US_Difference,2648,2648,6.000380584629247,16.19446612779907,Y9C balance sheet,Interest-bearing balances US,Difference,19,NIE,Difference
+Balance_Total_assets_LogGrowth,2648,2648,6.02222195702557,17.822503899997706,Y9C balance sheet,Total assets,LogGrowth,20,NIE,Difference
+Balance_Total_assets_Difference,2648,2648,6.10349158060032,18.785302492940737,Y9C balance sheet,Total assets,Difference,21,NIE,Difference
+Balance_Interest_bearing_domestic_deposits_LogGrowth,2648,2648,6.135315113688949,14.651675989542163,Y9C balance sheet,Interest-bearing domestic deposits,LogGrowth,22,NIE,Difference
+Macro_Real_disposable_income_growth_Level,2794,2794,6.173429781980258,17.22037042291392,Macroeconomic,Real disposable income growth,Level,23,NIE,Difference
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,6.183354769165752,14.700517559438111,Y9C balance sheet,Interest-bearing balances foreign,Difference,24,NIE,Difference
+Balance_Interest_bearing_balances_US_Level,2648,2648,6.54503087263543,16.595878766223763,Y9C balance sheet,Interest-bearing balances US,Level,25,NIE,Difference

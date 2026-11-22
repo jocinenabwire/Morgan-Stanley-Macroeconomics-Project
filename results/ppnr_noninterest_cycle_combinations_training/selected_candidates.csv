@@ -1,0 +1,46 @@
+"Selection","Scope","Component","Model","MAPE","MAE_USD_bn"
+"All 20","All 20","NIR","Augment compact | Credit_tightness + Payroll_gap + Wage_growth | AR2 | 100% adjustment",11.7866660863736,1.28553476607332
+"All 20","All 20, late 2x","NIR","Augment compact | Credit_tightness + Payroll_gap + Wage_growth | AR2 | 100% adjustment",11.5149955190611,1.2693971033687
+"All 20","Early five","NIR","Augment compact | Credit_tightness + Payroll_gap + Wage_growth | AR2 | 100% adjustment",8.51769791456737,0.730220757301703
+"All 20","Later seven","NIR","Augment compact | Credit_tightness + Payroll_gap + Wage_growth | AR2 | 100% adjustment",10.738793898168,1.22328949564124
+"All 20","Later seven Q7–9","NIR","Augment compact | Credit_tightness + Payroll_gap + Wage_growth | AR2 | 100% adjustment",7.25699980163178,0.792116501313231
+"All 20","All 20","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR2 | 100% adjustment",8.17231319040091,0.747496107518715
+"All 20","All 20, late 2x","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR2 | 100% adjustment",7.65911873790468,0.714604983782197
+"All 20","Early five","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR2 | 100% adjustment",7.14993606334378,0.531951844666492
+"All 20","Later seven","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR2 | 100% adjustment",6.19284887362975,0.620630344535005
+"All 20","Later seven Q7–9","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR2 | 100% adjustment",5.45076527257263,0.55669508372346
+"All 20","All 20","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",10.3107390721188,0.585627375379778
+"All 20","All 20, late 2x","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",9.87880485869115,0.569112621955634
+"All 20","Early five","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",8.54478452976215,0.401743074255703
+"All 20","Later seven","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",8.64470710604066,0.521927612172366
+"All 20","Later seven Q7–9","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",7.06043342068685,0.428952945176848
+"All 20, late 2x","All 20","NIR","Augment compact | Credit_tightness + Vacancies + Wage_growth | AR2 | 100% adjustment",12.0785789829941,1.32618114263736
+"All 20, late 2x","All 20, late 2x","NIR","Augment compact | Credit_tightness + Vacancies + Wage_growth | AR2 | 100% adjustment",11.5108902552244,1.27486038635214
+"All 20, late 2x","Early five","NIR","Augment compact | Credit_tightness + Vacancies + Wage_growth | AR2 | 100% adjustment",8.60462832512655,0.742853761024405
+"All 20, late 2x","Later seven","NIR","Augment compact | Credit_tightness + Vacancies + Wage_growth | AR2 | 100% adjustment",9.88892246159683,1.12822965410864
+"All 20, late 2x","Later seven Q7–9","NIR","Augment compact | Credit_tightness + Vacancies + Wage_growth | AR2 | 100% adjustment",5.94913476567837,0.663161430025054
+"All 20, late 2x","All 20","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR1 | 100% adjustment",8.17504868424728,0.748427700110542
+"All 20, late 2x","All 20, late 2x","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR1 | 100% adjustment",7.47818799866118,0.697319846277537
+"All 20, late 2x","Early five","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR1 | 100% adjustment",7.01202689452249,0.523817759373504
+"All 20, late 2x","Later seven","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR1 | 100% adjustment",5.48715746841517,0.551297406754666
+"All 20, late 2x","Later seven Q7–9","NIE","Augment compact | GDP_growth + Payroll_gap + Wage_growth | AR1 | 100% adjustment",4.80416988211149,0.494025899639928
+"All 20, late 2x","All 20","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",10.3107390721188,0.585627375379778
+"All 20, late 2x","All 20, late 2x","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",9.87880485869115,0.569112621955634
+"All 20, late 2x","Early five","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",8.54478452976215,0.401743074255703
+"All 20, late 2x","Later seven","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",8.64470710604066,0.521927612172366
+"All 20, late 2x","Later seven Q7–9","COMP","Augment revenue-linked comp | GDP_HP + Credit_tightness + Vacancies | AR1 | 100% adjustment",7.06043342068685,0.428952945176848
+"Early five","All 20","NIR","Augment compact | GDP_HP + Credit_gap + Wage_gap | AR2 | 100% adjustment",13.6521119167176,1.50633727618328
+"Early five","All 20, late 2x","NIR","Augment compact | GDP_HP + Credit_gap + Wage_gap | AR2 | 100% adjustment",13.3886493847564,1.48286812963238
+"Early five","Early five","NIR","Augment compact | GDP_HP + Credit_gap + Wage_gap | AR2 | 100% adjustment",7.74098396572384,0.67573729130671
+"Early five","Later seven","NIR","Augment compact | GDP_HP + Credit_gap + Wage_gap | AR2 | 100% adjustment",12.6358992934385,1.41581342520123
+"Early five","Later seven Q7–9","NIR","Augment compact | GDP_HP + Credit_gap + Wage_gap | AR2 | 100% adjustment",10.0828537704981,1.07940558535585
+"Early five","All 20","NIE","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 100% adjustment",10.1476832190188,0.957024278631602
+"Early five","All 20, late 2x","NIE","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 100% adjustment",9.79248668491309,0.938340962803869
+"Early five","Early five","NIE","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 100% adjustment",5.44178859518796,0.420378492751251
+"Early five","Later seven","NIE","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 100% adjustment",8.77763944461107,0.884960060438917
+"Early five","Later seven Q7–9","NIE","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 100% adjustment",10.1433124289325,1.03738129544197
+"Early five","All 20","COMP","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 50% adjustment",10.9285159397754,0.627924403469588
+"Early five","All 20, late 2x","COMP","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 50% adjustment",10.2385730111882,0.594609047949088
+"Early five","Early five","COMP","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 50% adjustment",7.47917161663218,0.355086388638705
+"Early five","Later seven","COMP","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 50% adjustment",8.26730750093909,0.499422317890515
+"Early five","Later seven Q7–9","COMP","Augment revenue-linked comp | GDP_HP + Vacancies | AR2 | 50% adjustment",6.69535285888183,0.408006183543751

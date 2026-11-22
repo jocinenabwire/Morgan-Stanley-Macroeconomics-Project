@@ -1,0 +1,1231 @@
+"Scope","Component","Model","MAPE","MAE_USD_bn","Bias_USD_bn","Family","Matched_Control","Delta_MAPE_vs_matched_control"
+"All 20","COMP","Bank-loan gap, one-sided HP | AR1 path",12.5108304893454,0.705217488848781,-0.191551403865906,"Credit","No macro | Recursive",0.315013175770709
+"All 20","IE","Bank-loan gap, one-sided HP | AR1 path",245.566478571399,2.798498497954,-0.853943763586782,"Credit","No macro | Recursive",52.4086539866657
+"All 20","II","Bank-loan gap, one-sided HP | AR1 path",51.4255248338233,2.70142256720993,-0.938751398052916,"Credit","No macro | Recursive",3.61283670427873
+"All 20","NIE","Bank-loan gap, one-sided HP | AR1 path",9.72253318482112,0.902984653921104,-0.425719884123234,"Credit","No macro | Recursive",0.39400730767586
+"All 20","NIE built from compensation","Bank-loan gap, one-sided HP | AR1 path",9.84265242996709,0.913397852670816,-0.668775014977017,"Credit","No macro | Recursive",0.153701066647882
+"All 20","NIR","Bank-loan gap, one-sided HP | AR1 path",17.1841819386158,1.8544578505727,-0.118002350813367,"Credit","No macro | Recursive",1.02522111690847
+"All 20","COMP","Bank-loan gap, one-sided HP | AR2 path",12.4291358980978,0.70020522018932,-0.20344216523755,"Credit","No macro | Recursive",0.233318584523111
+"All 20","IE","Bank-loan gap, one-sided HP | AR2 path",239.38873859057,2.76372304801246,-0.894460199274984,"Credit","No macro | Recursive",46.2309140058374
+"All 20","II","Bank-loan gap, one-sided HP | AR2 path",51.4409182218241,2.70846010014326,-0.957077213483427,"Credit","No macro | Recursive",3.62823009227958
+"All 20","NIE","Bank-loan gap, one-sided HP | AR2 path",9.72452540016721,0.902477877596163,-0.442742680400892,"Credit","No macro | Recursive",0.395999523021954
+"All 20","NIE built from compensation","Bank-loan gap, one-sided HP | AR2 path",9.89365174054375,0.917501048993342,-0.680665776348661,"Credit","No macro | Recursive",0.204700377224539
+"All 20","NIR","Bank-loan gap, one-sided HP | AR2 path",17.1020689736751,1.84583829276023,-0.153070877737026,"Credit","No macro | Recursive",0.943108151967724
+"All 20","COMP","Bank-loan gap, one-sided HP | Direct",15.5104572442964,0.896139803733128,-0.228099052701078,"Credit","No macro | Direct",2.48289018930097
+"All 20","IE","Bank-loan gap, one-sided HP | Direct",362.633090955552,3.35205952805147,-0.377999810780164,"Credit","No macro | Direct",110.719501144692
+"All 20","II","Bank-loan gap, one-sided HP | Direct",62.403651249108,2.95230011467553,-0.539625240967168,"Credit","No macro | Direct",5.42089388256547
+"All 20","NIE","Bank-loan gap, one-sided HP | Direct",12.8535883326515,1.22579699755442,-0.444692760380539,"Credit","No macro | Direct",2.19644899692221
+"All 20","NIE built from compensation","Bank-loan gap, one-sided HP | Direct",12.1820093600306,1.1466839210274,-0.70532266381219,"Credit","No macro | Direct",1.05710313427177
+"All 20","NIR","Bank-loan gap, one-sided HP | Direct",19.4756346039015,2.12905570163808,-0.358115178543144,"Credit","No macro | Direct",3.0303545082077
+"All 20","COMP","CBO output gap (revised) | AR1 path",12.9569284566841,0.726315100710797,-0.24310012716042,"GDP","No macro | Recursive",0.761111143109401
+"All 20","IE","CBO output gap (revised) | AR1 path",289.621349238264,3.04570061961878,-0.58363209685893,"GDP","No macro | Recursive",96.4635246535312
+"All 20","II","CBO output gap (revised) | AR1 path",61.7225738099716,3.00257714484267,-0.522639935390041,"GDP","No macro | Recursive",13.9098856804271
+"All 20","NIE","CBO output gap (revised) | AR1 path",9.73079655177843,0.897546771495312,-0.503542520351413,"GDP","No macro | Recursive",0.402270674633169
+"All 20","NIE built from compensation","CBO output gap (revised) | AR1 path",10.1354706894421,0.934007359598869,-0.720323738271531,"GDP","No macro | Recursive",0.446519326122928
+"All 20","NIR","CBO output gap (revised) | AR1 path",17.410581832091,1.85312716806314,-0.163791712741404,"GDP","No macro | Recursive",1.25162101038372
+"All 20","COMP","CBO output gap (revised) | AR2 path",13.0085903870058,0.7290934269978,-0.241612939655077,"GDP","No macro | Recursive",0.81277307343106
+"All 20","IE","CBO output gap (revised) | AR2 path",293.842451183013,3.06460038292925,-0.562498445492901,"GDP","No macro | Recursive",100.68462659828
+"All 20","II","CBO output gap (revised) | AR2 path",62.2578236292046,3.01689466402626,-0.49976581187108,"GDP","No macro | Recursive",14.4451354996601
+"All 20","NIE","CBO output gap (revised) | AR2 path",9.73127159480616,0.897855219134097,-0.502891852321187,"GDP","No macro | Recursive",0.402745717660906
+"All 20","NIE built from compensation","CBO output gap (revised) | AR2 path",10.1479760779423,0.935049634882534,-0.718836550766188,"GDP","No macro | Recursive",0.459024714623045
+"All 20","NIR","CBO output gap (revised) | AR2 path",17.4365309820255,1.85415745420162,-0.149574757531357,"GDP","No macro | Recursive",1.27757016031816
+"All 20","COMP","CBO output gap (revised) | Direct",15.2836791058339,0.880917271708643,-0.29880409063745,"GDP","No macro | Direct",2.25611205083843
+"All 20","IE","CBO output gap (revised) | Direct",839.23169548428,5.61259007102104,2.00207803583625,"GDP","No macro | Direct",587.318105673419
+"All 20","II","CBO output gap (revised) | Direct",84.081959534181,3.6630837978001,0.21497582014386,"GDP","No macro | Direct",27.0992021676384
+"All 20","NIE","CBO output gap (revised) | Direct",14.7179458657206,1.37363473707393,-0.849526542875157,"GDP","No macro | Direct",4.06080652999136
+"All 20","NIE built from compensation","CBO output gap (revised) | Direct",12.2565396139299,1.15222615977322,-0.776027701748561,"GDP","No macro | Direct",1.13163338817106
+"All 20","NIR","CBO output gap (revised) | Direct",19.3060450937596,2.10508560919356,-0.186708419671164,"GDP","No macro | Direct",2.86076499806581
+"All 20","NIE","Compact OLS",10.0122940157658,0.924705206663812,-0.60030838700649,"Reference","No macro | Recursive",NA
+"All 20","NIR","Compact OLS",14.5653842342304,1.56447645887582,-0.448317191633746,"Reference","No macro | Recursive",NA
+"All 20","NIR","Eight-quarter revenue blend",13.5399945469793,1.50146252802198,-0.933081859705763,"Reference","No macro | Recursive",NA
+"All 20","COMP","Existing revenue-linked compensation",11.5315299632418,0.663367506971617,-0.511993640248916,"Reference","No macro | Recursive",NA
+"All 20","NIE built from compensation","Existing revenue-linked compensation",11.108466916894,1.04402581324067,-0.989217251360027,"Reference","No macro | Recursive",NA
+"All 20","NIE","Existing split expense",11.1084669168941,1.04402581324067,-0.989217251360027,"Reference","No macro | Recursive",NA
+"All 20","COMP","Financial wage growth + payroll gap | AR2 path",11.4147917684098,0.633622361063575,-0.0338306173119218,"Labor","No macro | Recursive",-0.781025545164912
+"All 20","NIE built from compensation","Financial wage growth + payroll gap | AR2 path",8.23200322688618,0.760993820395757,-0.511054228423033,"Labor","No macro | Recursive",-1.45694813643303
+"All 20","COMP","Financial wage growth + vacancies | AR2 path",11.7145985800431,0.654818914689279,-0.185254615728075,"Labor","No macro | Recursive",-0.4812187335316
+"All 20","NIE built from compensation","Financial wage growth + vacancies | AR2 path",9.53730831878739,0.883391206005689,-0.662478226839186,"Labor","No macro | Recursive",-0.151643044531822
+"All 20","COMP","Financial wage growth | AR1 path",12.1895664876758,0.68768912711697,-0.243897268776219,"Labor","No macro | Recursive",-0.00625082589890269
+"All 20","IE","Financial wage growth | AR1 path",204.990764066111,2.65167984504874,-1.03783529290594,"Labor","No macro | Recursive",11.8329394813779
+"All 20","II","Financial wage growth | AR1 path",49.5728148900177,2.65832105648385,-0.958431720632601,"Labor","No macro | Recursive",1.76012676047313
+"All 20","NIE","Financial wage growth | AR1 path",9.38268920325114,0.870228817138493,-0.510797739957073,"Labor","No macro | Recursive",0.0541633261058863
+"All 20","NIE built from compensation","Financial wage growth | AR1 path",9.84497920998149,0.913384372897719,-0.72112087988733,"Labor","No macro | Recursive",0.156027846662283
+"All 20","NIR","Financial wage growth | AR1 path",16.2454251116266,1.75207452532077,-0.303585199993124,"Labor","No macro | Recursive",0.0864642899192525
+"All 20","COMP","Financial wage growth | AR2 path",12.3442052565055,0.697183637646434,-0.261141971569777,"Labor","No macro | Recursive",0.14838794293083
+"All 20","IE","Financial wage growth | AR2 path",201.550913187382,2.63965547299751,-1.07651718424482,"Labor","No macro | Recursive",8.39308860264853
+"All 20","II","Financial wage growth | AR2 path",49.076291780566,2.64821211258689,-0.991279867763811,"Labor","No macro | Recursive",1.26360365102144
+"All 20","NIE","Financial wage growth | AR2 path",9.41981532622996,0.874726494411138,-0.514217915682512,"Labor","No macro | Recursive",0.0912894490847016
+"All 20","NIE built from compensation","Financial wage growth | AR2 path",9.94700109560555,0.925393197301061,-0.738365582680889,"Labor","No macro | Recursive",0.258049732286336
+"All 20","NIR","Financial wage growth | AR2 path",15.8448495860014,1.70580906230328,-0.28633471830517,"Labor","No macro | Recursive",-0.31411123570593
+"All 20","COMP","Financial wage growth | Direct",17.0972158019408,0.982755016408501,-0.140544332424752,"Labor","No macro | Direct",4.0696487469453
+"All 20","IE","Financial wage growth | Direct",251.386794796071,2.97568337983266,-0.940775864016927,"Labor","No macro | Direct",-0.526795014789116
+"All 20","II","Financial wage growth | Direct",59.7431421150904,2.90446054666028,-0.61441528813313,"Labor","No macro | Direct",2.76038474854783
+"All 20","NIE","Financial wage growth | Direct",14.7939641016767,1.411205588876,-0.285933867378406,"Labor","No macro | Direct",4.13682476594742
+"All 20","NIE built from compensation","Financial wage growth | Direct",13.1088074277696,1.23375700047686,-0.617767943535862,"Labor","No macro | Direct",1.98390120201071
+"All 20","NIR","Financial wage growth | Direct",21.3977733468671,2.30681338416453,-0.15226100699975,"Labor","No macro | Direct",4.95249325117331
+"All 20","COMP","Financial wage growth gap | AR1 path",12.161834425111,0.685507521178061,-0.223610697588813,"Labor","No macro | Recursive",-0.033982888463683
+"All 20","IE","Financial wage growth gap | AR1 path",193.619633794901,2.59936224463047,-1.11807910783895,"Labor","No macro | Recursive",0.4618092101679
+"All 20","II","Financial wage growth gap | AR1 path",47.984153384757,2.61241704258493,-1.02259204981671,"Labor","No macro | Recursive",0.171465255212482
+"All 20","NIE","Financial wage growth gap | AR1 path",9.2962831012097,0.862715934245953,-0.474581605634407,"Labor","No macro | Recursive",-0.0322427759355577
+"All 20","NIE built from compensation","Financial wage growth gap | AR1 path",9.69923171188837,0.89959325680573,-0.700834308699924,"Labor","No macro | Recursive",0.0102803485691592
+"All 20","NIR","Financial wage growth gap | AR1 path",16.1765953478436,1.74052262953618,-0.19222279866661,"Labor","No macro | Recursive",0.0176345261362592
+"All 20","COMP","Financial wage growth gap | AR2 path",12.1428228511301,0.684261444835253,-0.232126674391472,"Labor","No macro | Recursive",-0.0529944624446532
+"All 20","IE","Financial wage growth gap | AR2 path",193.841246047937,2.60135251872964,-1.13748846840604,"Labor","No macro | Recursive",0.683421463203672
+"All 20","II","Financial wage growth gap | AR2 path",47.8882114948082,2.60866363132211,-1.03497660670131,"Labor","No macro | Recursive",0.075523365263642
+"All 20","NIE","Financial wage growth gap | AR2 path",9.31288681853532,0.864320218147766,-0.480851674084065,"Labor","No macro | Recursive",-0.015639058609942
+"All 20","NIE built from compensation","Financial wage growth gap | AR2 path",9.73152191959069,0.903418700843368,-0.709350285502583,"Labor","No macro | Recursive",0.0425705562714747
+"All 20","NIR","Financial wage growth gap | AR2 path",16.0266276263965,1.72376006623689,-0.177304094329167,"Labor","No macro | Recursive",-0.132333195310839
+"All 20","COMP","Financial wage growth gap | Direct",14.808893344925,0.844169745844625,-0.318133949358415,"Labor","No macro | Direct",1.78132628992948
+"All 20","IE","Financial wage growth gap | Direct",265.198889445024,2.94391135526158,-0.797178378850588,"Labor","No macro | Direct",13.2852996341637
+"All 20","II","Financial wage growth gap | Direct",55.9596430194979,2.62569556974867,-0.432447527304271,"Labor","No macro | Direct",-1.02311434704463
+"All 20","NIE","Financial wage growth gap | Direct",12.462424711883,1.16965968853527,-0.628097599712646,"Labor","No macro | Direct",1.80528537615371
+"All 20","NIE built from compensation","Financial wage growth gap | Direct",12.1031639586504,1.13263682603179,-0.795357560469526,"Labor","No macro | Direct",0.978257732891528
+"All 20","NIR","Financial wage growth gap | Direct",18.0629699073522,1.94950363333584,-0.498461758856086,"Labor","No macro | Direct",1.6176898116584
+"All 20","COMP","GDP gap vs 1.5% trend | AR1 path",12.7755209061666,0.713491009806474,-0.214160905466942,"GDP","No macro | Recursive",0.579703592591859
+"All 20","IE","GDP gap vs 1.5% trend | AR1 path",335.465021782004,3.24697522091572,-0.247819797442486,"GDP","No macro | Recursive",142.307197197271
+"All 20","II","GDP gap vs 1.5% trend | AR1 path",64.1839997475842,3.06397077763562,-0.345878723490939,"GDP","No macro | Recursive",16.3713116180396
+"All 20","NIE","GDP gap vs 1.5% trend | AR1 path",9.78090190104403,0.89985223199571,-0.480619615905644,"GDP","No macro | Recursive",0.452376023898768
+"All 20","NIE built from compensation","GDP gap vs 1.5% trend | AR1 path",10.028954637497,0.92323517002455,-0.691384516578053,"GDP","No macro | Recursive",0.340003274177826
+"All 20","NIR","GDP gap vs 1.5% trend | AR1 path",17.3885363066358,1.8423666283959,-0.0941485523006785,"GDP","No macro | Recursive",1.22957548492845
+"All 20","COMP","GDP gap vs 1.5% trend | AR2 path",12.7677826687288,0.712837851816541,-0.212672442452201,"GDP","No macro | Recursive",0.57196535515414
+"All 20","IE","GDP gap vs 1.5% trend | AR2 path",343.98889643352,3.27762050152973,-0.213092049951765,"GDP","No macro | Recursive",150.831071848787
+"All 20","II","GDP gap vs 1.5% trend | AR2 path",64.8181055185129,3.08214790273519,-0.329506679798116,"GDP","No macro | Recursive",17.0054173889684
+"All 20","NIE","GDP gap vs 1.5% trend | AR2 path",9.78261966503592,0.899727192568072,-0.481401296256511,"GDP","No macro | Recursive",0.454093787890661
+"All 20","NIE built from compensation","GDP gap vs 1.5% trend | AR2 path",10.0147229997282,0.921697232503598,-0.689896053563312,"GDP","No macro | Recursive",0.325771636409026
+"All 20","NIR","GDP gap vs 1.5% trend | AR2 path",17.3772638006916,1.83995585711348,-0.0870606067133311,"GDP","No macro | Recursive",1.21830297898426
+"All 20","COMP","GDP gap vs 1.5% trend | Direct",14.8820295436438,0.852716476670832,-0.25116569010338,"GDP","No macro | Direct",1.85446248864829
+"All 20","IE","GDP gap vs 1.5% trend | Direct",1292.38461224352,7.64250809707264,4.17205597829634,"GDP","No macro | Direct",1040.47102243266
+"All 20","II","GDP gap vs 1.5% trend | Direct",99.0170984225145,4.08931283866507,0.758561371316794,"GDP","No macro | Direct",42.0343410559719
+"All 20","NIE","GDP gap vs 1.5% trend | Direct",15.0065137964727,1.38261773584293,-0.858364757610892,"GDP","No macro | Direct",4.34937446074344
+"All 20","NIE built from compensation","GDP gap vs 1.5% trend | Direct",11.8497918173426,1.10794038874127,-0.728389301214491,"GDP","No macro | Direct",0.724885591583694
+"All 20","NIR","GDP gap vs 1.5% trend | Direct",18.9510191313077,2.04700954370077,-0.0907079762530093,"GDP","No macro | Direct",2.50573903561387
+"All 20","COMP","GDP gap vs 2% trend | AR1 path",12.7755209061665,0.713491009806471,-0.214160905466932,"GDP","No macro | Recursive",0.579703592591803
+"All 20","IE","GDP gap vs 2% trend | AR1 path",335.465021782001,3.2469752209157,-0.2478197974425,"GDP","No macro | Recursive",142.307197197268
+"All 20","II","GDP gap vs 2% trend | AR1 path",64.1839997475838,3.0639707776356,-0.345878723490961,"GDP","No macro | Recursive",16.3713116180392
+"All 20","NIE","GDP gap vs 2% trend | AR1 path",9.7809019010439,0.899852231995699,-0.480619615905619,"GDP","No macro | Recursive",0.452376023898639
+"All 20","NIE built from compensation","GDP gap vs 2% trend | AR1 path",10.028954637497,0.923235170024544,-0.691384516578043,"GDP","No macro | Recursive",0.340003274177764
+"All 20","NIR","GDP gap vs 2% trend | AR1 path",17.3885363066359,1.84236662839592,-0.0941485523007716,"GDP","No macro | Recursive",1.22957548492856
+"All 20","COMP","GDP gap vs 2% trend | AR2 path",12.7677826687288,0.712837851816537,-0.21267244245219,"GDP","No macro | Recursive",0.571965355154072
+"All 20","IE","GDP gap vs 2% trend | AR2 path",343.988896433523,3.27762050152973,-0.21309204995176,"GDP","No macro | Recursive",150.83107184879
+"All 20","II","GDP gap vs 2% trend | AR2 path",64.8181055185129,3.08214790273519,-0.329506679798129,"GDP","No macro | Recursive",17.0054173889684
+"All 20","NIE","GDP gap vs 2% trend | AR2 path",9.78261966503578,0.89972719256806,-0.481401296256484,"GDP","No macro | Recursive",0.454093787890518
+"All 20","NIE built from compensation","GDP gap vs 2% trend | AR2 path",10.0147229997282,0.921697232503592,-0.689896053563301,"GDP","No macro | Recursive",0.325771636408961
+"All 20","NIR","GDP gap vs 2% trend | AR2 path",17.3772638006917,1.8399558571135,-0.0870606067134189,"GDP","No macro | Recursive",1.21830297898437
+"All 20","COMP","GDP gap vs 2% trend | Direct",14.8820295436438,0.852716476670835,-0.25116569010344,"GDP","No macro | Direct",1.85446248864833
+"All 20","IE","GDP gap vs 2% trend | Direct",1292.38461224348,7.64250809707229,4.17205597829602,"GDP","No macro | Direct",1040.47102243262
+"All 20","II","GDP gap vs 2% trend | Direct",99.0170984225109,4.08931283866496,0.758561371316652,"GDP","No macro | Direct",42.0343410559683
+"All 20","NIE","GDP gap vs 2% trend | Direct",15.0065137964732,1.38261773584297,-0.858364757610989,"GDP","No macro | Direct",4.3493744607439
+"All 20","NIE built from compensation","GDP gap vs 2% trend | Direct",11.8497918173428,1.10794038874128,-0.728389301214551,"GDP","No macro | Direct",0.724885591583904
+"All 20","NIR","GDP gap vs 2% trend | Direct",18.9510191313073,2.04700954370074,-0.0907079762531699,"GDP","No macro | Direct",2.50573903561352
+"All 20","COMP","GDP gap, one-sided HP | AR1 path",12.9513487670716,0.724203031039668,-0.0867621272454525,"GDP","No macro | Recursive",0.755531453496934
+"All 20","IE","GDP gap, one-sided HP | AR1 path",230.177744718243,2.77908101212472,-0.956528319421239,"GDP","No macro | Recursive",37.0199201335095
+"All 20","II","GDP gap, one-sided HP | AR1 path",53.0380210285831,2.7723186392151,-1.00297474216269,"GDP","No macro | Recursive",5.22533289903855
+"All 20","NIE","GDP gap, one-sided HP | AR1 path",9.22063358393622,0.850539369652022,-0.460848884963732,"GDP","No macro | Recursive",-0.107892293209037
+"All 20","NIE built from compensation","GDP gap, one-sided HP | AR1 path",8.860246581197,0.818553332990803,-0.563985738356564,"GDP","No macro | Recursive",-0.828704782122207
+"All 20","NIR","GDP gap, one-sided HP | AR1 path",16.9061739205953,1.80874829678683,0.102315015605688,"GDP","No macro | Recursive",0.747213098888011
+"All 20","COMP","GDP gap, one-sided HP | AR2 path",13.0215079882665,0.728350761101619,-0.0850963751016958,"GDP","No macro | Recursive",0.825690674691794
+"All 20","IE","GDP gap, one-sided HP | AR2 path",230.073103070325,2.78193335150715,-0.95647831859489,"GDP","No macro | Recursive",36.9152784855923
+"All 20","II","GDP gap, one-sided HP | AR2 path",52.9700450155197,2.77084968158584,-1.00169356813413,"GDP","No macro | Recursive",5.15735688597515
+"All 20","NIE","GDP gap, one-sided HP | AR2 path",9.23372978179635,0.851681714011113,-0.460958731000371,"GDP","No macro | Recursive",-0.0947960953489062
+"All 20","NIE built from compensation","GDP gap, one-sided HP | AR2 path",8.89142048061195,0.821291877934183,-0.562319986212807,"GDP","No macro | Recursive",-0.797530882707264
+"All 20","NIR","GDP gap, one-sided HP | AR2 path",17.033733168663,1.82435884835913,0.11301355737149,"GDP","No macro | Recursive",0.874772346955638
+"All 20","COMP","GDP gap, one-sided HP | Direct",18.5012410735592,1.05417017977511,0.0721212606590269,"GDP","No macro | Direct",5.4736740185637
+"All 20","IE","GDP gap, one-sided HP | Direct",237958.659964193,9627.72000213507,9624.4562035731,"GDP","No macro | Direct",237706.746374382
+"All 20","II","GDP gap, one-sided HP | Direct",116.769902421879,6.26970718513379,3.1044375774656,"GDP","No macro | Direct",59.7871450553368
+"All 20","NIE","GDP gap, one-sided HP | Direct",16.1088384526941,1.54178020664923,-0.0050927379577515,"GDP","No macro | Direct",5.45169911696483
+"All 20","NIE built from compensation","GDP gap, one-sided HP | Direct",13.1943901298348,1.24596415171606,-0.405102350452084,"GDP","No macro | Direct",2.0694839040759
+"All 20","NIR","GDP gap, one-sided HP | Direct",17.8060874007119,1.93520994645745,0.0377443484859424,"GDP","No macro | Direct",1.36080730501811
+"All 20","COMP","GDP growth less 2% | AR1 path",13.4815669567444,0.758858564514867,-0.157588471975213,"GDP","No macro | Recursive",1.28574964316969
+"All 20","IE","GDP growth less 2% | AR1 path",191.46020879364,2.59850605523119,-1.15689528829822,"GDP","No macro | Recursive",-1.69761579109323
+"All 20","II","GDP growth less 2% | AR1 path",50.3337706050365,2.69785850222885,-1.0957425790622,"GDP","No macro | Recursive",2.52108247549195
+"All 20","NIE","GDP growth less 2% | AR1 path",9.11672400591619,0.843386861261668,-0.440828519803687,"GDP","No macro | Recursive",-0.211801871229071
+"All 20","NIE built from compensation","GDP growth less 2% | AR1 path",9.78657956831129,0.907980441338561,-0.634812083086324,"GDP","No macro | Recursive",0.0976282049920751
+"All 20","NIR","GDP growth less 2% | AR1 path",16.5746119707527,1.7767209069866,-0.0821470946786818,"GDP","No macro | Recursive",0.415651149045402
+"All 20","COMP","GDP growth less 2% | AR2 path",13.6004862020551,0.765630258660189,-0.145194199843847,"GDP","No macro | Recursive",1.40466888848042
+"All 20","IE","GDP growth less 2% | AR2 path",191.798979707581,2.59927914612564,-1.15350981542837,"GDP","No macro | Recursive",-1.35884487715188
+"All 20","II","GDP growth less 2% | AR2 path",50.0502578304998,2.68529564959945,-1.08248276447476,"GDP","No macro | Recursive",2.23756970095523
+"All 20","NIE","GDP growth less 2% | AR2 path",9.28163477931797,0.859446325669113,-0.432942708994856,"GDP","No macro | Recursive",-0.0468910978272845
+"All 20","NIE built from compensation","GDP growth less 2% | AR2 path",9.80572678784383,0.909672375544729,-0.622417810954959,"GDP","No macro | Recursive",0.116775424524615
+"All 20","NIR","GDP growth less 2% | AR2 path",16.8153406088293,1.80438758486686,-0.07500483242689,"GDP","No macro | Recursive",0.656379787121992
+"All 20","COMP","GDP growth less 2% | Direct",19.4257155135935,1.11769675244682,-0.153344502522114,"GDP","No macro | Direct",6.39814845859799
+"All 20","IE","GDP growth less 2% | Direct",274.679163793904,2.99230243807855,-0.59041795164374,"GDP","No macro | Direct",22.7655739830431
+"All 20","II","GDP growth less 2% | Direct",64.8847241190092,3.22914452629227,-0.144559267088628,"GDP","No macro | Direct",7.90196675246662
+"All 20","NIE","GDP growth less 2% | Direct",18.6955377188466,1.78884133788057,-0.285020825739699,"GDP","No macro | Direct",8.03839838311732
+"All 20","NIE built from compensation","GDP growth less 2% | Direct",13.9503957278239,1.3183595269675,-0.630568113633225,"GDP","No macro | Direct",2.82548950206504
+"All 20","NIR","GDP growth less 2% | Direct",20.7472878243866,2.29284803727163,-0.105848824972736,"GDP","No macro | Direct",4.30200772869275
+"All 20","IE","Legacy VAR",267.297898625847,2.92819016391053,-0.665978168686118,"Reference","No macro | Recursive",NA
+"All 20","II","Legacy VAR",48.3518642983965,2.64357500793363,-1.22012961348351,"Reference","No macro | Recursive",NA
+"All 20","NIE","Legacy VAR",8.73352295275668,0.807107249576975,-0.636696112256634,"Reference","No macro | Recursive",NA
+"All 20","NIR","Legacy VAR",13.5704279656529,1.45434179921483,-0.428938333530113,"Reference","No macro | Recursive",NA
+"All 20","COMP","Log vacancies per unemployed | AR1 path",12.2318227813383,0.685202924425308,-0.200495308075121,"Labor","No macro | Recursive",0.0360054677635961
+"All 20","IE","Log vacancies per unemployed | AR1 path",306.883613474004,3.09821582655891,-0.48789358742462,"Labor","No macro | Recursive",113.725788889271
+"All 20","II","Log vacancies per unemployed | AR1 path",61.6343021119032,2.99352820333445,-0.460666147194203,"Labor","No macro | Recursive",13.8216139823587
+"All 20","NIE","Log vacancies per unemployed | AR1 path",9.85584904602825,0.907575157624873,-0.529033046654773,"Labor","No macro | Recursive",0.52732316888299
+"All 20","NIE built from compensation","Log vacancies per unemployed | AR1 path",9.75274384995477,0.90044998289141,-0.677718919186232,"Labor","No macro | Recursive",0.0637924866355579
+"All 20","NIR","Log vacancies per unemployed | AR1 path",16.7897164523597,1.78326692016345,-0.0967915416307998,"Labor","No macro | Recursive",0.630755630652377
+"All 20","COMP","Log vacancies per unemployed | AR2 path",12.1701678754916,0.681710270320364,-0.197256865032059,"Labor","No macro | Recursive",-0.0256494380831569
+"All 20","IE","Log vacancies per unemployed | AR2 path",332.363032771211,3.18860325911551,-0.378258639493511,"Labor","No macro | Recursive",139.205208186478
+"All 20","II","Log vacancies per unemployed | AR2 path",63.5115504456375,3.0413112435448,-0.381080678921344,"Labor","No macro | Recursive",15.698862316093
+"All 20","NIE","Log vacancies per unemployed | AR2 path",9.87763088109657,0.909278947777029,-0.531926536954743,"Labor","No macro | Recursive",0.549105003951308
+"All 20","NIE built from compensation","Log vacancies per unemployed | AR2 path",9.7146574887935,0.8974475028892,-0.67448047614317,"Labor","No macro | Recursive",0.0257061254742865
+"All 20","NIR","Log vacancies per unemployed | AR2 path",16.700170932338,1.77128638655155,-0.0900405096597716,"Labor","No macro | Recursive",0.541210110630697
+"All 20","COMP","Log vacancies per unemployed | Direct",14.7550430960308,0.848846539187462,-0.210254333954391,"Labor","No macro | Direct",1.72747604103536
+"All 20","IE","Log vacancies per unemployed | Direct",835.711863158086,5.54403081005138,2.07810127872456,"Labor","No macro | Direct",583.798273347226
+"All 20","II","Log vacancies per unemployed | Direct",89.0013676060542,3.76391017595308,0.538211459516684,"Labor","No macro | Direct",32.0186102395117
+"All 20","NIE","Log vacancies per unemployed | Direct",14.3164144483341,1.33587424844437,-0.727652024091702,"Labor","No macro | Direct",3.65927511260479
+"All 20","NIE built from compensation","Log vacancies per unemployed | Direct",11.778944178239,1.10674779205518,-0.687477945065502,"Labor","No macro | Direct",0.654037952480184
+"All 20","NIR","Log vacancies per unemployed | Direct",18.7503631662818,2.0349240281075,-0.0512980083501621,"Labor","No macro | Direct",2.30508307058797
+"All 20","COMP","No macro | Direct",13.0275670549955,0.744140274548383,-0.358636214300657,"Reference","No macro | Direct",NA
+"All 20","IE","No macro | Direct",251.91358981086,2.90996550422003,-0.864768302034974,"Reference","No macro | Direct",NA
+"All 20","II","No macro | Direct",56.9827573665426,2.72286348821162,-0.548694501589108,"Reference","No macro | Direct",NA
+"All 20","NIE","No macro | Direct",10.6571393357293,0.995462516015126,-0.744977230746186,"Reference","No macro | Direct",NA
+"All 20","NIE built from compensation","No macro | Direct",11.1249062257589,1.03980905397729,-0.835859825411768,"Reference","No macro | Direct",NA
+"All 20","NIR","No macro | Direct",16.4452800956938,1.79621723238955,-0.522185996265762,"Reference","No macro | Direct",NA
+"All 20","COMP","No macro | Recursive",12.1958173135747,0.687002589124297,-0.224948655952226,"Reference","No macro | Recursive",NA
+"All 20","IE","No macro | Recursive",193.157824584733,2.59959506621507,-1.13799892350685,"Reference","No macro | Recursive",NA
+"All 20","II","No macro | Recursive",47.8126881295445,2.60690621436111,-1.03348246267265,"Reference","No macro | Recursive",NA
+"All 20","NIE","No macro | Recursive",9.32852587714526,0.865116165013555,-0.477741595402666,"Reference","No macro | Recursive",NA
+"All 20","NIE built from compensation","No macro | Recursive",9.68895136331921,0.898324660491868,-0.702172267063338,"Reference","No macro | Recursive",NA
+"All 20","NIR","No macro | Recursive",16.1589608217073,1.73914627637959,-0.176405214894914,"Reference","No macro | Recursive",NA
+"All 20","COMP","Payroll gap, one-sided HP | AR1 path",12.0461356088447,0.672585375474773,-0.125990212296941,"Labor","No macro | Recursive",-0.149681704729971
+"All 20","IE","Payroll gap, one-sided HP | AR1 path",324.546659271092,3.19425650333312,-0.458761843041755,"Labor","No macro | Recursive",131.388834686359
+"All 20","II","Payroll gap, one-sided HP | AR1 path",61.2180339320484,3.01184136377486,-0.748963078074498,"Labor","No macro | Recursive",13.4053458025039
+"All 20","NIE","Payroll gap, one-sided HP | AR1 path",9.02091253348735,0.832002502738722,-0.404817079852191,"Labor","No macro | Recursive",-0.307613343657904
+"All 20","NIE built from compensation","Payroll gap, one-sided HP | AR1 path",8.90916357000939,0.823571897617786,-0.603213823408052,"Labor","No macro | Recursive",-0.77978779330982
+"All 20","NIR","Payroll gap, one-sided HP | AR1 path",16.3483649186216,1.75434232022935,-0.140059232816158,"Labor","No macro | Recursive",0.189404096914245
+"All 20","COMP","Payroll gap, one-sided HP | AR2 path",12.0284180520052,0.670924613407789,-0.116967708659674,"Labor","No macro | Recursive",-0.167399261569475
+"All 20","IE","Payroll gap, one-sided HP | AR2 path",361.953793606257,3.34601213244563,-0.2789317048238,"Labor","No macro | Recursive",168.795969021524
+"All 20","II","Payroll gap, one-sided HP | AR2 path",63.2294584283503,3.06965410745464,-0.68563121798136,"Labor","No macro | Recursive",15.4167702988058
+"All 20","NIE","Payroll gap, one-sided HP | AR2 path",9.10107946894886,0.837969093985505,-0.391194234593761,"Labor","No macro | Recursive",-0.227446408196403
+"All 20","NIE built from compensation","Payroll gap, one-sided HP | AR2 path",8.87780296749282,0.820419766531568,-0.594191319770785,"Labor","No macro | Recursive",-0.811148395826391
+"All 20","NIR","Payroll gap, one-sided HP | AR2 path",16.4092469707794,1.75772958027374,-0.112521543047921,"Labor","No macro | Recursive",0.250286149072039
+"All 20","COMP","Payroll gap, one-sided HP | Direct",18.1546524540728,1.03238436746497,0.0855807549346821,"Labor","No macro | Direct",5.12708539907737
+"All 20","IE","Payroll gap, one-sided HP | Direct",56044.5424469207,3313.27872398391,3310.08625632611,"Labor","No macro | Direct",55792.6288571098
+"All 20","II","Payroll gap, one-sided HP | Direct",108.110036315933,5.44028967460311,2.17715719916022,"Labor","No macro | Direct",51.1272789493905
+"All 20","NIE","Payroll gap, one-sided HP | Direct",14.5074257888023,1.38048261968246,-0.14330827185633,"Labor","No macro | Direct",3.85028645307306
+"All 20","NIE built from compensation","Payroll gap, one-sided HP | Direct",12.2162266198619,1.14421391464551,-0.391642856176429,"Labor","No macro | Direct",1.09132039410308
+"All 20","NIR","Payroll gap, one-sided HP | Direct",20.4179867595444,2.18955223136112,0.104016744867089,"Labor","No macro | Direct",3.97270666385056
+"All 20","COMP","Repeat last",12.572321661263,0.707644444444444,-0.3815,"Reference","No macro | Recursive",NA
+"All 20","IE","Repeat last",175.061320503761,2.50200555555555,-1.20417222222222,"Reference","No macro | Recursive",NA
+"All 20","II","Repeat last",39.8495343242325,2.45486666666667,-1.49112222222222,"Reference","No macro | Recursive",NA
+"All 20","NIE","Repeat last",10.0777937569783,0.933361111111111,-0.750361111111111,"Reference","No macro | Recursive",NA
+"All 20","NIE built from compensation","Repeat last",10.6221640366545,0.987740277777778,-0.858723611111111,"Reference","No macro | Recursive",NA
+"All 20","NIR","Repeat last",14.8375094430907,1.60287777777778,-0.620877777777778,"Reference","No macro | Recursive",NA
+"All 20","COMP","Seasonal repeat",12.8213983999975,0.730344444444444,-0.521277777777779,"Reference","No macro | Recursive",NA
+"All 20","IE","Seasonal repeat",214.119123309377,2.70596111111111,-1.14958333333333,"Reference","No macro | Recursive",NA
+"All 20","II","Seasonal repeat",45.7138827325763,2.65048333333333,-1.53793888888889,"Reference","No macro | Recursive",NA
+"All 20","NIE","Seasonal repeat",11.8276604400072,1.10345,-1.01072777777778,"Reference","No macro | Recursive",NA
+"All 20","NIE built from compensation","Seasonal repeat",11.6254305526248,1.08731805555556,-0.998501388888888,"Reference","No macro | Recursive",NA
+"All 20","NIR","Seasonal repeat",15.9197319093282,1.74761666666667,-0.969205555555556,"Reference","No macro | Recursive",NA
+"All 20","IE","Selected OLS AR1",265.051193767037,2.99500969450535,-0.0418177293211647,"Reference","No macro | Recursive",NA
+"All 20","II","Selected OLS AR1",64.3183181142826,3.03882834380863,0.15274893801073,"Reference","No macro | Recursive",NA
+"All 20","NIE","Selected OLS AR1",11.1703848445799,1.04086117751183,-0.492322921670355,"Reference","No macro | Recursive",NA
+"All 20","NIR","Selected OLS AR1",15.6245101303925,1.65585767071424,0.0296494215502008,"Reference","No macro | Recursive",NA
+"All 20","COMP","Trailing four mean",11.5591873664325,0.664504166666667,-0.5072875,"Reference","No macro | Recursive",NA
+"All 20","IE","Trailing four mean",209.256499201671,2.65764861111111,-1.15413472222222,"Reference","No macro | Recursive",NA
+"All 20","II","Trailing four mean",43.2975050182939,2.58052916666667,-1.53295972222222,"Reference","No macro | Recursive",NA
+"All 20","NIE","Trailing four mean",11.067979808391,1.03976111111111,-0.98451111111111,"Reference","No macro | Recursive",NA
+"All 20","NIE built from compensation","Trailing four mean",11.067979808391,1.03976111111111,-0.98451111111111,"Reference","No macro | Recursive",NA
+"All 20","NIR","Trailing four mean",13.9875715103425,1.55477777777778,-0.931802777777777,"Reference","No macro | Recursive",NA
+"All 20","COMP","Unemployment gap (revised) | AR1 path",12.1370896553901,0.68033532112032,-0.197796415144733,"Labor","No macro | Recursive",-0.058727658184587
+"All 20","IE","Unemployment gap (revised) | AR1 path",284.187672061736,2.99522021167003,-0.623031934330084,"Labor","No macro | Recursive",91.0298474770028
+"All 20","II","Unemployment gap (revised) | AR1 path",60.0948047639185,2.94298694001775,-0.527452112883303,"Labor","No macro | Recursive",12.282116634374
+"All 20","NIE","Unemployment gap (revised) | AR1 path",9.91189741855312,0.914149016688318,-0.535131538882541,"Labor","No macro | Recursive",0.58337154140786
+"All 20","NIE built from compensation","Unemployment gap (revised) | AR1 path",9.66517423646024,0.89315685242224,-0.675020026255844,"Labor","No macro | Recursive",-0.0237771268589668
+"All 20","NIR","Unemployment gap (revised) | AR1 path",16.1606276875593,1.71652964963381,-0.0324976886642353,"Labor","No macro | Recursive",0.00166686585200182
+"All 20","COMP","Unemployment gap (revised) | AR2 path",12.1161512020567,0.67943962604354,-0.1978965264586,"Labor","No macro | Recursive",-0.0796661115180353
+"All 20","IE","Unemployment gap (revised) | AR2 path",300.825631511983,3.05783704615948,-0.550484538512513,"Labor","No macro | Recursive",107.66780692725
+"All 20","II","Unemployment gap (revised) | AR2 path",61.8844873567842,2.99302974368923,-0.462349184073895,"Labor","No macro | Recursive",14.0717992272397
+"All 20","NIE","Unemployment gap (revised) | AR2 path",9.96868305115674,0.918743701196757,-0.540488792550349,"Labor","No macro | Recursive",0.640157174011479
+"All 20","NIE built from compensation","Unemployment gap (revised) | AR2 path",9.66883696718804,0.893778024850856,-0.675120137569711,"Labor","No macro | Recursive",-0.0201143961311754
+"All 20","NIR","Unemployment gap (revised) | AR2 path",16.0088814245151,1.69879671921975,-0.0160865070045868,"Labor","No macro | Recursive",-0.150079397192272
+"All 20","COMP","Unemployment gap (revised) | Direct",13.6909852308752,0.780669665147592,-0.442649117335424,"Labor","No macro | Direct",0.663418175879762
+"All 20","IE","Unemployment gap (revised) | Direct",635.46279402207,4.64345901967551,1.15657365181043,"Labor","No macro | Direct",383.54920421121
+"All 20","II","Unemployment gap (revised) | Direct",80.9355978700748,3.45309565864169,0.43298326659999,"Labor","No macro | Direct",23.9528405035323
+"All 20","NIE","Unemployment gap (revised) | Direct",13.5968896664822,1.25939914663427,-1.04925806537287,"Labor","No macro | Direct",2.93975033075295
+"All 20","NIE built from compensation","Unemployment gap (revised) | Direct",11.9532419207923,1.12081594374558,-0.919872728446535,"Labor","No macro | Direct",0.828335695033459
+"All 20","NIR","Unemployment gap (revised) | Direct",16.0449865823032,1.74498451008353,-0.564048935606735,"Labor","No macro | Direct",-0.400293513390665
+"All 20, late 2x","COMP","Bank-loan gap, one-sided HP | AR1 path",12.2733403612162,0.70059906679303,-0.0409833290749258,"Credit","No macro | Recursive",0.516413950380011
+"All 20, late 2x","IE","Bank-loan gap, one-sided HP | AR1 path",199.323570706642,3.25340571357898,-1.80840766835791,"Credit","No macro | Recursive",38.2259918753549
+"All 20, late 2x","II","Bank-loan gap, one-sided HP | AR1 path",49.5812864004016,3.17511785370337,-1.85295220064238,"Credit","No macro | Recursive",3.01350520537571
+"All 20, late 2x","NIE","Bank-loan gap, one-sided HP | AR1 path",9.28306251298061,0.876472509507384,-0.259385822279655,"Credit","No macro | Recursive",0.64486157236381
+"All 20, late 2x","NIE built from compensation","Bank-loan gap, one-sided HP | AR1 path",9.05796889326368,0.85316908774044,-0.540278596564638,"Credit","No macro | Recursive",0.323914987158883
+"All 20, late 2x","NIR","Bank-loan gap, one-sided HP | AR1 path",18.0699076457446,1.95172277293411,0.383433406735307,"Credit","No macro | Recursive",1.34007886251363
+"All 20, late 2x","COMP","Bank-loan gap, one-sided HP | AR2 path",12.1445243609975,0.692885453685897,-0.0553084759812521,"Credit","No macro | Recursive",0.387597950161277
+"All 20, late 2x","IE","Bank-loan gap, one-sided HP | AR2 path",194.900171394385,3.2307903843557,-1.84153802274331,"Credit","No macro | Recursive",33.8025925630985
+"All 20, late 2x","II","Bank-loan gap, one-sided HP | AR2 path",49.7308078862397,3.1889618778511,-1.87533045514691,"Credit","No macro | Recursive",3.16302669121382
+"All 20, late 2x","NIE","Bank-loan gap, one-sided HP | AR2 path",9.25713468204199,0.873300856992143,-0.281129780222975,"Credit","No macro | Recursive",0.61893374142519
+"All 20, late 2x","NIE built from compensation","Bank-loan gap, one-sided HP | AR2 path",9.09689158858881,0.856389977942166,-0.554603743470964,"Credit","No macro | Recursive",0.362837682484011
+"All 20, late 2x","NIR","Bank-loan gap, one-sided HP | AR2 path",17.8760098322468,1.93098902663478,0.340821407937356,"Credit","No macro | Recursive",1.14618104901589
+"All 20, late 2x","COMP","Bank-loan gap, one-sided HP | Direct",16.2612552725274,0.95518200154496,-0.0411585870714371,"Credit","No macro | Direct",3.76798144100541
+"All 20, late 2x","IE","Bank-loan gap, one-sided HP | Direct",291.972012761733,3.66622271771707,-1.41640227173564,"Credit","No macro | Direct",85.4728692735212
+"All 20, late 2x","II","Bank-loan gap, one-sided HP | Direct",58.5325268855574,3.31910762475916,-1.43876075482614,"Credit","No macro | Direct",4.98075150012627
+"All 20, late 2x","NIE","Bank-loan gap, one-sided HP | Direct",13.6180605979857,1.32596144752775,-0.222107006893209,"Credit","No macro | Direct",3.62142020581214
+"All 20, late 2x","NIE built from compensation","Bank-loan gap, one-sided HP | Direct",12.0156862048918,1.15281040195519,-0.540453854561148,"Credit","No macro | Direct",1.61949714623096
+"All 20, late 2x","NIR","Bank-loan gap, one-sided HP | Direct",21.0489701207111,2.31777622629148,0.154708274849415,"Credit","No macro | Direct",4.21031350888312
+"All 20, late 2x","COMP","CBO output gap (revised) | AR1 path",12.3461787054207,0.700099542115904,-0.0856048291133583,"GDP","No macro | Recursive",0.589252294584545
+"All 20, late 2x","IE","CBO output gap (revised) | AR1 path",232.330748523529,3.44341263453976,-1.61333501475434,"GDP","No macro | Recursive",71.2331696922418
+"All 20, late 2x","II","CBO output gap (revised) | AR1 path",57.2751809988758,3.40974764021585,-1.56087851901201,"GDP","No macro | Recursive",10.7073998038499
+"All 20, late 2x","NIE","CBO output gap (revised) | AR1 path",8.94666277910801,0.838490007442546,-0.338136733160035,"GDP","No macro | Recursive",0.308461838491212
+"All 20, late 2x","NIE built from compensation","CBO output gap (revised) | AR1 path",8.98088547673475,0.839753391162902,-0.58490009660307,"GDP","No macro | Recursive",0.246831570629954
+"All 20, late 2x","NIR","CBO output gap (revised) | AR1 path",17.6201562099481,1.87991425549228,0.316247777409335,"GDP","No macro | Recursive",0.890327426717139
+"All 20, late 2x","COMP","CBO output gap (revised) | AR2 path",12.3903127158796,0.702499785068392,-0.0840295477011127,"GDP","No macro | Recursive",0.633386305043464
+"All 20, late 2x","IE","CBO output gap (revised) | AR2 path",235.455176377987,3.4576653368336,-1.59791862222547,"GDP","No macro | Recursive",74.3575975467002
+"All 20, late 2x","II","CBO output gap (revised) | AR2 path",57.6550827992515,3.41980784022881,-1.54305616842166,"GDP","No macro | Recursive",11.0873016042256
+"All 20, late 2x","NIE","CBO output gap (revised) | AR2 path",8.95047497164635,0.839064501203244,-0.337752025369935,"GDP","No macro | Recursive",0.312274031029551
+"All 20, late 2x","NIE built from compensation","CBO output gap (revised) | AR2 path",8.98991605980402,0.84046817899927,-0.583324815190824,"GDP","No macro | Recursive",0.255862153699217
+"All 20, late 2x","NIR","CBO output gap (revised) | AR2 path",17.6517729081459,1.8821072572643,0.327145685203815,"GDP","No macro | Recursive",0.921944124915012
+"All 20, late 2x","COMP","CBO output gap (revised) | Direct",15.6730468212713,0.918532015384653,-0.129046117912082,"GDP","No macro | Direct",3.17977298974933
+"All 20, late 2x","IE","CBO output gap (revised) | Direct",644.456259366072,5.36870347243192,0.294643953846144,"GDP","No macro | Direct",437.957115877861
+"All 20, late 2x","II","CBO output gap (revised) | Direct",75.6215736834159,3.94680964905388,-0.957518105438331,"GDP","No macro | Direct",22.0697982979848
+"All 20, late 2x","NIE","CBO output gap (revised) | Direct",14.1104866899166,1.34684491791232,-0.581911868869627,"GDP","No macro | Direct",4.11384629774303
+"All 20, late 2x","NIE built from compensation","CBO output gap (revised) | Direct",11.9482736304021,1.14469924895004,-0.628341385401794,"GDP","No macro | Direct",1.55208457174129
+"All 20, late 2x","NIR","CBO output gap (revised) | Direct",21.0100261160865,2.31175335172622,0.268280642241345,"GDP","No macro | Direct",4.17136950425848
+"All 20, late 2x","NIE","Compact OLS",9.06594176176479,0.849547637691384,-0.429957140079426,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Compact OLS",13.8901152977613,1.49750275010385,-0.164760072135801,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Eight-quarter revenue blend",12.776924006423,1.42259165426118,-0.718852772693416,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Existing revenue-linked compensation",10.584382181979,0.614939870275789,-0.433822834134866,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE built from compensation","Existing revenue-linked compensation",10.4091133149979,0.993390534325557,-0.933118101624577,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","Existing split expense",10.4091133149979,0.993390534325558,-0.933118101624577,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Financial wage growth + payroll gap | AR2 path",11.6745305559958,0.659251556098992,0.0696326050517304,"Labor","No macro | Recursive",-0.0823958548404029
+"All 20, late 2x","NIE built from compensation","Financial wage growth + payroll gap | AR2 path",7.6939355167981,0.724954142472446,-0.429662662437982,"Labor","No macro | Recursive",-1.0401183893067
+"All 20, late 2x","COMP","Financial wage growth + vacancies | AR2 path",11.4737414930485,0.651674637214755,-0.0783429547967047,"Labor","No macro | Recursive",-0.283184917787652
+"All 20, late 2x","NIE built from compensation","Financial wage growth + vacancies | AR2 path",8.85828034420827,0.83476768126042,-0.577638222286416,"Labor","No macro | Recursive",0.12422643810347
+"All 20, late 2x","COMP","Financial wage growth | AR1 path",11.7294686783381,0.669563397061243,-0.102298249675338,"Labor","No macro | Recursive",-0.027457732498064
+"All 20, late 2x","IE","Financial wage growth | AR1 path",170.092204407205,3.15280207166479,-1.94830670109153,"Labor","No macro | Recursive",8.99462557591795
+"All 20, late 2x","II","Financial wage growth | AR1 path",47.89394539862,3.14145714170895,-1.86913898070128,"Labor","No macro | Recursive",1.3261642035941
+"All 20, late 2x","NIE","Financial wage growth | AR1 path",8.64164602166409,0.813715791720424,-0.352760908208207,"Labor","No macro | Recursive",0.0034450810472979
+"All 20, late 2x","NIE built from compensation","Financial wage growth | AR1 path",8.91899657172188,0.839828957305297,-0.60159351716505,"Labor","No macro | Recursive",0.184942665617077
+"All 20, late 2x","NIR","Financial wage growth | AR1 path",16.6008951512671,1.79099042678948,0.160451704831658,"Labor","No macro | Recursive",-0.128933631963822
+"All 20, late 2x","COMP","Financial wage growth | AR2 path",11.9613202722143,0.68408901933446,-0.13126697873853,"Labor","No macro | Recursive",0.204393861378152
+"All 20, late 2x","IE","Financial wage growth | AR2 path",167.51316003704,3.14347336654566,-1.9768289394311,"Labor","No macro | Recursive",6.4155812057536
+"All 20, late 2x","II","Financial wage growth | AR2 path",47.5663889797216,3.13798635770113,-1.89761892535436,"Labor","No macro | Recursive",0.998607784695729
+"All 20, late 2x","NIE","Financial wage growth | AR2 path",8.72718925137693,0.82327163453765,-0.364678290613645,"Labor","No macro | Recursive",0.0889883107601293
+"All 20, late 2x","NIE built from compensation","Financial wage growth | AR2 path",9.10435229631378,0.860377004022861,-0.630562246228242,"Labor","No macro | Recursive",0.370298390208985
+"All 20, late 2x","NIR","Financial wage growth | AR2 path",16.0961869959611,1.73328755203642,0.153902679456294,"Labor","No macro | Recursive",-0.633641787269813
+"All 20, late 2x","COMP","Financial wage growth | Direct",18.1989552430614,1.06264114218508,0.0871291740007605,"Labor","No macro | Direct",5.70568141153945
+"All 20, late 2x","IE","Financial wage growth | Direct",207.215289892627,3.42054423719316,-1.90967209417721,"Labor","No macro | Direct",0.716146404415241
+"All 20, late 2x","II","Financial wage growth | Direct",56.7428102283467,3.31521779969018,-1.53749075247072,"Labor","No macro | Direct",3.19103484291552
+"All 20, late 2x","NIE","Financial wage growth | Direct",16.0352435627864,1.56116530438632,0.0284310581375282,"Labor","No macro | Direct",6.03860317061291
+"All 20, late 2x","NIE built from compensation","Financial wage growth | Direct",13.139823123243,1.26108361466517,-0.412166093488951,"Labor","No macro | Direct",2.74363406458223
+"All 20, late 2x","NIR","Financial wage growth | Direct",23.2515431081134,2.53390428918408,0.411310646179104,"Labor","No macro | Direct",6.41288649628543
+"All 20, late 2x","COMP","Financial wage growth gap | AR1 path",11.7447511890019,0.669675935535856,-0.0780951294479699,"Labor","No macro | Recursive",-0.0121752218342337
+"All 20, late 2x","IE","Financial wage growth gap | AR1 path",161.586107414506,3.11421915715923,-2.00894289540203,"Labor","No macro | Recursive",0.488528583219136
+"All 20, late 2x","II","Financial wage growth gap | AR1 path",46.7292641352686,3.10776427919273,-1.91833785128345,"Labor","No macro | Recursive",0.161482940242728
+"All 20, late 2x","NIE","Financial wage growth gap | AR1 path",8.61947794680093,0.812250004521791,-0.312471227298412,"Labor","No macro | Recursive",-0.0187229938158691
+"All 20, late 2x","NIE built from compensation","Financial wage growth gap | AR1 path",8.76222715437597,0.824519745937395,-0.577390396937682,"Labor","No macro | Recursive",0.028173248271175
+"All 20, late 2x","NIR","Financial wage growth gap | AR1 path",16.7309991460593,1.80152042355612,0.273314121958572,"Labor","No macro | Recursive",0.00117036282834349
+"All 20, late 2x","COMP","Financial wage growth gap | AR2 path",11.6887490557726,0.666519871464361,-0.0913116049277477,"Labor","No macro | Recursive",-0.0681773550635469
+"All 20, late 2x","IE","Financial wage growth gap | AR2 path",161.746395445393,3.11474681081598,-2.02213604951958,"Labor","No macro | Recursive",0.648816614106636
+"All 20, late 2x","II","Financial wage growth gap | AR2 path",46.6591661493039,3.10476938352563,-1.92713249559812,"Labor","No macro | Recursive",0.0913849542780412
+"All 20, late 2x","NIE","Financial wage growth gap | AR2 path",8.63079945717053,0.813549574026836,-0.323501258221609,"Labor","No macro | Recursive",-0.00740148344626768
+"All 20, late 2x","NIE built from compensation","Financial wage growth gap | AR2 path",8.81328375997535,0.830307522202119,-0.59060687241746,"Labor","No macro | Recursive",0.0792298538705474
+"All 20, late 2x","NIR","Financial wage growth gap | AR2 path",16.537744860234,1.7800946153527,0.275371353406518,"Labor","No macro | Recursive",-0.192083922996968
+"All 20, late 2x","COMP","Financial wage growth gap | Direct",14.7243153322226,0.852344004051609,-0.176994953020619,"Labor","No macro | Direct",2.23104150070057
+"All 20, late 2x","IE","Financial wage growth gap | Direct",216.257182770895,3.3401693089033,-1.74150296894621,"Labor","No macro | Direct",9.75803928268346
+"All 20, late 2x","II","Financial wage growth gap | Direct",52.665836334779,2.96018551576149,-1.23556371637815,"Labor","No macro | Direct",-0.885939050652148
+"All 20, late 2x","NIE","Financial wage growth gap | Direct",12.4348290344734,1.18925806275788,-0.477210125835171,"Labor","No macro | Direct",2.43818864229984
+"All 20, late 2x","NIE built from compensation","Financial wage growth gap | Direct",11.6419947480032,1.1087739757595,-0.67629022051033,"Labor","No macro | Direct",1.24580568934237
+"All 20, late 2x","NIR","Financial wage growth gap | Direct",18.5157256742111,2.02089870566036,-0.124291441119693,"Labor","No macro | Direct",1.67706906238307
+"All 20, late 2x","COMP","GDP gap vs 1.5% trend | AR1 path",12.2033681951949,0.690484740554231,-0.0689635349598684,"GDP","No macro | Recursive",0.446441784358703
+"All 20, late 2x","IE","GDP gap vs 1.5% trend | AR1 path",266.382699329971,3.59235575316663,-1.36375101341807,"GDP","No macro | Recursive",105.285120498684
+"All 20, late 2x","II","GDP gap vs 1.5% trend | AR1 path",58.9038086227056,3.44852687116584,-1.4229348167416,"GDP","No macro | Recursive",12.3360274276798
+"All 20, late 2x","NIE","GDP gap vs 1.5% trend | AR1 path",9.05293030872405,0.847017769868105,-0.321425386774874,"GDP","No macro | Recursive",0.414729368107251
+"All 20, late 2x","NIE built from compensation","GDP gap vs 1.5% trend | AR1 path",8.9742521751002,0.838820483148975,-0.56825880244958,"GDP","No macro | Recursive",0.240198268995398
+"All 20, late 2x","NIR","GDP gap vs 1.5% trend | AR1 path",17.6671400322014,1.87919772099224,0.370036501716327,"GDP","No macro | Recursive",0.93731124897047
+"All 20, late 2x","COMP","GDP gap vs 1.5% trend | AR2 path",12.1981811453189,0.689993080799787,-0.0672213120504246,"GDP","No macro | Recursive",0.441254734482737
+"All 20, late 2x","IE","GDP gap vs 1.5% trend | AR2 path",272.699146945891,3.61513917671585,-1.33811158930307,"GDP","No macro | Recursive",111.601568114604
+"All 20, late 2x","II","GDP gap vs 1.5% trend | AR2 path",59.4272147357001,3.46432707882106,-1.41330071873332,"GDP","No macro | Recursive",12.8594335406742
+"All 20, late 2x","NIE","GDP gap vs 1.5% trend | AR2 path",9.05522999211324,0.847032682912614,-0.322630884588811,"GDP","No macro | Recursive",0.417029051496444
+"All 20, late 2x","NIE built from compensation","GDP gap vs 1.5% trend | AR2 path",8.95716036602485,0.837024674884342,-0.566516579540137,"GDP","No macro | Recursive",0.223106459920055
+"All 20, late 2x","NIR","GDP gap vs 1.5% trend | AR2 path",17.6613369998421,1.87753343008635,0.377377888049935,"GDP","No macro | Recursive",0.931508216611117
+"All 20, late 2x","COMP","GDP gap vs 1.5% trend | Direct",15.2693721755533,0.890929448272977,-0.0876428133249067,"GDP","No macro | Direct",2.77609834403131
+"All 20, late 2x","IE","GDP gap vs 1.5% trend | Direct",979.011483825097,6.87143462438753,1.89156297013768,"GDP","No macro | Direct",772.512340336886
+"All 20, late 2x","II","GDP gap vs 1.5% trend | Direct",86.0544122774267,4.23481710878413,-0.58420546245407,"GDP","No macro | Direct",32.5026368919956
+"All 20, late 2x","NIE","GDP gap vs 1.5% trend | Direct",14.3670908738142,1.35599209953475,-0.597137983330044,"GDP","No macro | Direct",4.37045048164068
+"All 20, late 2x","NIE built from compensation","GDP gap vs 1.5% trend | Direct",11.4992001367877,1.09635453247088,-0.586938080814619,"GDP","No macro | Direct",1.10301107812684
+"All 20, late 2x","NIR","GDP gap vs 1.5% trend | Direct",20.5297425336765,2.24224702360619,0.335988687346838,"GDP","No macro | Direct",3.69108592184853
+"All 20, late 2x","COMP","GDP gap vs 2% trend | AR1 path",12.2033681951948,0.690484740554229,-0.068963534959861,"GDP","No macro | Recursive",0.446441784358662
+"All 20, late 2x","IE","GDP gap vs 2% trend | AR1 path",266.382699329969,3.59235575316662,-1.36375101341808,"GDP","No macro | Recursive",105.285120498682
+"All 20, late 2x","II","GDP gap vs 2% trend | AR1 path",58.9038086227053,3.44852687116583,-1.42293481674161,"GDP","No macro | Recursive",12.3360274276795
+"All 20, late 2x","NIE","GDP gap vs 2% trend | AR1 path",9.05293030872397,0.847017769868098,-0.321425386774857,"GDP","No macro | Recursive",0.414729368107176
+"All 20, late 2x","NIE built from compensation","GDP gap vs 2% trend | AR1 path",8.97425217510015,0.83882048314897,-0.568258802449573,"GDP","No macro | Recursive",0.240198268995353
+"All 20, late 2x","NIR","GDP gap vs 2% trend | AR1 path",17.6671400322015,1.87919772099225,0.370036501716262,"GDP","No macro | Recursive",0.937311248970538
+"All 20, late 2x","COMP","GDP gap vs 2% trend | AR2 path",12.1981811453189,0.689993080799784,-0.0672213120504165,"GDP","No macro | Recursive",0.441254734482682
+"All 20, late 2x","IE","GDP gap vs 2% trend | AR2 path",272.699146945893,3.61513917671586,-1.33811158930306,"GDP","No macro | Recursive",111.601568114606
+"All 20, late 2x","II","GDP gap vs 2% trend | AR2 path",59.4272147357001,3.46432707882106,-1.41330071873333,"GDP","No macro | Recursive",12.8594335406742
+"All 20, late 2x","NIE","GDP gap vs 2% trend | AR2 path",9.05522999211315,0.847032682912607,-0.322630884588793,"GDP","No macro | Recursive",0.417029051496357
+"All 20, late 2x","NIE built from compensation","GDP gap vs 2% trend | AR2 path",8.95716036602481,0.837024674884338,-0.566516579540129,"GDP","No macro | Recursive",0.223106459920011
+"All 20, late 2x","NIR","GDP gap vs 2% trend | AR2 path",17.6613369998421,1.87753343008636,0.377377888049875,"GDP","No macro | Recursive",0.931508216611178
+"All 20, late 2x","COMP","GDP gap vs 2% trend | Direct",15.2693721755531,0.890929448272967,-0.0876428133249626,"GDP","No macro | Direct",2.77609834403114
+"All 20, late 2x","IE","GDP gap vs 2% trend | Direct",979.011483825069,6.87143462438727,1.89156297013744,"GDP","No macro | Direct",772.512340336858
+"All 20, late 2x","II","GDP gap vs 2% trend | Direct",86.0544122774241,4.23481710878405,-0.584205462454178,"GDP","No macro | Direct",32.5026368919929
+"All 20, late 2x","NIE","GDP gap vs 2% trend | Direct",14.3670908738144,1.35599209953475,-0.597137983330133,"GDP","No macro | Direct",4.37045048164087
+"All 20, late 2x","NIE built from compensation","GDP gap vs 2% trend | Direct",11.4992001367877,1.09635453247088,-0.586938080814674,"GDP","No macro | Direct",1.10301107812693
+"All 20, late 2x","NIR","GDP gap vs 2% trend | Direct",20.529742533676,2.24224702360615,0.335988687346695,"GDP","No macro | Direct",3.69108592184804
+"All 20, late 2x","COMP","GDP gap, one-sided HP | AR1 path",12.8023193059412,0.724088181595325,0.0648306148036673,"GDP","No macro | Recursive",1.045392895105
+"All 20, late 2x","IE","GDP gap, one-sided HP | AR1 path",188.429822366958,3.24898811371608,-1.89670172331813,"GDP","No macro | Recursive",27.3322435356715
+"All 20, late 2x","II","GDP gap, one-sided HP | AR1 path",51.9094022106827,3.27581746755989,-1.95242139876029,"GDP","No macro | Recursive",5.34162101565681
+"All 20, late 2x","NIE","GDP gap, one-sided HP | AR1 path",8.42114239459177,0.789179372895049,-0.295784410263839,"GDP","No macro | Recursive",-0.217058546025028
+"All 20, late 2x","NIE built from compensation","GDP gap, one-sided HP | AR1 path",7.97056398096412,0.747562627539409,-0.434464652686045,"GDP","No macro | Recursive",-0.763489925140677
+"All 20, late 2x","NIR","GDP gap, one-sided HP | AR1 path",17.2057013071,1.84300854289829,0.501165794911102,"GDP","No macro | Recursive",0.475872523869047
+"All 20, late 2x","COMP","GDP gap, one-sided HP | AR2 path",12.863552025101,0.727775891826134,0.065605624783187,"GDP","No macro | Recursive",1.10662561426479
+"All 20, late 2x","IE","GDP gap, one-sided HP | AR2 path",188.317742202669,3.25104421037625,-1.89640107899824,"GDP","No macro | Recursive",27.2201633713823
+"All 20, late 2x","II","GDP gap, one-sided HP | AR2 path",51.800981142882,3.27304526384491,-1.94898151680317,"GDP","No macro | Recursive",5.23319994785609
+"All 20, late 2x","NIE","GDP gap, one-sided HP | AR2 path",8.44023293709406,0.790953363978069,-0.295751826433205,"GDP","No macro | Recursive",-0.197968003522737
+"All 20, late 2x","NIE built from compensation","GDP gap, one-sided HP | AR2 path",8.00504184567774,0.750688867722865,-0.433689642706525,"GDP","No macro | Recursive",-0.729012060427062
+"All 20, late 2x","NIR","GDP gap, one-sided HP | AR2 path",17.3223480085787,1.85709332396474,0.510078199211598,"GDP","No macro | Recursive",0.592519225347768
+"All 20, late 2x","COMP","GDP gap, one-sided HP | Direct",20.9532278084828,1.20801154529378,0.321737202415697,"GDP","No macro | Direct",8.45995397696079
+"All 20, late 2x","IE","GDP gap, one-sided HP | Direct",352226.762188537,14261.5232889021,14257.1541993397,"GDP","No macro | Direct",352020.263045048
+"All 20, late 2x","II","GDP gap, one-sided HP | Direct",132.298591692,8.01344540289992,3.70737782938787,"GDP","No macro | Direct",78.7468163065693
+"All 20, late 2x","NIE","GDP gap, one-sided HP | Direct",18.9417418106129,1.84131325882838,0.31673830182647,"GDP","No macro | Direct",8.94510141843939
+"All 20, late 2x","NIE built from compensation","GDP gap, one-sided HP | Direct",13.9733501041429,1.34326764451457,-0.177558065074014,"GDP","No macro | Direct",3.57716104548211
+"All 20, late 2x","NIR","GDP gap, one-sided HP | Direct",19.3900559475583,2.13004379997114,0.546108411296279,"GDP","No macro | Direct",2.55139933573032
+"All 20, late 2x","COMP","GDP growth less 2% | AR1 path",13.4925719898963,0.766810993123527,0.0270081138979382,"GDP","No macro | Recursive",1.7356455790601
+"All 20, late 2x","IE","GDP growth less 2% | AR1 path",159.590114187593,3.11400221421305,-2.04429954577956,"GDP","No macro | Recursive",-1.50746464369377
+"All 20, late 2x","II","GDP growth less 2% | AR1 path",50.0665501150661,3.23045655185639,-2.03383448302376,"GDP","No macro | Recursive",3.49876892004029
+"All 20, late 2x","NIE","GDP growth less 2% | AR1 path",8.28869429813767,0.778070841392698,-0.257563798719039,"GDP","No macro | Recursive",-0.349506642479131
+"All 20, late 2x","NIE built from compensation","GDP growth less 2% | AR1 path",8.84886321490654,0.833075242991916,-0.472287153591774,"GDP","No macro | Recursive",0.114809308801741
+"All 20, late 2x","NIR","GDP growth less 2% | AR1 path",17.1763273763568,1.84152655416394,0.411296494896746,"GDP","No macro | Recursive",0.446498593125906
+"All 20, late 2x","COMP","GDP growth less 2% | AR2 path",13.6793870168904,0.777644167847029,0.0416160414025616,"GDP","No macro | Recursive",1.9224606060542
+"All 20, late 2x","IE","GDP growth less 2% | AR2 path",160.024336846142,3.1149597411001,-2.03950426806129,"GDP","No macro | Recursive",-1.07324198514519
+"All 20, late 2x","II","GDP growth less 2% | AR2 path",49.7618244722151,3.21505382133961,-2.00755249767386,"GDP","No macro | Recursive",3.19404327718921
+"All 20, late 2x","NIE","GDP growth less 2% | AR2 path",8.54799312098542,0.803269690155787,-0.24913617659208,"GDP","No macro | Recursive",-0.0902078196313791
+"All 20, late 2x","NIE built from compensation","GDP growth less 2% | AR2 path",8.901513521132,0.837669592143222,-0.45767922608715,"GDP","No macro | Recursive",0.167459615027207
+"All 20, late 2x","NIR","GDP growth less 2% | AR2 path",17.5468102487796,1.88413192774923,0.419316966846453,"GDP","No macro | Recursive",0.816981465548622
+"All 20, late 2x","COMP","GDP growth less 2% | Direct",21.567917980495,1.25430159094502,0.106567334797936,"GDP","No macro | Direct",9.07464414897299
+"All 20, late 2x","IE","GDP growth less 2% | Direct",230.867214446059,3.39887089643462,-1.42836892757918,"GDP","No macro | Direct",24.3680709578478
+"All 20, late 2x","II","GDP growth less 2% | Direct",65.8744245023473,3.85320097633886,-0.780709259575092,"GDP","No macro | Direct",12.3226491169161
+"All 20, late 2x","NIE","GDP growth less 2% | Direct",21.4818878303735,2.08839191227295,0.106159108823205,"GDP","No macro | Direct",11.4852474382
+"All 20, late 2x","NIE built from compensation","GDP growth less 2% | Direct",14.4170754823767,1.38551116929009,-0.392727932691776,"GDP","No macro | Direct",4.02088642371585
+"All 20, late 2x","NIR","GDP growth less 2% | Direct",22.8947620533654,2.55668199385832,0.516745058696302,"GDP","No macro | Direct",6.0561054415374
+"All 20, late 2x","IE","Legacy VAR",218.791848274068,3.37435569239482,-1.69814151052823,"Reference","No macro | Recursive",NA
+"All 20, late 2x","II","Legacy VAR",47.2138938330809,3.13980260403118,-2.05779599543924,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","Legacy VAR",7.70267960536629,0.722380505154799,-0.555702077982076,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Legacy VAR",13.2566346245198,1.42592536080778,-0.125538826855868,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Log vacancies per unemployed | AR1 path",11.7848706114075,0.668937428804603,-0.0635814023816112,"Labor","No macro | Recursive",0.0279442005712749
+"All 20, late 2x","IE","Log vacancies per unemployed | AR1 path",245.345335744303,3.48065275674868,-1.53874498666779,"Labor","No macro | Recursive",84.2477569130162
+"All 20, late 2x","II","Log vacancies per unemployed | AR1 path",56.8894038218508,3.39710154977807,-1.50827709634195,"Labor","No macro | Recursive",10.321622626825
+"All 20, late 2x","NIE","Log vacancies per unemployed | AR1 path",9.04374974475029,0.84621716203425,-0.353715795927761,"Labor","No macro | Recursive",0.40554880413349
+"All 20, late 2x","NIE built from compensation","Log vacancies per unemployed | AR1 path",8.82454856295561,0.827326359731525,-0.562876669871323,"Labor","No macro | Recursive",0.090494656850808
+"All 20, late 2x","NIR","Log vacancies per unemployed | AR1 path",17.2834601657893,1.84234956587666,0.370292965131135,"Labor","No macro | Recursive",0.553631382558386
+"All 20, late 2x","COMP","Log vacancies per unemployed | AR2 path",11.735149376991,0.666100317782068,-0.061309714253471,"Labor","No macro | Recursive",-0.0217770338452006
+"All 20, late 2x","IE","Log vacancies per unemployed | AR2 path",264.225033021071,3.54804783203881,-1.45797677282779,"Labor","No macro | Recursive",103.127454189784
+"All 20, late 2x","II","Log vacancies per unemployed | AR2 path",58.2797489290325,3.43160269851717,-1.4483841894343,"Labor","No macro | Recursive",11.7119677340067
+"All 20, late 2x","NIE","Log vacancies per unemployed | AR2 path",9.05840593485976,0.847349061971141,-0.356082055698591,"Labor","No macro | Recursive",0.420204994242962
+"All 20, late 2x","NIE built from compensation","Log vacancies per unemployed | AR2 path",8.79438541280704,0.824906479689623,-0.560604981743183,"Labor","No macro | Recursive",0.0603315067022461
+"All 20, late 2x","NIR","Log vacancies per unemployed | AR2 path",17.206995918028,1.83226673290767,0.375041257886993,"Labor","No macro | Recursive",0.477167134797025
+"All 20, late 2x","COMP","Log vacancies per unemployed | Direct",15.2266424864239,0.891926492586602,-0.0446029420861078,"Labor","No macro | Direct",2.73336865490195
+"All 20, late 2x","IE","Log vacancies per unemployed | Direct",639.996461879755,5.27572514660729,0.381563108451784,"Labor","No macro | Direct",433.497318391544
+"All 20, late 2x","II","Log vacancies per unemployed | Direct",78.1044830060781,3.9480543301243,-0.686981050725116,"Labor","No macro | Direct",24.552707620647
+"All 20, late 2x","NIE","Log vacancies per unemployed | Direct",14.0469581894348,1.34157490394827,-0.477171842648276,"Labor","No macro | Direct",4.05031779726128
+"All 20, late 2x","NIE built from compensation","Log vacancies per unemployed | Direct",11.5273420486329,1.1041891149735,-0.543898209575819,"Labor","No macro | Direct",1.13115298997207
+"All 20, late 2x","NIR","Log vacancies per unemployed | Direct",20.4302804667595,2.23949539096975,0.389224744115319,"Labor","No macro | Direct",3.59162385493155
+"All 20, late 2x","COMP","No macro | Direct",12.493273831522,0.723947027212271,-0.229286064059279,"Reference","No macro | Direct",NA
+"All 20, late 2x","IE","No macro | Direct",206.499143488211,3.32647774392955,-1.80328062743663,"Reference","No macro | Direct",NA
+"All 20, late 2x","II","No macro | Direct",53.5517753854312,3.08630934951834,-1.40958358578169,"Reference","No macro | Direct",NA
+"All 20, late 2x","NIE","No macro | Direct",9.99664039217353,0.949181976994546,-0.631365520177735,"Reference","No macro | Direct",NA
+"All 20, late 2x","NIE built from compensation","No macro | Direct",10.3961890586608,0.987559369866799,-0.72858133154899,"Reference","No macro | Direct",NA
+"All 20, late 2x","NIR","No macro | Direct",16.838656611828,1.85370395284986,-0.148297413576227,"Reference","No macro | Direct",NA
+"All 20, late 2x","COMP","No macro | Recursive",11.7569264108362,0.669960912528105,-0.0789491020393136,"Reference","No macro | Recursive",NA
+"All 20, late 2x","IE","No macro | Recursive",161.097578831287,3.11320155869896,-2.02251495217393,"Reference","No macro | Recursive",NA
+"All 20, late 2x","II","No macro | Recursive",46.5677811950259,3.10219388998149,-1.92426319331821,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","No macro | Recursive",8.6382009406168,0.813448655191296,-0.317047508800004,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE built from compensation","No macro | Recursive",8.7340539061048,0.821477708912423,-0.578244369529026,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","No macro | Recursive",16.7298287832309,1.8019265378046,0.283373782877202,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Payroll gap, one-sided HP | AR1 path",11.8210395319027,0.668636289655282,0.0130280482720387,"Labor","No macro | Recursive",0.0641131210665193
+"All 20, late 2x","IE","Payroll gap, one-sided HP | AR1 path",258.099219247921,3.55590522025959,-1.52717700346996,"Labor","No macro | Recursive",97.0016404166344
+"All 20, late 2x","II","Payroll gap, one-sided HP | AR1 path",58.0003871616774,3.45924143641766,-1.77451682740091,"Labor","No macro | Recursive",11.4326059666516
+"All 20, late 2x","NIE","Payroll gap, one-sided HP | AR1 path",8.34927534560577,0.782994975226503,-0.254192403089831,"Labor","No macro | Recursive",-0.288925595011026
+"All 20, late 2x","NIE built from compensation","Payroll gap, one-sided HP | AR1 path",8.01543094351251,0.752418912649155,-0.486267219217673,"Labor","No macro | Recursive",-0.718622962592292
+"All 20, late 2x","NIR","Payroll gap, one-sided HP | AR1 path",17.1655358112032,1.85054101199027,0.229254686321244,"Labor","No macro | Recursive",0.435707027972224
+"All 20, late 2x","COMP","Payroll gap, one-sided HP | AR2 path",11.8344903849636,0.668971912397922,0.0212983344046223,"Labor","No macro | Recursive",0.0775639741274308
+"All 20, late 2x","IE","Payroll gap, one-sided HP | AR2 path",285.816655597585,3.66867934083534,-1.39448010956091,"Labor","No macro | Recursive",124.719076766299
+"All 20, late 2x","II","Payroll gap, one-sided HP | AR2 path",59.4996948723392,3.5035178769006,-1.73010522493565,"Labor","No macro | Recursive",12.9319136773134
+"All 20, late 2x","NIE","Payroll gap, one-sided HP | AR2 path",8.43628428101489,0.790183908333025,-0.241518070591589,"Labor","No macro | Recursive",-0.20191665960191
+"All 20, late 2x","NIE built from compensation","Payroll gap, one-sided HP | AR2 path",8.0080646140943,0.751672457705187,-0.477996933085089,"Labor","No macro | Recursive",-0.7259892920105
+"All 20, late 2x","NIR","Payroll gap, one-sided HP | AR2 path",17.247588264127,1.85710054325469,0.253728692925933,"Labor","No macro | Recursive",0.517759480896068
+"All 20, late 2x","COMP","Payroll gap, one-sided HP | Direct",20.3274219000146,1.1674568033477,0.399170344344222,"Labor","No macro | Direct",7.8341480684926
+"All 20, late 2x","IE","Payroll gap, one-sided HP | Direct",82357.719840394,4905.24448158282,4900.9557780269,"Labor","No macro | Direct",82151.2206969058
+"All 20, late 2x","II","Payroll gap, one-sided HP | Direct",112.852307506132,6.59132636198572,2.14970250893492,"Labor","No macro | Direct",59.3005321207005
+"All 20, late 2x","NIE","Payroll gap, one-sided HP | Direct",15.8473548874339,1.53556085284787,0.2428937802007,"Labor","No macro | Direct",5.85071449526039
+"All 20, late 2x","NIE built from compensation","Payroll gap, one-sided HP | Direct",12.2037158847361,1.1640224846053,-0.10012492314549,"Labor","No macro | Direct",1.80752682607529
+"All 20, late 2x","NIR","Payroll gap, one-sided HP | Direct",22.5604415379753,2.42786121635998,0.78071269261306,"Labor","No macro | Direct",5.7217849261473
+"All 20, late 2x","COMP","Repeat last",11.7632723138861,0.670864197530864,-0.294156378600823,"Reference","No macro | Recursive",NA
+"All 20, late 2x","IE","Repeat last",147.834324703902,3.03028806584362,-2.05508641975309,"Reference","No macro | Recursive",NA
+"All 20, late 2x","II","Repeat last",41.4776795761379,3.05394650205761,-2.33581481481481,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","Repeat last",9.19911166957447,0.865925925925926,-0.659423868312757,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE built from compensation","Repeat last",9.85720878023719,0.932375514403292,-0.793451646090535,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Repeat last",14.2835201202133,1.54781481481481,-0.300695473251029,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Seasonal repeat",11.7281985680647,0.676567901234568,-0.437958847736625,"Reference","No macro | Recursive",NA
+"All 20, late 2x","IE","Seasonal repeat",189.030968228405,3.20692592592592,-1.94065432098765,"Reference","No macro | Recursive",NA
+"All 20, late 2x","II","Seasonal repeat",46.6668678708469,3.21842386831276,-2.33346913580247,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","Seasonal repeat",11.0801015431582,1.0506378600823,-0.95261316872428,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE built from compensation","Seasonal repeat",10.8737997337932,1.03304423868313,-0.937254115226338,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Seasonal repeat",15.277312058778,1.6902633744856,-0.705432098765432,"Reference","No macro | Recursive",NA
+"All 20, late 2x","IE","Selected OLS AR1",214.356234154857,3.34000340952573,-1.12980807851451,"Reference","No macro | Recursive",NA
+"All 20, late 2x","II","Selected OLS AR1",58.2147302371895,3.32623191205448,-0.895895015204399,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","Selected OLS AR1",10.5718252562819,1.00108389434783,-0.252858824629658,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Selected OLS AR1",16.1349199770548,1.72069860345564,0.395937418992555,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Trailing four mean",10.5479084547689,0.612228395061728,-0.422748971193415,"Reference","No macro | Recursive",NA
+"All 20, late 2x","IE","Trailing four mean",182.706821910774,3.15862037037037,-1.95489197530864,"Reference","No macro | Recursive",NA
+"All 20, late 2x","II","Trailing four mean",44.0203038726486,3.14293724279835,-2.33649074074074,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE","Trailing four mean",10.3036379357639,0.982768518518518,-0.922044238683128,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIE built from compensation","Trailing four mean",10.3036379357639,0.982768518518519,-0.922044238683127,"Reference","No macro | Recursive",NA
+"All 20, late 2x","NIR","Trailing four mean",13.3991406809703,1.49032716049383,-0.658565843621399,"Reference","No macro | Recursive",NA
+"All 20, late 2x","COMP","Unemployment gap (revised) | AR1 path",11.7002055924473,0.664395234861769,-0.0614786110437409,"Labor","No macro | Recursive",-0.0567208183889232
+"All 20, late 2x","IE","Unemployment gap (revised) | AR1 path",228.424569916185,3.40745382580314,-1.64358076180437,"Labor","No macro | Recursive",67.3269910848984
+"All 20, late 2x","II","Unemployment gap (revised) | AR1 path",56.0197683456108,3.36510345434789,-1.56482024347328,"Labor","No macro | Recursive",9.45198715058496
+"All 20, late 2x","NIE","Unemployment gap (revised) | AR1 path",9.10185177134,0.852872859527629,-0.357667460016107,"Labor","No macro | Recursive",0.4636508307232
+"All 20, late 2x","NIE built from compensation","Unemployment gap (revised) | AR1 path",8.73820025436033,0.819773072385764,-0.560773878533452,"Labor","No macro | Recursive",0.00414634825552973
+"All 20, late 2x","NIR","Unemployment gap (revised) | AR1 path",16.7156488882745,1.78343306930813,0.388677545184847,"Labor","No macro | Recursive",-0.0141798949564453
+"All 20, late 2x","COMP","Unemployment gap (revised) | AR2 path",11.6848224409338,0.663756890789648,-0.0618088905639429,"Labor","No macro | Recursive",-0.0721039699023684
+"All 20, late 2x","IE","Unemployment gap (revised) | AR2 path",240.782001012403,3.45403654104311,-1.59002897990619,"Labor","No macro | Recursive",79.6844221811158
+"All 20, late 2x","II","Unemployment gap (revised) | AR2 path",57.3798109982313,3.40360518205843,-1.51797560923466,"Labor","No macro | Recursive",10.8120298032054
+"All 20, late 2x","NIE","Unemployment gap (revised) | AR2 path",9.13684958780524,0.85556578744491,-0.361167442107592,"Labor","No macro | Recursive",0.498648647188439
+"All 20, late 2x","NIE built from compensation","Unemployment gap (revised) | AR2 path",8.74417499226237,0.820557578096056,-0.561104158053655,"Labor","No macro | Recursive",0.0101210861575698
+"All 20, late 2x","NIR","Unemployment gap (revised) | AR2 path",16.6042233778277,1.77041678738089,0.400800319540848,"Labor","No macro | Recursive",-0.125605405403256
+"All 20, late 2x","COMP","Unemployment gap (revised) | Direct",13.5403993735721,0.783776821542114,-0.375572563429015,"Labor","No macro | Direct",1.04712554205014
+"All 20, late 2x","IE","Unemployment gap (revised) | Direct",490.662642572976,4.6098852870363,-0.305501334912542,"Labor","No macro | Direct",284.163499084764
+"All 20, late 2x","II","Unemployment gap (revised) | Direct",71.1763425442164,3.63561261887692,-0.682851156797132,"Labor","No macro | Direct",17.6245671587852
+"All 20, late 2x","NIE","Unemployment gap (revised) | Direct",12.9964881176711,1.22825919274314,-0.955491212396376,"Labor","No macro | Direct",2.9998477254976
+"All 20, late 2x","NIE built from compensation","Unemployment gap (revised) | Direct",11.680552882655,1.11487450736382,-0.874867830918727,"Labor","No macro | Direct",1.28436382399419
+"All 20, late 2x","NIR","Unemployment gap (revised) | Direct",16.3731607801748,1.79899888460589,-0.3293626500784,"Labor","No macro | Direct",-0.465495831653225
+"Early five","COMP","Bank-loan gap, one-sided HP | AR1 path",9.02509094713448,0.414917258870653,-0.0600936100643764,"Credit","No macro | Recursive",0.123414019940704
+"Early five","IE","Bank-loan gap, one-sided HP | AR1 path",50.0544442926376,0.994562381985604,-0.661271431896031,"Credit","No macro | Recursive",0.795292566051849
+"Early five","II","Bank-loan gap, one-sided HP | AR1 path",25.0532323884987,1.04260585750698,-0.692172820919524,"Credit","No macro | Recursive",0.483712673885986
+"Early five","NIE","Bank-loan gap, one-sided HP | AR1 path",6.05258573860243,0.451497612147396,-0.0426305367518526,"Credit","No macro | Recursive",0.0666904031487672
+"Early five","NIE built from compensation","Bank-loan gap, one-sided HP | AR1 path",6.43665271622328,0.489309932247213,-0.271515832286599,"Credit","No macro | Recursive",0.0641257850775538
+"Early five","NIR","Bank-loan gap, one-sided HP | AR1 path",9.38315064391974,0.803774022512221,0.0848062654151518,"Credit","No macro | Recursive",0.00627293583377408
+"Early five","COMP","Bank-loan gap, one-sided HP | AR2 path",9.10083141383365,0.418533477892946,-0.0645291558788466,"Credit","No macro | Recursive",0.199154486639877
+"Early five","IE","Bank-loan gap, one-sided HP | AR2 path",48.9338034954356,0.971480517064917,-0.644683893406394,"Credit","No macro | Recursive",-0.325348231150102
+"Early five","II","Bank-loan gap, one-sided HP | AR2 path",25.088429631736,1.04411807304383,-0.692421519303097,"Credit","No macro | Recursive",0.518909917123295
+"Early five","NIE","Bank-loan gap, one-sided HP | AR2 path",6.17937687028008,0.460941292233781,-0.0421621444976679,"Credit","No macro | Recursive",0.193481534826415
+"Early five","NIE built from compensation","Bank-loan gap, one-sided HP | AR2 path",6.50338384867261,0.49425406804738,-0.275951378101069,"Credit","No macro | Recursive",0.130856917526883
+"Early five","NIR","Bank-loan gap, one-sided HP | AR2 path",9.43858675502635,0.807274268021966,0.101686335740581,"Credit","No macro | Recursive",0.0617090469403827
+"Early five","COMP","Bank-loan gap, one-sided HP | Direct",8.70712864737786,0.419870026487509,-0.263404628029019,"Credit","No macro | Direct",0.353104618861691
+"Early five","IE","Bank-loan gap, one-sided HP | Direct",44.8267778800363,1.20233498437566,-1.13589163449886,"Credit","No macro | Direct",0.386080647258801
+"Early five","II","Bank-loan gap, one-sided HP | Direct",27.6382285273869,1.18706732819389,-1.02449610479779,"Credit","No macro | Direct",1.78020203987355
+"Early five","NIE","Bank-loan gap, one-sided HP | Direct",6.22704571341252,0.480737511520373,-0.352590030960848,"Credit","No macro | Direct",-0.192401716868122
+"Early five","NIE built from compensation","Bank-loan gap, one-sided HP | Direct",7.08802790408746,0.549394350208487,-0.474826850251241,"Credit","No macro | Direct",0.326104027442145
+"Early five","NIR","Bank-loan gap, one-sided HP | Direct",9.48943141999042,0.851030754559553,-0.513016029888885,"Credit","No macro | Direct",0.843655286515334
+"Early five","COMP","CBO output gap (revised) | AR1 path",9.44044668786727,0.428567625858889,-0.0138565013878096,"GDP","No macro | Recursive",0.538769760673498
+"Early five","IE","CBO output gap (revised) | AR1 path",60.8811331739648,1.06495974863279,-0.484704026106123,"GDP","No macro | Recursive",11.6219814473791
+"Early five","II","CBO output gap (revised) | AR1 path",27.0044995463712,1.03038599359227,-0.150713675501429,"GDP","No macro | Recursive",2.43497983175844
+"Early five","NIE","CBO output gap (revised) | AR1 path",6.62795170747472,0.49466097944353,-0.106085464993499,"GDP","No macro | Recursive",0.64205637202106
+"Early five","NIE built from compensation","CBO output gap (revised) | AR1 path",6.82450111973236,0.513966259865826,-0.225278723610032,"GDP","No macro | Recursive",0.451974188586636
+"Early five","NIR","CBO output gap (revised) | AR1 path",12.3762191624517,1.04527087105967,0.252247344436695,"GDP","No macro | Recursive",2.99934145436569
+"Early five","COMP","CBO output gap (revised) | AR2 path",9.42872840704171,0.427340232132123,-0.00328643800612212,"GDP","No macro | Recursive",0.527051479847936
+"Early five","IE","CBO output gap (revised) | AR2 path",61.0700369829148,1.06326675774904,-0.474744559772334,"GDP","No macro | Recursive",11.810885256329
+"Early five","II","CBO output gap (revised) | AR2 path",27.167877963702,1.03264041787723,-0.12569150735383,"GDP","No macro | Recursive",2.59835824908929
+"Early five","NIE","CBO output gap (revised) | AR2 path",6.55913138145079,0.489389255579308,-0.0980969468287033,"GDP","No macro | Recursive",0.573236045997121
+"Early five","NIE built from compensation","CBO output gap (revised) | AR2 path",6.79754292898965,0.511444306306262,-0.214708660228345,"GDP","No macro | Recursive",0.425015997843918
+"Early five","NIR","CBO output gap (revised) | AR2 path",12.4788011725475,1.05167715688706,0.285097095292731,"GDP","No macro | Recursive",3.10192346446152
+"Early five","COMP","CBO output gap (revised) | Direct",8.96822403161782,0.430206419544501,-0.270124539335203,"GDP","No macro | Direct",0.614200003101649
+"Early five","IE","CBO output gap (revised) | Direct",134.146689025491,1.86996014652527,0.398260270268151,"GDP","No macro | Direct",89.7059917927131
+"Early five","II","CBO output gap (revised) | Direct",30.3675629196504,1.10906717826791,0.0607448796694459,"GDP","No macro | Direct",4.50953643213697
+"Early five","NIE","CBO output gap (revised) | Direct",11.4152987188288,0.875037996992955,-0.8651710448363,"GDP","No macro | Direct",4.99585128854814
+"Early five","NIE built from compensation","CBO output gap (revised) | Direct",7.19821642253327,0.555797492733519,-0.481546761557425,"GDP","No macro | Direct",0.436292545887956
+"Early five","NIR","CBO output gap (revised) | Direct",8.823333668482,0.770899810383868,-0.11584760356928,"GDP","No macro | Direct",0.17755753500691
+"Early five","NIE","Compact OLS",6.93690639626426,0.52368278140279,-0.246519721749653,"Reference","No macro | Recursive",NA
+"Early five","NIR","Compact OLS",10.9021586435325,0.908082951546925,0.505820658990598,"Reference","No macro | Recursive",NA
+"Early five","NIR","Eight-quarter revenue blend",8.02297552507916,0.699999273662291,-0.145274392726923,"Reference","No macro | Recursive",NA
+"Early five","COMP","Existing revenue-linked compensation",8.03310620903387,0.385231636712269,-0.234168363837488,"Reference","No macro | Recursive",NA
+"Early five","NIE built from compensation","Existing revenue-linked compensation",6.75029187907058,0.521794308634468,-0.445590586059711,"Reference","No macro | Recursive",NA
+"Early five","NIE","Existing split expense",6.75029187907058,0.521794308634468,-0.445590586059711,"Reference","No macro | Recursive",NA
+"Early five","COMP","Financial wage growth + payroll gap | AR2 path",9.25925752228984,0.421400569400347,-0.00512032480112757,"Labor","No macro | Recursive",0.357580595096065
+"Early five","NIE built from compensation","Financial wage growth + payroll gap | AR2 path",6.31833198662518,0.478336096668068,-0.21654254702335,"Labor","No macro | Recursive",-0.0541949445205461
+"Early five","COMP","Financial wage growth + vacancies | AR2 path",9.00892904918449,0.406423631622279,0.0434328722643557,"Labor","No macro | Recursive",0.107252121990719
+"Early five","NIE built from compensation","Financial wage growth + vacancies | AR2 path",6.309309534811,0.474869819948985,-0.167989349957867,"Labor","No macro | Recursive",-0.0632173963347338
+"Early five","COMP","Financial wage growth | AR1 path",8.7296418598264,0.402378628206561,-0.063991699211738,"Labor","No macro | Recursive",-0.172035067367377
+"Early five","IE","Financial wage growth | AR1 path",50.207515518201,1.03725024155161,-0.736297223644039,"Labor","No macro | Recursive",0.948363791615243
+"Early five","II","Financial wage growth | AR1 path",24.7665816489145,1.02468891497056,-0.642505794866665,"Labor","No macro | Recursive",0.197061934301701
+"Early five","NIE","Financial wage growth | AR1 path",5.81508581767661,0.437181866928406,-0.103499188967498,"Labor","No macro | Recursive",-0.170809517777053
+"Early five","NIE built from compensation","Financial wage growth | AR1 path",6.35973105762793,0.484067855679933,-0.27541392143396,"Labor","No macro | Recursive",-0.0127958735177947
+"Early five","NIR","Financial wage growth | AR1 path",9.28944722312838,0.806083392029773,-0.0586180477168936,"Labor","No macro | Recursive",-0.0874304849575864
+"Early five","COMP","Financial wage growth | AR2 path",8.82662865116476,0.406199231532397,-0.0550832396426062,"Labor","No macro | Recursive",-0.0750482760290136
+"Early five","IE","Financial wage growth | AR2 path",51.7041987979483,1.07608881692571,-0.775533175088006,"Labor","No macro | Recursive",2.44504707136252
+"Early five","II","Financial wage growth | AR2 path",25.1472141934853,1.04123028306895,-0.659530507153171,"Labor","No macro | Recursive",0.577694478872541
+"Early five","NIE","Financial wage growth | AR2 path",5.86632451563612,0.440552670968876,-0.0890644743300337,"Labor","No macro | Recursive",-0.119570819817541
+"Early five","NIE built from compensation","Financial wage growth | AR2 path",6.2839231643298,0.478434597813365,-0.266505461864829,"Labor","No macro | Recursive",-0.0886037668159263
+"Early five","NIR","Financial wage growth | AR2 path",9.44784586932383,0.814322417427623,0.0277308483136669,"Labor","No macro | Recursive",0.0709681612378628
+"Early five","COMP","Financial wage growth | Direct",9.17653997945237,0.444556617234534,-0.259647978729939,"Labor","No macro | Direct",0.822515950936207
+"Early five","IE","Financial wage growth | Direct",46.4410864923037,1.21560135840257,-1.14120310879455,"Labor","No macro | Direct",2.00038925952624
+"Early five","II","Financial wage growth | Direct",24.6177041628108,1.05636268706767,-0.874662435024447,"Labor","No macro | Direct",-1.2403223247026
+"Early five","NIE","Financial wage growth | Direct",7.13929090993009,0.548561877035378,-0.377169999663068,"Labor","No macro | Direct",0.719843479649447
+"Early five","NIE built from compensation","Financial wage growth | Direct",7.48877341212393,0.579488878426659,-0.471070200952162,"Labor","No macro | Direct",0.726849535478618
+"Early five","NIR","Financial wage growth | Direct",12.1475212917621,1.07202586483937,-0.524834092641313,"Labor","No macro | Direct",3.50174515828702
+"Early five","COMP","Financial wage growth gap | AR1 path",8.75385065008507,0.403233505956427,-0.0609191173525288,"Labor","No macro | Recursive",-0.147826277108702
+"Early five","IE","Financial wage growth gap | AR1 path",50.0587620226139,1.05633597910823,-0.780950816942163,"Labor","No macro | Recursive",0.799610296028135
+"Early five","II","Financial wage growth gap | AR1 path",24.8128626514007,1.03183285348721,-0.677839842338762,"Labor","No macro | Recursive",0.24334293678799
+"Early five","NIE","Financial wage growth gap | AR1 path",5.83791610594848,0.438404935049212,-0.0940545834656297,"Labor","No macro | Recursive",-0.147979229505184
+"Early five","NIE built from compensation","Financial wage growth gap | AR1 path",6.34980119191986,0.483239467815798,-0.272341339574751,"Labor","No macro | Recursive",-0.022725739225864
+"Early five","NIR","Financial wage growth gap | AR1 path",9.4181569929894,0.811997914938355,0.0135376333810263,"Labor","No macro | Recursive",0.0412792849034336
+"Early five","COMP","Financial wage growth gap | AR2 path",8.88029422014652,0.408579224241725,-0.0560426339812213,"Labor","No macro | Recursive",-0.0213827070472519
+"Early five","IE","Financial wage growth gap | AR2 path",51.0178547750318,1.08251040905502,-0.810423052058107,"Labor","No macro | Recursive",1.75870304844602
+"Early five","II","Financial wage growth gap | AR2 path",25.0294533246006,1.04156973535383,-0.691735845632982,"Labor","No macro | Recursive",0.459933609987814
+"Early five","NIE","Financial wage growth gap | AR2 path",5.92794265755289,0.444785095970551,-0.08623040580465,"Labor","No macro | Recursive",-0.0579526779007749
+"Early five","NIE built from compensation","Financial wage growth gap | AR2 path",6.32194878927786,0.481172624693217,-0.267464856203444,"Labor","No macro | Recursive",-0.0505781418678701
+"Early five","NIR","Financial wage growth gap | AR2 path",9.51474016356662,0.815929742054718,0.0793313244421602,"Labor","No macro | Recursive",0.137862455480661
+"Early five","COMP","Financial wage growth gap | Direct",9.05326776801985,0.435574596762658,-0.216879446422996,"Labor","No macro | Direct",0.699243739503686
+"Early five","IE","Financial wage growth gap | Direct",43.0491527078948,1.16083141303471,-1.10387864465269,"Labor","No macro | Direct",-1.39154452488269
+"Early five","II","Financial wage growth gap | Direct",24.1250817087507,1.01361972866538,-0.768180475291759,"Labor","No macro | Direct",-1.73294477876273
+"Early five","NIE","Financial wage growth gap | Direct",6.89996873414086,0.528759647646893,-0.318004778399043,"Labor","No macro | Direct",0.480521303860216
+"Early five","NIE built from compensation","Financial wage growth gap | Direct",7.08672385042626,0.549082919729003,-0.428301668645219,"Labor","No macro | Direct",0.324799973780946
+"Early five","NIR","Financial wage growth gap | Direct",11.0457155944317,0.975955246992505,-0.390304538089959,"Labor","No macro | Direct",2.39993946095661
+"Early five","COMP","GDP gap vs 1.5% trend | AR1 path",9.89337193180098,0.445907685311819,0.0408603514599873,"GDP","No macro | Recursive",0.991695004607202
+"Early five","IE","GDP gap vs 1.5% trend | AR1 path",69.2318563164154,1.00158036767698,-0.0217550794671016,"GDP","No macro | Recursive",19.9727045898296
+"Early five","II","GDP gap vs 1.5% trend | AR1 path",27.1820251019649,0.992757737662998,0.196985836198499,"GDP","No macro | Recursive",2.6125053873521
+"Early five","NIE","GDP gap vs 1.5% trend | AR1 path",7.07150900933346,0.525486421430584,-0.0752884353172852,"GDP","No macro | Recursive",1.08561367387979
+"Early five","NIE built from compensation","GDP gap vs 1.5% trend | AR1 path",6.88826624548344,0.51538540523912,-0.170561870762235,"GDP","No macro | Recursive",0.515739314337712
+"Early five","NIR","GDP gap vs 1.5% trend | AR1 path",13.1224922187949,1.10515587445455,0.353220561619026,"GDP","No macro | Recursive",3.74561451070895
+"Early five","COMP","GDP gap vs 1.5% trend | AR2 path",9.92794749504931,0.447526407283084,0.0386184426426606,"GDP","No macro | Recursive",1.02627056785554
+"Early five","IE","GDP gap vs 1.5% trend | AR2 path",68.9383861703633,0.992828020208132,-0.0130027319982506,"GDP","No macro | Recursive",19.6792344437776
+"Early five","II","GDP gap vs 1.5% trend | AR2 path",27.0238020217572,0.985304057215755,0.204747695816886,"GDP","No macro | Recursive",2.45428230714446
+"Early five","NIE","GDP gap vs 1.5% trend | AR2 path",7.12438638710461,0.529427196808409,-0.0807648243015345,"GDP","No macro | Recursive",1.13849105165094
+"Early five","NIE built from compensation","GDP gap vs 1.5% trend | AR2 path",6.9099908105395,0.517004127210385,-0.172803779579562,"GDP","No macro | Recursive",0.537463879393769
+"Early five","NIR","GDP gap vs 1.5% trend | AR2 path",13.1970580943813,1.1117144819993,0.344131756705537,"GDP","No macro | Recursive",3.82018038629532
+"Early five","COMP","GDP gap vs 1.5% trend | Direct",9.66332887070423,0.461157907726802,-0.27548127408592,"GDP","No macro | Direct",1.30930484218806
+"Early five","IE","GDP gap vs 1.5% trend | Direct",211.208823850874,2.52285119177851,1.66062569222413,"GDP","No macro | Direct",166.768126618097
+"Early five","II","GDP gap vs 1.5% trend | Direct",37.5409112156344,1.31368647883714,0.751655548342674,"GDP","No macro | Direct",11.6828847281211
+"Early five","NIE","GDP gap vs 1.5% trend | Direct",14.5169929934073,1.10566442756871,-1.09003523584579,"GDP","No macro | Direct",8.09754556312663
+"Early five","NIE built from compensation","GDP gap vs 1.5% trend | Direct",7.70062525423148,0.591662822247404,-0.486903496308142,"GDP","No macro | Direct",0.938701377586172
+"Early five","NIR","GDP gap vs 1.5% trend | Direct",10.1611076306203,0.88162499116031,-0.0127041673102679,"GDP","No macro | Direct",1.51533149714519
+"Early five","COMP","GDP gap vs 2% trend | AR1 path",9.893371931801,0.445907685311819,0.0408603514600134,"GDP","No macro | Recursive",0.991695004607221
+"Early five","IE","GDP gap vs 2% trend | AR1 path",69.2318563164148,1.00158036767698,-0.0217550794671052,"GDP","No macro | Recursive",19.9727045898291
+"Early five","II","GDP gap vs 2% trend | AR1 path",27.1820251019648,0.992757737662999,0.19698583619847,"GDP","No macro | Recursive",2.61250538735204
+"Early five","NIE","GDP gap vs 2% trend | AR1 path",7.07150900933333,0.525486421430572,-0.0752884353172249,"GDP","No macro | Recursive",1.08561367387966
+"Early five","NIE built from compensation","GDP gap vs 2% trend | AR1 path",6.88826624548338,0.515385405239115,-0.170561870762209,"GDP","No macro | Recursive",0.515739314337656
+"Early five","NIR","GDP gap vs 2% trend | AR1 path",13.1224922187943,1.1051558744545,0.353220561618814,"GDP","No macro | Recursive",3.74561451070835
+"Early five","COMP","GDP gap vs 2% trend | AR2 path",9.92794749504931,0.447526407283083,0.0386184426426884,"GDP","No macro | Recursive",1.02627056785553
+"Early five","IE","GDP gap vs 2% trend | AR2 path",68.9383861703628,0.992828020208128,-0.0130027319982558,"GDP","No macro | Recursive",19.6792344437771
+"Early five","II","GDP gap vs 2% trend | AR2 path",27.0238020217572,0.985304057215758,0.204747695816856,"GDP","No macro | Recursive",2.45428230714443
+"Early five","NIE","GDP gap vs 2% trend | AR2 path",7.12438638710445,0.529427196808396,-0.0807648243014716,"GDP","No macro | Recursive",1.13849105165078
+"Early five","NIE built from compensation","GDP gap vs 2% trend | AR2 path",6.90999081053943,0.517004127210378,-0.172803779579534,"GDP","No macro | Recursive",0.5374638793937
+"Early five","NIR","GDP gap vs 2% trend | AR2 path",13.1970580943807,1.11171448199925,0.344131756705326,"GDP","No macro | Recursive",3.82018038629471
+"Early five","COMP","GDP gap vs 2% trend | Direct",9.66332887070471,0.461157907726827,-0.275481274085999,"GDP","No macro | Direct",1.30930484218855
+"Early five","IE","GDP gap vs 2% trend | Direct",211.208823850851,2.52285119177834,1.66062569222405,"GDP","No macro | Direct",166.768126618074
+"Early five","II","GDP gap vs 2% trend | Direct",37.5409112156314,1.31368647883705,0.751655548342459,"GDP","No macro | Direct",11.682884728118
+"Early five","NIE","GDP gap vs 2% trend | Direct",14.5169929934086,1.10566442756881,-1.0900352358459,"GDP","No macro | Direct",8.09754556312794
+"Early five","NIE built from compensation","GDP gap vs 2% trend | Direct",7.70062525423203,0.591662822247445,-0.486903496308222,"GDP","No macro | Direct",0.938701377586717
+"Early five","NIR","GDP gap vs 2% trend | Direct",10.1611076306196,0.881624991160264,-0.0127041673105295,"GDP","No macro | Direct",1.51533149714451
+"Early five","COMP","GDP gap, one-sided HP | AR1 path",9.15516363279817,0.420099786863232,-0.0435008986707881,"GDP","No macro | Recursive",0.2534867056044
+"Early five","IE","GDP gap, one-sided HP | AR1 path",48.0930016397924,1.03188347590593,-0.790577738363211,"GDP","No macro | Recursive",-1.16615008679338
+"Early five","II","GDP gap, one-sided HP | AR1 path",24.0118254941867,1.00273660044475,-0.67742391192675,"GDP","No macro | Recursive",-0.557694220426018
+"Early five","NIE","GDP gap, one-sided HP | AR1 path",6.33738679265228,0.47461418584306,-0.0949419539326714,"GDP","No macro | Recursive",0.351491457198617
+"Early five","NIE built from compensation","GDP gap, one-sided HP | AR1 path",6.26718276855716,0.476812021446588,-0.254923120893011,"GDP","No macro | Recursive",-0.105344162588564
+"Early five","NIR","GDP gap, one-sided HP | AR1 path",9.97256617107704,0.846532847772438,0.187771559569236,"GDP","No macro | Recursive",0.595688462991074
+"Early five","COMP","GDP gap, one-sided HP | AR2 path",9.16454409296683,0.420706127215763,-0.0475987515151631,"GDP","No macro | Recursive",0.262867165773052
+"Early five","IE","GDP gap, one-sided HP | AR2 path",48.4383859176711,1.03880094626568,-0.795323828577666,"GDP","No macro | Recursive",-0.820765808914651
+"Early five","II","GDP gap, one-sided HP | AR2 path",24.0978381118967,1.00600249438018,-0.678210976735468,"GDP","No macro | Recursive",-0.471681602716064
+"Early five","NIE","GDP gap, one-sided HP | AR2 path",6.35200932240916,0.475811717818275,-0.101174863183563,"GDP","No macro | Recursive",0.366113986955495
+"Early five","NIE built from compensation","GDP gap, one-sided HP | AR2 path",6.30620465919059,0.479740187441614,-0.259020973737386,"GDP","No macro | Recursive",-0.066322271955138
+"Early five","NIR","GDP gap, one-sided HP | AR2 path",9.86331575771286,0.838191180315426,0.169381514960377,"GDP","No macro | Recursive",0.486438049626894
+"Early five","COMP","GDP gap, one-sided HP | Direct",8.03030961552342,0.386650587291546,-0.20201312212961,"GDP","No macro | Direct",-0.323714412992745
+"Early five","IE","GDP gap, one-sided HP | Direct",45.2565000832566,1.24275453352139,-1.17811774108506,"GDP","No macro | Direct",0.815802850479123
+"Early five","II","GDP gap, one-sided HP | Direct",27.3130729298892,1.15146166673143,-0.880977118497871,"GDP","No macro | Direct",1.4550464423758
+"Early five","NIE","GDP gap, one-sided HP | Direct",5.57154673396187,0.430650530132864,-0.25376595582839,"GDP","No macro | Direct",-0.847900696318774
+"Early five","NIE built from compensation","GDP gap, one-sided HP | Direct",6.5769146127033,0.510492708826621,-0.413435344351832,"GDP","No macro | Direct",-0.18500926394201
+"Early five","NIR","GDP gap, one-sided HP | Direct",9.16123268787715,0.81208909721648,-0.299431787119846,"GDP","No macro | Direct",0.515456554402062
+"Early five","COMP","GDP growth less 2% | AR1 path",8.74977015125344,0.404269327845825,-0.0757203853078235,"GDP","No macro | Recursive",-0.151906775940335
+"Early five","IE","GDP growth less 2% | AR1 path",49.4512104881213,1.06995000957319,-0.829644921746739,"GDP","No macro | Recursive",0.192058761535556
+"Early five","II","GDP growth less 2% | AR1 path",24.6487561110358,1.02084416529705,-0.652796677711346,"GDP","No macro | Recursive",0.0792363964230347
+"Early five","NIE","GDP growth less 2% | AR1 path",5.91728532358504,0.444540296551508,-0.100626505911005,"GDP","No macro | Recursive",-0.0686100118686221
+"Early five","NIE built from compensation","GDP growth less 2% | AR1 path",6.25715293553933,0.477476427751768,-0.287142607530046,"GDP","No macro | Recursive",-0.115373995606395
+"Early five","NIR","GDP growth less 2% | AR1 path",9.69010076813413,0.827401667180809,0.109213945011528,"GDP","No macro | Recursive",0.313223060048164
+"Early five","COMP","GDP growth less 2% | AR2 path",8.78794840386186,0.405246655405027,-0.0655456777672074,"GDP","No macro | Recursive",-0.113728523331917
+"Early five","IE","GDP growth less 2% | AR2 path",49.5050107387689,1.0701444921893,-0.82890632508198,"GDP","No macro | Recursive",0.245859012183104
+"Early five","II","GDP growth less 2% | AR2 path",24.4871665468741,1.0179524548817,-0.670061353845239,"GDP","No macro | Recursive",-0.0823531677386953
+"Early five","NIE","GDP growth less 2% | AR2 path",5.92067977121905,0.444496366561278,-0.0921803364386451,"GDP","No macro | Recursive",-0.0652155642346113
+"Early five","NIE built from compensation","GDP growth less 2% | AR2 path",6.22954882975741,0.475048651172874,-0.27696789998943,"GDP","No macro | Recursive",-0.142978101388314
+"Early five","NIR","GDP growth less 2% | AR2 path",9.66195748737025,0.824950518561479,0.1113706389056,"GDP","No macro | Recursive",0.28507977928429
+"Early five","COMP","GDP growth less 2% | Direct",8.80569867461407,0.42647901848045,-0.319274466183252,"GDP","No macro | Direct",0.451674646097899
+"Early five","IE","GDP growth less 2% | Direct",48.4519329454961,1.24158463683606,-1.12807093280455,"GDP","No macro | Direct",4.01123571271862
+"Early five","II","GDP growth less 2% | Direct",26.6786001395688,1.11107125357091,-0.826031192309893,"GDP","No macro | Direct",0.820573652055373
+"Early five","NIE","GDP growth less 2% | Direct",7.22012257488837,0.560280341129309,-0.527041445503297,"GDP","No macro | Direct",0.800675144607732
+"Early five","NIE built from compensation","GDP growth less 2% | Direct",7.07407338538655,0.549863469418375,-0.530696688405474,"GDP","No macro | Direct",0.312149508741235
+"Early five","NIR","GDP growth less 2% | Direct",9.3882416846683,0.838843018740324,-0.477653833092071,"GDP","No macro | Direct",0.742465551193208
+"Early five","IE","Legacy VAR",47.4805512568202,0.798563121022154,-0.18112818282614,"Reference","No macro | Recursive",NA
+"Early five","II","Legacy VAR",24.8094370365621,1.04591837439217,-0.74283521710907,"Reference","No macro | Recursive",NA
+"Early five","NIE","Legacy VAR",5.70999338840862,0.435051487002937,-0.190980427097905,"Reference","No macro | Recursive",NA
+"Early five","NIR","Legacy VAR",10.0009383572234,0.86182748924371,-0.0687971418019462,"Reference","No macro | Recursive",NA
+"Early five","COMP","Log vacancies per unemployed | AR1 path",9.05721820237357,0.409817653082748,0.0189146582265556,"Labor","No macro | Recursive",0.155541275179791
+"Early five","IE","Log vacancies per unemployed | AR1 path",56.3201416782368,0.972912406187035,-0.431478836726039,"Labor","No macro | Recursive",7.060989951651
+"Early five","II","Log vacancies per unemployed | AR1 path",23.4588368576599,0.884689555811522,-0.0763031743713028,"Labor","No macro | Recursive",-1.1106828569529
+"Early five","NIE","Log vacancies per unemployed | AR1 path",6.95522456369316,0.522476098416802,-0.214384112924655,"Labor","No macro | Recursive",0.969329228239499
+"Early five","NIE built from compensation","Log vacancies per unemployed | AR1 path",6.55039701062855,0.492861880462837,-0.192507563995667,"Labor","No macro | Recursive",0.177870079482826
+"Early five","NIR","Log vacancies per unemployed | AR1 path",11.8334060561965,1.00511946762454,0.111256896070226,"Labor","No macro | Recursive",2.45652834811052
+"Early five","COMP","Log vacancies per unemployed | AR2 path",8.95474784737369,0.404361420731924,0.0308665445623347,"Labor","No macro | Recursive",0.0530709201799198
+"Early five","IE","Log vacancies per unemployed | AR2 path",54.9232157078974,0.9322952632603,-0.390376684172856,"Labor","No macro | Recursive",5.66406398131167
+"Early five","II","Log vacancies per unemployed | AR2 path",22.6881147763882,0.846924713778134,-0.00331026450586127,"Labor","No macro | Recursive",-1.88140493822458
+"Early five","NIE","Log vacancies per unemployed | AR2 path",7.02740556431321,0.527766713302861,-0.222863128817092,"Labor","No macro | Recursive",1.04151022885954
+"Early five","NIE built from compensation","Log vacancies per unemployed | AR2 path",6.42190504795857,0.482998202249611,-0.180555677659888,"Labor","No macro | Recursive",0.0493781168128429
+"Early five","NIR","Log vacancies per unemployed | AR2 path",12.0199222167607,1.02161402045766,0.0874775273253995,"Labor","No macro | Recursive",2.64304450867474
+"Early five","COMP","Log vacancies per unemployed | Direct",8.66700698592037,0.413612194850416,-0.207633972111101,"Labor","No macro | Direct",0.312982957404206
+"Early five","IE","Log vacancies per unemployed | Direct",156.758302483658,1.93673183233158,0.655046983068045,"Labor","No macro | Direct",112.31760525088
+"Early five","II","Log vacancies per unemployed | Direct",27.4773606939856,0.967762817253044,0.263300922370252,"Labor","No macro | Direct",1.61933420647222
+"Early five","NIE","Log vacancies per unemployed | Direct",11.5651227476076,0.88425889146523,-0.826593563879632,"Labor","No macro | Direct",5.14567531732698
+"Early five","NIE built from compensation","Log vacancies per unemployed | Direct",6.93401528597255,0.534622619143461,-0.419056194333323,"Labor","No macro | Direct",0.172091409327238
+"Early five","NIR","Log vacancies per unemployed | Direct",8.8437888938043,0.766658639254125,0.0299947404462042,"Labor","No macro | Direct",0.198012760329215
+"Early five","COMP","No macro | Direct",8.35402402851617,0.40195605940653,-0.23823152837563,"Reference","No macro | Direct",NA
+"Early five","IE","No macro | Direct",44.4406972327775,1.18280399776067,-1.10963141564079,"Reference","No macro | Direct",NA
+"Early five","II","No macro | Direct",25.8580264875134,1.0709470459013,-0.784344223088561,"Reference","No macro | Direct",NA
+"Early five","NIE","No macro | Direct",6.41944743028064,0.495678475608616,-0.374304783221009,"Reference","No macro | Direct",NA
+"Early five","NIE built from compensation","No macro | Direct",6.76192387664531,0.524548206460385,-0.449653750597853,"Reference","No macro | Direct",NA
+"Early five","NIR","No macro | Direct",8.64577613347509,0.77147898778356,-0.36975576765331,"Reference","No macro | Direct",NA
+"Early five","COMP","No macro | Recursive",8.90167692719377,0.409863944475448,-0.0625229886363108,"Reference","No macro | Recursive",NA
+"Early five","IE","No macro | Recursive",49.2591517265857,1.06151591906245,-0.818480043667427,"Reference","No macro | Recursive",NA
+"Early five","II","No macro | Recursive",24.5695197146128,1.02764861471597,-0.704600074962259,"Reference","No macro | Recursive",NA
+"Early five","NIE","No macro | Recursive",5.98589533545367,0.449027469583014,-0.0914723778287459,"Reference","No macro | Recursive",NA
+"Early five","NIE built from compensation","No macro | Recursive",6.37252693114573,0.484991200794527,-0.273945210858533,"Reference","No macro | Recursive",NA
+"Early five","NIR","No macro | Recursive",9.37687770808596,0.803382679454284,0.0664694516308896,"Reference","No macro | Recursive",NA
+"Early five","COMP","Payroll gap, one-sided HP | AR1 path",9.21825757660806,0.420786975759017,-0.0227598867542429,"Labor","No macro | Recursive",0.316580649414281
+"Early five","IE","Payroll gap, one-sided HP | AR1 path",55.4699401578986,1.02311106538506,-0.562372497829382,"Labor","No macro | Recursive",6.21078843131281
+"Early five","II","Payroll gap, one-sided HP | AR1 path",25.9105154531843,1.0516447718679,-0.553857371912445,"Labor","No macro | Recursive",1.3409957385715
+"Early five","NIE","Payroll gap, one-sided HP | AR1 path",6.33606340413198,0.470552126725694,-0.0140010357583949,"Labor","No macro | Recursive",0.35016806867831
+"Early five","NIE built from compensation","Payroll gap, one-sided HP | AR1 path",6.36420486725537,0.482258831496154,-0.234182108976465,"Labor","No macro | Recursive",-0.00832206389035939
+"Early five","NIR","Payroll gap, one-sided HP | AR1 path",9.93743740927994,0.84294869987361,0.200467616907048,"Labor","No macro | Recursive",0.560559701193977
+"Early five","COMP","Payroll gap, one-sided HP | AR2 path",9.31473761648784,0.424903857775718,-0.019659417609091,"Labor","No macro | Recursive",0.413060689294062
+"Early five","IE","Payroll gap, one-sided HP | AR2 path",54.9087701410106,0.994108934888813,-0.475271394298936,"Labor","No macro | Recursive",5.6496184144249
+"Early five","II","Payroll gap, one-sided HP | AR2 path",25.2864079062232,1.02737125732428,-0.538486923111166,"Labor","No macro | Recursive",0.716888191610437
+"Early five","NIE","Payroll gap, one-sided HP | AR2 path",6.59748471184754,0.488180091835639,0.0183109292368384,"Labor","No macro | Recursive",0.611589376393877
+"Early five","NIE built from compensation","Payroll gap, one-sided HP | AR2 path",6.40312203174327,0.485061280971896,-0.231081639831313,"Labor","No macro | Recursive",0.0305951005975382
+"Early five","NIR","Payroll gap, one-sided HP | AR2 path",10.2132961072102,0.863521653908735,0.248989935159901,"Labor","No macro | Recursive",0.836418399124248
+"Early five","COMP","Payroll gap, one-sided HP | Direct",8.99589762077561,0.434050283640601,-0.264983651493828,"Labor","No macro | Direct",0.641873592259444
+"Early five","IE","Payroll gap, one-sided HP | Direct",42.2346182218084,1.18164299501303,-1.14981955882611,"Labor","No macro | Direct",-2.20607901096913
+"Early five","II","Payroll gap, one-sided HP | Direct",26.1016760513448,1.11432733212611,-0.932338107297972,"Labor","No macro | Direct",0.243649563831458
+"Early five","NIE","Payroll gap, one-sided HP | Direct",6.61124012416918,0.51041721097751,-0.369595383367495,"Labor","No macro | Direct",0.191792693888539
+"Early five","NIE built from compensation","Payroll gap, one-sided HP | Direct",7.4027347130706,0.572914514243513,-0.476405873716051,"Labor","No macro | Direct",0.640810836425285
+"Early five","NIR","Payroll gap, one-sided HP | Direct",9.87260986837402,0.885063073049727,-0.475540407945094,"Labor","No macro | Direct",1.22683373489893
+"Early five","COMP","Repeat last",9.19439092214527,0.427533333333333,-0.117444444444444,"Reference","No macro | Recursive",NA
+"Early five","IE","Repeat last",47.8494623976641,1.05971111111111,-0.845666666666666,"Reference","No macro | Recursive",NA
+"Early five","II","Repeat last",25.6278342082809,1.11508888888889,-0.923711111111111,"Reference","No macro | Recursive",NA
+"Early five","NIE","Repeat last",6.63641387986581,0.503466666666666,-0.246666666666667,"Reference","No macro | Recursive",NA
+"Early five","NIE built from compensation","Repeat last",6.66957458238538,0.509255555555556,-0.328866666666667,"Reference","No macro | Recursive",NA
+"Early five","NIR","Repeat last",9.90934647089108,0.863844444444444,-0.176244444444444,"Reference","No macro | Recursive",NA
+"Early five","COMP","Seasonal repeat",8.9897854916338,0.429533333333333,-0.246022222222222,"Reference","No macro | Recursive",NA
+"Early five","IE","Seasonal repeat",55.0024768767816,1.33231111111111,-1.18946666666667,"Reference","No macro | Recursive",NA
+"Early five","II","Seasonal repeat",34.5877466705922,1.50753333333333,-1.40557777777778,"Reference","No macro | Recursive",NA
+"Early five","NIE","Seasonal repeat",7.61471092111345,0.584888888888889,-0.465466666666667,"Reference","No macro | Recursive",NA
+"Early five","NIE built from compensation","Seasonal repeat",7.00601478083858,0.542233333333334,-0.457444444444444,"Reference","No macro | Recursive",NA
+"Early five","NIR","Seasonal repeat",9.24196687833538,0.822955555555556,-0.429088888888889,"Reference","No macro | Recursive",NA
+"Early five","IE","Selected OLS AR1",136.113459556899,1.95921489599158,1.94929520753746,"Reference","No macro | Recursive",NA
+"Early five","II","Selected OLS AR1",66.8532471579332,2.48759446652245,2.41383246554331,"Reference","No macro | Recursive",NA
+"Early five","NIE","Selected OLS AR1",7.00271088043603,0.528358588990281,-0.249739765958562,"Reference","No macro | Recursive",NA
+"Early five","NIR","Selected OLS AR1",11.3567728673481,0.953864155079637,0.423016583302029,"Reference","No macro | Recursive",NA
+"Early five","COMP","Trailing four mean",8.0819750604089,0.387027777777778,-0.232894444444444,"Reference","No macro | Recursive",NA
+"Early five","IE","Trailing four mean",53.6382306422576,1.30149444444444,-1.15831666666667,"Reference","No macro | Recursive",NA
+"Early five","II","Trailing four mean",32.9316563594882,1.45751666666667,-1.36726111111111,"Reference","No macro | Recursive",NA
+"Early five","NIE","Trailing four mean",6.7570206106689,0.521994444444445,-0.444316666666667,"Reference","No macro | Recursive",NA
+"Early five","NIE built from compensation","Trailing four mean",6.7570206106689,0.521994444444445,-0.444316666666667,"Reference","No macro | Recursive",NA
+"Early five","NIR","Trailing four mean",7.85226598356557,0.707922222222222,-0.399044444444444,"Reference","No macro | Recursive",NA
+"Early five","COMP","Unemployment gap (revised) | AR1 path",8.98292982274782,0.406730190400251,0.0181273454449026,"Labor","No macro | Recursive",0.0812528955540461
+"Early five","IE","Unemployment gap (revised) | AR1 path",54.4977784726634,0.97818174582051,-0.501662748269556,"Labor","No macro | Recursive",5.23862674607766
+"Early five","II","Unemployment gap (revised) | AR1 path",22.5910808914276,0.855079556824512,-0.0993557621623992,"Labor","No macro | Recursive",-1.97843882318511
+"Early five","NIE","Unemployment gap (revised) | AR1 path",6.95822690843341,0.523333264438505,-0.223345313648103,"Labor","No macro | Recursive",0.972331572979748
+"Early five","NIE built from compensation","Unemployment gap (revised) | AR1 path",6.46830116194347,0.487239740504676,-0.19329487677732,"Labor","No macro | Recursive",0.095774230797737
+"Early five","NIR","Unemployment gap (revised) | AR1 path",11.3195273565704,0.954019098042203,0.309520616845704,"Labor","No macro | Recursive",1.94264964848439
+"Early five","COMP","Unemployment gap (revised) | AR2 path",8.86773120156052,0.401187115424131,0.0248532526484842,"Labor","No macro | Recursive",-0.0339457256332576
+"Early five","IE","Unemployment gap (revised) | AR2 path",53.8710750852673,0.960520988783841,-0.48398940123549,"Labor","No macro | Recursive",4.61192335868159
+"Early five","II","Unemployment gap (revised) | AR2 path",22.2644219214587,0.83717167592918,-0.0441485475937674,"Labor","No macro | Recursive",-2.30509779315409
+"Early five","NIE","Unemployment gap (revised) | AR2 path",7.07302878850384,0.532014784389958,-0.233573586018008,"Labor","No macro | Recursive",1.08713345305017
+"Early five","NIE built from compensation","Unemployment gap (revised) | AR2 path",6.39896885472307,0.481947980676375,-0.186568969573738,"Labor","No macro | Recursive",0.0264419235773392
+"Early five","NIR","Unemployment gap (revised) | AR2 path",11.2851594637042,0.951153132198248,0.309321895024169,"Labor","No macro | Recursive",1.90828175561825
+"Early five","COMP","Unemployment gap (revised) | Direct",8.64750743867383,0.413865527620657,-0.220931196971378,"Labor","No macro | Direct",0.293483410157664
+"Early five","IE","Unemployment gap (revised) | Direct",118.863911062268,1.61179498374179,0.279432662846376,"Labor","No macro | Direct",74.4232138294904
+"Early five","II","Unemployment gap (revised) | Direct",24.3604742721744,0.868047608218848,0.0955837847761697,"Labor","No macro | Direct",-1.49755221533897
+"Early five","NIE","Unemployment gap (revised) | Direct",11.2009194229611,0.856753482280079,-0.794518813113747,"Labor","No macro | Direct",4.78147199268047
+"Early five","NIE built from compensation","Unemployment gap (revised) | Direct",6.98692706367891,0.53920147577973,-0.4323534191936,"Labor","No macro | Direct",0.2250031870336
+"Early five","NIR","Unemployment gap (revised) | Direct",8.39560705055886,0.731664095449251,-0.0331483762425947,"Labor","No macro | Direct",-0.250169082916234
+"Later seven","COMP","Bank-loan gap, one-sided HP | AR1 path",11.5947971379898,0.68740357520517,0.389211170327873,"Credit","No macro | Recursive",1.091844734978
+"Later seven","IE","Bank-loan gap, one-sided HP | AR1 path",67.2009768073362,4.55314061536463,-4.53544739627542,"Credit","No macro | Recursive",-2.29589987124761
+"Later seven","II","Bank-loan gap, one-sided HP | AR1 path",44.3120337334826,4.52853295797035,-4.46495449375513,"Credit","No macro | Recursive",1.30112949422436
+"Later seven","NIE","Bank-loan gap, one-sided HP | AR1 path",8.02743202200772,0.800723525468184,0.215854354416284,"Credit","No macro | Recursive",1.3615880429008
+"Later seven","NIE built from compensation","Bank-loan gap, one-sided HP | AR1 path",6.8160159312539,0.681086902225079,-0.173145972529269,"Credit","No macro | Recursive",0.810240474333133
+"Later seven","NIR","Bank-loan gap, one-sided HP | AR1 path",20.6005525232553,2.22962255110958,1.81610699973152,"Credit","No macro | Recursive",2.23967242138553
+"Later seven","COMP","Bank-loan gap, one-sided HP | AR2 path",11.3313485407107,0.671971835104688,0.367930636179599,"Credit","No macro | Recursive",0.828396137698846
+"Later seven","IE","Bank-loan gap, one-sided HP | AR2 path",67.7899794052841,4.56526848819351,-4.54747466122424,"Credit","No macro | Recursive",-1.70689727329969
+"Later seven","II","Bank-loan gap, one-sided HP | AR2 path",44.8447783559984,4.56182409987351,-4.498911145614,"Credit","No macro | Recursive",1.83387411674019
+"Later seven","NIE","Bank-loan gap, one-sided HP | AR2 path",7.92173263025562,0.789937940980658,0.180621363142503,"Credit","No macro | Recursive",1.25588865114871
+"Later seven","NIE built from compensation","Bank-loan gap, one-sided HP | AR2 path",6.8204340115747,0.681786917795948,-0.194426506677543,"Credit","No macro | Recursive",0.814658554653928
+"Later seven","NIR","Bank-loan gap, one-sided HP | AR2 path",20.0872694281661,2.17427683770492,1.75194222414988,"Credit","No macro | Recursive",1.72638932629633
+"Later seven","COMP","Bank-loan gap, one-sided HP | Direct",18.4063924960445,1.12387399529305,0.492957029013253,"Credit","No macro | Direct",7.43967073158956
+"Later seven","IE","Bank-loan gap, one-sided HP | Direct",90.0832179222479,4.56383183104736,-4.38326644589415,"Credit","No macro | Direct",13.339635355891
+"Later seven","II","Bank-loan gap, one-sided HP | Direct",47.4721715611273,4.36712908214093,-4.0077193658518,"Credit","No macro | Direct",3.72320183601452
+"Later seven","NIE","Bank-loan gap, one-sided HP | Direct",15.802267070369,1.6121455903087,0.413852288784877,"Credit","No macro | Direct",7.6927665169262
+"Later seven","NIE built from compensation","Bank-loan gap, one-sided HP | Direct",11.5404771902093,1.17031463317745,-0.0694001138438902,"Credit","No macro | Direct",3.22633718040009
+"Later seven","NIR","Bank-loan gap, one-sided HP | Direct",25.5442144544528,2.85697772530119,1.61991814168529,"Credit","No macro | Direct",7.5816249393843
+"Later seven","COMP","CBO output gap (revised) | AR1 path",10.6011794160967,0.625197946130494,0.36438173673539,"GDP","No macro | Recursive",0.0982270130849265
+"Later seven","IE","CBO output gap (revised) | AR1 path",68.6433179099983,4.57973267717113,-4.55534335159835,"GDP","No macro | Recursive",-0.853558768585444
+"Later seven","II","CBO output gap (revised) | AR1 path",44.5683443957448,4.57309191271069,-4.52727447221765,"GDP","No macro | Recursive",1.55744015648663
+"Later seven","NIE","CBO output gap (revised) | AR1 path",6.70628057147825,0.669756395863215,0.134451230243901,"GDP","No macro | Recursive",0.0404365923713295
+"Later seven","NIE built from compensation","CBO output gap (revised) | AR1 path",5.6820705832851,0.570456338488708,-0.197975406121753,"GDP","No macro | Recursive",-0.323704873635677
+"Later seven","NIR","CBO output gap (revised) | AR1 path",18.2189401466824,1.9564487910041,1.68778917784002,"GDP","No macro | Recursive",-0.141939955187336
+"Later seven","COMP","CBO output gap (revised) | AR2 path",10.6238050840907,0.626517950984371,0.366208715024501,"GDP","No macro | Recursive",0.120852681078892
+"Later seven","IE","CBO output gap (revised) | AR2 path",68.6343912207701,4.58070806227462,-4.55626198431851,"GDP","No macro | Recursive",-0.862485457813662
+"Later seven","II","CBO output gap (revised) | AR2 path",44.504394713671,4.57098834366467,-4.52388575856619,"GDP","No macro | Recursive",1.49349047441282
+"Later seven","NIE","CBO output gap (revised) | AR2 path",6.71962747690403,0.671091021400811,0.134076051633641,"GDP","No macro | Recursive",0.0537834977971086
+"Later seven","NIE built from compensation","CBO output gap (revised) | AR2 path",5.68117315083761,0.570235447904229,-0.196148427832642,"GDP","No macro | Recursive",-0.324602306083161
+"Later seven","NIR","CBO output gap (revised) | AR2 path",18.2667498399187,1.96196383744339,1.68920409301859,"GDP","No macro | Recursive",-0.0941302619511291
+"Later seven","COMP","CBO output gap (revised) | Direct",16.7855260082354,1.02600271160183,0.355976661303257,"GDP","No macro | Direct",5.81880424378045
+"Later seven","IE","CBO output gap (revised) | Direct",87.955013314053,4.67188461932012,-4.58373913755415,"GDP","No macro | Direct",11.2114307476961
+"Later seven","II","CBO output gap (revised) | Direct",51.44904268123,4.75745493835042,-4.30750074995887,"GDP","No macro | Direct",7.70007295611725
+"Later seven","NIE","CBO output gap (revised) | Direct",12.3748890447621,1.27030257745059,0.182701485431888,"GDP","No macro | Direct",4.26538849131921
+"Later seven","NIE built from compensation","CBO output gap (revised) | Direct",11.0675136774655,1.12319378945524,-0.206380481553886,"GDP","No macro | Direct",2.75337366765623
+"Later seven","NIR","CBO output gap (revised) | Direct",25.8785433227346,2.90223261610524,1.5682493905628,"GDP","No macro | Direct",7.91595380766608
+"Later seven","NIE","Compact OLS",6.36207817890462,0.634811726341589,0.0567607082836111,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Compact OLS",11.960775479278,1.30614929646962,0.645403126429756,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Eight-quarter revenue blend",10.5967224619765,1.19724630065891,-0.106769666943855,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Existing revenue-linked compensation",7.87824566408501,0.476575194001995,-0.210477673809009,"Reference","No macro | Recursive",NA
+"Later seven","NIE built from compensation","Existing revenue-linked compensation",8.41096016672303,0.848718308853806,-0.772834816666151,"Reference","No macro | Recursive",NA
+"Later seven","NIE","Existing split expense",8.41096016672305,0.848718308853807,-0.772834816666151,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Financial wage growth + payroll gap | AR2 path",12.41664137767,0.732477827628753,0.365241811805022,"Labor","No macro | Recursive",1.91368897465816
+"Later seven","NIE built from compensation","Financial wage growth + payroll gap | AR2 path",6.15659920226071,0.621983634120129,-0.19711533105212,"Labor","No macro | Recursive",0.150823745339936
+"Later seven","COMP","Financial wage growth + vacancies | AR2 path",10.7855783873497,0.642690987287542,0.227118933578639,"Labor","No macro | Recursive",0.282625984337892
+"Later seven","NIE built from compensation","Financial wage growth + vacancies | AR2 path",6.91820041683934,0.695843324845368,-0.335238209278503,"Labor","No macro | Recursive",0.912424959918567
+"Later seven","COMP","Financial wage growth | AR1 path",10.4149035088018,0.617775596902022,0.302270376327179,"Labor","No macro | Recursive",-0.0880488942099813
+"Later seven","IE","Financial wage growth | AR1 path",70.3820339531874,4.58457986199637,-4.54965358162178,"Labor","No macro | Recursive",0.885157274603586
+"Later seven","II","Financial wage growth | AR1 path",43.0971754231979,4.52184595663783,-4.47115972375464,"Labor","No macro | Recursive",0.0862711839397008
+"Later seven","NIE","Financial wage growth | AR1 path",6.52437978855824,0.652250004811659,0.0987728967885505,"Labor","No macro | Recursive",-0.141464190548676
+"Later seven","NIE built from compensation","Financial wage growth | AR1 path",6.27333189098011,0.629670627041234,-0.260086766529964,"Labor","No macro | Recursive",0.267556434059334
+"Later seven","NIR","Financial wage growth | AR1 path",17.6165238359543,1.90217871670006,1.48627143290247,"Labor","No macro | Recursive",-0.744356265915453
+"Later seven","COMP","Financial wage growth | AR2 path",10.8673631742394,0.64667582415739,0.239804429350749,"Labor","No macro | Recursive",0.364410771227577
+"Later seven","IE","Financial wage growth | AR2 path",70.2624367503518,4.58295306239751,-4.54914823996336,"Labor","No macro | Recursive",0.765560071768007
+"Later seven","II","Financial wage growth | AR2 path",43.252380977309,4.53734134374181,-4.48715908989877,"Labor","No macro | Recursive",0.241476738050814
+"Later seven","NIE","Financial wage growth | AR2 path",6.74825760893965,0.676257749184825,0.0625777810116904,"Labor","No macro | Recursive",0.0824136298327325
+"Later seven","NIE built from compensation","Financial wage growth | AR2 path",6.69678429833733,0.674616451799431,-0.322552713506393,"Labor","No macro | Recursive",0.691008841416555
+"Later seven","NIR","Financial wage growth | AR2 path",16.8142938815603,1.81179752270254,1.41172381591762,"Labor","No macro | Recursive",-1.54658622030949
+"Later seven","COMP","Financial wage growth | Direct",21.3467822176919,1.29088721583246,0.737624906645081,"Labor","No macro | Direct",10.380060453237
+"Later seven","IE","Financial wage growth | Direct",81.0109901684982,4.69157525822315,-4.67794703749232,"Labor","No macro | Direct",4.26740760214125
+"Later seven","II","Financial wage growth | Direct",48.1704334090788,4.48880995120418,-4.17484922200669,"Labor","No macro | Direct",4.42146368396598
+"Later seven","NIE","Financial wage growth | Direct",19.5817563088143,1.98962163441578,0.926616559611625,"Labor","No macro | Direct",11.4722557553715
+"Later seven","NIE built from compensation","Financial wage growth | Direct",13.2284393960244,1.33915965520318,0.175267763787938,"Labor","No macro | Direct",4.91429938621514
+"Later seven","NIR","Financial wage growth | Direct",28.5480281402457,3.1827354463828,2.02151536954726,"Labor","No macro | Direct",10.5854386251772
+"Later seven","COMP","Financial wage growth gap | AR1 path",10.5530848001189,0.624442833700984,0.337663636668725,"Labor","No macro | Recursive",0.0501323971070438
+"Later seven","IE","Financial wage growth gap | AR1 path",70.0617463276628,4.58523890724141,-4.55426800272512,"Labor","No macro | Recursive",0.564869649079014
+"Later seven","II","Financial wage growth gap | AR1 path",43.1438662795874,4.52304209807214,-4.47761156975983,"Labor","No macro | Recursive",0.132962040329197
+"Later seven","NIE","Financial wage growth gap | AR1 path",6.68574893420441,0.668061633881332,0.150701282233004,"Labor","No macro | Recursive",0.0199049550974966
+"Later seven","NIE built from compensation","Financial wage growth gap | AR1 path",6.08507127576914,0.610024000599295,-0.224693506188418,"Labor","No macro | Recursive",0.0792958188483714
+"Later seven","NIR","Financial wage growth gap | AR1 path",18.3150099981041,1.97579983504165,1.60341960945909,"Labor","No macro | Recursive",-0.0458701037657328
+"Later seven","COMP","Financial wage growth gap | AR2 path",10.3913953547514,0.615829661833243,0.311017164968608,"Labor","No macro | Recursive",-0.111557048260398
+"Later seven","IE","Financial wage growth gap | AR2 path",70.0468222952696,4.58158764534838,-4.54970056698684,"Labor","No macro | Recursive",0.549945616685832
+"Later seven","II","Financial wage growth gap | AR2 path",43.1476080192916,4.5222143898214,-4.47614932101758,"Labor","No macro | Recursive",0.136703780033436
+"Later seven","NIE","Financial wage growth gap | AR2 path",6.68197842469971,0.668490590824175,0.126071358528267,"Labor","No macro | Recursive",0.0161344455927939
+"Later seven","NIE built from compensation","Financial wage growth gap | AR2 path",6.18974616107436,0.621418440369977,-0.251339977888535,"Labor","No macro | Recursive",0.183970704153585
+"Later seven","NIR","Financial wage growth gap | AR2 path",17.9980798140553,1.94105046996931,1.56872977550848,"Labor","No macro | Recursive",-0.362800287814487
+"Later seven","COMP","Financial wage growth gap | Direct",14.4826638673585,0.875699027500136,0.226259322230228,"Labor","No macro | Direct",3.51594210290362
+"Later seven","IE","Financial wage growth gap | Direct",76.4237351305248,4.47233489073679,-4.43957322636227,"Labor","No macro | Direct",-0.31984743583206
+"Later seven","II","Financial wage growth gap | Direct",43.254960092725,3.91587107579812,-3.53018139944636,"Labor","No macro | Direct",-0.494009632387801
+"Later seven","NIE","Financial wage growth gap | Direct",12.3559842418745,1.24525341767963,-0.0461030576138137,"Labor","No macro | Direct",4.24648368843162
+"Later seven","NIE built from compensation","Financial wage growth gap | Direct",10.3243684318684,1.04059440355296,-0.336097820626914,"Labor","No macro | Direct",2.01022842205911
+"Later seven","NIR","Financial wage growth gap | Direct",19.809313579522,2.22488462658758,0.944766609555714,"Labor","No macro | Direct",1.84672406445354
+"Later seven","COMP","GDP gap vs 1.5% trend | AR1 path",10.5686461638472,0.624752542690681,0.345886095060342,"GDP","No macro | Recursive",0.0656937608353712
+"Later seven","IE","GDP gap vs 1.5% trend | AR1 path",69.0046351813062,4.57915727388351,-4.55212591620545,"GDP","No macro | Recursive",-0.492241497277618
+"Later seven","II","GDP gap vs 1.5% trend | AR1 path",43.8175482659097,4.54725856696648,-4.50023794031491,"GDP","No macro | Recursive",0.806644026651526
+"Later seven","NIE","GDP gap vs 1.5% trend | AR1 path",6.97301147352412,0.69606216378923,0.133415267884469,"GDP","No macro | Recursive",0.307167494417203
+"Later seven","NIE built from compensation","GDP gap vs 1.5% trend | AR1 path",5.96081656825209,0.597635663504475,-0.216471047796801,"GDP","No macro | Recursive",-0.0449588886686847
+"Later seven","NIR","GDP gap vs 1.5% trend | AR1 path",18.4631506766746,1.98442941412465,1.69627951319349,"GDP","No macro | Recursive",0.102270574804823
+"Later seven","COMP","GDP gap vs 1.5% trend | AR2 path",10.5707482212905,0.624722306466204,0.348353346240364,"GDP","No macro | Recursive",0.067795818278725
+"Later seven","IE","GDP gap vs 1.5% trend | AR2 path",69.0141484098074,4.57947824867621,-4.55245313030678,"GDP","No macro | Recursive",-0.482728268776384
+"Later seven","II","GDP gap vs 1.5% trend | AR2 path",44.024669641949,4.55626758192354,-4.50985511569104,"GDP","No macro | Recursive",1.01376540269076
+"Later seven","NIE","GDP gap vs 1.5% trend | AR2 path",6.97697378376273,0.696476941039874,0.130998863033191,"GDP","No macro | Recursive",0.311129804655809
+"Later seven","NIE built from compensation","GDP gap vs 1.5% trend | AR2 path",5.93555284115807,0.595103081686467,-0.214003796616778,"GDP","No macro | Recursive",-0.0702226157627033
+"Later seven","NIR","GDP gap vs 1.5% trend | AR2 path",18.4729747117005,1.98489792429452,1.70434501594498,"GDP","No macro | Recursive",0.112094609830695
+"Later seven","COMP","GDP gap vs 1.5% trend | Direct",16.3760654095805,1.00010936713625,0.37956540604216,"GDP","No macro | Direct",5.40934364512562
+"Later seven","IE","GDP gap vs 1.5% trend | Direct",83.6596883439018,4.66836755957291,-4.62413133888705,"GDP","No macro | Direct",6.91610577754494
+"Later seven","II","GDP gap vs 1.5% trend | Direct",49.0181661486045,4.65054359483856,-4.42068213037083,"GDP","No macro | Direct",5.26919642349166
+"Later seven","NIE","GDP gap vs 1.5% trend | Direct",12.5401682376471,1.27991885293993,0.149224228900952,"GDP","No macro | Direct",4.43066768420427
+"Later seven","NIE built from compensation","GDP gap vs 1.5% trend | Direct",10.4975096209165,1.06325208598404,-0.182791736814983,"GDP","No macro | Direct",2.18336961110725
+"Later seven","NIR","GDP gap vs 1.5% trend | Direct",25.0403808261589,2.80006839476455,1.55512201191783,"GDP","No macro | Direct",7.07779131109043
+"Later seven","COMP","GDP gap vs 2% trend | AR1 path",10.5686461638472,0.62475254269068,0.345886095060341,"GDP","No macro | Recursive",0.0656937608353587
+"Later seven","IE","GDP gap vs 2% trend | AR1 path",69.0046351813059,4.57915727388351,-4.55212591620546,"GDP","No macro | Recursive",-0.492241497277917
+"Later seven","II","GDP gap vs 2% trend | AR1 path",43.8175482659099,4.54725856696649,-4.50023794031491,"GDP","No macro | Recursive",0.806644026651682
+"Later seven","NIE","GDP gap vs 2% trend | AR1 path",6.97301147352421,0.696062163789238,0.133415267884462,"GDP","No macro | Recursive",0.307167494417288
+"Later seven","NIE built from compensation","GDP gap vs 2% trend | AR1 path",5.96081656825208,0.597635663504474,-0.216471047796802,"GDP","No macro | Recursive",-0.0449588886686954
+"Later seven","NIR","GDP gap vs 2% trend | AR1 path",18.4631506766745,1.98442941412464,1.6962795131935,"GDP","No macro | Recursive",0.102270574804741
+"Later seven","COMP","GDP gap vs 2% trend | AR2 path",10.5707482212905,0.624722306466204,0.348353346240364,"GDP","No macro | Recursive",0.0677958182787126
+"Later seven","IE","GDP gap vs 2% trend | AR2 path",69.0141484098072,4.57947824867621,-4.55245313030678,"GDP","No macro | Recursive",-0.482728268776611
+"Later seven","II","GDP gap vs 2% trend | AR2 path",44.0246696419492,4.55626758192354,-4.50985511569105,"GDP","No macro | Recursive",1.01376540269096
+"Later seven","NIE","GDP gap vs 2% trend | AR2 path",6.97697378376281,0.696476941039883,0.130998863033183,"GDP","No macro | Recursive",0.311129804655895
+"Later seven","NIE built from compensation","GDP gap vs 2% trend | AR2 path",5.93555284115806,0.595103081686466,-0.214003796616779,"GDP","No macro | Recursive",-0.0702226157627166
+"Later seven","NIR","GDP gap vs 2% trend | AR2 path",18.4729747117004,1.98489792429451,1.704345015945,"GDP","No macro | Recursive",0.112094609830628
+"Later seven","COMP","GDP gap vs 2% trend | Direct",16.3760654095798,1.0001093671362,0.379565406042115,"GDP","No macro | Direct",5.40934364512487
+"Later seven","IE","GDP gap vs 2% trend | Direct",83.6596883439018,4.66836755957292,-4.62413133888705,"GDP","No macro | Direct",6.9161057775449
+"Later seven","II","GDP gap vs 2% trend | Direct",49.0181661486045,4.65054359483858,-4.42068213037083,"GDP","No macro | Direct",5.2691964234917
+"Later seven","NIE","GDP gap vs 2% trend | Direct",12.5401682376465,1.27991885293986,0.149224228900882,"GDP","No macro | Direct",4.43066768420362
+"Later seven","NIE built from compensation","GDP gap vs 2% trend | Direct",10.4975096209162,1.06325208598401,-0.182791736815028,"GDP","No macro | Direct",2.18336961110696
+"Later seven","NIR","GDP gap vs 2% trend | Direct",25.040380826158,2.80006839476445,1.55512201191774,"GDP","No macro | Direct",7.07779131108949
+"Later seven","COMP","GDP gap, one-sided HP | AR1 path",12.3765208455684,0.723760040325773,0.49795273494401,"GDP","No macro | Recursive",1.87356844255657
+"Later seven","IE","GDP gap, one-sided HP | AR1 path",69.1500442204326,4.59157983254854,-4.58291144873783,"GDP","No macro | Recursive",-0.346832458151184
+"Later seven","II","GDP gap, one-sided HP | AR1 path",48.6847770166816,4.71438554854501,-4.66512613189629,"GDP","No macro | Recursive",5.67387277742336
+"Later seven","NIE","GDP gap, one-sided HP | AR1 path",6.1368818536076,0.613865096446554,0.175828374592999,"GDP","No macro | Recursive",-0.528962125499316
+"Later seven","NIE built from compensation","GDP gap, one-sided HP | AR1 path",5.42861369458446,0.544732040535427,-0.0644044079131325,"GDP","No macro | Recursive",-0.577161762336315
+"Later seven","NIR","GDP gap, one-sided HP | AR1 path",18.0614938399703,1.94089496035963,1.64073945006943,"GDP","No macro | Recursive",-0.299386261899439
+"Later seven","COMP","GDP gap, one-sided HP | AR2 path",12.4122492731994,0.726133408181888,0.496182767311424,"GDP","No macro | Recursive",1.90929687018758
+"Later seven","IE","GDP gap, one-sided HP | AR2 path",69.0167111522223,4.59136095000223,-4.58189468015069,"GDP","No macro | Recursive",-0.480165526361461
+"Later seven","II","GDP gap, one-sided HP | AR2 path",48.4607986496312,4.70788978458511,-4.65551851300042,"GDP","No macro | Recursive",5.44989441037304
+"Later seven","NIE","GDP gap, one-sided HP | AR2 path",6.1730990950875,0.617443792455086,0.176267900901554,"GDP","No macro | Recursive",-0.492744884019415
+"Later seven","NIE built from compensation","GDP gap, one-sided HP | AR2 path",5.47253146015141,0.548965981404811,-0.0661743755457187,"GDP","No macro | Recursive",-0.533243996769365
+"Later seven","NIR","GDP gap, one-sided HP | AR2 path",18.1469618369094,1.95062039712365,1.64454860446905,"GDP","No macro | Recursive",-0.213918264960409
+"Later seven","COMP","GDP gap, one-sided HP | Direct",27.9589041939788,1.64755830391857,1.03492560743476,"GDP","No macro | Direct",16.9921824295239
+"Later seven","IE","GDP gap, one-sided HP | Direct",678707.05425809,27500.9612510936,27493.4341872442,"GDP","No macro | Direct",678630.310675523
+"Later seven","II","GDP gap, one-sided HP | Direct",176.666275320917,12.9955545965174,5.43006426345149,"GDP","No macro | Direct",132.917305595804
+"Later seven","NIE","GDP gap, one-sided HP | Direct",27.0357514046667,2.69712197934022,1.23625555835282,"GDP","No macro | Direct",18.9262508512238
+"Later seven","NIE built from compensation","GDP gap, one-sided HP | Direct",16.1989500307376,1.62127762393887,0.472568464577613,"GDP","No macro | Direct",7.88481002092838
+"Later seven","NIR","GDP gap, one-sided HP | Direct",23.9156803671194,2.68671195286741,1.99857716218295,"GDP","No macro | Direct",5.95309085205093
+"Later seven","COMP","GDP growth less 2% | AR1 path",13.5240149417588,0.789532217719697,0.554426930678371,"GDP","No macro | Recursive",3.02106253874699
+"Later seven","IE","GDP growth less 2% | AR1 path",68.5327010274592,4.58684838273267,-4.57974028144055,"GDP","No macro | Recursive",-0.96417565112462
+"Later seven","II","GDP growth less 2% | AR1 path",49.3030630008652,4.75216526507793,-4.71409706577108,"GDP","No macro | Recursive",6.29215876160702
+"Later seven","NIE","GDP growth less 2% | AR1 path",5.92289513305616,0.591453641767067,0.266049690094242,"GDP","No macro | Recursive",-0.742948846050759
+"Later seven","NIE built from compensation","GDP growth less 2% | AR1 path",6.16967363375012,0.619060390572932,-0.00793021217877196,"GDP","No macro | Recursive",0.163898176829346
+"Later seven","NIR","GDP growth less 2% | AR1 path",18.8955142495114,2.0266855460992,1.82113532225511,"GDP","No macro | Recursive",0.53463414764164
+"Later seven","COMP","GDP growth less 2% | AR2 path",13.9048179164197,0.811969622666568,0.575359587820873,"GDP","No macro | Recursive",3.40186551340786
+"Later seven","IE","GDP growth less 2% | AR2 path",69.2396429563144,4.58833286959855,-4.57091698986962,"GDP","No macro | Recursive",-0.257233722269419
+"Later seven","II","GDP growth less 2% | AR2 path",48.9377291628303,4.72864859774008,-4.65060887824273,"GDP","No macro | Recursive",5.92682492357211
+"Later seven","NIE","GDP growth less 2% | AR2 path",6.4518740971781,0.642765017260568,0.276025344558707,"GDP","No macro | Recursive",-0.213969881928818
+"Later seven","NIE built from compensation","GDP growth less 2% | AR2 path",6.31804704481251,0.631947353853202,0.0130024449637301,"GDP","No macro | Recursive",0.312271587891737
+"Later seven","NIR","GDP growth less 2% | AR2 path",19.6367235057802,2.11197290741315,1.83166496477029,"GDP","No macro | Recursive",1.27584340391045
+"Later seven","COMP","GDP growth less 2% | Direct",27.6884964573565,1.64460112951131,0.849172584283793,"GDP","No macro | Direct",16.7217746929016
+"Later seven","IE","GDP growth less 2% | Direct",105.69021630936,4.56049506316624,-3.82251457310902,"GDP","No macro | Direct",28.9466337430035
+"Later seven","II","GDP growth less 2% | Direct",68.7021398833131,5.63621940504342,-2.59828066667928,"GDP","No macro | Direct",24.9531701582003
+"Later seven","NIE","GDP growth less 2% | Direct",29.4428881490218,2.94425069625118,1.22381606471722,"GDP","No macro | Direct",21.333387595579
+"Later seven","NIE built from compensation","GDP growth less 2% | Direct",15.7504462096703,1.57737300449752,0.286815441426651,"GDP","No macro | Direct",7.43630619986102
+"Later seven","NIR","GDP growth less 2% | Direct",29.0304027075906,3.31049329839174,2.29558472632212,"GDP","No macro | Direct",11.0678131925221
+"Later seven","IE","Legacy VAR",80.203132983272,4.64911434520708,-4.64717963007711,"Reference","No macro | Recursive",NA
+"Later seven","II","Legacy VAR",43.9625496464649,4.55759573573847,-4.45112851531275,"Reference","No macro | Recursive",NA
+"Later seven","NIE","Legacy VAR",4.75741289853659,0.480304092520011,-0.324290551483341,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Legacy VAR",12.3600822212826,1.34473553678763,0.741316906499119,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Log vacancies per unemployed | AR1 path",10.507864411605,0.622464584174017,0.32760118531413,"Labor","No macro | Recursive",0.00491200859319108
+"Later seven","IE","Log vacancies per unemployed | AR1 path",69.5216850880145,4.57332970014805,-4.54117755593399,"Labor","No macro | Recursive",0.024808409430733
+"Later seven","II","Log vacancies per unemployed | AR1 path",43.3325515645581,4.55016825390271,-4.50145123676409,"Labor","No macro | Recursive",0.321647325299885
+"Later seven","NIE","Log vacancies per unemployed | AR1 path",6.72346602681325,0.670908603203898,0.147190634720843,"Labor","No macro | Recursive",0.0576220477063343
+"Later seven","NIE built from compensation","Log vacancies per unemployed | AR1 path",6.1725620286723,0.618401722131852,-0.234755957543012,"Labor","No macro | Recursive",0.166786571751527
+"Later seven","NIR","Log vacancies per unemployed | AR1 path",18.6941564898739,2.01115712505724,1.70482012730809,"Labor","No macro | Recursive",0.333276388004112
+"Later seven","COMP","Log vacancies per unemployed | AR2 path",10.492239381275,0.621500453386937,0.327110716542493,"Labor","No macro | Recursive",-0.0107130217367892
+"Later seven","IE","Log vacancies per unemployed | AR2 path",69.545033734956,4.57503232610539,-4.54288572521146,"Labor","No macro | Recursive",0.0481570563722755
+"Later seven","II","Log vacancies per unemployed | AR2 path",43.3317445958754,4.54672114129536,-4.4978227908999,"Labor","No macro | Recursive",0.320840356617225
+"Later seven","NIE","Log vacancies per unemployed | AR2 path",6.717763231326,0.670406531097174,0.146330747890416,"Labor","No macro | Recursive",0.0519192522190828
+"Later seven","NIE built from compensation","Log vacancies per unemployed | AR2 path",6.16503662427432,0.61764641340512,-0.23524642631465,"Labor","No macro | Recursive",0.159261167353543
+"Later seven","NIR","Log vacancies per unemployed | AR2 path",18.6550673057134,2.00649629392514,1.70384630802061,"Labor","No macro | Recursive",0.294187203843663
+"Later seven","COMP","Log vacancies per unemployed | Direct",16.5740693161186,1.015012073727,0.428686748966131,"Labor","No macro | Direct",5.60734755166368
+"Later seven","IE","Log vacancies per unemployed | Direct",80.8096010845244,4.50913753676703,-4.46568880661329,"Labor","No macro | Direct",4.0660185181675
+"Later seven","II","Log vacancies per unemployed | Direct",46.9705270061465,4.47418048489923,-4.1875310799874,"Labor","No macro | Direct",3.22155728103372
+"Later seven","NIE","Log vacancies per unemployed | Direct",13.2770831640084,1.35786249110227,0.238485818618656,"Labor","No macro | Direct",5.16758261056555
+"Later seven","NIE built from compensation","Log vacancies per unemployed | Direct",10.8084788211867,1.09687860902585,-0.133670393891012,"Labor","No macro | Direct",2.49433881137748
+"Later seven","NIR","Log vacancies per unemployed | Direct",25.2300441824103,2.82398499914761,1.64786117973098,"Labor","No macro | Direct",7.26745466734176
+"Later seven","COMP","No macro | Direct",10.9667217644549,0.666252034823382,0.14028579377323,"Reference","No macro | Direct",NA
+"Later seven","IE","No macro | Direct",76.7435825663569,4.5165127145282,-4.48474441429851,"Reference","No macro | Direct",NA
+"Later seven","II","No macro | Direct",43.7489697251128,4.12472609610898,-3.86926668347477,"Reference","No macro | Direct",NA
+"Later seven","NIE","No macro | Direct",8.10950055344285,0.816951865507176,-0.306760632839305,"Reference","No macro | Direct",NA
+"Later seven","NIE built from compensation","No macro | Direct",8.31414000980926,0.83827455812254,-0.422071349083913,"Reference","No macro | Direct",NA
+"Later seven","NIR","No macro | Direct",17.9625895150685,2.01795172559362,0.919955679822442,"Reference","No macro | Direct",NA
+"Later seven","COMP","No macro | Recursive",10.5029524030118,0.621270407967554,0.338192480569007,"Reference","No macro | Recursive",NA
+"Later seven","IE","No macro | Recursive",69.4968766785838,4.5806486800815,-4.54970360550842,"Reference","No macro | Recursive",NA
+"Later seven","II","No macro | Recursive",43.0109042392582,4.51730153461115,-4.46935099516268,"Reference","No macro | Recursive",NA
+"Later seven","NIE","No macro | Recursive",6.66584397910692,0.66582719855627,0.142078452921886,"Reference","No macro | Recursive",NA
+"Later seven","NIE built from compensation","No macro | Recursive",6.00577545692077,0.601914990114008,-0.224164662288135,"Reference","No macro | Recursive",NA
+"Later seven","NIR","No macro | Recursive",18.3608801018698,1.98129871330461,1.5970280622261,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Payroll gap, one-sided HP | AR1 path",11.1779078834969,0.657353187313879,0.410223078469124,"Labor","No macro | Recursive",0.674955480485073
+"Later seven","IE","Payroll gap, one-sided HP | AR1 path",68.2493906102912,4.58918726862093,-4.57979174755053,"Labor","No macro | Recursive",-1.2474860682926
+"Later seven","II","Payroll gap, one-sided HP | AR1 path",48.8071106749033,4.73752735825424,-4.70467039690493,"Labor","No macro | Recursive",5.79620643564505
+"Later seven","NIE","Payroll gap, one-sided HP | AR1 path",6.43031195165841,0.642973468048736,0.176163816231196,"Labor","No macro | Recursive",-0.235532027448511
+"Later seven","NIE built from compensation","Payroll gap, one-sided HP | AR1 path",5.4619091535214,0.549124669881633,-0.152134064388019,"Labor","No macro | Recursive",-0.543866303399374
+"Later seven","NIR","Payroll gap, one-sided HP | AR1 path",19.5003097900077,2.12539441702147,1.28443731242811,"Labor","No macro | Recursive",1.13942968813791
+"Later seven","COMP","Payroll gap, one-sided HP | AR2 path",11.2804113362732,0.663392766655443,0.416344171731183,"Labor","No macro | Recursive",0.777458933261421
+"Later seven","IE","Payroll gap, one-sided HP | AR2 path",68.281975572809,4.59058565052022,-4.58176126595265,"Labor","No macro | Recursive",-1.2149011057748
+"Later seven","II","Payroll gap, one-sided HP | AR2 path",48.8432275694505,4.74312864674623,-4.71431667337647,"Labor","No macro | Recursive",5.83232333019226
+"Later seven","NIE","Payroll gap, one-sided HP | AR2 path",6.53686945834642,0.653654806468795,0.186128112271762,"Labor","No macro | Recursive",-0.1289745207605
+"Later seven","NIE built from compensation","Payroll gap, one-sided HP | AR2 path",5.52309789009855,0.555251575344096,-0.14601297112596,"Labor","No macro | Recursive",-0.482677566822227
+"Later seven","NIR","Payroll gap, one-sided HP | AR2 path",19.6428491022631,2.14101758034312,1.30015793856551,"Labor","No macro | Recursive",1.28196900039327
+"Later seven","COMP","Payroll gap, one-sided HP | Direct",26.5353346027053,1.55337804872692,1.29514059980005,"Labor","No macro | Direct",15.5686128382504
+"Later seven","IE","Payroll gap, one-sided HP | Direct",157538.226678889,9453.71807472257,9446.29726860061,"Labor","No macro | Direct",157461.483096323
+"Later seven","II","Payroll gap, one-sided HP | Direct",126.401653763842,9.88000261165032,2.07126053686266,"Labor","No macro | Direct",82.652684038729
+"Later seven","NIE","Payroll gap, one-sided HP | Direct",19.6757237406671,1.97864151903475,1.34632821464936,"Labor","No macro | Direct",11.5662231872242
+"Later seven","NIE built from compensation","Payroll gap, one-sided HP | Direct",12.1679709272337,1.22061839877616,0.732783456942908,"Labor","No macro | Direct",3.85383091742447
+"Later seven","NIR","Payroll gap, one-sided HP | Direct",28.6817409049208,3.10874403064245,2.71412968617298,"Labor","No macro | Direct",10.7191513898523
+"Later seven","COMP","Repeat last",9.45170274995225,0.565777777777777,-0.0446031746031746,"Reference","No macro | Recursive",NA
+"Later seven","IE","Repeat last",70.0429081328767,4.53966666666667,-4.48626984126984,"Reference","No macro | Recursive",NA
+"Later seven","II","Repeat last",46.1295231530102,4.76560317460318,-4.74922222222222,"Reference","No macro | Recursive",NA
+"Later seven","NIE","Repeat last",6.68859141984935,0.673253968253968,-0.399603174603175,"Reference","No macro | Recursive",NA
+"Later seven","NIE built from compensation","Repeat last",7.67162233333053,0.774190476190476,-0.606960317460317,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Repeat last",12.7006934834206,1.39049206349206,0.614111111111111,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Seasonal repeat",8.6047704768281,0.522920634920635,-0.199904761904762,"Reference","No macro | Recursive",NA
+"Later seven","IE","Seasonal repeat",117.350525139915,4.63825396825397,-4.20085714285714,"Reference","No macro | Recursive",NA
+"Later seven","II","Seasonal repeat",49.3896825516202,4.84111111111111,-4.6064126984127,"Reference","No macro | Recursive",NA
+"Later seven","NIE","Seasonal repeat",8.94421898073216,0.899746031746032,-0.786571428571428,"Reference","No macro | Recursive",NA
+"Later seven","NIE built from compensation","Seasonal repeat",8.7262831085601,0.87797619047619,-0.762261904761905,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Seasonal repeat",13.4418267714917,1.52639682539683,0.0482063492063494,"Reference","No macro | Recursive",NA
+"Later seven","IE","Selected OLS AR1",69.5134924057724,4.3256997381554,-4.23835193335265,"Reference","No macro | Recursive",NA
+"Later seven","II","Selected OLS AR1",40.7759077312092,4.14738496418546,-3.89202059581905,"Reference","No macro | Recursive",NA
+"Later seven","NIE","Selected OLS AR1",8.86165500400212,0.887434513879265,0.431324309772337,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Selected OLS AR1",17.5932338246613,1.90595841128824,1.44247455454214,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Trailing four mean",7.6585401357298,0.462869047619047,-0.181210317460318,"Reference","No macro | Recursive",NA
+"Later seven","IE","Trailing four mean",106.850601079641,4.58996825396825,-4.24276984126984,"Reference","No macro | Recursive",NA
+"Later seven","II","Trailing four mean",46.0854434565191,4.74981746031746,-4.63229365079365,"Reference","No macro | Recursive",NA
+"Later seven","NIE","Trailing four mean",8.1198040139719,0.81993253968254,-0.743567460317461,"Reference","No macro | Recursive",NA
+"Later seven","NIE built from compensation","Trailing four mean",8.1198040139719,0.819932539682539,-0.74356746031746,"Reference","No macro | Recursive",NA
+"Later seven","NIR","Trailing four mean",11.7179097399068,1.30618253968254,0.122111111111112,"Reference","No macro | Recursive",NA
+"Later seven","COMP","Unemployment gap (revised) | AR1 path",10.4519654126105,0.618852131265909,0.328000829244808,"Labor","No macro | Recursive",-0.0509869904013609
+"Later seven","IE","Unemployment gap (revised) | AR1 path",69.1014209288976,4.58526415189774,-4.55943455458805,"Labor","No macro | Recursive",-0.395455749686164
+"Later seven","II","Unemployment gap (revised) | AR1 path",44.376807150446,4.57115063814829,-4.52872918801607,"Labor","No macro | Recursive",1.36590291118778
+"Later seven","NIE","Unemployment gap (revised) | AR1 path",6.78743563644536,0.677798124782807,0.149372765316562,"Labor","No macro | Recursive",0.12159165733844
+"Later seven","NIE built from compensation","Unemployment gap (revised) | AR1 path",6.08970316264628,0.610105129424403,-0.234356313612335,"Labor","No macro | Recursive",0.0839277057255128
+"Later seven","NIR","Unemployment gap (revised) | AR1 path",18.3014237474606,1.97458569694903,1.59203535618222,"Labor","No macro | Recursive",-0.0594563544091677
+"Later seven","COMP","Unemployment gap (revised) | AR2 path",10.4524545520113,0.618949075778527,0.327012926277934,"Labor","No macro | Recursive",-0.0504978510004985
+"Later seven","IE","Unemployment gap (revised) | AR2 path",69.2287710136002,4.58603509785351,-4.5601559553167,"Labor","No macro | Recursive",-0.268105664983622
+"Later seven","II","Unemployment gap (revised) | AR2 path",44.5093071166513,4.57667786311327,-4.53405110969399,"Labor","No macro | Recursive",1.49840287739305
+"Later seven","NIE","Unemployment gap (revised) | AR2 path",6.76018254965808,0.675057462439631,0.151179273443142,"Labor","No macro | Recursive",0.0943385705511659
+"Later seven","NIE built from compensation","Unemployment gap (revised) | AR2 path",6.1022836353319,0.611356301653771,-0.235344216579209,"Labor","No macro | Recursive",0.0965081784111268
+"Later seven","NIR","Unemployment gap (revised) | AR2 path",18.3052003872923,1.97504555355555,1.59190553824209,"Labor","No macro | Recursive",-0.0556797145774723
+"Later seven","COMP","Unemployment gap (revised) | Direct",13.1101540669919,0.79265441124075,-0.183925266553561,"Labor","No macro | Direct",2.14343230253695
+"Later seven","IE","Unemployment gap (revised) | Direct",76.947924146992,4.51396033663855,-4.48285843983532,"Labor","No macro | Direct",0.204341580635074
+"Later seven","II","Unemployment gap (revised) | Direct",43.2927558989064,4.15708964812041,-3.87094950936033,"Labor","No macro | Direct",-0.456213826206366
+"Later seven","NIE","Unemployment gap (revised) | Direct",11.281055121068,1.13928789591135,-0.687585918177814,"Labor","No macro | Direct",3.17155456762516
+"Later seven","NIE built from compensation","Unemployment gap (revised) | Direct",10.9014413451198,1.09789897484452,-0.746282409410704,"Labor","No macro | Direct",2.58730133531054
+"Later seven","NIR","Unemployment gap (revised) | Direct",17.3108013455222,1.9533256689555,0.341169594288272,"Labor","No macro | Direct",-0.651788169546258
+"Later seven, Q7–9","COMP","Bank-loan gap, one-sided HP | AR1 path",10.478947545536,0.637331722281029,0.539112647456506,"Credit","No macro | Recursive",0.828150076716938
+"Later seven, Q7–9","IE","Bank-loan gap, one-sided HP | AR1 path",95.5154505560094,8.69457691007835,-8.69457691007835,"Credit","No macro | Recursive",0.524624898251673
+"Later seven, Q7–9","II","Bank-loan gap, one-sided HP | AR1 path",70.5732651929114,8.45274782071143,-8.45274782071143,"Credit","No macro | Recursive",0.759206558825326
+"Later seven, Q7–9","NIE","Bank-loan gap, one-sided HP | AR1 path",7.53377480516245,0.766380062827497,0.333123925786748,"Credit","No macro | Recursive",1.70315601623279
+"Later seven, Q7–9","NIE built from compensation","Bank-loan gap, one-sided HP | AR1 path",5.93375186072576,0.60075815193021,-0.175911162067303,"Credit","No macro | Recursive",0.922339277606861
+"Later seven, Q7–9","NIR","Bank-loan gap, one-sided HP | AR1 path",25.9314994044328,2.79625655117726,2.79625655117726,"Credit","No macro | Recursive",2.4311590337171
+"Later seven, Q7–9","COMP","Bank-loan gap, one-sided HP | AR2 path",10.0367276575849,0.61068865749894,0.505741310896797,"Credit","No macro | Recursive",0.385930188765911
+"Later seven, Q7–9","IE","Bank-loan gap, one-sided HP | AR2 path",95.7130494071454,8.71265280858396,-8.71265280858396,"Credit","No macro | Recursive",0.722223749387695
+"Later seven, Q7–9","II","Bank-loan gap, one-sided HP | AR2 path",71.0678497124095,8.5055790914474,-8.5055790914474,"Credit","No macro | Recursive",1.25379107832345
+"Later seven, Q7–9","NIE","Bank-loan gap, one-sided HP | AR2 path",7.36970042318997,0.748957606755132,0.277817423238052,"Credit","No macro | Recursive",1.53908163426031
+"Later seven, Q7–9","NIE built from compensation","Bank-loan gap, one-sided HP | AR2 path",5.9620440860988,0.603855234506578,-0.209282498627013,"Credit","No macro | Recursive",0.9506315029799
+"Later seven, Q7–9","NIR","Bank-loan gap, one-sided HP | AR2 path",25.007908262053,2.69414953262548,2.69414953262548,"Credit","No macro | Recursive",1.50756789133734
+"Later seven, Q7–9","COMP","Bank-loan gap, one-sided HP | Direct",22.5611764896604,1.39772193305191,0.771694261750667,"Credit","No macro | Direct",13.8710227313497
+"Later seven, Q7–9","IE","Bank-loan gap, one-sided HP | Direct",85.9337977547168,8.2305070327161,-8.2305070327161,"Credit","No macro | Direct",-4.6309290104291
+"Later seven, Q7–9","II","Bank-loan gap, one-sided HP | Direct",53.565730781509,6.91784828316201,-6.8518157863542,"Credit","No macro | Direct",0.787349095249212
+"Later seven, Q7–9","NIE","Bank-loan gap, one-sided HP | Direct",21.394599344351,2.22063964580381,0.885395102147302,"Credit","No macro | Direct",12.9483953304577
+"Later seven, Q7–9","NIE built from compensation","Bank-loan gap, one-sided HP | Direct",13.7399036855467,1.41177282306608,0.0566704522268575,"Credit","No macro | Direct",4.97241259915351
+"Later seven, Q7–9","NIR","Bank-loan gap, one-sided HP | Direct",30.6705601439301,3.4254134286064,2.70798673767903,"Credit","No macro | Direct",15.2467718469904
+"Later seven, Q7–9","COMP","CBO output gap (revised) | AR1 path",10.3519537705724,0.621586778549416,0.515574008270903,"GDP","No macro | Recursive",0.701156301753361
+"Later seven, Q7–9","IE","CBO output gap (revised) | AR1 path",95.2970000861339,8.71759107180734,-8.71759107180734,"GDP","No macro | Recursive",0.30617442837621
+"Later seven, Q7–9","II","CBO output gap (revised) | AR1 path",71.1057575948231,8.52884991071519,-8.52884991071519,"GDP","No macro | Recursive",1.29169896073711
+"Later seven, Q7–9","NIE","CBO output gap (revised) | AR1 path",5.8884596590283,0.600630994398346,0.23781603189909,"GDP","No macro | Recursive",0.0578408700986355
+"Later seven, Q7–9","NIE built from compensation","CBO output gap (revised) | AR1 path",4.62963941473625,0.473286932272765,-0.199449801252906,"GDP","No macro | Recursive",-0.381773168382644
+"Later seven, Q7–9","NIR","CBO output gap (revised) | AR1 path",24.7197715274238,2.64714714193415,2.64714714193415,"GDP","No macro | Recursive",1.21943115670807
+"Later seven, Q7–9","COMP","CBO output gap (revised) | AR2 path",10.3710535939931,0.622742780165443,0.517876142074691,"GDP","No macro | Recursive",0.720256125174039
+"Later seven, Q7–9","IE","CBO output gap (revised) | AR2 path",95.303991667579,8.7186773181443,-8.7186773181443,"GDP","No macro | Recursive",0.313166009821273
+"Later seven, Q7–9","II","CBO output gap (revised) | AR2 path",71.0579645011558,8.52543337746838,-8.52543337746838,"GDP","No macro | Recursive",1.24390586706976
+"Later seven, Q7–9","NIE","CBO output gap (revised) | AR2 path",5.90292131898785,0.602092465610621,0.237504713180942,"GDP","No macro | Recursive",0.0723025300581863
+"Later seven, Q7–9","NIE built from compensation","CBO output gap (revised) | AR2 path",4.61232664852549,0.471330700475474,-0.197147667449119,"GDP","No macro | Recursive",-0.399085934593413
+"Later seven, Q7–9","NIR","CBO output gap (revised) | AR2 path",24.7352967229205,2.64918697855665,2.64918697855665,"GDP","No macro | Recursive",1.2349563522048
+"Later seven, Q7–9","COMP","CBO output gap (revised) | Direct",23.3316615467159,1.43943719585683,0.62645502268172,"GDP","No macro | Direct",14.6415077884052
+"Later seven, Q7–9","IE","CBO output gap (revised) | Direct",94.2826008260605,8.6447057748089,-8.6447057748089,"GDP","No macro | Direct",3.71787406091461
+"Later seven, Q7–9","II","CBO output gap (revised) | Direct",63.1869759527494,7.93494513746523,-7.82936759226011,"GDP","No macro | Direct",10.4085942664896
+"Later seven, Q7–9","NIE","CBO output gap (revised) | Direct",20.6111267424977,2.14571539507942,0.627659912017454,"GDP","No macro | Direct",12.1649227286044
+"Later seven, Q7–9","NIE built from compensation","CBO output gap (revised) | Direct",15.0682033472839,1.54663331133321,-0.0885687868420891,"GDP","No macro | Direct",6.30071226089066
+"Later seven, Q7–9","NIR","CBO output gap (revised) | Direct",35.1569671246605,3.92711444507639,2.8827638661286,"GDP","No macro | Direct",19.7331788277208
+"Later seven, Q7–9","NIE","Compact OLS",5.31840600333191,0.540670830446433,0.100567754476615,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Compact OLS",10.6408303101694,1.1397519582558,1.0006308518584,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Eight-quarter revenue blend",6.78280374185096,0.738750497414198,0.232264830691098,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Existing revenue-linked compensation",6.52409625107026,0.39847289473903,-0.301207832539168,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE built from compensation","Existing revenue-linked compensation",9.94970883947359,1.01852572278776,-1.01623164206298,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","Existing split expense",9.94970883947361,1.01852572278776,-1.01623164206298,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Financial wage growth + payroll gap | AR2 path",14.1894560325262,0.847857240959024,0.536836232296592,"Labor","No macro | Recursive",4.53865856370714
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth + payroll gap | AR2 path",6.05243920116314,0.624642272818677,-0.178187577227218,"Labor","No macro | Recursive",1.04102661804424
+"Later seven, Q7–9","COMP","Financial wage growth + vacancies | AR2 path",9.98901545838207,0.609043691560633,0.326796990864428,"Labor","No macro | Recursive",0.33821798956305
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth + vacancies | AR2 path",6.51642086780311,0.666351134854732,-0.388226818659381,"Labor","No macro | Recursive",1.50500828468421
+"Later seven, Q7–9","COMP","Financial wage growth | AR1 path",9.54981521187241,0.577855493285893,0.441522084166455,"Labor","No macro | Recursive",-0.10098225694661
+"Later seven, Q7–9","IE","Financial wage growth | AR1 path",94.8830236242197,8.70976967859375,-8.70976967859375,"Labor","No macro | Recursive",-0.107802033538007
+"Later seven, Q7–9","II","Financial wage growth | AR1 path",69.8196840127522,8.45440717227963,-8.45440717227963,"Labor","No macro | Recursive",0.00562537866615287
+"Later seven, Q7–9","NIE","Financial wage growth | AR1 path",5.74599701426589,0.586471973814025,0.200926540952102,"Labor","No macro | Recursive",-0.0846217746637725
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth | AR1 path",5.39577898679214,0.550091330333144,-0.273501725357355,"Labor","No macro | Recursive",0.384366403673237
+"Later seven, Q7–9","NIR","Financial wage growth | AR1 path",22.3901928833706,2.40268349489472,2.40268349489472,"Labor","No macro | Recursive",-1.11014748734516
+"Later seven, Q7–9","COMP","Financial wage growth | AR2 path",10.4934662371485,0.63757087087629,0.348670174632068,"Labor","No macro | Recursive",0.842668768329515
+"Later seven, Q7–9","IE","Financial wage growth | AR2 path",94.9285966460564,8.70919359727979,-8.70919359727979,"Labor","No macro | Recursive",-0.0622290117012625
+"Later seven, Q7–9","II","Financial wage growth | AR2 path",69.9975311085209,8.47791471604223,-8.47791471604223,"Labor","No macro | Recursive",0.183472474434879
+"Later seven, Q7–9","NIE","Financial wage growth | AR2 path",6.18610953316136,0.633545502914096,0.142690991008641,"Labor","No macro | Recursive",0.355490744231705
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth | AR2 path",6.28797635407211,0.645119537025088,-0.366353634891742,"Labor","No macro | Recursive",1.27656377095321
+"Later seven, Q7–9","NIR","Financial wage growth | AR2 path",21.3577445910568,2.28094181733002,2.28094181733002,"Labor","No macro | Recursive",-2.14259577965895
+"Later seven, Q7–9","COMP","Financial wage growth | Direct",22.4628507439973,1.39591892744369,0.904859544331852,"Labor","No macro | Direct",13.7726969856866
+"Later seven, Q7–9","IE","Financial wage growth | Direct",96.9993948013131,8.79976472722348,-8.79976472722348,"Labor","No macro | Direct",6.43466803616714
+"Later seven, Q7–9","II","Financial wage growth | Direct",58.8736952113184,7.44385741848714,-7.36087376154797,"Labor","No macro | Direct",6.09531352505856
+"Later seven, Q7–9","NIE","Financial wage growth | Direct",22.8817511490257,2.38206441054991,1.21279705888001,"Labor","No macro | Direct",14.4355471351324
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth | Direct",14.2243293890929,1.47127345575616,0.189835734808043,"Labor","No macro | Direct",5.45683830269967
+"Later seven, Q7–9","NIR","Financial wage growth | Direct",31.6089405068824,3.52569340248104,2.92166304961379,"Labor","No macro | Direct",16.1851522099427
+"Later seven, Q7–9","COMP","Financial wage growth gap | AR1 path",9.70894791644535,0.586292173628385,0.480704063653017,"Labor","No macro | Recursive",0.0581504476263337
+"Later seven, Q7–9","IE","Financial wage growth gap | AR1 path",95.0089437344786,8.71476793309618,-8.71476793309618,"Labor","No macro | Recursive",0.0181180767209668
+"Later seven, Q7–9","II","Financial wage growth gap | AR1 path",69.9096457921096,8.4617598947417,-8.4617598947417,"Labor","No macro | Recursive",0.0955871580235623
+"Later seven, Q7–9","NIE","Financial wage growth gap | AR1 path",5.93689094306577,0.606180978455887,0.258071109560595,"Labor","No macro | Recursive",0.106272154136105
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth gap | AR1 path",5.14404724106208,0.523516515761871,-0.234319745870793,"Labor","No macro | Recursive",0.132634657943179
+"Later seven, Q7–9","NIR","Financial wage growth gap | AR1 path",23.5999251499917,2.53375276953797,2.53375276953797,"Labor","No macro | Recursive",0.0995847792759648
+"Later seven, Q7–9","COMP","Financial wage growth gap | AR2 path",9.62740096079884,0.582382033140547,0.448061830304111,"Labor","No macro | Recursive",-0.0233965080201735
+"Later seven, Q7–9","IE","Financial wage growth gap | AR2 path",94.9727553733947,8.70928809057315,-8.70928809057315,"Labor","No macro | Recursive",-0.0180702843629774
+"Later seven, Q7–9","II","Financial wage growth gap | AR2 path",69.8827779123659,8.45898835747247,-8.45898835747247,"Labor","No macro | Recursive",0.0687192782799002
+"Later seven, Q7–9","NIE","Financial wage growth gap | AR2 path",5.98252479042099,0.611649914515454,0.227047863149927,"Labor","No macro | Recursive",0.151906001491332
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth gap | AR2 path",5.40122219890141,0.550997622462241,-0.266961979219699,"Labor","No macro | Recursive",0.389809615782509
+"Later seven, Q7–9","NIR","Financial wage growth gap | AR2 path",23.2130855636609,2.48767612057735,2.48767612057735,"Labor","No macro | Recursive",-0.287254807054772
+"Later seven, Q7–9","COMP","Financial wage growth gap | Direct",12.8119678869486,0.794146767271147,0.14171566537939,"Labor","No macro | Direct",4.1218141286379
+"Later seven, Q7–9","IE","Financial wage growth gap | Direct",91.1468256177827,8.30102437992028,-8.30102437992028,"Labor","No macro | Direct",0.582098852636761
+"Later seven, Q7–9","II","Financial wage growth gap | Direct",49.549466712619,6.30633863573215,-6.28385383869753,"Labor","No macro | Direct",-3.22891497364085
+"Later seven, Q7–9","NIE","Financial wage growth gap | Direct",12.712747817454,1.30790092199428,-0.243219618703062,"Labor","No macro | Direct",4.26654380356067
+"Later seven, Q7–9","NIE built from compensation","Financial wage growth gap | Direct",10.8841816739304,1.11634878915827,-0.573308144144419,"Labor","No macro | Direct",2.1166905875372
+"Later seven, Q7–9","NIR","Financial wage growth gap | Direct",18.6574605457059,2.0803989096783,1.27277058978155,"Labor","No macro | Direct",3.2336722487662
+"Later seven, Q7–9","COMP","GDP gap vs 1.5% trend | AR1 path",9.86577469949122,0.594812533082112,0.490841630144813,"GDP","No macro | Recursive",0.214977230672199
+"Later seven, Q7–9","IE","GDP gap vs 1.5% trend | AR1 path",95.1819011023377,8.7138505900555,-8.7138505900555,"GDP","No macro | Recursive",0.191075444580022
+"Later seven, Q7–9","II","GDP gap vs 1.5% trend | AR1 path",70.5381908002271,8.49559547900295,-8.49559547900295,"GDP","No macro | Recursive",0.724132166141032
+"Later seven, Q7–9","NIE","GDP gap vs 1.5% trend | AR1 path",6.22447908743261,0.633933030285341,0.23189756492116,"GDP","No macro | Recursive",0.393860298502952
+"Later seven, Q7–9","NIE built from compensation","GDP gap vs 1.5% trend | AR1 path",4.94848633355831,0.503957444974988,-0.224182179378997,"GDP","No macro | Recursive",-0.0629262495605838
+"Later seven, Q7–9","NIR","GDP gap vs 1.5% trend | AR1 path",24.8259901207943,2.65995793779166,2.65995793779166,"GDP","No macro | Recursive",1.32564975007855
+"Later seven, Q7–9","COMP","GDP gap vs 1.5% trend | AR2 path",9.88417670833118,0.595720250431334,0.493921233236113,"GDP","No macro | Recursive",0.233379239512162
+"Later seven, Q7–9","IE","GDP gap vs 1.5% trend | AR2 path",95.1855274509342,8.71422984243617,-8.71422984243617,"GDP","No macro | Recursive",0.194701793176478
+"Later seven, Q7–9","II","GDP gap vs 1.5% trend | AR2 path",70.6765592290413,8.50766802009791,-8.50766802009791,"GDP","No macro | Recursive",0.862500594955321
+"Later seven, Q7–9","NIE","GDP gap vs 1.5% trend | AR2 path",6.23221325195613,0.63471283597739,0.228996297447363,"GDP","No macro | Recursive",0.401594463026467
+"Later seven, Q7–9","NIE built from compensation","GDP gap vs 1.5% trend | AR2 path",4.91659407317114,0.500742543269457,-0.221102576287696,"GDP","No macro | Recursive",-0.0948185099477543
+"Later seven, Q7–9","NIR","GDP gap vs 1.5% trend | AR2 path",24.9235579124591,2.67029910447607,2.67029910447607,"GDP","No macro | Recursive",1.42321754174339
+"Later seven, Q7–9","COMP","GDP gap vs 1.5% trend | Direct",20.1166061608541,1.24357750560247,0.608707947010065,"GDP","No macro | Direct",11.4264524025434
+"Later seven, Q7–9","IE","GDP gap vs 1.5% trend | Direct",93.843319028599,8.65372892498279,-8.65372892498279,"GDP","No macro | Direct",3.27859226345304
+"Later seven, Q7–9","II","GDP gap vs 1.5% trend | Direct",61.0915270244663,7.73040515892435,-7.67994406699764,"GDP","No macro | Direct",8.31314533820648
+"Later seven, Q7–9","NIE","GDP gap vs 1.5% trend | Direct",17.7438912716699,1.83964676267267,0.493076937823159,"GDP","No macro | Direct",9.29768725777665
+"Later seven, Q7–9","NIE built from compensation","GDP gap vs 1.5% trend | Direct",12.6765512924675,1.29829586347061,-0.106315862513745,"GDP","No macro | Direct",3.9090602060743
+"Later seven, Q7–9","NIR","GDP gap vs 1.5% trend | Direct",30.5643981549442,3.4046686383576,2.64280807765076,"GDP","No macro | Direct",15.1406098580046
+"Later seven, Q7–9","COMP","GDP gap vs 2% trend | AR1 path",9.86577469949121,0.594812533082112,0.490841630144812,"GDP","No macro | Recursive",0.214977230672192
+"Later seven, Q7–9","IE","GDP gap vs 2% trend | AR1 path",95.1819011023378,8.71385059005551,-8.71385059005551,"GDP","No macro | Recursive",0.19107544458015
+"Later seven, Q7–9","II","GDP gap vs 2% trend | AR1 path",70.5381908002272,8.49559547900296,-8.49559547900296,"GDP","No macro | Recursive",0.72413216614116
+"Later seven, Q7–9","NIE","GDP gap vs 2% trend | AR1 path",6.22447908743273,0.633933030285353,0.23189756492115,"GDP","No macro | Recursive",0.393860298503074
+"Later seven, Q7–9","NIE built from compensation","GDP gap vs 2% trend | AR1 path",4.9484863335583,0.503957444974987,-0.224182179378998,"GDP","No macro | Recursive",-0.0629262495605953
+"Later seven, Q7–9","NIR","GDP gap vs 2% trend | AR1 path",24.8259901207945,2.65995793779169,2.65995793779169,"GDP","No macro | Recursive",1.32564975007882
+"Later seven, Q7–9","COMP","GDP gap vs 2% trend | AR2 path",9.88417670833117,0.595720250431334,0.493921233236113,"GDP","No macro | Recursive",0.233379239512153
+"Later seven, Q7–9","IE","GDP gap vs 2% trend | AR2 path",95.1855274509343,8.71422984243618,-8.71422984243618,"GDP","No macro | Recursive",0.194701793176634
+"Later seven, Q7–9","II","GDP gap vs 2% trend | AR2 path",70.6765592290415,8.50766802009792,-8.50766802009792,"GDP","No macro | Recursive",0.862500594955506
+"Later seven, Q7–9","NIE","GDP gap vs 2% trend | AR2 path",6.23221325195625,0.634712835977402,0.228996297447352,"GDP","No macro | Recursive",0.401594463026594
+"Later seven, Q7–9","NIE built from compensation","GDP gap vs 2% trend | AR2 path",4.91659407317113,0.500742543269456,-0.221102576287697,"GDP","No macro | Recursive",-0.0948185099477632
+"Later seven, Q7–9","NIR","GDP gap vs 2% trend | AR2 path",24.9235579124594,2.67029910447611,2.67029910447611,"GDP","No macro | Recursive",1.42321754174372
+"Later seven, Q7–9","COMP","GDP gap vs 2% trend | Direct",20.1166061608531,1.24357750560241,0.608707947009981,"GDP","No macro | Direct",11.4264524025424
+"Later seven, Q7–9","IE","GDP gap vs 2% trend | Direct",93.843319028599,8.6537289249828,-8.6537289249828,"GDP","No macro | Direct",3.27859226345312
+"Later seven, Q7–9","II","GDP gap vs 2% trend | Direct",61.0915270244666,7.73040515892438,-7.67994406699768,"GDP","No macro | Direct",8.31314533820682
+"Later seven, Q7–9","NIE","GDP gap vs 2% trend | Direct",17.743891271669,1.83964676267258,0.493076937823018,"GDP","No macro | Direct",9.29768725777574
+"Later seven, Q7–9","NIE built from compensation","GDP gap vs 2% trend | Direct",12.6765512924671,1.29829586347057,-0.106315862513829,"GDP","No macro | Direct",3.90906020607392
+"Later seven, Q7–9","NIR","GDP gap vs 2% trend | Direct",30.5643981549429,3.40466863835745,2.6428080776506,"GDP","No macro | Direct",15.1406098580032
+"Later seven, Q7–9","COMP","GDP gap, one-sided HP | AR1 path",14.2858901797748,0.841181282721602,0.730965780437846,"GDP","No macro | Recursive",4.6350927109558
+"Later seven, Q7–9","IE","GDP gap, one-sided HP | AR1 path",96.7603357265612,8.75317818713294,-8.75317818713294,"GDP","No macro | Recursive",1.76951006880354
+"Later seven, Q7–9","II","GDP gap, one-sided HP | AR1 path",74.5895731200568,8.72676746249558,-8.72676746249558,"GDP","No macro | Recursive",4.77551448597077
+"Later seven, Q7–9","NIE","GDP gap, one-sided HP | AR1 path",5.06456762248127,0.520280197305039,0.302509231749865,"GDP","No macro | Recursive",-0.766051166448388
+"Later seven, Q7–9","NIE built from compensation","GDP gap, one-sided HP | AR1 path",5.56206601943369,0.564328760172312,0.0159419709140363,"GDP","No macro | Recursive",0.550653436314796
+"Later seven, Q7–9","NIR","GDP gap, one-sided HP | AR1 path",24.38862326274,2.61060400909878,2.61060400909878,"GDP","No macro | Recursive",0.888282892024243
+"Later seven, Q7–9","COMP","GDP gap, one-sided HP | AR2 path",14.2906802836263,0.841781836409554,0.729794464520731,"GDP","No macro | Recursive",4.63988281480729
+"Later seven, Q7–9","IE","GDP gap, one-sided HP | AR2 path",96.7336647523666,8.75248994725266,-8.75248994725266,"GDP","No macro | Recursive",1.74283909460891
+"Later seven, Q7–9","II","GDP gap, one-sided HP | AR2 path",74.4534474511432,8.71790910682892,-8.71790910682892,"GDP","No macro | Recursive",4.63938881705721
+"Later seven, Q7–9","NIE","GDP gap, one-sided HP | AR2 path",5.10199415937314,0.524030415571141,0.303428031039877,"GDP","No macro | Recursive",-0.728624629556515
+"Later seven, Q7–9","NIE built from compensation","GDP gap, one-sided HP | AR2 path",5.58808499734181,0.566675706984682,0.0147706549969216,"GDP","No macro | Recursive",0.576672414222916
+"Later seven, Q7–9","NIR","GDP gap, one-sided HP | AR2 path",24.4355658861068,2.61617084016757,2.61617084016757,"GDP","No macro | Recursive",0.935225515391039
+"Later seven, Q7–9","COMP","GDP gap, one-sided HP | Direct",34.7247033851697,1.99899212130911,0.839682506235538,"GDP","No macro | Direct",26.034549626859
+"Later seven, Q7–9","IE","GDP gap, one-sided HP | Direct",2010327.27327443,82386.7287838427,82374.3502840087,"GDP","No macro | Direct",2010236.70854767
+"Later seven, Q7–9","II","GDP gap, one-sided HP | Direct",364.96948039215,30.8068908867173,18.9881115452059,"GDP","No macro | Direct",312.19109870589
+"Later seven, Q7–9","NIE","GDP gap, one-sided HP | Direct",41.1736990274793,4.11914567383842,1.27436852859666,"GDP","No macro | Direct",32.727495013586
+"Later seven, Q7–9","NIE built from compensation","GDP gap, one-sided HP | Direct",21.1436513686772,2.13323863474452,0.124658696711728,"GDP","No macro | Direct",12.376160282284
+"Later seven, Q7–9","NIR","GDP gap, one-sided HP | Direct",24.3162533732059,2.54217436070934,1.59567714020348,"GDP","No macro | Direct",8.89246507626622
+"Later seven, Q7–9","COMP","GDP growth less 2% | AR1 path",16.4195927538063,0.957606344695519,0.840929248658182,"GDP","No macro | Recursive",6.76879528498728
+"Later seven, Q7–9","IE","GDP growth less 2% | AR1 path",96.6670939539989,8.75000061110598,-8.75000061110598,"GDP","No macro | Recursive",1.67626829624119
+"Later seven, Q7–9","II","GDP growth less 2% | AR1 path",75.1336135634991,8.78139664479506,-8.78139664479506,"GDP","No macro | Recursive",5.3195549294131
+"Later seven, Q7–9","NIE","GDP growth less 2% | AR1 path",6.33660104461521,0.641565439713919,0.458316314384974,"GDP","No macro | Recursive",0.50598225568555
+"Later seven, Q7–9","NIE built from compensation","GDP growth less 2% | AR1 path",7.5715810227363,0.764525422206446,0.125905439134372,"GDP","No macro | Recursive",2.5601684396174
+"Later seven, Q7–9","NIR","GDP growth less 2% | AR1 path",27.3120996396974,2.90668200987385,2.90668200987385,"GDP","No macro | Recursive",3.81175926898171
+"Later seven, Q7–9","COMP","GDP growth less 2% | AR2 path",16.9067089478537,0.987781381650848,0.869728339053861,"GDP","No macro | Recursive",7.25591147903468
+"Later seven, Q7–9","IE","GDP growth less 2% | AR2 path",96.4743813827921,8.74263543348313,-8.74263543348313,"GDP","No macro | Recursive",1.48355572503446
+"Later seven, Q7–9","II","GDP growth less 2% | AR2 path",74.2898377088756,8.71427262666648,-8.71427262666648,"GDP","No macro | Recursive",4.47577907478959
+"Later seven, Q7–9","NIE","GDP growth less 2% | AR2 path",6.84258547902553,0.690940841400132,0.475863184176363,"GDP","No macro | Recursive",1.01196669009587
+"Later seven, Q7–9","NIE built from compensation","GDP growth less 2% | AR2 path",7.58336771179287,0.762550724688552,0.154704529530051,"GDP","No macro | Recursive",2.57195512867397
+"Later seven, Q7–9","NIR","GDP growth less 2% | AR2 path",27.4642512885738,2.92642720451167,2.92642720451167,"GDP","No macro | Recursive",3.96391091785809
+"Later seven, Q7–9","COMP","GDP growth less 2% | Direct",17.6867376260812,1.0522264572158,-0.136061211799488,"GDP","No macro | Direct",8.99658386777054
+"Later seven, Q7–9","IE","GDP growth less 2% | Direct",126.810199530913,8.24581191909587,-6.56840323110871,"GDP","No macro | Direct",36.2454727657675
+"Later seven, Q7–9","II","GDP growth less 2% | Direct",102.610074363687,10.2003492994108,-3.03754403046236,"GDP","No macro | Direct",49.8316926774272
+"Later seven, Q7–9","NIE","GDP growth less 2% | Direct",22.0190556056287,2.23633012513676,-0.39012927107563,"GDP","No macro | Direct",13.5728515917354
+"Later seven, Q7–9","NIE built from compensation","GDP growth less 2% | Direct",12.8534835693486,1.31946757868237,-0.851085021323298,"GDP","No macro | Direct",4.08599248295536
+"Later seven, Q7–9","NIR","GDP growth less 2% | Direct",22.0698379347646,2.40440180506578,1.20936084813021,"GDP","No macro | Direct",6.64604963782493
+"Later seven, Q7–9","IE","Legacy VAR",98.0234031839177,8.79294482953017,-8.79294482953017,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","II","Legacy VAR",69.8707118963941,8.48554001772876,-8.48554001772876,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","Legacy VAR",4.19590609244642,0.434116675224831,-0.257724529429517,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Legacy VAR",13.8108765468119,1.46719929004417,1.46719929004417,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Log vacancies per unemployed | AR1 path",9.44126959660126,0.571336437162144,0.465755437240063,"Labor","No macro | Recursive",-0.209527872217757
+"Later seven, Q7–9","IE","Log vacancies per unemployed | AR1 path",94.8489155595153,8.6993517050121,-8.6993517050121,"Labor","No macro | Recursive",-0.141910098242349
+"Later seven, Q7–9","II","Log vacancies per unemployed | AR1 path",70.026243445326,8.49251668808733,-8.49251668808733,"Labor","No macro | Recursive",0.212184811239979
+"Later seven, Q7–9","NIE","Log vacancies per unemployed | AR1 path",5.9015932527903,0.601116964910288,0.252083758334759,"Labor","No macro | Recursive",0.0709744638606447
+"Later seven, Q7–9","NIE built from compensation","Log vacancies per unemployed | AR1 path",5.1987734426799,0.528114256787662,-0.249268372283747,"Labor","No macro | Recursive",0.187360859561002
+"Later seven, Q7–9","NIR","Log vacancies per unemployed | AR1 path",24.8967828231583,2.67088878057234,2.67088878057234,"Labor","No macro | Recursive",1.39644245244263
+"Later seven, Q7–9","COMP","Log vacancies per unemployed | AR2 path",9.42738601225357,0.570442858295339,0.465086967954592,"Labor","No macro | Recursive",-0.223411456565449
+"Later seven, Q7–9","IE","Log vacancies per unemployed | AR2 path",94.8731454504015,8.70207702497158,-8.70207702497158,"Labor","No macro | Recursive",-0.117680207356216
+"Later seven, Q7–9","II","Log vacancies per unemployed | AR2 path",69.9937966786132,8.48620221093447,-8.48620221093447,"Labor","No macro | Recursive",0.17973804452717
+"Later seven, Q7–9","NIE","Log vacancies per unemployed | AR2 path",5.90527788885761,0.601562404038408,0.250570571380185,"Labor","No macro | Recursive",0.07465909992795
+"Later seven, Q7–9","NIE built from compensation","Log vacancies per unemployed | AR2 path",5.19241498678867,0.527474052399948,-0.249936841569218,"Labor","No macro | Recursive",0.181002403669773
+"Later seven, Q7–9","NIR","Log vacancies per unemployed | AR2 path",24.8848230169845,2.66906140938574,2.66906140938574,"Labor","No macro | Recursive",1.38448264626875
+"Later seven, Q7–9","COMP","Log vacancies per unemployed | Direct",19.9507283158001,1.23876416156646,0.655803594930138,"Labor","No macro | Direct",11.2605745574894
+"Later seven, Q7–9","IE","Log vacancies per unemployed | Direct",86.6230647164812,8.1799576979685,-8.1799576979685,"Labor","No macro | Direct",-3.94166204866475
+"Later seven, Q7–9","II","Log vacancies per unemployed | Direct",56.6214708072104,7.26262843088419,-6.99272135778968,"Labor","No macro | Direct",3.84308912095057
+"Later seven, Q7–9","NIE","Log vacancies per unemployed | Direct",18.407830716952,1.9161387654122,0.59361283840323,"Labor","No macro | Direct",9.96162670305869
+"Later seven, Q7–9","NIE built from compensation","Log vacancies per unemployed | Direct",12.7332081606196,1.30962944143039,-0.0592202145936715,"Labor","No macro | Direct",3.96571707422641
+"Later seven, Q7–9","NIR","Log vacancies per unemployed | Direct",30.2495386886225,3.38565155746325,2.737603582087,"Labor","No macro | Direct",14.8257503916828
+"Later seven, Q7–9","COMP","No macro | Direct",8.6901537583107,0.538546660858665,0.0575061523455617,"Reference","No macro | Direct",NA
+"Later seven, Q7–9","IE","No macro | Direct",90.5647267651459,8.36926395761936,-8.36926395761936,"Reference","No macro | Direct",NA
+"Later seven, Q7–9","II","No macro | Direct",52.7783816862598,6.72771029518806,-6.68772003039422,"Reference","No macro | Direct",NA
+"Later seven, Q7–9","NIE","No macro | Direct",8.4462040138933,0.862047477248548,-0.561410144668747,"Reference","No macro | Direct",NA
+"Later seven, Q7–9","NIE built from compensation","No macro | Direct",8.76749108639321,0.895693555306304,-0.657517657178248,"Reference","No macro | Direct",NA
+"Later seven, Q7–9","NIR","No macro | Direct",15.4237882969397,1.72408010507245,1.1983872599016,"Reference","No macro | Direct",NA
+"Later seven, Q7–9","COMP","No macro | Recursive",9.65079746881902,0.582529233593866,0.480419733852845,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","IE","No macro | Recursive",94.9908256577577,8.71014799179024,-8.71014799179024,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","II","No macro | Recursive",69.814058634086,8.45223180853673,-8.45223180853673,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","No macro | Recursive",5.83061878892966,0.595147843973727,0.24724197352047,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE built from compensation","No macro | Recursive",5.0114125831189,0.509728934091494,-0.234604075670965,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","No macro | Recursive",23.5003403707157,2.52419027306498,2.52419027306498,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Payroll gap, one-sided HP | AR1 path",11.7065147354104,0.698846228956383,0.587928210710653,"Labor","No macro | Recursive",2.05571726659143
+"Later seven, Q7–9","IE","Payroll gap, one-sided HP | AR1 path",96.3510745815121,8.74915323669402,-8.74915323669402,"Labor","No macro | Recursive",1.36024892375445
+"Later seven, Q7–9","II","Payroll gap, one-sided HP | AR1 path",74.8875632523692,8.77270137909967,-8.77270137909967,"Labor","No macro | Recursive",5.07350461828318
+"Later seven, Q7–9","NIE","Payroll gap, one-sided HP | AR1 path",5.53288644642006,0.566896945388705,0.296614418937535,"Labor","No macro | Recursive",-0.2977323425096
+"Later seven, Q7–9","NIE built from compensation","Payroll gap, one-sided HP | AR1 path",4.24891480752395,0.437366818296538,-0.127095598813157,"Labor","No macro | Recursive",-0.762497775594946
+"Later seven, Q7–9","NIR","Payroll gap, one-sided HP | AR1 path",22.9413949570085,2.46656231377403,2.06852151819464,"Labor","No macro | Recursive",-0.5589454137072
+"Later seven, Q7–9","COMP","Payroll gap, one-sided HP | AR2 path",11.8470329167845,0.707457374266589,0.596031949888316,"Labor","No macro | Recursive",2.1962354479655
+"Later seven, Q7–9","IE","Payroll gap, one-sided HP | AR2 path",96.3791320628732,8.75150831100175,-8.75150831100175,"Labor","No macro | Recursive",1.3883064051155
+"Later seven, Q7–9","II","Payroll gap, one-sided HP | AR2 path",75.0032527837925,8.78585198209672,-8.78585198209672,"Labor","No macro | Recursive",5.18919414970644
+"Later seven, Q7–9","NIE","Payroll gap, one-sided HP | AR2 path",5.67509342828104,0.581558458097543,0.309631135614222,"Labor","No macro | Recursive",-0.15552536064862
+"Later seven, Q7–9","NIE built from compensation","Payroll gap, one-sided HP | AR2 path",4.33517444893051,0.446257336092416,-0.118991859635494,"Labor","No macro | Recursive",-0.67623813418839
+"Later seven, Q7–9","NIR","Payroll gap, one-sided HP | AR2 path",23.1340325874547,2.48742675602891,2.08938596044952,"Labor","No macro | Recursive",-0.366307783261036
+"Later seven, Q7–9","COMP","Payroll gap, one-sided HP | Direct",42.9591666569687,2.52247803395896,2.13448871385676,"Labor","No macro | Direct",34.269012898658
+"Later seven, Q7–9","IE","Payroll gap, one-sided HP | Direct",444343.91065895,28234.1074080711,28222.3321610334,"Labor","No macro | Direct",444253.345932185
+"Later seven, Q7–9","II","Payroll gap, one-sided HP | Direct",227.348936714478,21.735441917781,10.6119250782565,"Labor","No macro | Direct",174.570555028219
+"Later seven, Q7–9","NIE","Payroll gap, one-sided HP | Direct",36.6101032495964,3.71510709076046,2.55780387687856,"Labor","No macro | Direct",28.1638992357031
+"Later seven, Q7–9","NIE built from compensation","Payroll gap, one-sided HP | Direct",20.6876044826355,2.0913021833597,1.41946490433295,"Labor","No macro | Direct",11.9201133962423
+"Later seven, Q7–9","NIR","Payroll gap, one-sided HP | Direct",40.0647168585794,4.26037100818851,3.96843976173635,"Labor","No macro | Direct",24.6409285616398
+"Later seven, Q7–9","COMP","Repeat last",7.06658817827569,0.427714285714285,-0.135333333333333,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","IE","Repeat last",93.3399703769378,8.61438095238095,-8.61438095238095,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","II","Repeat last",74.058039767397,8.90609523809524,-8.90609523809524,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","Repeat last",6.95508075874702,0.711571428571429,-0.643,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE built from compensation","Repeat last",8.59404880538219,0.879833333333333,-0.850357142857143,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Repeat last",11.1499322782194,1.18952380952381,0.936952380952381,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Seasonal repeat",6.73491996787371,0.407761904761905,-0.248523809523809,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","IE","Seasonal repeat",89.811997676529,8.39204761904762,-8.39204761904762,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","II","Seasonal repeat",72.7875216187076,8.79733333333333,-8.79733333333333,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","Seasonal repeat",9.17051831582517,0.939571428571429,-0.939571428571429,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE built from compensation","Seasonal repeat",9.40964587616652,0.963547619047619,-0.963547619047619,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Seasonal repeat",10.4955564218636,1.14366666666667,0.513285714285714,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","IE","Selected OLS AR1",88.522986911084,8.22536451098343,-8.22536451098343,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","II","Selected OLS AR1",61.755374184796,7.59291256153189,-7.59291256153189,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","Selected OLS AR1",10.1586969087234,1.0398517399638,0.8358889097623,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Selected OLS AR1",19.9571029626351,2.1476800211492,2.1476800211492,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Trailing four mean",6.17060630226617,0.377773809523809,-0.271940476190476,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","IE","Trailing four mean",87.5232659100227,8.38692857142857,-8.37088095238095,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","II","Trailing four mean",71.910450557312,8.78916666666667,-8.78916666666667,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE","Trailing four mean",9.64460686103887,0.988154761904762,-0.986964285714286,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIE built from compensation","Trailing four mean",9.64460686103886,0.988154761904761,-0.986964285714285,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","NIR","Trailing four mean",8.23896677813078,0.886666666666666,0.444952380952381,"Reference","No macro | Recursive",NA
+"Later seven, Q7–9","COMP","Unemployment gap (revised) | AR1 path",9.44541779416427,0.570970198817941,0.46821896113881,"Labor","No macro | Recursive",-0.205379674654743
+"Later seven, Q7–9","IE","Unemployment gap (revised) | AR1 path",95.2304975137583,8.72091024806185,-8.72091024806185,"Labor","No macro | Recursive",0.239671856000612
+"Later seven, Q7–9","II","Unemployment gap (revised) | AR1 path",70.8866566364171,8.52504238553981,-8.52504238553981,"Labor","No macro | Recursive",1.07259800233103
+"Later seven, Q7–9","NIE","Unemployment gap (revised) | AR1 path",5.99446610573464,0.6113892613159,0.254706826112779,"Labor","No macro | Recursive",0.163847316804985
+"Later seven, Q7–9","NIE built from compensation","Unemployment gap (revised) | AR1 path",5.10037571133394,0.518192982582629,-0.246804848385,"Labor","No macro | Recursive",0.0889631282150409
+"Later seven, Q7–9","NIR","Unemployment gap (revised) | AR1 path",23.4497700255094,2.51859655472751,2.51859655472751,"Labor","No macro | Recursive",-0.0505703452062889
+"Later seven, Q7–9","COMP","Unemployment gap (revised) | AR2 path",9.43967854294213,0.570728143068015,0.466908969684392,"Labor","No macro | Recursive",-0.211118925876885
+"Later seven, Q7–9","IE","Unemployment gap (revised) | AR2 path",95.2481006951859,8.72182667180615,-8.72182667180615,"Labor","No macro | Recursive",0.257275037428215
+"Later seven, Q7–9","II","Unemployment gap (revised) | AR2 path",70.9689157887664,8.53210316001923,-8.53210316001923,"Labor","No macro | Recursive",1.15485715468034
+"Later seven, Q7–9","NIE","Unemployment gap (revised) | AR2 path",5.97295202636046,0.609119202003795,0.257103089137741,"Labor","No macro | Recursive",0.142333237430805
+"Later seven, Q7–9","NIE built from compensation","Unemployment gap (revised) | AR2 path",5.11685353352679,0.519844423020885,-0.248114839839417,"Labor","No macro | Recursive",0.105440950407894
+"Later seven, Q7–9","NIR","Unemployment gap (revised) | AR2 path",23.4474319801664,2.51835575055656,2.51835575055656,"Labor","No macro | Recursive",-0.0529083905492662
+"Later seven, Q7–9","COMP","Unemployment gap (revised) | Direct",15.0794820581831,0.91047949578744,-0.529516341174381,"Labor","No macro | Direct",6.38932829987239
+"Later seven, Q7–9","IE","Unemployment gap (revised) | Direct",92.0514495055088,8.36356108022392,-8.36356108022392,"Labor","No macro | Direct",1.48672274036284
+"Later seven, Q7–9","II","Unemployment gap (revised) | Direct",56.8160970683481,7.07095997214475,-7.07095997214475,"Labor","No macro | Direct",4.03771538208825
+"Later seven, Q7–9","NIE","Unemployment gap (revised) | Direct",16.6061793285311,1.6976407950281,-1.34882815462212,"Labor","No macro | Direct",8.15997531463782
+"Later seven, Q7–9","NIE built from compensation","Unemployment gap (revised) | Direct",14.4930156296441,1.47534130879269,-1.24454015069819,"Labor","No macro | Direct",5.72552454325088
+"Later seven, Q7–9","NIR","Unemployment gap (revised) | Direct",16.3621458392682,1.81298521079169,0.200242880144523,"Labor","No macro | Direct",0.938357542328577

@@ -1,0 +1,17 @@
+"Component","Model","Path_Method","Holdout_MAPE_pct"
+"II","II__Conditional_Champion__AR1","AR1",13.6595255593041
+"II","II__OriginOnly_AR1__AR1","AR1",11.9012792672211
+"II","II__VIF5_Alternative__AR1","AR1",3.3735273613193
+"IE","OLS_Selected_IE__AR1","AR1",28.1541466023425
+"NIE","OLS_Selected_NIE__AR1","AR1",5.40383454543643
+"NIR","OLS_Selected_NIR__AR1","AR1",14.6929247963871
+"II","II__Conditional_Champion__LastValue","LastValue",6.51803082316527
+"II","II__OriginOnly_LastValue__LastValue","LastValue",7.98727686107622
+"II","II__VIF5_Alternative__LastValue","LastValue",10.3964817185079
+"IE","OLS_Selected_IE__LastValue","LastValue",5.15196397381224
+"NIE","OLS_Selected_NIE__LastValue","LastValue",3.97342370260494
+"NIR","OLS_Selected_NIR__LastValue","LastValue",35.8757761922634
+"IE","VAR_Selected","Recursive_VAR",5.11367135518699
+"II","VAR_Selected","Recursive_VAR",3.02078160520522
+"NIE","VAR_Selected","Recursive_VAR",11.2907315792192
+"NIR","VAR_Selected","Recursive_VAR",22.457374124587

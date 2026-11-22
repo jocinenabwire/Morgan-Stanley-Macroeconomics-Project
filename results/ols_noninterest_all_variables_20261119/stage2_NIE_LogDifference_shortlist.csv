@@ -1,0 +1,26 @@
+Predictor,Models_Containing_Predictor,Valid_Models_Containing_Predictor,Best_Stage1_MAPE_pct,Median_Stage1_MAPE_pct,Source_Class,Original_Variable,Form,Shortlist_Rank,Target,Target_Transform
+Balance_Trading_assets_LogGrowth,2648,2648,5.249568745745335,14.402037533039906,Y9C balance sheet,Trading assets,LogGrowth,1,NIE,LogDifference
+Balance_Loans_held_for_investment_Difference,2720,2720,5.249568745745335,14.941386265077675,Y9C balance sheet,Loans held for investment,Difference,2,NIE,LogDifference
+Balance_Trading_assets_Difference,2648,2648,5.333642779124257,14.33643097563181,Y9C balance sheet,Trading assets,Difference,3,NIE,LogDifference
+Balance_Other_borrowed_money_Difference,2648,2648,5.98340051323773,14.84610999320873,Y9C balance sheet,Other borrowed money,Difference,4,NIE,LogDifference
+Balance_Other_borrowed_money_LogGrowth,2648,2648,6.034379105282214,15.154497222659113,Y9C balance sheet,Other borrowed money,LogGrowth,5,NIE,LogDifference
+Macro_Commercial_Real_Estate_Price_Index_Level_Difference,2648,2648,6.037276035238855,15.314587993912756,Macroeconomic,Commercial Real Estate Price Index (Level),Difference,6,NIE,LogDifference
+Macro_Real_GDP_growth_Level,2794,2794,6.044412519531408,16.516497546402327,Macroeconomic,Real GDP growth,Level,7,NIE,LogDifference
+Balance_Interest_bearing_balances_US_LogGrowth,2648,2648,6.044652378523369,16.57571816879956,Y9C balance sheet,Interest-bearing balances US,LogGrowth,8,NIE,LogDifference
+Macro_Commercial_Real_Estate_Price_Index_Level_LogGrowth,2648,2648,6.118656515218876,15.442796160947376,Macroeconomic,Commercial Real Estate Price Index (Level),LogGrowth,9,NIE,LogDifference
+Balance_Interest_bearing_balances_US_Difference,2648,2648,6.218012771816069,16.82330910499448,Y9C balance sheet,Interest-bearing balances US,Difference,10,NIE,LogDifference
+Balance_Repos_Difference,2648,2648,6.304868828480761,15.001528795389067,Y9C balance sheet,Repos,Difference,11,NIE,LogDifference
+Balance_Interest_bearing_domestic_deposits_Difference,2648,2648,6.305596734318263,16.46588770039462,Y9C balance sheet,Interest-bearing domestic deposits,Difference,12,NIE,LogDifference
+Macro_Nominal_disposable_income_growth_Level,2794,2794,6.306142665631575,16.59578223031613,Macroeconomic,Nominal disposable income growth,Level,13,NIE,LogDifference
+Macro_BBB_corporate_yield_Level,2720,2720,6.366882639015217,15.44962561872135,Macroeconomic,BBB corporate yield,Level,14,NIE,LogDifference
+Balance_Repos_LogGrowth,2648,2648,6.3809645546056135,15.2554322478022,Y9C balance sheet,Repos,LogGrowth,15,NIE,LogDifference
+Balance_Subordinated_debt_LogGrowth,2648,2648,6.430435646247646,15.352731835584937,Y9C balance sheet,Subordinated debt,LogGrowth,16,NIE,LogDifference
+Balance_Interest_bearing_balances_foreign_LogGrowth,2648,2648,6.431757560367769,15.224330254980245,Y9C balance sheet,Interest-bearing balances foreign,LogGrowth,17,NIE,LogDifference
+Balance_Subordinated_debt_Difference,2648,2648,6.484509190459388,15.49924927665318,Y9C balance sheet,Subordinated debt,Difference,18,NIE,LogDifference
+Balance_Interest_bearing_domestic_deposits_LogGrowth,2648,2648,6.547019679395852,15.294717475329321,Y9C balance sheet,Interest-bearing domestic deposits,LogGrowth,19,NIE,LogDifference
+Macro_Real_disposable_income_growth_Level,2794,2794,6.6725837411373,17.153446128430925,Macroeconomic,Real disposable income growth,Level,20,NIE,LogDifference
+Balance_Interest_bearing_balances_foreign_Difference,2648,2648,6.7425345648332335,15.091976963984791,Y9C balance sheet,Interest-bearing balances foreign,Difference,21,NIE,LogDifference
+Balance_Total_assets_LogGrowth,2648,2648,6.759782446461851,17.473124255261023,Y9C balance sheet,Total assets,LogGrowth,22,NIE,LogDifference
+Balance_Reverse_repos_Difference,2648,2648,6.921904715869975,16.97993958034305,Y9C balance sheet,Reverse repos,Difference,23,NIE,LogDifference
+Macro_10_year_Treasury_yield_Difference,2720,2720,6.9576352259851415,17.733646644391378,Macroeconomic,10-year Treasury yield,Difference,24,NIE,LogDifference
+Macro_CPI_inflation_rate_Difference,2720,2720,6.972137565120708,15.753193254332029,Macroeconomic,CPI inflation rate,Difference,25,NIE,LogDifference
