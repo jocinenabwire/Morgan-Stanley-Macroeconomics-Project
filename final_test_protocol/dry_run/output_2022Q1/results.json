@@ -1,0 +1,298 @@
+{
+  "banner": "DRY RUN on training data only (window 2022-06-30..2024-06-30) -- not the final test",
+  "component_table": {
+    "IE": {
+      "model": {
+        "Bias": -6.631989569403329,
+        "Cum_error": -59.68790612462996,
+        "MAE": 6.631989569403329,
+        "MAPE_pct": 74.86215641543822
+      },
+      "repeat_last": {
+        "Bias": -8.06388888888889,
+        "Cum_error": -72.575,
+        "MAE": 8.06388888888889,
+        "MAPE_pct": 91.61168359541563
+      }
+    },
+    "II": {
+      "model": {
+        "Bias": -6.84864507569096,
+        "Cum_error": -61.63780568121864,
+        "MAE": 6.84864507569096,
+        "MAPE_pct": 57.18939973514537
+      },
+      "repeat_last": {
+        "Bias": -8.332777777777777,
+        "Cum_error": -74.99499999999999,
+        "MAE": 8.332777777777777,
+        "MAPE_pct": 69.49160477763145
+      }
+    },
+    "NIE": {
+      "model": {
+        "Bias": 0.2350928027459995,
+        "Cum_error": 2.1158352247139955,
+        "MAE": 0.2780164528819642,
+        "MAPE_pct": 2.816742043959905
+      },
+      "repeat_last": {
+        "Bias": -0.11500000000000081,
+        "Cum_error": -1.0350000000000072,
+        "MAE": 0.45700000000000035,
+        "MAPE_pct": 4.4271059366145336
+      }
+    },
+    "NII": {
+      "model": {
+        "Bias": -0.2166555062876312,
+        "Cum_error": -1.9498995565886807,
+        "MAE": 0.2733061935468225,
+        "MAPE_pct": 9.586672126375877
+      },
+      "repeat_last": {
+        "Bias": -0.2688888888888886,
+        "Cum_error": -2.4199999999999977,
+        "MAE": 0.3011111111111109,
+        "MAPE_pct": 10.496387552550612
+      }
+    },
+    "NIR": {
+      "model": {
+        "Bias": 0.3614179725367561,
+        "Cum_error": 3.2527617528308053,
+        "MAE": 0.932255968259022,
+        "MAPE_pct": 8.599157258752008
+      },
+      "repeat_last": {
+        "Bias": 1.4492222222222215,
+        "Cum_error": 13.042999999999994,
+        "MAE": 1.4858888888888884,
+        "MAPE_pct": 14.109160694104226
+      }
+    },
+    "NNI": {
+      "model": {
+        "Bias": 0.12632516979075664,
+        "Cum_error": 1.1369265281168097,
+        "MAE": 0.7015894125859465
+      },
+      "repeat_last": {
+        "Bias": 1.5642222222222224,
+        "Cum_error": 14.078000000000001,
+        "MAE": 1.5642222222222224
+      }
+    },
+    "PPNR": {
+      "model": {
+        "Bias": -0.0903303364968748,
+        "Cum_error": -0.8129730284718732,
+        "MAE": 0.7208702511512904,
+        "MAPE_pct": 21.217817036971976
+      },
+      "repeat_last": {
+        "Bias": 1.2953333333333332,
+        "Cum_error": 11.658,
+        "MAE": 1.2953333333333332,
+        "MAPE_pct": 44.240850977477045
+      }
+    }
+  },
+  "criteria": {
+    "(a) PPNR MAPE < repeat-last": {
+      "detail": "model 21.218% vs repeat-last 44.241%",
+      "status": "PASS"
+    },
+    "(b) mean |PPNR error| bn/qtr < repeat-last": {
+      "detail": "model 0.7209 vs repeat-last 1.2953",
+      "status": "PASS"
+    },
+    "(c) cumulative PPNR inside pre-computed 80% range": {
+      "detail": "no range file supplied (allowed only in sealed dry run)",
+      "status": "NOT EVALUATED"
+    },
+    "(d) accounting identity in forecast file": {
+      "detail": "expected cumulative PPNR not supplied: cumulative check skipped",
+      "status": "PASS"
+    },
+    "(e) forecast file hash == expected": {
+      "detail": "computed cb83d3523cba109b4753f1a45cae33cad82d581e85ece394927d3d957ad88aa1",
+      "status": "PASS"
+    }
+  },
+  "cumulative": {
+    "actual": 30.723,
+    "error": -0.8129730284718732,
+    "error_pct_of_actual": -2.646138165126691,
+    "forecast": 29.910026971528126,
+    "repeat_last": 42.381,
+    "repeat_last_error": 11.658000000000001
+  },
+  "cumulative_error_contributions_bn": {
+    "II": -61.63780568121863,
+    "NII": -1.9498995565886794,
+    "NIR": 3.252761752830807,
+    "NIR_minus_NIE": 1.1369265281168097,
+    "check_sum_NII_plus_NNI": -0.8129730284718697,
+    "minus_IE": 59.68790612462996,
+    "minus_NIE": -2.1158352247140044,
+    "repeat_last_NII": -2.419999999999998,
+    "repeat_last_NIR_minus_NIE": 14.078000000000001
+  },
+  "identity_notes": [
+    "expected cumulative PPNR not supplied: cumulative check skipped"
+  ],
+  "meta": {
+    "expected_hash": "cb83d3523cba109b4753f1a45cae33cad82d581e85ece394927d3d957ad88aa1",
+    "forecast_sha256": "cb83d3523cba109b4753f1a45cae33cad82d581e85ece394927d3d957ad88aa1",
+    "mode": "sealed",
+    "model": "GDP, credit and labor vintages",
+    "origin": "2022-03-31",
+    "outcome_file_sha256": "13f8cee39aa20fd9c9aa47f4e12f1831e21800aca3be93cc547a1e6ffaae6751",
+    "protocol_hash": null,
+    "role": "primary",
+    "script_sha256": "db7c1e22d8a0c5fee0d7ddee12e2ff3970764fb4952ba30b98688b144c2e3ee4",
+    "targets": [
+      "2022-06-30",
+      "2022-09-30",
+      "2022-12-31",
+      "2023-03-31",
+      "2023-06-30",
+      "2023-09-30",
+      "2023-12-31",
+      "2024-03-31",
+      "2024-06-30"
+    ]
+  },
+  "per_quarter": [
+    {
+      "Actual_PPNR": 3.5330000000000004,
+      "Date": "2022-06-30",
+      "Model_IE_err": -0.6558503217225261,
+      "Model_II_err": -0.9655938725085997,
+      "Model_NIE_err": 0.44732958645507104,
+      "Model_NII_err": -0.30974355078607374,
+      "Model_NIR_err": 1.4818075027207005,
+      "Model_NNI_err": 1.0344779162656295,
+      "Model_PPNR": 4.257734365479555,
+      "Model_err": 0.7247343654795548,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 1.1759999999999993
+    },
+    {
+      "Actual_PPNR": 3.4189999999999996,
+      "Date": "2022-09-30",
+      "Model_IE_err": -2.57956692300541,
+      "Model_II_err": -3.0314552670554598,
+      "Model_NIE_err": 0.6807541078479389,
+      "Model_NII_err": -0.45188834405004963,
+      "Model_NIR_err": 1.3605919542695997,
+      "Model_NNI_err": 0.6798378464216608,
+      "Model_PPNR": 3.6469495023716103,
+      "Model_err": 0.2279495023716107,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 1.29
+    },
+    {
+      "Actual_PPNR": 2.907,
+      "Date": "2022-12-31",
+      "Model_IE_err": -5.49657136129872,
+      "Model_II_err": -5.684459636360209,
+      "Model_NIE_err": 0.46185513848264037,
+      "Model_NII_err": -0.1878882750614892,
+      "Model_NIR_err": 1.3681967156908996,
+      "Model_NNI_err": 0.9063415772082593,
+      "Model_PPNR": 3.62545330214677,
+      "Model_err": 0.7184533021467701,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 1.8019999999999996
+    },
+    {
+      "Actual_PPNR": 4.024999999999999,
+      "Date": "2023-03-31",
+      "Model_IE_err": -6.824772572181749,
+      "Model_II_err": -7.077433965385689,
+      "Model_NIE_err": -0.07908126603863685,
+      "Model_NII_err": -0.25266139320393943,
+      "Model_NIR_err": -0.37172916824669855,
+      "Model_NNI_err": -0.2926479022080617,
+      "Model_PPNR": 3.4796907045879966,
+      "Model_err": -0.545309295412002,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 0.684000000000001
+    },
+    {
+      "Actual_PPNR": 2.9479999999999986,
+      "Date": "2023-06-30",
+      "Model_IE_err": -7.96836469230694,
+      "Model_II_err": -8.1263620322369,
+      "Model_NIE_err": 0.04266494198519055,
+      "Model_NII_err": -0.15799733992995924,
+      "Model_NIR_err": 0.5008106159698009,
+      "Model_NNI_err": 0.45814567398461037,
+      "Model_PPNR": 3.2481483340546493,
+      "Model_err": 0.3001483340546507,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 1.761000000000001
+    },
+    {
+      "Actual_PPNR": 3.293000000000001,
+      "Date": "2023-09-30",
+      "Model_IE_err": -9.12299277041233,
+      "Model_II_err": -9.24250758989994,
+      "Model_NIE_err": 0.6155572483015614,
+      "Model_NII_err": -0.11951481948761078,
+      "Model_NIR_err": 0.5773884976882009,
+      "Model_NNI_err": -0.03816875061336056,
+      "Model_PPNR": 3.1353164298990297,
+      "Model_err": -0.15768357010097134,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 1.4159999999999986
+    },
+    {
+      "Actual_PPNR": 2.107000000000001,
+      "Date": "2023-12-31",
+      "Model_IE_err": -9.90327627578801,
+      "Model_II_err": -9.68394477071073,
+      "Model_NIE_err": -0.11407515957320413,
+      "Model_NII_err": 0.2193315050772804,
+      "Model_NIR_err": 0.5327374472418,
+      "Model_NNI_err": 0.6468126068150042,
+      "Model_PPNR": 2.9731441118922852,
+      "Model_err": 0.8661441118922841,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 2.6019999999999985
+    },
+    {
+      "Actual_PPNR": 4.337999999999999,
+      "Date": "2024-03-31",
+      "Model_IE_err": -8.47542696894345,
+      "Model_II_err": -8.43983038135437,
+      "Model_NIE_err": 0.047069972888278855,
+      "Model_NII_err": 0.035596587589080464,
+      "Model_NIR_err": -1.4795886198311994,
+      "Model_NNI_err": -1.5266585927194782,
+      "Model_PPNR": 2.8469379948696023,
+      "Model_err": -1.4910620051303969,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 0.37100000000000044
+    },
+    {
+      "Actual_PPNR": 4.152999999999999,
+      "Date": "2024-06-30",
+      "Model_IE_err": -8.661084238970819,
+      "Model_II_err": -9.38621816570674,
+      "Model_NIE_err": 0.01376065436515539,
+      "Model_NII_err": -0.7251339267359196,
+      "Model_NIR_err": -0.7174531926722985,
+      "Model_NNI_err": -0.7312138470374538,
+      "Model_PPNR": 2.6966522262266253,
+      "Model_err": -1.4563477737733734,
+      "Repeat_PPNR": 4.709,
+      "Repeat_err": 0.5560000000000009
+    }
+  ],
+  "quarters_model_beats_repeat_last_abs_err": 7,
+  "range_80pct_cumulative": null,
+  "verdict": "DRY RUN (mechanics only): INCOMPLETE - criterion not evaluated (acceptable only in a dry run)"
+}

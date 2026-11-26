@@ -1,0 +1,24 @@
+"saved_model","n","max_abs_diff_NII"
+"SPF short / 25% margin changes",180,5.77315972805081e-15
+"SPF curve / 25% margin changes",180,0.0143025193187869
+"Half SPF / anchored / 25% margin changes",180,0.016577332787699
+"Anchored / 25% margin changes",180,0.026998003980099
+"Flat rates / 25% margin changes",180,0.076701018043938
+"Anchored / repeat net",180,0.185657678140334
+"Half SPF / anchored / repeat net",180,0.185657678140334
+"Repeat gross interest",180,0.185657678140334
+"SPF curve / repeat net",180,0.185657678140334
+"SPF short / repeat net",180,0.185657678140334
+"Anchored / 25% direct margin",180,0.329428538233463
+"Half SPF / anchored / 25% direct margin",180,0.360985299068803
+"SPF short / 25% direct margin",180,0.383198654934943
+"SPF curve / 25% direct margin",180,0.392542059904143
+"Net interest four-quarter average",180,0.494588064057536
+"Anchored / independent gross",180,0.830627268057853
+"Half SPF / anchored / independent gross",180,0.960557447699002
+"SPF short / independent gross",180,1.08526461324172
+"SPF curve / independent gross",180,1.10631561136843
+"Anchored / direct margin",180,1.42204554153509
+"Half SPF / anchored / direct margin",180,1.54827258487645
+"SPF short / direct margin",180,1.63712600834103
+"SPF curve / direct margin",180,1.67449962821781

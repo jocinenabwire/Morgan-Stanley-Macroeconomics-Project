@@ -1,0 +1,5 @@
+"check","value"
+"frozen candidate PPNR MAPE, recomputed (all 20 origins, %)",19.1557144742054
+"frozen candidate PPNR MAPE, saved in alfred_control_scores.csv (%)",19.1557144742054
+"max abs diff recomputed vs saved PPNR, 180 cells (USD bn)",5.32907051820075e-15
+"max abs diff recomputed vs saved NIR, 180 cells (USD bn)",4.9737991503207e-14

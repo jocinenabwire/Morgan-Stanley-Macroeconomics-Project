@@ -1,0 +1,3 @@
+# SHA-256 (shasum -a 256), computed after run_nii_swap.R
+42ac8465902755f7b6cd9d0a61255505e40768f20739df4d6e3f8f59dda8358d  research_drivers_20261126/nii_swap_test/frozen_variant_S_forecasts_2024Q2.csv
+0ef10b368c0bdb50338814c4880571d7fb581b89610861111d00b1f6dcdc63fd  research_training_20261122/followup/frozen_macro_vintage_forecasts_2024Q2.csv

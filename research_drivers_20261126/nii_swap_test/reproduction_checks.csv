@@ -1,0 +1,16 @@
+"check","value","tolerance","pass"
+"frozen PPNR MAPE all-20: recomputed minus saved (%)",4.61852778244065e-14,1e-09,TRUE
+"frozen PPNR MAE all-20: recomputed minus saved (bn)",0,1e-09,TRUE
+"frozen PPNR MAPE later-seven Q7-9: recomputed minus saved (%)",2.48689957516035e-14,1e-09,TRUE
+"frozen PPNR per cell: max |recomputed - saved| (bn)",5.32907051820075e-15,1e-09,TRUE
+"frozen NIR per cell: max |recomputed - saved| (bn)",4.9737991503207e-14,1e-09,TRUE
+"actual PPNR per cell: max |training - saved| (bn)",1.77635683940025e-15,1e-09,TRUE
+"D NII forecasts vs prior test NII_D: max |diff| (bn)",4.88498130835069e-15,1e-09,TRUE
+"damped NII vs prior test NII_DAMP: max |diff| (bn)",5.10702591327572e-15,1e-09,TRUE
+"frozen PPNR vs prior test PPNR_FROZEN: max |diff| (bn)",5.32907051820075e-15,1e-09,TRUE
+"actual NII vs prior test: max |diff| (bn)",1.33226762955019e-15,1e-09,TRUE
+"NII_D all-20 MAE vs prior scores_pooled.csv (bn)",3.33066907387547e-16,1e-09,TRUE
+"frozen all-20 PPNR MAE vs prior scores_pooled.csv (bn)",0,1e-09,TRUE
+"identity: PPNR_S - (II_S - IE_S + NIR - NIE), max (bn)",0,1e-09,TRUE
+"shift: PPNR_S - (PPNR_frozen + delta), max (bn)",1.77635683940025e-15,1e-09,TRUE
+"NII_S - NII_D, max (bn)",4.44089209850063e-16,1e-09,TRUE

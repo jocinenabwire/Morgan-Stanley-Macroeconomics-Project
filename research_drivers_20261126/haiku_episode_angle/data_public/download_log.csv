@@ -1,0 +1,8 @@
+series_id,download_date,url,rows
+DGS3MO,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2008-01-01&coed=2024-06-30,    4304
+DGS10,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2008-01-01&coed=2024-06-30,    4304
+VIXCLS,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2008-01-01&coed=2024-06-30,    4304
+NASDAQCOM,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2008-01-01&coed=2024-06-30,    4304
+BAA10Y,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAA10Y&cosd=2008-01-01&coed=2024-06-30,    4304
+BOGZ1FU103164155Q,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=BOGZ1FU103164155Q&cosd=2008-01-01&coed=2024-06-30,      67
+FEDFUNDS,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=2008-01-01&coed=2024-06-30,     199

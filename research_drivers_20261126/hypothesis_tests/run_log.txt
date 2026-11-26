@@ -1,0 +1,30 @@
+origin 2017 Q2 max modulus: A 0.411 B 0.41 C 0.404 V10 0.429 E 0.401 F 0.397 G 0.178 
+origin 2017 Q3 max modulus: A 0.337 B 0.308 C 0.29 V10 0.213 E 0.143 F 0.367 G 0.153 
+origin 2017 Q4 max modulus: A 0.451 B 0.424 C 0.372 V10 0.376 E 0.186 F 0.379 G 0.264 
+origin 2018 Q1 max modulus: A 0.568 B 0.524 C 0.623 V10 0.371 E 0.177 F 0.215 G 0.265 
+origin 2018 Q2 max modulus: A 0.508 B 0.557 C 0.53 V10 0.461 E 0.153 F 0.211 G 0.273 
+origin 2018 Q3 max modulus: A 0.54 B 0.578 C 0.533 V10 0.496 E 0.144 F 0.152 G 0.243 
+origin 2018 Q4 max modulus: A 0.62 B 0.697 C 0.598 V10 0.491 E 0.146 F 0.125 G 0.204 
+origin 2019 Q1 max modulus: A 0.567 B 0.51 C 0.543 V10 0.425 E 0.167 F 0.152 G 0.143 
+origin 2019 Q2 max modulus: A 0.549 B 0.466 C 0.524 V10 0.504 E 0.264 F 0.163 G 0.114 
+origin 2019 Q3 max modulus: A 0.613 B 0.561 C 0.579 V10 0.565 E 0.281 F 0.214 G 0.122 
+origin 2019 Q4 max modulus: A 0.775 B 0.667 C 0.56 V10 0.56 E 0.316 F 0.188 G 0.173 
+origin 2020 Q1 max modulus: A 0.884 B 0.707 C 0.829 V10 0.557 E 0.25 F 0.214 G 0.12 
+origin 2020 Q2 max modulus: A 1.158 B 1.162 C 1.135 V10 0.583 E 0.543 F 0.4 G 0.114 
+origin 2020 Q3 max modulus: A 0.594 B 0.628 C 0.593 V10 0.598 E 0.246 F 0.476 G 0.136 
+origin 2020 Q4 max modulus: A 0.594 B 0.63 C 0.594 V10 0.597 E 0.265 F 0.516 G 0.265 
+origin 2021 Q1 max modulus: A 0.592 B 0.625 C 0.587 V10 0.59 E 0.326 F 0.55 G 0.318 
+origin 2021 Q2 max modulus: A 0.592 B 0.625 C 0.568 V10 0.569 E 0.326 F 0.508 G 0.312 
+origin 2021 Q3 max modulus: A 0.59 B 0.627 C 0.572 V10 0.564 E 0.32 F 0.508 G 0.318 
+origin 2021 Q4 max modulus: A 0.598 B 0.646 C 0.576 V10 0.559 E 0.314 F 0.509 G 0.325 
+origin 2022 Q1 max modulus: A 0.613 B 0.655 C 0.588 V10 0.563 E 0.34 F 0.5 G 0.321 
+
+Frozen candidate PPNR MAPE recomputed: 19.1557  saved: 19.1557 
+Damped-margin best matches:
+                              saved_model   n max_abs_diff_NII
+           SPF short / 25% margin changes 180     5.773160e-15
+           SPF curve / 25% margin changes 180     1.430252e-02
+ Half SPF / anchored / 25% margin changes 180     1.657733e-02
+GDP as-coded replica max abs diff: 0 
+Unstable VAR fits (max modulus >= 1): 3 of 140 
+Done.

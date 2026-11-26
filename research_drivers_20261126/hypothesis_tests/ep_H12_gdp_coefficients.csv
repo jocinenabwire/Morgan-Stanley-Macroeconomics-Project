@@ -1,0 +1,121 @@
+"origin","driver","spec","n_obs","GDP_coef"
+"2017 Q2","2% gap change","as_coded",29,-0.174957706177035
+"2017 Q2","2% gap change","with_NASDAQ",29,-0.18607747193545
+"2017 Q2","2% gap change","no_equity",29,-0.103624767565614
+"2017 Q2","Hamilton","as_coded",32,0.056311226809793
+"2017 Q2","Hamilton","with_NASDAQ",32,0.0624093023409444
+"2017 Q2","Hamilton","no_equity",32,0.0621511403684138
+"2017 Q3","2% gap change","as_coded",30,-0.26268657680839
+"2017 Q3","2% gap change","with_NASDAQ",30,-0.251494726936659
+"2017 Q3","2% gap change","no_equity",30,-0.194364422139011
+"2017 Q3","Hamilton","as_coded",32,-0.0276728798772886
+"2017 Q3","Hamilton","with_NASDAQ",32,-0.0108709361801487
+"2017 Q3","Hamilton","no_equity",32,-0.00715489736656269
+"2017 Q4","2% gap change","as_coded",31,-0.260773544619297
+"2017 Q4","2% gap change","with_NASDAQ",31,-0.252313688961507
+"2017 Q4","2% gap change","no_equity",31,-0.194414692977389
+"2017 Q4","Hamilton","as_coded",32,-0.0747097913239495
+"2017 Q4","Hamilton","with_NASDAQ",32,-0.0605852066106485
+"2017 Q4","Hamilton","no_equity",32,-0.0597334813053286
+"2018 Q1","2% gap change","as_coded",32,-0.238871230412789
+"2018 Q1","2% gap change","with_NASDAQ",32,-0.239329866335587
+"2018 Q1","2% gap change","no_equity",32,-0.166696767074473
+"2018 Q1","Hamilton","as_coded",32,0.0212608415057576
+"2018 Q1","Hamilton","with_NASDAQ",32,0.0334818536441231
+"2018 Q1","Hamilton","no_equity",32,0.0443572347797619
+"2018 Q2","2% gap change","as_coded",32,-0.233214472635129
+"2018 Q2","2% gap change","with_NASDAQ",32,-0.256056541144986
+"2018 Q2","2% gap change","no_equity",32,-0.158497251592098
+"2018 Q2","Hamilton","as_coded",32,0.0275298541441738
+"2018 Q2","Hamilton","with_NASDAQ",32,-0.0316032677319756
+"2018 Q2","Hamilton","no_equity",32,0.0820365879345221
+"2018 Q3","2% gap change","as_coded",32,-0.0598563170772213
+"2018 Q3","2% gap change","with_NASDAQ",32,-0.275536589061299
+"2018 Q3","2% gap change","no_equity",32,0.0249643992467171
+"2018 Q3","Hamilton","as_coded",32,-0.0422858026177805
+"2018 Q3","Hamilton","with_NASDAQ",32,-0.0265670897543837
+"2018 Q3","Hamilton","no_equity",32,0.0245105081133586
+"2018 Q4","2% gap change","as_coded",32,-0.219583325673883
+"2018 Q4","2% gap change","with_NASDAQ",32,-0.339522860568933
+"2018 Q4","2% gap change","no_equity",32,-0.135248400914106
+"2018 Q4","Hamilton","as_coded",32,0.0259823394355711
+"2018 Q4","Hamilton","with_NASDAQ",32,-0.0173137513035994
+"2018 Q4","Hamilton","no_equity",32,0.0560824171177194
+"2019 Q1","2% gap change","as_coded",32,-0.224702474024568
+"2019 Q1","2% gap change","with_NASDAQ",32,-0.205749430788724
+"2019 Q1","2% gap change","no_equity",32,-0.191599484742494
+"2019 Q1","Hamilton","as_coded",32,0.0680997341902095
+"2019 Q1","Hamilton","with_NASDAQ",32,0.104893258959396
+"2019 Q1","Hamilton","no_equity",32,0.064559107575278
+"2019 Q2","2% gap change","as_coded",32,-0.361876087333198
+"2019 Q2","2% gap change","with_NASDAQ",32,-0.360374365298668
+"2019 Q2","2% gap change","no_equity",32,-0.33057671318223
+"2019 Q2","Hamilton","as_coded",32,-0.320933215380376
+"2019 Q2","Hamilton","with_NASDAQ",32,-0.287442450357244
+"2019 Q2","Hamilton","no_equity",32,-0.284832507446508
+"2019 Q3","2% gap change","as_coded",32,-0.0874399920413217
+"2019 Q3","2% gap change","with_NASDAQ",32,-0.167126701130252
+"2019 Q3","2% gap change","no_equity",32,-0.180538445664412
+"2019 Q3","Hamilton","as_coded",32,-0.47653726570945
+"2019 Q3","Hamilton","with_NASDAQ",32,-0.45280113795319
+"2019 Q3","Hamilton","no_equity",32,-0.495295704537626
+"2019 Q4","2% gap change","as_coded",32,-0.279022561835773
+"2019 Q4","2% gap change","with_NASDAQ",32,-0.295501060260861
+"2019 Q4","2% gap change","no_equity",32,-0.420548835674763
+"2019 Q4","Hamilton","as_coded",32,-0.196651056806258
+"2019 Q4","Hamilton","with_NASDAQ",32,-0.203480737077492
+"2019 Q4","Hamilton","no_equity",32,-0.26685669606062
+"2020 Q1","2% gap change","as_coded",32,-0.263881628595473
+"2020 Q1","2% gap change","with_NASDAQ",32,-0.240427657256689
+"2020 Q1","2% gap change","no_equity",32,-0.335855317341283
+"2020 Q1","Hamilton","as_coded",32,-0.203092417596426
+"2020 Q1","Hamilton","with_NASDAQ",32,-0.19206860740084
+"2020 Q1","Hamilton","no_equity",32,-0.227014774859008
+"2020 Q2","2% gap change","as_coded",32,-0.493092599995018
+"2020 Q2","2% gap change","with_NASDAQ",32,-0.486046983057504
+"2020 Q2","2% gap change","no_equity",32,-0.673371670985722
+"2020 Q2","Hamilton","as_coded",32,-0.338307025545315
+"2020 Q2","Hamilton","with_NASDAQ",32,-0.33333791824748
+"2020 Q2","Hamilton","no_equity",32,-0.461380712763992
+"2020 Q3","2% gap change","as_coded",32,0.0129528695823493
+"2020 Q3","2% gap change","with_NASDAQ",32,0.0174444235470467
+"2020 Q3","2% gap change","no_equity",32,-0.0469924055515273
+"2020 Q3","Hamilton","as_coded",32,-0.0127017728274175
+"2020 Q3","Hamilton","with_NASDAQ",32,-0.0116967692026288
+"2020 Q3","Hamilton","no_equity",32,-0.0585644653578743
+"2020 Q4","2% gap change","as_coded",32,-0.00220873617726724
+"2020 Q4","2% gap change","with_NASDAQ",32,0.00289591960159877
+"2020 Q4","2% gap change","no_equity",32,-0.0567724846312048
+"2020 Q4","Hamilton","as_coded",32,-0.0128824237645835
+"2020 Q4","Hamilton","with_NASDAQ",32,-0.00986900103520267
+"2020 Q4","Hamilton","no_equity",32,-0.0654184200382397
+"2021 Q1","2% gap change","as_coded",32,-0.141307111629802
+"2021 Q1","2% gap change","with_NASDAQ",32,-0.125506881726584
+"2021 Q1","2% gap change","no_equity",32,-0.207458297675266
+"2021 Q1","Hamilton","as_coded",32,-0.113916375583666
+"2021 Q1","Hamilton","with_NASDAQ",32,-0.0957640908149014
+"2021 Q1","Hamilton","no_equity",32,-0.1748243976183
+"2021 Q2","2% gap change","as_coded",32,-0.157541784836068
+"2021 Q2","2% gap change","with_NASDAQ",32,-0.139555938686011
+"2021 Q2","2% gap change","no_equity",32,-0.224352132743841
+"2021 Q2","Hamilton","as_coded",32,-0.150903701064315
+"2021 Q2","Hamilton","with_NASDAQ",32,-0.132451283723773
+"2021 Q2","Hamilton","no_equity",32,-0.211616833914598
+"2021 Q3","2% gap change","as_coded",32,-0.0864123811023833
+"2021 Q3","2% gap change","with_NASDAQ",32,-0.0852598128410179
+"2021 Q3","2% gap change","no_equity",32,-0.142640597609791
+"2021 Q3","Hamilton","as_coded",32,-0.116565645564779
+"2021 Q3","Hamilton","with_NASDAQ",32,-0.0909459648762654
+"2021 Q3","Hamilton","no_equity",32,-0.155344300672862
+"2021 Q4","2% gap change","as_coded",32,-0.0801584937632684
+"2021 Q4","2% gap change","with_NASDAQ",32,-0.0782953237982578
+"2021 Q4","2% gap change","no_equity",32,-0.141482420682925
+"2021 Q4","Hamilton","as_coded",32,-0.0980270189377333
+"2021 Q4","Hamilton","with_NASDAQ",32,-0.060108181388524
+"2021 Q4","Hamilton","no_equity",32,-0.157310493085752
+"2022 Q1","2% gap change","as_coded",32,-0.0871174163446857
+"2022 Q1","2% gap change","with_NASDAQ",32,-0.0877778499142655
+"2022 Q1","2% gap change","no_equity",32,-0.144557688869649
+"2022 Q1","Hamilton","as_coded",32,-0.137830735518341
+"2022 Q1","Hamilton","with_NASDAQ",32,-0.130715975708541
+"2022 Q1","Hamilton","no_equity",32,-0.173163912595572

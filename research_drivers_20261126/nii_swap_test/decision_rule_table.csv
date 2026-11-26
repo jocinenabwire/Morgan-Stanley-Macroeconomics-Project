@@ -1,0 +1,4 @@
+"rule","variant_S","frozen_saved","test","pass","pass_rounded"
+"1: all-20 PPNR MAE (bn) lower than frozen",0.703830270168271,0.690385708155218,"<",FALSE,FALSE
+"2: all-20 PPNR MAPE (%) lower than frozen",20.4714092759364,19.1557144742054,"<",FALSE,FALSE
+"3: later-seven Q7-9 PPNR MAPE (%) not higher than frozen",24.6229172529663,20.4861337350553,"<=",FALSE,FALSE

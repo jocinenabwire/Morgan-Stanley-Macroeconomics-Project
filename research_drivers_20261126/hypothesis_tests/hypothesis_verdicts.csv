@@ -1,0 +1,28 @@
+id,verdict,evidence,file
+lit:H01,supported,"A (rate+margin VAR) pooled NII MAE 0.263 vs damped margin 0.327 (wins 13/20, t=-1.83) and repeat-last 0.368 (wins 14/20, t=-2.56). USD bn.",scores_pooled.csv; scores_pairwise.csv
+lit:H02,supported,"D (equal-weight A,C,V10) pooled NII MAE 0.259 vs median member 0.263 (members: A 0.263, C 0.266, V10 0.250). Margin is $4m and the best single member is V10 (not D). Marginal support.",scores_pooled.csv
+lit:H04,rejected,C pooled NII MAE 0.266 vs A 0.263 (not lower). Slope +1pp effect on margin at h=4 is negative in 20/20 origins (positive 0/20).,lit_H04_slope_response.csv; scores_pooled.csv
+lit:H06,rejected,"B pooled NII MAE 0.326 vs A 0.263 (not lower). Lagged deposit-share coefficient in the margin equation: negative 20/20, positive 0/20 origins.",lit_H06_deposit_coef.csv; scores_pooled.csv
+lit:H12,supported,"Null (no small VAR beats repeat-last and damped at 9-quarter PPNR MAE). 29 candidate combinations (of the 30 NII x NNI cells; the damped + repeat-NNI cell is the benchmark itself); 0 meet the rejection rule. Best pooled PPNR MAE: PPNR:NII_D+NNI_F 0.896 vs repeat-last 1.018 (wins 14/20, t=-1.88). Caveat: best combos beat repeat-last at 6-7 of 9 horizons (all at h3 or later), not at h1-h2; the frozen candidate itself loses to repeat-last at h1-h2. The literal 'all horizons' wording is contradicted per horizon, the pooled rule is not met.",scores_pooled.csv; scores_pairwise.csv; scores_by_horizon.csv
+lit:H14,inconclusive,"+100bp level-shift path (matches H14 wording; post-hoc variant): 4-quarter NII response non-negative in 14/13/10 origins for A/B/C (negative 6/7/10); median +0.104/+0.097/-0.006 USD bn. Pre-registered impulse (rate change +1pp, VAR propagates): non-negative 14/13/10, negative 6/7/10, verdict inconclusive. Final origin 2024 Q2 (level shift): A -0.118, B -0.099, C -0.102 USD bn cumulative 4q.",irf_by_origin_cum4.csv; irf_final_origin_2024Q2.csv
+ep:H1,supported,"Same-quarter OLS of margin change on 3-month rate change, 20 origins: median beta -0.013, range -0.207 to +0.188; positive 8/20; significant (|t|>=2.04) same-sign in at most 0/20.",ep_H1_same_quarter_beta.csv
+ep:H12,rejected,"GDP coefficient with Dow Jones equity (as coded) vs with NASDAQ added, 20 origins. 2% gap change: negative with NASDAQ 18/20 (median -0.197 -> -0.223); Hamilton: negative with NASDAQ 17/20 (median -0.086 -> -0.060). Project equation already contains Dow Jones equity, so the omitted-variable test is about an additional equity term.",ep_H12_gdp_coefficients.csv
+lit:H03,not run,distributed lag not in the pre-registered list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H05,not run,low-rate interaction not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H07,not run,lag 0-4 cumulative not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H08,not run,trading-NIR ratio VAR not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H09,not run,scaled-ratio NIR comparison not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H10,not run,NII/NIR error correlation not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H11,not run,fee-over-assets model not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+lit:H13,not run,direct vs iterated comparison not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H2,not run,pass-through regressions not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H3,not run,pass-through difference not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H4,not run,lag-2 deposit-share claim; no lag-2 sensitivity in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H5,not run,lag-2 slope claim; no lag-2 sensitivity in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H6,not run,IB-only regression on NASDAQ not in list (NASDAQ tested within NNI models E-G),PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H7,not run,BAA-spread and VIX IB regression not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H8,not run,brokerage-spread regression not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H9,not run,trading-VIX lag regression not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H10,not run,issuance term not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H11,not run,NIR-rate sign not in list,PREREGISTRATION.md section 5 (all other hypotheses)
+ep:H13,not run,level-break dummy not in list,PREREGISTRATION.md section 5 (all other hypotheses)
