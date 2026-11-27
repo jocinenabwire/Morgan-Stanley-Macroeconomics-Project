@@ -1,0 +1,76 @@
+  o h     tg sp        lm    direct     abs_diff                        status
+ 34 1  R_NIR S0 0.9240513 0.9240513 0.000000e+00                       checked
+ 40 1  R_NIR S0 0.9192210 0.9192210 0.000000e+00                       checked
+ 45 1  R_NIR S0 0.9158475 0.9158475 0.000000e+00                       checked
+ 53 1  R_NIR S0 0.9755228 0.9755228 0.000000e+00                       checked
+ 34 5  R_NIR S0 0.9196166 0.9196166 0.000000e+00                       checked
+ 40 5  R_NIR S0 0.9354774 0.9354774 0.000000e+00                       checked
+ 45 5  R_NIR S0 0.9489658 0.9489658 0.000000e+00                       checked
+ 53 5  R_NIR S0 0.9775629 0.9775629 0.000000e+00                       checked
+ 34 9  R_NIR S0 0.9225464 0.9225464 0.000000e+00                       checked
+ 40 9  R_NIR S0 0.9505455 0.9505455 0.000000e+00                       checked
+ 45 9  R_NIR S0 0.9402938 0.9402938 0.000000e+00                       checked
+ 53 9  R_NIR S0 0.9722995 0.9722995 0.000000e+00                       checked
+ 34 1 R_C888 S0 0.4087260 0.4087260 0.000000e+00                       checked
+ 40 1 R_C888 S0 0.4525237 0.4525237 0.000000e+00                       checked
+ 45 1 R_C888 S0 0.4208673 0.4208673 0.000000e+00                       checked
+ 53 1 R_C888 S0 0.4807074 0.4807074 0.000000e+00                       checked
+ 34 5 R_C888 S0 0.4070132 0.4070132 0.000000e+00                       checked
+ 40 5 R_C888 S0 0.4554714 0.4554714 0.000000e+00                       checked
+ 45 5 R_C888 S0 0.4310906 0.4310906 0.000000e+00                       checked
+ 53 5 R_C888 S0 0.5071369 0.5071369 0.000000e+00                       checked
+ 34 9 R_C888 S0 0.4029159 0.4029159 0.000000e+00                       checked
+ 40 9 R_C888 S0 0.4537625 0.4537625 0.000000e+00                       checked
+ 45 9 R_C888 S0 0.4411088 0.4411088 0.000000e+00                       checked
+ 53 9 R_C888 S0 0.5211879 0.5211879 0.000000e+00                       checked
+ 34 1  R_NIR G1 0.9251293 0.9251293 0.000000e+00                       checked
+ 40 1  R_NIR G1 0.9287280 0.9287280 0.000000e+00                       checked
+ 45 1  R_NIR G1 0.9172530 0.9172530 1.110223e-16                       checked
+ 53 1  R_NIR G1 0.9679232 0.9679232 0.000000e+00                       checked
+ 34 5  R_NIR G1        NA        NA           NA skipped (outside firm sample)
+ 40 5  R_NIR G1 0.9098654 0.9098654 0.000000e+00                       checked
+ 45 5  R_NIR G1 0.9496759 0.9496759 0.000000e+00                       checked
+ 53 5  R_NIR G1 0.9770898 0.9770898 0.000000e+00                       checked
+ 34 9  R_NIR G1        NA        NA           NA skipped (outside firm sample)
+ 40 9  R_NIR G1        NA        NA           NA skipped (outside firm sample)
+ 45 9  R_NIR G1 0.9463538 0.9463538 1.110223e-16                       checked
+ 53 9  R_NIR G1 0.9593485 0.9593485 0.000000e+00                       checked
+ 34 1 R_C888 G1 0.4058558 0.4058558 0.000000e+00                       checked
+ 40 1 R_C888 G1 0.4526659 0.4526659 5.551115e-17                       checked
+ 45 1 R_C888 G1 0.4214341 0.4214341 0.000000e+00                       checked
+ 53 1 R_C888 G1 0.4776845 0.4776845 0.000000e+00                       checked
+ 34 5 R_C888 G1        NA        NA           NA skipped (outside firm sample)
+ 40 5 R_C888 G1 0.4548644 0.4548644 0.000000e+00                       checked
+ 45 5 R_C888 G1 0.4332065 0.4332065 0.000000e+00                       checked
+ 53 5 R_C888 G1 0.5010494 0.5010494 0.000000e+00                       checked
+ 34 9 R_C888 G1        NA        NA           NA skipped (outside firm sample)
+ 40 9 R_C888 G1        NA        NA           NA skipped (outside firm sample)
+ 45 9 R_C888 G1 0.4401047 0.4401047 0.000000e+00                       checked
+ 53 9 R_C888 G1 0.5042878 0.5042878 0.000000e+00                       checked
+ 34 1  R_NIR G4        NA        NA           NA skipped (outside firm sample)
+ 40 1  R_NIR G4 0.8945666 0.8945666 0.000000e+00                       checked
+ 45 1  R_NIR G4 0.9038109 0.9038109 0.000000e+00                       checked
+ 53 1  R_NIR G4 0.9910828 0.9910828 0.000000e+00                       checked
+ 34 5  R_NIR G4        NA        NA           NA skipped (outside firm sample)
+ 40 5  R_NIR G4        NA        NA           NA skipped (outside firm sample)
+ 45 5  R_NIR G4 0.9538813 0.9538813 0.000000e+00                       checked
+ 53 5  R_NIR G4 0.9593030 0.9593030 0.000000e+00                       checked
+ 34 9  R_NIR G4        NA        NA           NA skipped (outside firm sample)
+ 40 9  R_NIR G4        NA        NA           NA skipped (outside firm sample)
+ 45 9  R_NIR G4 0.9550316 0.9550316 1.110223e-16                       checked
+ 53 9  R_NIR G4 0.8963277 0.8963277 0.000000e+00                       checked
+ 34 1 R_C888 G4        NA        NA           NA skipped (outside firm sample)
+ 40 1 R_C888 G4 0.4574502 0.4574502 0.000000e+00                       checked
+ 45 1 R_C888 G4 0.4204212 0.4204212 0.000000e+00                       checked
+ 53 1 R_C888 G4 0.4850813 0.4850813 0.000000e+00                       checked
+ 34 5 R_C888 G4        NA        NA           NA skipped (outside firm sample)
+ 40 5 R_C888 G4        NA        NA           NA skipped (outside firm sample)
+ 45 5 R_C888 G4 0.4315749 0.4315749 0.000000e+00                       checked
+ 53 5 R_C888 G4 0.5054633 0.5054633 0.000000e+00                       checked
+ 34 9 R_C888 G4        NA        NA           NA skipped (outside firm sample)
+ 40 9 R_C888 G4        NA        NA           NA skipped (outside firm sample)
+ 45 9 R_C888 G4 0.4415529 0.4415529 0.000000e+00                       checked
+ 53 9 R_C888 G4 0.4455410 0.4455410 0.000000e+00                       checked
+
+Checked 56 of 72 cases; max |direct - lm| = 1.11e-16 (ratio percent units)
+V6 independent cross-check passed.

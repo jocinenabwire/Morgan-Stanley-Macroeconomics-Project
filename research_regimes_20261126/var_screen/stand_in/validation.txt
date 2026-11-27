@@ -1,0 +1,4 @@
+PASS C888 nasdaq_return level lag 1 in-sample R², adjusted R², Granger p, three FEVD horizons and rolling R² at both leads
+PASS NNI ms_total_assets change lag 2 in-sample R², adjusted R², Granger p, three FEVD horizons and rolling R² at both leads
+PASS PPNR ms_deposits + term_spread_10y_3m level lag 1 in-sample R², adjusted R², Granger p, three FEVD horizons and rolling R² at both leads
+PASS BH and BY adjustments agree with base R for 80 tests

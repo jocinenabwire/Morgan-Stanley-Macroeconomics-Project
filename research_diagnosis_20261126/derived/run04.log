@@ -1,0 +1,43 @@
+                                          Measure
+                               Compensation / NIR
+                                        NIE / NIR
+ Compensation / (NIR + NII)  [model's share rule]
+                                NIE / (NIR + NII)
+ Training_window_mean_2016Q3_2024Q2 Realized_2024Q3_2026Q3
+                             0.5318                 0.5007
+                             0.8741                 0.8346
+                             0.4402                 0.4070
+                             0.7230                 0.6784
+ Model_share_or_implied_2024Q3_2026Q3
+                                   NA
+                                   NA
+                               0.4349
+                                   NA
+                               Series Cumulative_bn
+                     Frozen NIE error       -8.1978
+   AR compact only (75% weight) error       -6.6627
+    Bridge only, frozen revenue error      -12.8031
+  Bridge only, realized revenue error        0.6284
+   Compensation error, frozen revenue       -8.8279
+ Compensation error, realized revenue        4.6037
+           Other (non-comp) NIE error       -3.9753
+ Quarter Actual_NIE Frozen_NIE Comp_actual Comp_bridge_realized_revenue
+ 2024 Q3      11.10      10.99       6.743                        6.716
+ 2024 Q4      11.18      11.09       6.284                        6.996
+ 2025 Q1      12.05      11.24       7.516                        7.741
+ 2025 Q2      11.93      11.36       7.183                        7.297
+ 2025 Q3      12.19      11.49       7.442                        7.951
+ 2025 Q4      12.08      11.60       7.048                        7.714
+ 2026 Q1      13.48      11.75       8.551                        9.000
+ 2026 Q2      13.89      11.87       8.186                        9.279
+ 2026 Q3      13.71      12.00       7.995                        8.857
+ Other_actual Other_model Comp_share_realized Comp_share_model
+        4.354       4.374              0.4374           0.4357
+        4.900       4.408              0.3878           0.4318
+        4.531       4.444              0.4239           0.4366
+        4.743       4.480              0.4285           0.4353
+        4.745       4.518              0.4078           0.4357
+        5.030       4.556              0.3945           0.4318
+        4.932       4.594              0.4148           0.4366
+        5.707       4.633              0.3840           0.4353
+        5.711       4.672              0.3933           0.4357

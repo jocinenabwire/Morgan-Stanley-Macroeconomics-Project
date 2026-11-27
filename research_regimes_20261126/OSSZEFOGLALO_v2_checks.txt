@@ -1,0 +1,29 @@
+[PASS] source summary unchanged (sha256) — 1843cdeb64c46de96c9c90d1c02e745711da243e958013e11aaebccc55a05950
+[PASS] every review replacement line appears verbatim in v2 — 33 replacement lines; missing: []
+[PASS] finding 1 mapped in body
+[PASS] finding 2 mapped in body
+[PASS] finding 3 mapped in body
+[PASS] finding 4 mapped in body
+[PASS] finding 5 mapped in body
+[PASS] finding 6 mapped in body
+[PASS] finding 7 mapped in body
+[PASS] finding 8 mapped in body
+[PASS] finding 9 mapped in body
+[PASS] finding 10 mapped in body
+[PASS] finding 11 mapped in body
+[PASS] finding 12 mapped in body
+[PASS] finding 13 mapped in body
+[PASS] finding 14 mapped in body
+[PASS] finding 15 mapped in body
+[PASS] finding 16 mapped in body
+[PASS] finding 17 mapped in body
+[PASS] appendix has rows for findings 1–17 (in order) — ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '15', '16', '17']
+[PASS] numeric: repeat-last MAE is 1,018
+[PASS] numeric: D informational MAPE is 35,2%
+[PASS] numeric: catalog is 60 variables, 10 empty
+[PASS] numeric: adjusted R² 39,3% present (PPNR/CBO)
+[PASS] numeric: adjusted R² 86,7% (flagged) — NOT present; review replaces the 88% example with the Nasdaq model 86,2% / 84,9%
+[PASS] Markdown tables: same column count on every row — 14 rows x 6 columns; 19 rows x 3 columns
+[PASS] no review scaffolding left in v2 — []
+
+RESULT: ALL CHECKS PASSED

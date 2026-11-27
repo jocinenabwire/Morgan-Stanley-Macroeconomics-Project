@@ -1,0 +1,208 @@
+"Equity_or_ratio","Ratio","Scenario","Real_time_usable","Target_quarter","Forecast_bn","Actual_bn","Error_bn"
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2024 Q3",11.5466616879392,12.507,-0.960338312060827
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2024 Q4",11.509119724364,13.101,-1.59188027563597
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q1",11.5021195711659,14.636,-3.1338804288341
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q2",11.5008143079316,13.403,-1.90218569206838
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q3",11.5005709258138,15.018,-3.51742907418624
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q4",11.5005255442741,14.486,-2.98547445572595
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q1",11.5005170823371,17.06,-5.55948291766294
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q2",11.5005155045066,17.252,-5.75148449549344
+"NASDAQ quarter-end","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q3",11.500515210301,16.252,-4.75148478969903
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2024 Q3",11.684715777154,12.507,-0.822284222845997
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2024 Q4",11.7859754194181,13.101,-1.3150245805819
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q1",11.9196365365578,14.636,-2.71636346344222
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q2",12.0607811685758,13.403,-1.34221883142421
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q3",12.2047238845157,15.018,-2.81327611548429
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q4",12.3505971548957,14.486,-2.13540284510431
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2026 Q1",12.4982540538133,17.06,-4.56174594618672
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2026 Q2",12.6476838276155,17.252,-4.60431617238448
+"NASDAQ quarter-end","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2026 Q3",12.7989016200884,16.252,-3.45309837991163
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2024 Q3",11.9807399113471,12.507,-0.526260088652903
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2024 Q4",11.5340279720291,13.101,-1.56697202797093
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q1",12.3355165792061,14.636,-2.30048342079386
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q2",12.8422994713001,13.403,-0.560700528699902
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q3",12.9457602707386,15.018,-2.07223972926142
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q4",13.4718065323813,14.486,-1.0141934676187
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2026 Q1",15.000346178691,17.06,-2.05965382130905
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2026 Q2",15.8885452307872,17.252,-1.36345476921281
+"NASDAQ quarter-end","NIR/assets","flat | realized","no (uses realized inputs)","2026 Q3",16.0495116485421,16.252,-0.202488351457898
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2024 Q3",11.6851950622386,12.507,-0.82180493776141
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2024 Q4",11.8610322358867,13.101,-1.23996776411329
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q1",10.96830811096,14.636,-3.66769188904
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q2",12.2916318117974,13.403,-1.11136818820263
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q3",12.2286749727982,15.018,-2.78932502720177
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q4",11.77448077872,14.486,-2.71151922127997
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2026 Q1",11.1499699045376,17.06,-5.91003009546237
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2026 Q2",12.4924700453904,17.252,-4.75952995460959
+"NASDAQ quarter-end","NIR/assets","realized | random_walk","no (uses realized inputs)","2026 Q3",11.8184145258228,16.252,-4.43358547417716
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2024 Q3",11.8249054828964,12.507,-0.682094517103637
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2024 Q4",12.1463533032116,13.101,-0.954646696788428
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q1",11.3664481832864,14.636,-3.26955181671358
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q2",12.8901030411867,13.403,-0.512896958813313
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q3",12.9774080329781,15.018,-2.04059196702189
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q4",12.6448020350198,14.486,-1.8411979649802
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2026 Q1",12.1172948626206,17.06,-4.94270513737938
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2026 Q2",13.7385851354352,17.252,-3.51341486456483
+"NASDAQ quarter-end","NIR/assets","realized | trend","no (uses realized inputs)","2026 Q3",13.1526911669091,16.252,-3.09930883309086
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2024 Q3",12.1244812256229,12.507,-0.382518774377083
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2024 Q4",11.8867020990535,13.101,-1.21429790094652
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q1",11.7630273021821,14.636,-2.87297269781785
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q2",13.7253600042213,13.403,0.322360004221302
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q3",13.7653596197812,15.018,-1.2526403802188
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q4",13.7927198595837,14.486,-0.693280140416277
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2026 Q1",14.5431207355819,17.06,-2.51687926441808
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2026 Q2",17.2589807198348,17.252,0.00698071983478243
+"NASDAQ quarter-end","NIR/assets","realized | realized","no (uses realized inputs)","2026 Q3",16.4931551440058,16.252,0.241155144005834
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2024 Q3",12.2079015082784,12.507,-0.299098491721553
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2024 Q4",11.7910562281775,13.101,-1.30994377182255
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q1",12.6180801362836,14.636,-2.01791986371641
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q2",13.1379625516884,13.403,-0.265037448311572
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q3",13.2440855608882,15.018,-1.77391443911182
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q4",13.7823085475611,14.486,-0.703691452438918
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q1",15.3460897003154,17.06,-1.7139102996846
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q2",16.2547631145853,17.252,-0.997236885414722
+"NASDAQ quarter-end","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q3",16.4194400957594,16.252,0.167440095759357
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2024 Q3",11.6081147343322,12.507,-0.898885265667799
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2024 Q4",11.5335949080937,13.101,-1.5674050919063
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q1",11.5900226642181,14.636,-3.0459773357819
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q2",11.5784315169214,13.403,-1.8245684830786
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q3",11.586550944206,15.018,-3.431449055794
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q4",11.5857674358636,14.486,-2.9002325641364
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2026 Q1",11.590157988868,17.06,-5.469842011132
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2026 Q2",11.5900667480658,17.252,-5.6619332519342
+"NASDAQ quarter-end","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2026 Q3",11.5912457583129,16.252,-4.6607542416871
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2024 Q3",11.5888935313321,12.507,-0.918106468667862
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2024 Q4",11.5600045421163,13.101,-1.54099545788373
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q1",11.5547591633149,14.636,-3.08124083668512
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q2",11.5538067589727,13.403,-1.84919324102729
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q3",11.5536338307505,15.018,-3.46436616924951
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q4",11.5536024321431,14.486,-2.93239756785692
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q1",11.5535967310925,17.06,-5.50640326890754
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q2",11.5535956959517,17.252,-5.69840430404829
+"Fed Dow Jones TSM","NIR/assets","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q3",11.553595508001,16.252,-4.69840449199897
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2024 Q3",11.7274525525206,12.507,-0.779547447479352
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2024 Q4",11.838084288351,13.101,-1.26291571164904
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q1",11.9741869002509,14.636,-2.66181309974913
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q2",12.1163537861732,13.403,-1.28664621382685
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q3",12.2610357065496,15.018,-2.75696429345035
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2025 Q4",12.4075972683064,14.486,-2.07840273169364
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2026 Q1",12.5559386718598,17.06,-4.50406132814019
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2026 Q2",12.7060587307792,17.252,-4.54594126922083
+"Fed Dow Jones TSM","NIR/assets","flat | trend","yes (inputs known at 2024Q2)","2026 Q3",12.8579745829778,16.252,-3.39402541702216
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2024 Q3",12.0245593931456,12.507,-0.482440606854421
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2024 Q4",11.5850229156357,13.101,-1.5159770843643
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q1",12.3919702230462,14.636,-2.24402977695381
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q2",12.9014731009029,13.403,-0.501526899097131
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q3",13.0054911876653,15.018,-2.01250881233468
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2025 Q4",13.5339812183954,14.486,-0.952018781604599
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2026 Q1",15.0695789880224,17.06,-1.99042101197761
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2026 Q2",15.961878206366,17.252,-1.29012179363404
+"Fed Dow Jones TSM","NIR/assets","flat | realized","no (uses realized inputs)","2026 Q3",16.1235877086722,16.252,-0.128412291327823
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2024 Q3",11.942220622655,12.507,-0.564779377345046
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2024 Q4",11.7708827217204,13.101,-1.33011727827956
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q1",11.260164567218,14.636,-3.37583543278203
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q2",12.1376237761906,13.403,-1.26537622380939
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q3",12.1349182307775,15.018,-2.8830817692225
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2025 Q4",11.7861585710232,14.486,-2.69984142897685
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2026 Q1",11.2990341760683,17.06,-5.76096582393172
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2026 Q2",12.3752260257568,17.252,-4.87677397424324
+"Fed Dow Jones TSM","NIR/assets","realized | random_walk","no (uses realized inputs)","2026 Q3",11.8285350391541,16.252,-4.42346496084592
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2024 Q3",12.0850040899306,12.507,-0.421995910069366
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2024 Q4",12.0540352125598,13.101,-1.04696478744021
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q1",11.6688987757984,14.636,-2.9671012242016
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q2",12.7285964586159,13.403,-0.674403541384111
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q3",12.8779107857496,15.018,-2.14008921425041
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2025 Q4",12.6573430017642,14.486,-1.82865699823576
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2026 Q1",12.2792913296141,17.06,-4.78070867038591
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2026 Q2",13.6096461074043,17.252,-3.64235389259571
+"Fed Dow Jones TSM","NIR/assets","realized | trend","no (uses realized inputs)","2026 Q3",13.1639542670488,16.252,-3.08804573295119
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2024 Q3",12.3911692496717,12.507,-0.115830750328266
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2024 Q4",11.7963574816578,13.101,-1.30464251834218
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q1",12.0760304954322,14.636,-2.55996950456782
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q2",13.553388067166,13.403,0.150388067165972
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q3",13.6598211805337,15.018,-1.35817881946632
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2025 Q4",13.8063993177987,14.486,-0.67960068220132
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2026 Q1",14.7375481391348,17.06,-2.32245186086522
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2026 Q2",17.0970021625902,17.252,-0.15499783740977
+"Fed Dow Jones TSM","NIR/assets","realized | realized","no (uses realized inputs)","2026 Q3",16.5072787979143,16.252,0.255278797914276
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2024 Q3",12.2079015082784,12.507,-0.299098491721553
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2024 Q4",11.7910562281775,13.101,-1.30994377182255
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q1",12.6180801362836,14.636,-2.01791986371641
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q2",13.1379625516884,13.403,-0.265037448311572
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q3",13.2440855608882,15.018,-1.77391443911182
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q4",13.7823085475611,14.486,-0.703691452438918
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q1",15.3460897003154,17.06,-1.7139102996846
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q2",16.2547631145853,17.252,-0.997236885414722
+"Fed Dow Jones TSM","NIR/assets","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q3",16.4194400957594,16.252,0.167440095759357
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2024 Q3",11.6081147343322,12.507,-0.898885265667799
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2024 Q4",11.5335949080937,13.101,-1.5674050919063
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q1",11.5900226642181,14.636,-3.0459773357819
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q2",11.5784315169214,13.403,-1.8245684830786
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q3",11.586550944206,15.018,-3.431449055794
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2025 Q4",11.5857674358636,14.486,-2.9002325641364
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2026 Q1",11.590157988868,17.06,-5.469842011132
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2026 Q2",11.5900667480658,17.252,-5.6619332519342
+"Fed Dow Jones TSM","NIR/assets","Frozen model: GDP, credit and labor vintages (NIR)","yes","2026 Q3",11.5912457583129,16.252,-4.6607542416871
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2024 Q3",6.05608441947759,6.295,-0.238915580522414
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2024 Q4",5.95847009210632,6.796,-0.837529907893679
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q1",5.87900955106042,6.605,-0.725990448939584
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q2",5.81432665303364,6.515,-0.700673346966356
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q3",5.76167313164968,7.558,-1.79632686835032
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2025 Q4",5.71881182829582,8.214,-2.49518817170418
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q1",5.68392163905674,7.797,-2.11307836094326
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q2",5.65552013910492,8.332,-2.67647986089508
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | random_walk","yes (inputs known at 2024Q2)","2026 Q3",5.63240059698993,8.345,-2.71259940301007
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2024 Q3",6.12849211975795,6.295,-0.166507880242047
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2024 Q4",6.10180306789567,6.796,-0.694196932104328
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2025 Q1",6.09241249928067,6.605,-0.512587500719333
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2025 Q2",6.09742228048095,6.515,-0.417577719519045
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2025 Q3",6.11444685122374,7.558,-1.44355314877626
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2025 Q4",6.14152290902048,8.214,-2.07247709097952
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2026 Q1",6.17703501140853,7.797,-1.61996498859147
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2026 Q2",6.21965429046045,8.332,-2.11234570953955
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | trend","yes (inputs known at 2024Q2)","2026 Q3",6.26828796863219,8.345,-2.07671203136781
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2024 Q3",6.28375319826939,6.295,-0.0112468017306071
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2024 Q4",5.97136552219249,6.796,-0.82463447780751
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2025 Q1",6.30497877697389,6.605,-0.300021223026114
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2025 Q2",6.49252497283812,6.515,-0.0224750271618808
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2025 Q3",6.48569880589772,7.558,-1.07230119410228
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2025 Q4",6.69906138196038,8.214,-1.51493861803962
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2026 Q1",7.41364858884044,7.797,-0.383351411159556
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2026 Q2",7.81338779975427,8.332,-0.518612200245727
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","flat | realized","no (uses realized inputs)","2026 Q3",7.86028080808734,8.345,-0.484719191912657
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2024 Q3",6.09750718908895,6.295,-0.197492810911047
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2024 Q4",6.08969062159302,6.796,-0.706309378406982
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2025 Q1",5.80659129757599,6.605,-0.79840870242401
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2025 Q2",6.02160023028643,6.515,-0.493399769713571
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2025 Q3",6.10401781715832,7.558,-1.45398218284168
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2025 Q4",6.03880961942381,8.214,-2.17519038057619
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2026 Q1",5.82431702028337,7.797,-1.97268297971663
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2026 Q2",6.08595356751362,8.332,-2.24604643248638
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | random_walk","no (uses realized inputs)","2026 Q3",6.02253385614391,8.345,-2.32246614385609
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2024 Q3",6.17041014790257,6.295,-0.124589852097435
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2024 Q4",6.23618015077363,6.796,-0.559819849226367
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2025 Q1",6.0173655259984,6.605,-0.587634474001596
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2025 Q2",6.31478786785068,6.515,-0.200212132149316
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2025 Q3",6.47775249812741,7.558,-1.08024750187259
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2025 Q4",6.4851736224999,8.214,-1.7288263775001
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2026 Q1",6.3296105112743,7.797,-1.4673894887257
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2026 Q2",6.69302315024909,8.332,-1.63897684975091
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | trend","no (uses realized inputs)","2026 Q3",6.70246653466407,8.345,-1.64253346533593
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2024 Q3",6.32673319045534,6.295,0.0317331904553422
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2024 Q4",6.10287004155204,6.796,-0.693129958447957
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2025 Q1",6.2273133900887,6.605,-0.377686609911302
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2025 Q2",6.72397548410602,6.515,0.208975484106015
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2025 Q3",6.87106334624489,7.558,-0.68693665375511
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2025 Q4",7.07390932401916,8.214,-1.14009067598084
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2026 Q1",7.59676899161983,7.797,-0.200231008380169
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2026 Q2",8.40805340352086,8.332,0.0760534035208611
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","realized | realized","no (uses realized inputs)","2026 Q3",8.4047301803787,8.345,0.059730180378704
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2024 Q3",5.87014010807227,6.295,-0.424859891927732
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2024 Q4",5.66970105669869,6.796,-1.12629894330131
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q1",6.06737351580367,6.605,-0.537626484196335
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q2",6.3173577261186,6.515,-0.197642273881402
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q3",6.3683867201083,7.558,-1.1896132798917
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2025 Q4",6.6271899500502,8.214,-1.5868100499498
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q1",7.37913036002202,7.797,-0.417869639977975
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q2",7.81606378798484,8.332,-0.515936212015157
+"NASDAQ quarter-end","C888/assets (C888 actual, no frozen comparator)","benchmark: flat equity, training mean ratio x realized assets (hindsight)","no (uses realized inputs)","2026 Q3",7.89524831870953,8.345,-0.449751681290469

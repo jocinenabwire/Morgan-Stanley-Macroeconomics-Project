@@ -1,0 +1,26 @@
+{
+  "fee_assets_rows": 62,
+  "fee_assets_flagged_seen": 1,
+  "fee_bridge_rows": 42,
+  "fee_bridge_flagged_seen": 1,
+  "overlap_rows": 21,
+  "overlap_mismatch": 0,
+  "fee_bridge_fill_labels": [
+    "2014 Q1",
+    "2014 Q2",
+    "2014 Q3",
+    "2014 Q4",
+    "2015 Q1",
+    "2015 Q2",
+    "2015 Q3",
+    "2021 Q4",
+    "2022 Q4"
+  ],
+  "last_label_read": "2024 Q2",
+  "n_rows": 324,
+  "rows_in_H1": 17,
+  "rows_in_ALL": 132,
+  "rows_in_PATH": 45,
+  "market_quarters": 65,
+  "script": "wm_fee_engine.py"
+}

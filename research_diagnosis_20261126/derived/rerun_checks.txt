@@ -1,0 +1,4 @@
+frozen rerun vs origin_model precompute: max |NIR diff| = 0, max |NIE diff| = 0
+ precompute vs frozen file (GDP, credit and labor vintages): max |NIR diff| = 3.91e-14, max |NIE diff| = 4.8e-14
+ Shapley efficiency check passed. Frozen cum NIR error = -29.4610, all-realized cum NIR error = -25.3864
+ Frozen cum NIE error = -8.1978, all-realized cum NIE error = -7.8210

@@ -1,0 +1,10 @@
+Engine check: run_origin() vs frozen precompute() in origin_model.R, origins 34..53
+  max |difference| over 20 origins x 9 leads: II 0.00e+00, IE 0.00e+00, NIR 1.78e-15, NIE 1.78e-15
+  vs alfred_control_forecasts.csv (As-of credit and labor): max |NIR diff| 4.97e-14, max |PPNR diff| 5.33e-15
+  nir_engine() vs forecast_nir_from_gdp() at origin 2022 Q1: max |diff| 0.00e+00
+  neutral overrides (zero equity, projected controls) reproduce baseline: max |diff| 0.00e+00
+  origin 2024 Q2 vs frozen_macro_vintage_forecasts_2024Q2.csv: max |diff| II 4.80e-14, IE 4.97e-14, NIR 3.91e-14, NIE 4.80e-14
+Data check: line NIR (lines_bn sum) equals bank NIR for all 62 training quarters: TRUE
+Data check: 2024 Q2 line levels (A220 2.770, C888 6.176, C886 1.987, other 0.815) match the diagnosis mapping (2.770, 6.176, 1.987, 0.815)
+Data check: origin-window NIR/assets ratio at 2024 Q2 = 0.00970 (diagnosis training mean 0.970%)
+Data check: realized GDP growth quarters 2022 Q1 .. 2024 Q2 (pct, qtr): -0.25, 0.14, 0.67, 0.67, 0.82, 0.54, 1.11, 0.89, 0.36, 0.88

@@ -1,0 +1,8 @@
+Reproduction checks: window-parameterised engine at win = 32 vs the frozen specification
+Tolerance 1e-8 (PREREGISTRATION.md section 6).
+
+(1) vs alfred_control_forecasts.csv (As-of credit and labor), 20 origins x 9 leads: max |NIR diff| = 4.973799e-14, max |PPNR diff| = 6.661338e-15 -> PASS
+(2) decomposition vs origin_findings.csv: 59 shared columns, max |numeric diff| = 4.973799e-14; logical/label mismatches: 0 -> PASS
+(2b) decomposition vs origin_error_decomposition.csv: 1040 rows, max |value diff| = 5.329071e-14 -> PASS
+(3) wage control flag at archived origins: FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE (all FALSE expected)
+(4) Shapley efficiency is asserted inside shapley_values_w for NIR, NIE, II and IE at every origin (stopifnot).

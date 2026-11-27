@@ -1,0 +1,49 @@
+design,candidate,lead,hits,n,hit_rate,n_target_quarters
+D1_fixed_path_180,P1.1,all,113,180,0.627778,28
+D1_fixed_path_180,P1.1,1,15,20,0.750000,20
+D1_fixed_path_180,P1.1,2,15,20,0.750000,20
+D1_fixed_path_180,P1.1,3,12,20,0.600000,20
+D1_fixed_path_180,P1.1,4,7,20,0.350000,20
+D1_fixed_path_180,P1.1,5,12,20,0.600000,20
+D1_fixed_path_180,P1.1,6,14,20,0.700000,20
+D1_fixed_path_180,P1.1,7,13,20,0.650000,20
+D1_fixed_path_180,P1.1,8,13,20,0.650000,20
+D1_fixed_path_180,P1.1,9,12,20,0.600000,20
+D1_fixed_path_180,RL (zero change; miss by construction),all,0,180,0.000000,28
+D1_fixed_path_180,RL (zero change; miss by construction),1,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),2,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),3,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),4,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),5,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),6,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),7,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),8,0,20,0.000000,20
+D1_fixed_path_180,RL (zero change; miss by construction),9,0,20,0.000000,20
+D1_fixed_path_180,SR,all,93,180,0.516667,28
+D1_fixed_path_180,SR,1,14,20,0.700000,20
+D1_fixed_path_180,SR,2,15,20,0.750000,20
+D1_fixed_path_180,SR,3,14,20,0.700000,20
+D1_fixed_path_180,SR,4,0,20,0.000000,20
+D1_fixed_path_180,SR,5,13,20,0.650000,20
+D1_fixed_path_180,SR,6,12,20,0.600000,20
+D1_fixed_path_180,SR,7,14,20,0.700000,20
+D1_fixed_path_180,SR,8,0,20,0.000000,20
+D1_fixed_path_180,SR,9,11,20,0.550000,20
+D1_fixed_path_180,MajSign (causal training majority),all,90,180,0.500000,28
+D1_fixed_path_180,MajSign (causal training majority),1,6,20,0.300000,20
+D1_fixed_path_180,MajSign (causal training majority),2,7,20,0.350000,20
+D1_fixed_path_180,MajSign (causal training majority),3,8,20,0.400000,20
+D1_fixed_path_180,MajSign (causal training majority),4,8,20,0.400000,20
+D1_fixed_path_180,MajSign (causal training majority),5,9,20,0.450000,20
+D1_fixed_path_180,MajSign (causal training majority),6,10,20,0.500000,20
+D1_fixed_path_180,MajSign (causal training majority),7,12,20,0.600000,20
+D1_fixed_path_180,MajSign (causal training majority),8,15,20,0.750000,20
+D1_fixed_path_180,MajSign (causal training majority),9,15,20,0.750000,20
+D2_h1_rolling_23,P1.1,all,15,23,0.652174,23
+D2_h1_rolling_23,RL (zero change; miss by construction),all,0,23,0.000000,23
+D2_h1_rolling_23,SR,all,15,23,0.652174,23
+D2_h1_rolling_23,MajSign (causal training majority),all,10,23,0.434783,23
+D2_h1_F_matched_15,P1.1,all,10,15,0.666667,15
+D2_h1_F_matched_15,RL (zero change; miss by construction),all,0,15,0.000000,15
+D2_h1_F_matched_15,SR,all,9,15,0.600000,15
+D2_h1_F_matched_15,MajSign (causal training majority),all,5,15,0.333333,15

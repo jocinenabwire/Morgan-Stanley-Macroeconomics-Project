@@ -1,0 +1,20 @@
+Line,Y9C_field,Description,Level_2024Q2_bn,Avg_quarter_2024Q3_2026Q3_bn,Actual_sum_9q_bn,Carry_forward_baseline_9q_bn,Actual_minus_baseline_bn,Growth_pct_vs_2024Q2,Share_of_total_line_growth_pct,Contribution_to_frozen_NIR_error_bn,Share_of_frozen_NIR_error_pct
+A220,NIR_trading_A220,Trading revenue,2.7700,4.1700,37.5300,24.9300,12.6000,50.5415,45.0273,-12.6000,42.7683
+C888,NIR_IB_advisory_AM_C888,"Investment banking, advisory and underwriting fees (includes investment advisory/management fees; ~80% asset-management per t0_line_mapping.md, approximate)",6.1760,7.3841,66.4570,55.5840,10.8730,19.5614,38.8557,-10.8730,36.9064
+C886,NIR_brokerage_C886,Fees and commissions from securities brokerage,1.9870,2.4857,22.3710,17.8830,4.4880,25.0965,16.0383,-4.4880,15.2337
+B492,NIR_servicing_B492,Servicing fees (per Y-9C mnemonic; not verified here),0.0000,0.0000,0.0000,0.0000,0.0000,nan,0.0000,-0.0000,0.0000
+4483,NIR_service_charges_4483,Service charges on deposit accounts (per Y-9C mnemonic),0.0000,0.0000,0.0000,0.0000,0.0000,nan,0.0000,-0.0000,0.0000
+4070,NIR_fiduciary_4070,"Fiduciary income (zero in every quarter, per t0_line_mapping.md)",0.0000,0.0000,0.0000,0.0000,0.0000,nan,0.0000,-0.0000,0.0000
+C887,NIR_annuity_C887,Annuity-type income (per Y-9C mnemonic; not verified here),0.1460,0.1642,1.4780,1.3140,0.1640,12.4810,0.5861,-0.1640,0.5567
+C386,NIR_insurance_uw_C386,Insurance underwriting income (per Y-9C mnemonic),0.0000,0.0000,0.0000,0.0000,0.0000,nan,0.0000,-0.0000,0.0000
+C387,NIR_insurance_other_C387,Other insurance income (per Y-9C mnemonic),0.0210,0.0261,0.2350,0.1890,0.0460,24.3386,0.1644,-0.0460,0.1561
+B491,NIR_venture_B491,Venture capital revenue (per Y-9C mnemonic),0.0000,0.0000,0.0000,0.0000,0.0000,nan,0.0000,-0.0000,0.0000
+B493,NIR_securitization_B493,Securitization income (per Y-9C mnemonic),0.0430,0.0909,0.8180,0.3870,0.4310,111.3695,1.5402,-0.4310,1.4629
+B497,NIR_other_B497,Other noninterest income (per Y-9C mnemonic),0.6550,0.5498,4.9480,5.8950,-0.9470,-16.0645,-3.3842,0.9470,-3.2144
+8560,NIR_gain_loans_8560,Net gains on loan sales (per Y-9C mnemonic),-0.0480,-0.0039,-0.0350,-0.4320,0.3970,-91.8981,1.4187,-0.3970,1.3475
+8561,NIR_gain_oreo_8561,Net gains on OREO sales (per Y-9C mnemonic),0.0000,0.0001,0.0010,0.0000,0.0010,nan,0.0036,-0.0010,0.0034
+B496,NIR_gain_other_B496,Net gains on other assets (per Y-9C mnemonic),-0.0020,-0.0098,-0.0880,-0.0180,-0.0700,388.8889,-0.2502,0.0700,-0.2376
+TOTAL_lines,sum,"All NIR lines (= BHCK4079, checked to 1e-14)",11.7480,14.8572,133.7150,105.7320,27.9830,26.4660,100.0000,-27.9830,94.9830
+frozen_below_flat,model,Frozen NIR sum minus 9 x 2024Q2 level (model path sits below the flat baseline),11.7480,11.5838,104.2540,105.7320,-1.4780,,,-1.4780,5.0170
+frozen_NIR_error,error,Frozen NIR error (forecast minus actual) = line growth + below-flat term,nan,,133.7150,104.2540,-29.4610,,,-29.4610,100.0000
+memo_C888_x0.80,C888 x 0.80,APPROXIMATE asset-management share of C888 (t0_line_mapping.md: 80-82% in 3 checked quarters),4.9408,5.9073,53.1656,44.4672,8.6984,19.5614,31.0846,nan,nan

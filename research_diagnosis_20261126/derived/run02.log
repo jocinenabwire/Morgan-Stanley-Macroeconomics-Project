@@ -1,0 +1,176 @@
+           Spec Intercept  Equity     Lag  Credit Vacancies   Wages      GDP
+1 2% gap change    0.5539 0.08074 -0.4529 -1.3178    0.1899 -0.1659 -0.05534
+2      Hamilton    0.5975 0.08052 -0.4630 -0.4217    0.3237 -0.1713 -0.04184
+frozen rerun vs origin_model precompute: max |NIR diff| = 0, max |NIE diff| = 0
+ precompute vs frozen file (GDP, credit and labor vintages): max |NIR diff| = 3.91e-14, max |NIE diff| = 4.8e-14
+ Shapley efficiency check passed. Frozen cum NIR error = -29.4610, all-realized cum NIR error = -25.3864
+ Frozen cum NIE error = -8.1978, all-realized cum NIE error = -7.8210
+                                        Scenario Realized_groups
+                                   none (frozen)               0
+                                             GDP               1
+                                          Credit               1
+                                    GDP + Credit               2
+                                       Vacancies               1
+                                 GDP + Vacancies               2
+                              Credit + Vacancies               2
+                        GDP + Credit + Vacancies               3
+                                           Wages               1
+                                     GDP + Wages               2
+                                  Credit + Wages               2
+                            GDP + Credit + Wages               3
+                               Vacancies + Wages               2
+                         GDP + Vacancies + Wages               3
+                      Credit + Vacancies + Wages               3
+                GDP + Credit + Vacancies + Wages               4
+                                          Equity               1
+                                    GDP + Equity               2
+                                 Credit + Equity               2
+                           GDP + Credit + Equity               3
+                              Vacancies + Equity               2
+                        GDP + Vacancies + Equity               3
+                     Credit + Vacancies + Equity               3
+               GDP + Credit + Vacancies + Equity               4
+                                  Wages + Equity               2
+                            GDP + Wages + Equity               3
+                         Credit + Wages + Equity               3
+                   GDP + Credit + Wages + Equity               4
+                      Vacancies + Wages + Equity               3
+                GDP + Vacancies + Wages + Equity               4
+             Credit + Vacancies + Wages + Equity               4
+       GDP + Credit + Vacancies + Wages + Equity               5
+                                             CPI               1
+                                       GDP + CPI               2
+                                    Credit + CPI               2
+                              GDP + Credit + CPI               3
+                                 Vacancies + CPI               2
+                           GDP + Vacancies + CPI               3
+                        Credit + Vacancies + CPI               3
+                  GDP + Credit + Vacancies + CPI               4
+                                     Wages + CPI               2
+                               GDP + Wages + CPI               3
+                            Credit + Wages + CPI               3
+                      GDP + Credit + Wages + CPI               4
+                         Vacancies + Wages + CPI               3
+                   GDP + Vacancies + Wages + CPI               4
+                Credit + Vacancies + Wages + CPI               4
+          GDP + Credit + Vacancies + Wages + CPI               5
+                                    Equity + CPI               2
+                              GDP + Equity + CPI               3
+                           Credit + Equity + CPI               3
+                     GDP + Credit + Equity + CPI               4
+                        Vacancies + Equity + CPI               3
+                  GDP + Vacancies + Equity + CPI               4
+               Credit + Vacancies + Equity + CPI               4
+         GDP + Credit + Vacancies + Equity + CPI               5
+                            Wages + Equity + CPI               3
+                      GDP + Wages + Equity + CPI               4
+                   Credit + Wages + Equity + CPI               4
+             GDP + Credit + Wages + Equity + CPI               5
+                Vacancies + Wages + Equity + CPI               4
+          GDP + Vacancies + Wages + Equity + CPI               5
+       Credit + Vacancies + Wages + Equity + CPI               5
+ GDP + Credit + Vacancies + Wages + Equity + CPI               6
+ NIR_error_fc_minus_act NIE_error_fc_minus_act PPNR_error_fc_minus_act
+                 -29.46                 -8.198                  -22.66
+                 -30.05                 -8.262                  -23.19
+                 -28.98                 -8.145                  -22.23
+                 -29.57                 -8.210                  -22.76
+                 -30.00                 -8.256                  -23.14
+                 -30.59                 -8.320                  -23.67
+                 -29.51                 -8.204                  -22.71
+                 -30.11                 -8.268                  -23.24
+                 -29.30                 -8.180                  -22.52
+                 -29.89                 -8.245                  -23.04
+                 -28.82                 -8.128                  -22.09
+                 -29.41                 -8.192                  -22.61
+                 -29.83                 -8.238                  -22.99
+                 -30.42                 -8.303                  -23.52
+                 -29.35                 -8.186                  -22.56
+                 -29.94                 -8.250                  -23.09
+                 -24.90                 -7.702                  -18.60
+                 -25.50                 -7.767                  -19.13
+                 -24.42                 -7.650                  -18.17
+                 -25.02                 -7.714                  -18.70
+                 -25.44                 -7.761                  -19.08
+                 -26.03                 -7.825                  -19.61
+                 -24.96                 -7.708                  -18.65
+                 -25.55                 -7.773                  -19.18
+                 -24.74                 -7.685                  -18.45
+                 -25.33                 -7.749                  -18.98
+                 -24.26                 -7.632                  -18.03
+                 -24.85                 -7.697                  -18.55
+                 -25.28                 -7.743                  -18.93
+                 -25.87                 -7.807                  -19.46
+                 -24.79                 -7.690                  -18.50
+                 -25.39                 -7.755                  -19.03
+                 -29.46                 -8.264                  -22.60
+                 -30.05                 -8.328                  -23.12
+                 -28.98                 -8.212                  -22.17
+                 -29.57                 -8.276                  -22.69
+                 -30.00                 -8.322                  -23.07
+                 -30.59                 -8.387                  -23.60
+                 -29.51                 -8.270                  -22.64
+                 -30.11                 -8.334                  -23.17
+                 -29.30                 -8.246                  -22.45
+                 -29.89                 -8.311                  -22.98
+                 -28.82                 -8.194                  -22.02
+                 -29.41                 -8.258                  -22.55
+                 -29.83                 -8.304                  -22.93
+                 -30.42                 -8.369                  -23.45
+                 -29.35                 -8.252                  -22.50
+                 -29.94                 -8.316                  -23.02
+                 -24.90                 -7.769                  -18.53
+                 -25.50                 -7.833                  -19.06
+                 -24.42                 -7.716                  -18.11
+                 -25.02                 -7.781                  -18.63
+                 -25.44                 -7.827                  -19.01
+                 -26.03                 -7.891                  -19.54
+                 -24.96                 -7.774                  -18.58
+                 -25.55                 -7.839                  -19.11
+                 -24.74                 -7.751                  -18.39
+                 -25.33                 -7.815                  -18.92
+                 -24.26                 -7.698                  -17.96
+                 -24.85                 -7.763                  -18.49
+                 -25.28                 -7.809                  -18.86
+                 -25.87                 -7.873                  -19.39
+                 -24.79                 -7.757                  -18.44
+                 -25.39                 -7.821                  -18.96
+     Group Shapley_NIR_error_change Shapley_NIR_share_of_total
+       GDP                  -0.5925                   -0.14541
+    Credit                   0.4818                    0.11824
+ Vacancies                  -0.5345                   -0.13118
+     Wages                   0.1636                    0.04014
+    Equity                   4.5563                    1.11821
+       CPI                   0.0000                    0.00000
+ Shapley_NIE_error_change Shapley_NIE_share_of_total Shapley_PPNR_error_change
+                 -0.06443                   -0.17101                  -0.52807
+                  0.05241                    0.13911                   0.42937
+                 -0.05814                   -0.15430                  -0.47639
+                  0.01774                    0.04708                   0.14582
+                  0.49537                    1.31475                   4.06096
+                 -0.06617                   -0.17562                   0.06617
+ Shapley_PPNR_share_of_total OneAtATime_NIR_error_change
+                    -0.14280                     -0.5925
+                     0.11611                      0.4818
+                    -0.12883                     -0.5345
+                     0.03943                      0.1636
+                     1.09819                      4.5563
+                     0.01789                      0.0000
+ OneAtATime_NIE_error_change LeaveOneOut_NIR_error_change
+                    -0.06443                      -0.5925
+                     0.05241                       0.4818
+                    -0.05814                      -0.5345
+                     0.01774                       0.1636
+                     0.49537                       4.5563
+                    -0.06617                       0.0000
+ Quarter Origin_NIR Frozen_NIR Total_change GDPreal_NIR
+ 2024 Q3      11.75      11.61      -0.1399       11.59
+ 2024 Q4      11.75      11.53      -0.2144       11.50
+ 2025 Q1      11.75      11.59      -0.1580       11.54
+ 2025 Q2      11.75      11.58      -0.1696       11.52
+ 2025 Q3      11.75      11.59      -0.1614       11.51
+ 2025 Q4      11.75      11.59      -0.1622       11.50
+ 2026 Q1      11.75      11.59      -0.1578       11.51
+ 2026 Q2      11.75      11.59      -0.1579       11.49
+ 2026 Q3      11.75      11.59      -0.1568       11.50
+CRE robustness (partial, 2026 = 0): cum NIE change vs frozen = 0.1538 bn; cum NIR change = 0.0000 bn

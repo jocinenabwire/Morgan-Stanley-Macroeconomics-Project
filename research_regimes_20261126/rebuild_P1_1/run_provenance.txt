@@ -1,0 +1,11 @@
+model_version: P1.1-RR-v1.0
+python: 3.9.6  pandas: 2.3.3  numpy: 2.0.2
+git_HEAD_at_run: 002a3a3ee7b87f449438338165e837e1209f89e2
+train_sha256: 13f8cee39aa20fd9c9aa47f4e12f1831e21800aca3be93cc547a1e6ffaae6751
+cells_sha256: b1e29c585041c3d5332b86e1277c88f3e7a496def969b23bbef909efa8e04150
+derived_first63_sha256: 65cf4c4a6c4acbaef305a5121a9e0bbfe3420b83d48183d14b04abab1ef502bc
+derived_max_abs_diff_vs_training_bn: 0.000e+00
+identity_max_abs_err_bn: 2.220e-15
+rows_ranking: 188  D1: 180  D2: 23  D2_F_matched: 15
+rows_forecast_only_frozen: 9
+bootstrap: B=10000 seed=20261127 blocks=target_quarter

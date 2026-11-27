@@ -1,0 +1,94 @@
+assets trend growth (training window, per quarter): 1.1885% (log units x100)
+                                              Equation            Term Estimate
+                        NASDAQ quarter-end, NIR/assets       Intercept 0.771671
+                        NASDAQ quarter-end, NIR/assets  Own lag y(t-1) 0.186462
+                        NASDAQ quarter-end, NIR/assets dlog equity (t) 0.004495
+ Fed Dow Jones TSM (frozen model's series), NIR/assets       Intercept 0.779894
+ Fed Dow Jones TSM (frozen model's series), NIR/assets  Own lag y(t-1) 0.181570
+ Fed Dow Jones TSM (frozen model's series), NIR/assets dlog equity (t) 0.005163
+                       NASDAQ quarter-end, C888/assets       Intercept 0.084842
+                       NASDAQ quarter-end, C888/assets  Own lag y(t-1) 0.814025
+                       NASDAQ quarter-end, C888/assets dlog equity (t) 0.001344
+        SE t_value     R2  N Residual_sd_pp Training_mean_ratio_pct
+ 0.1479746   5.215 0.3295 32        0.07049                  0.9704
+ 0.1515246   1.231 0.3295 32        0.07049                  0.9704
+ 0.0012127   3.706 0.3295 32        0.07049                  0.9704
+ 0.1483645   5.257 0.3230 32        0.07084                  0.9704
+ 0.1521081   1.194 0.3230 32        0.07084                  0.9704
+ 0.0014144   3.650 0.3230 32        0.07084                  0.9704
+ 0.0472817   1.794 0.6961 32        0.03001                  0.4666
+ 0.1006208   8.090 0.6961 32        0.03001                  0.4666
+ 0.0005216   2.576 0.6961 32        0.03001                  0.4666
+    Equity_or_ratio                                           Ratio
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+  Fed Dow Jones TSM                                      NIR/assets
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end C888/assets (C888 actual, no frozen comparator)
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+ NASDAQ quarter-end                                      NIR/assets
+                                                                  Scenario
+ benchmark: flat equity, training mean ratio x realized assets (hindsight)
+                                                        flat | random_walk
+                                                           flat | realized
+                                                              flat | trend
+                        Frozen model: GDP, credit and labor vintages (NIR)
+                                                    realized | random_walk
+                                                       realized | realized
+                                                          realized | trend
+ benchmark: flat equity, training mean ratio x realized assets (hindsight)
+                                                        flat | random_walk
+                                                           flat | realized
+                                                              flat | trend
+                                                    realized | random_walk
+                                                       realized | realized
+                                                          realized | trend
+ benchmark: flat equity, training mean ratio x realized assets (hindsight)
+                                                        flat | random_walk
+                                                           flat | realized
+                                                              flat | trend
+                        Frozen model: GDP, credit and labor vintages (NIR)
+                                                    realized | random_walk
+                                                       realized | realized
+                                                          realized | trend
+ Cum_forecast_bn Cum_actual_bn Cum_error_bn
+         124.802       133.715      -8.9133
+         104.025       133.715     -29.6895
+         122.598       133.715     -11.1175
+         110.445       133.715     -23.2703
+         104.254       133.715     -29.4610
+         106.535       133.715     -27.1802
+         125.625       133.715      -8.0900
+         113.125       133.715     -20.5903
+          60.011        66.457      -6.4464
+          52.160        66.457     -14.2968
+          61.325        66.457      -5.1323
+          55.341        66.457     -11.1159
+          54.091        66.457     -12.3660
+          63.735        66.457      -2.7216
+          57.427        66.457      -9.0302
+         124.802       133.715      -8.9133
+         103.561       133.715     -30.1536
+         122.049       133.715     -11.6664
+         109.951       133.715     -23.7637
+         104.254       133.715     -29.4610
+         106.270       133.715     -27.4448
+         125.353       133.715      -8.3621
+         112.859       133.715     -20.8564
+Assets 2024Q2 (bn): 1212.447 

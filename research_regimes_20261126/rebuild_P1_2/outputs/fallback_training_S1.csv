@@ -1,0 +1,13 @@
+reason_at_h1_row,count
+A_missing,24
+RL_same_missing,20
+b_fallback_lt12_pairs,19
+control_missing,15
+flow_window_lt12,16
+none,9
+post_etrade_origin_level,1
+rate_missing_or_stale,4
+seasonal_missing,23
+target_in_transition,2
+target_missing,19
+yield_window_lt8,24

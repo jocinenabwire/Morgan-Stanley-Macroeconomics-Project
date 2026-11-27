@@ -1,0 +1,4 @@
+Independent R 4.5.1 check on System A, training VAR(1)
+FEVD at 1/4/8 max absolute discrepancy: 4.94e-11 percentage points
+IRF at 0–8 max absolute discrepancy: 4.81e-12 bp
+Two HD episode convolutions max absolute discrepancy: 3.49e-10 bp

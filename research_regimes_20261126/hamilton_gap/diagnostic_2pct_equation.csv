@@ -1,0 +1,6 @@
+"comparison","mean_a","mean_b","diff","improved","worse"
+"two_pct_gap_only vs S0",1.175305,1.374484,-0.199179,12,8
+"F_average vs S0",1.1785,1.374484,-0.195984,17,3
+"F_average vs two_pct_only",1.1785,1.175305,0.003194,11,9
+"hamilton_only_S1 vs S0",1.248844,1.374484,-0.12564,14,6
+"hamilton_only_S1 vs F",1.248844,1.1785,0.070344,6,14

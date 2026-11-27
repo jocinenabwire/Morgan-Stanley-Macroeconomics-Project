@@ -1,0 +1,13 @@
+Model actually run: Python 3.9.6, pandas 2.3.3, statsmodels 0.14.6, SciPy 1.13.1, NumPy 2.0.2, matplotlib 3.9.4.
+Training observations: 62; full sample check: 71.
+HAC Bartlett/Newey-West covariance, maxlags=4, small-sample correction; joint test of Q2-Q4 contrasts.
+Kruskal-Wallis applied to linear-detrended residuals by calendar quarter.
+STL additive, period=4, robust=True; mean seasonal component by quarter reported.
+HEGY/Canova-Hansen not run: R package uroot absent; no X-13 executable found.
+Training source reconciliation maximum absolute error (USD bn):
+  Total interest income: 0
+  Total interest expense: 0
+  Total noninterest income: 0
+  Total noninterest expense: 0
+  Net interest income: 0
+  PPNR: 0

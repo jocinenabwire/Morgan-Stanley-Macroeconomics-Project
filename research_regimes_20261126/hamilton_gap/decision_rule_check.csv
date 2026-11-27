@@ -1,0 +1,7 @@
+"rule","value","pass"
+"best_by_rule_X","S1",NA
+"R1_all_origin_NIR_MAE_below_S0","-0.1256",TRUE
+"R2_origins_improved_ge_13","14",TRUE
+"R3_PPNR_MAE_below_F","0.0311",FALSE
+"R4_regime_groups_better_ge_2_and_worse_le_1","better=6; worse=0; eligible=6",TRUE
+"R5_both_lead_blocks_below_S0","1-4 diff=-0.1506; 5-9 diff=-0.1057",TRUE

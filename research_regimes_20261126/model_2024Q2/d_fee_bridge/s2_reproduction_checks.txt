@@ -1,0 +1,15 @@
+S2 origin_model.R and alfred_control_inputs.R sourced from frozen paths (unedited)
+S2 precompute_D copy: lines differing from frozen precompute = 1,85 (return block only: lines 83-85, plus renamed header line 1)
+R1 precompute_D Forecast identical to precompute at origins 34, 53 and 62 (2024 Q2): TRUE
+R1c max |NIR from income=NIR call - precompute NIR| at origins 34, 53, 62: 0 0 0 bn
+S2 F cells built: 180 (20 origins x 9 leads)
+R2 saved As-of credit and labor cells matched: 180 of 180 (must be 180)
+R2 max |NIR_F - saved NIR| over 180 cells = 4.97e-14 bn
+R2 max |PPNR_F - saved PPNR| over 180 cells = 5.33e-15 bn
+R2 max |actual PPNR - saved PPNR_actual| = 0 bn; max |actual NIR - saved NIR_actual| = 0 bn
+R3 2024 Q2 nine-quarter components vs freeze: max |diff| II=4.8e-14 IE=4.97e-14 NIR=3.91e-14 NIE=4.8e-14 bn
+R3 cumulative 9Q PPNR reproduced = 30.2324526978 bn (freeze-file total 30.2324526978073)
+R4 training outcome identity: max |diff| = 2.22e-15 bn
+F pooled reproduced: PPNR MAE = 0.690385708155218 bn (ref 0.690385708155218); PPNR MAPE = 19.1557144742054 % (ref 19.1557144742054)
+S2 saved s2_F_cells_180.csv and s2_F_forecast_2024Q2.csv (2024 Q2 origin path, forecast only)
+S2 REPRODUCTION GATE PASSED: R1, R1c, R2 (180 cells), R3 (9 components), R4, F pooled reference

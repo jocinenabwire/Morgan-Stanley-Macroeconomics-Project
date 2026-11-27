@@ -1,0 +1,181 @@
+"Origin","Metric","Quarter","Value","Date_used","Date_type","Filing_accession","Admissible"
+"2017 Q2","IS investment banking revenue (USD mn)","2016 Q3",1104,"2016-11-02","own 10-Q","0001193125-16-757027",TRUE
+"2017 Q2","IS investment banking revenue (USD mn)","2016 Q4",1274,"2017-02-27","derived Q4: latest of four supporting filings","0001193125-17-059212",TRUE
+"2017 Q2","IS investment banking revenue (USD mn)","2017 Q1",1417,"2017-05-04","own 10-Q","0001193125-17-158668",TRUE
+"2017 Q2","IS investment banking revenue (USD mn)","2017 Q2",1413,"2017-08-03","own 10-Q","0001193125-17-247402",TRUE
+"2017 Q2","WM fee-based client assets (USD bn)","2016 Q2",813,"2016-08-03","own filing","0001193125-16-670066",TRUE
+"2017 Q2","WM fee-based client assets (USD bn)","2016 Q3",855,"2016-11-02","own filing","0001193125-16-757027",TRUE
+"2017 Q2","WM fee-based client assets (USD bn)","2016 Q4",877,"2017-02-27","own filing","0001193125-17-059212",TRUE
+"2017 Q2","WM fee-based client assets (USD bn)","2017 Q1",927,"2017-05-04","own filing","0001193125-17-158668",TRUE
+"2017 Q2","WM fee-based client assets (USD bn)","2017 Q2",962,"2017-08-03","own filing","0001193125-17-247402",TRUE
+"2017 Q3","IS investment banking revenue (USD mn)","2016 Q4",1274,"2017-02-27","derived Q4: latest of four supporting filings","0001193125-17-059212",TRUE
+"2017 Q3","IS investment banking revenue (USD mn)","2017 Q1",1417,"2017-05-04","own 10-Q","0001193125-17-158668",TRUE
+"2017 Q3","IS investment banking revenue (USD mn)","2017 Q2",1413,"2017-08-03","own 10-Q","0001193125-17-247402",TRUE
+"2017 Q3","IS investment banking revenue (USD mn)","2017 Q3",1270,"2017-11-03","own 10-Q","0001193125-17-331902",TRUE
+"2017 Q3","WM fee-based client assets (USD bn)","2016 Q3",855,"2016-11-02","own filing","0001193125-16-757027",TRUE
+"2017 Q3","WM fee-based client assets (USD bn)","2016 Q4",877,"2017-02-27","own filing","0001193125-17-059212",TRUE
+"2017 Q3","WM fee-based client assets (USD bn)","2017 Q1",927,"2017-05-04","own filing","0001193125-17-158668",TRUE
+"2017 Q3","WM fee-based client assets (USD bn)","2017 Q2",962,"2017-08-03","own filing","0001193125-17-247402",TRUE
+"2017 Q3","WM fee-based client assets (USD bn)","2017 Q3",1003,"2017-11-03","own filing","0001193125-17-331902",TRUE
+"2017 Q4","IS investment banking revenue (USD mn)","2017 Q1",1417,"2017-05-04","own 10-Q","0001193125-17-158668",TRUE
+"2017 Q4","IS investment banking revenue (USD mn)","2017 Q2",1413,"2017-08-03","own 10-Q","0001193125-17-247402",TRUE
+"2017 Q4","IS investment banking revenue (USD mn)","2017 Q3",1270,"2017-11-03","own 10-Q","0001193125-17-331902",TRUE
+"2017 Q4","IS investment banking revenue (USD mn)","2017 Q4",1437,"2018-02-27","derived Q4: latest of four supporting filings","0001193125-18-060831",TRUE
+"2017 Q4","WM fee-based client assets (USD bn)","2016 Q4",877,"2017-02-27","own filing","0001193125-17-059212",TRUE
+"2017 Q4","WM fee-based client assets (USD bn)","2017 Q1",927,"2017-05-04","own filing","0001193125-17-158668",TRUE
+"2017 Q4","WM fee-based client assets (USD bn)","2017 Q2",962,"2017-08-03","own filing","0001193125-17-247402",TRUE
+"2017 Q4","WM fee-based client assets (USD bn)","2017 Q3",1003,"2017-11-03","own filing","0001193125-17-331902",TRUE
+"2017 Q4","WM fee-based client assets (USD bn)","2017 Q4",1045,"2018-02-27","own filing","0001193125-18-060831",TRUE
+"2018 Q1","IS investment banking revenue (USD mn)","2017 Q2",1413,"2017-08-03","own 10-Q","0001193125-17-247402",TRUE
+"2018 Q1","IS investment banking revenue (USD mn)","2017 Q3",1270,"2017-11-03","own 10-Q","0001193125-17-331902",TRUE
+"2018 Q1","IS investment banking revenue (USD mn)","2017 Q4",1437,"2018-02-27","derived Q4: latest of four supporting filings","0001193125-18-060831",TRUE
+"2018 Q1","IS investment banking revenue (USD mn)","2018 Q1",1513,"2018-05-04","own 10-Q","0001193125-18-152899",TRUE
+"2018 Q1","WM fee-based client assets (USD bn)","2017 Q1",927,"2017-05-04","own filing","0001193125-17-158668",TRUE
+"2018 Q1","WM fee-based client assets (USD bn)","2017 Q2",962,"2017-08-03","own filing","0001193125-17-247402",TRUE
+"2018 Q1","WM fee-based client assets (USD bn)","2017 Q3",1003,"2017-11-03","own filing","0001193125-17-331902",TRUE
+"2018 Q1","WM fee-based client assets (USD bn)","2017 Q4",1045,"2018-02-27","own filing","0001193125-18-060831",TRUE
+"2018 Q1","WM fee-based client assets (USD bn)","2018 Q1",1058,"2018-05-04","own filing","0001193125-18-152899",TRUE
+"2018 Q2","IS investment banking revenue (USD mn)","2017 Q3",1270,"2017-11-03","own 10-Q","0001193125-17-331902",TRUE
+"2018 Q2","IS investment banking revenue (USD mn)","2017 Q4",1437,"2018-02-27","derived Q4: latest of four supporting filings","0001193125-18-060831",TRUE
+"2018 Q2","IS investment banking revenue (USD mn)","2018 Q1",1513,"2018-05-04","own 10-Q","0001193125-18-152899",TRUE
+"2018 Q2","IS investment banking revenue (USD mn)","2018 Q2",1699,"2018-08-03","own 10-Q","0001193125-18-238269",TRUE
+"2018 Q2","WM fee-based client assets (USD bn)","2017 Q2",962,"2017-08-03","own filing","0001193125-17-247402",TRUE
+"2018 Q2","WM fee-based client assets (USD bn)","2017 Q3",1003,"2017-11-03","own filing","0001193125-17-331902",TRUE
+"2018 Q2","WM fee-based client assets (USD bn)","2017 Q4",1045,"2018-02-27","own filing","0001193125-18-060831",TRUE
+"2018 Q2","WM fee-based client assets (USD bn)","2018 Q1",1058,"2018-05-04","own filing","0001193125-18-152899",TRUE
+"2018 Q2","WM fee-based client assets (USD bn)","2018 Q2",1084,"2018-08-03","own filing","0001193125-18-238269",TRUE
+"2018 Q3","IS investment banking revenue (USD mn)","2017 Q4",1437,"2018-02-27","derived Q4: latest of four supporting filings","0001193125-18-060831",TRUE
+"2018 Q3","IS investment banking revenue (USD mn)","2018 Q1",1513,"2018-05-04","own 10-Q","0001193125-18-152899",TRUE
+"2018 Q3","IS investment banking revenue (USD mn)","2018 Q2",1699,"2018-08-03","own 10-Q","0001193125-18-238269",TRUE
+"2018 Q3","IS investment banking revenue (USD mn)","2018 Q3",1459,"2018-11-05","own 10-Q","0001193125-18-318377",TRUE
+"2018 Q3","WM fee-based client assets (USD bn)","2017 Q3",1003,"2017-11-03","own filing","0001193125-17-331902",TRUE
+"2018 Q3","WM fee-based client assets (USD bn)","2017 Q4",1045,"2018-02-27","own filing","0001193125-18-060831",TRUE
+"2018 Q3","WM fee-based client assets (USD bn)","2018 Q1",1058,"2018-05-04","own filing","0001193125-18-152899",TRUE
+"2018 Q3","WM fee-based client assets (USD bn)","2018 Q2",1084,"2018-08-03","own filing","0001193125-18-238269",TRUE
+"2018 Q3","WM fee-based client assets (USD bn)","2018 Q3",1120,"2018-11-05","own filing","0001193125-18-318377",TRUE
+"2018 Q4","IS investment banking revenue (USD mn)","2018 Q1",1513,"2018-05-04","own 10-Q","0001193125-18-152899",TRUE
+"2018 Q4","IS investment banking revenue (USD mn)","2018 Q2",1699,"2018-08-03","own 10-Q","0001193125-18-238269",TRUE
+"2018 Q4","IS investment banking revenue (USD mn)","2018 Q3",1459,"2018-11-05","own 10-Q","0001193125-18-318377",TRUE
+"2018 Q4","IS investment banking revenue (USD mn)","2018 Q4",1417,"2019-02-26","derived Q4: latest of four supporting filings","0001193125-19-051943",TRUE
+"2018 Q4","WM fee-based client assets (USD bn)","2017 Q4",1045,"2018-02-27","own filing","0001193125-18-060831",TRUE
+"2018 Q4","WM fee-based client assets (USD bn)","2018 Q1",1058,"2018-05-04","own filing","0001193125-18-152899",TRUE
+"2018 Q4","WM fee-based client assets (USD bn)","2018 Q2",1084,"2018-08-03","own filing","0001193125-18-238269",TRUE
+"2018 Q4","WM fee-based client assets (USD bn)","2018 Q3",1120,"2018-11-05","own filing","0001193125-18-318377",TRUE
+"2018 Q4","WM fee-based client assets (USD bn)","2018 Q4",1046,"2019-02-26","own filing","0001193125-19-051943",TRUE
+"2019 Q1","IS investment banking revenue (USD mn)","2018 Q2",1699,"2018-08-03","own 10-Q","0001193125-18-238269",TRUE
+"2019 Q1","IS investment banking revenue (USD mn)","2018 Q3",1459,"2018-11-05","own 10-Q","0001193125-18-318377",TRUE
+"2019 Q1","IS investment banking revenue (USD mn)","2018 Q4",1417,"2019-02-26","derived Q4: latest of four supporting filings","0001193125-19-051943",TRUE
+"2019 Q1","IS investment banking revenue (USD mn)","2019 Q1",1151,"2019-05-03","own 10-Q","0001193125-19-136929",TRUE
+"2019 Q1","WM fee-based client assets (USD bn)","2018 Q1",1058,"2018-05-04","own filing","0001193125-18-152899",TRUE
+"2019 Q1","WM fee-based client assets (USD bn)","2018 Q2",1084,"2018-08-03","own filing","0001193125-18-238269",TRUE
+"2019 Q1","WM fee-based client assets (USD bn)","2018 Q3",1120,"2018-11-05","own filing","0001193125-18-318377",TRUE
+"2019 Q1","WM fee-based client assets (USD bn)","2018 Q4",1046,"2019-02-26","own filing","0001193125-19-051943",TRUE
+"2019 Q1","WM fee-based client assets (USD bn)","2019 Q1",1116,"2019-05-03","own filing","0001193125-19-136929",TRUE
+"2019 Q2","IS investment banking revenue (USD mn)","2018 Q3",1459,"2018-11-05","own 10-Q","0001193125-18-318377",TRUE
+"2019 Q2","IS investment banking revenue (USD mn)","2018 Q4",1417,"2019-02-26","derived Q4: latest of four supporting filings","0001193125-19-051943",TRUE
+"2019 Q2","IS investment banking revenue (USD mn)","2019 Q1",1151,"2019-05-03","own 10-Q","0001193125-19-136929",TRUE
+"2019 Q2","IS investment banking revenue (USD mn)","2019 Q2",1472,"2019-08-05","own 10-Q","0001628280-19-009973",TRUE
+"2019 Q2","WM fee-based client assets (USD bn)","2018 Q2",1084,"2018-08-03","own filing","0001193125-18-238269",TRUE
+"2019 Q2","WM fee-based client assets (USD bn)","2018 Q3",1120,"2018-11-05","own filing","0001193125-18-318377",TRUE
+"2019 Q2","WM fee-based client assets (USD bn)","2018 Q4",1046,"2019-02-26","own filing","0001193125-19-051943",TRUE
+"2019 Q2","WM fee-based client assets (USD bn)","2019 Q1",1116,"2019-05-03","own filing","0001193125-19-136929",TRUE
+"2019 Q2","WM fee-based client assets (USD bn)","2019 Q2",1159,"2019-08-05","own filing","0001628280-19-009973",TRUE
+"2019 Q3","IS investment banking revenue (USD mn)","2018 Q4",1417,"2019-02-26","derived Q4: latest of four supporting filings","0001193125-19-051943",TRUE
+"2019 Q3","IS investment banking revenue (USD mn)","2019 Q1",1151,"2019-05-03","own 10-Q","0001193125-19-136929",TRUE
+"2019 Q3","IS investment banking revenue (USD mn)","2019 Q2",1472,"2019-08-05","own 10-Q","0001628280-19-009973",TRUE
+"2019 Q3","IS investment banking revenue (USD mn)","2019 Q3",1535,"2019-11-05","own 10-Q","0001628280-19-013331",TRUE
+"2019 Q3","WM fee-based client assets (USD bn)","2018 Q3",1120,"2018-11-05","own filing","0001193125-18-318377",TRUE
+"2019 Q3","WM fee-based client assets (USD bn)","2018 Q4",1046,"2019-02-26","own filing","0001193125-19-051943",TRUE
+"2019 Q3","WM fee-based client assets (USD bn)","2019 Q1",1116,"2019-05-03","own filing","0001193125-19-136929",TRUE
+"2019 Q3","WM fee-based client assets (USD bn)","2019 Q2",1159,"2019-08-05","own filing","0001628280-19-009973",TRUE
+"2019 Q3","WM fee-based client assets (USD bn)","2019 Q3",1186,"2019-11-05","own filing","0001628280-19-013331",TRUE
+"2019 Q4","IS investment banking revenue (USD mn)","2019 Q1",1151,"2019-05-03","own 10-Q","0001193125-19-136929",TRUE
+"2019 Q4","IS investment banking revenue (USD mn)","2019 Q2",1472,"2019-08-05","own 10-Q","0001628280-19-009973",TRUE
+"2019 Q4","IS investment banking revenue (USD mn)","2019 Q3",1535,"2019-11-05","own 10-Q","0001628280-19-013331",TRUE
+"2019 Q4","IS investment banking revenue (USD mn)","2019 Q4",1576,"2020-02-27","derived Q4: latest of four supporting filings","0000895421-20-000265",TRUE
+"2019 Q4","WM fee-based client assets (USD bn)","2018 Q4",1046,"2019-02-26","own filing","0001193125-19-051943",TRUE
+"2019 Q4","WM fee-based client assets (USD bn)","2019 Q1",1116,"2019-05-03","own filing","0001193125-19-136929",TRUE
+"2019 Q4","WM fee-based client assets (USD bn)","2019 Q2",1159,"2019-08-05","own filing","0001628280-19-009973",TRUE
+"2019 Q4","WM fee-based client assets (USD bn)","2019 Q3",1186,"2019-11-05","own filing","0001628280-19-013331",TRUE
+"2019 Q4","WM fee-based client assets (USD bn)","2019 Q4",1267,"2020-02-27","own filing","0000895421-20-000265",TRUE
+"2020 Q1","IS investment banking revenue (USD mn)","2019 Q2",1472,"2019-08-05","own 10-Q","0001628280-19-009973",TRUE
+"2020 Q1","IS investment banking revenue (USD mn)","2019 Q3",1535,"2019-11-05","own 10-Q","0001628280-19-013331",TRUE
+"2020 Q1","IS investment banking revenue (USD mn)","2019 Q4",1576,"2020-02-27","derived Q4: latest of four supporting filings","0000895421-20-000265",TRUE
+"2020 Q1","IS investment banking revenue (USD mn)","2020 Q1",1144,"2020-05-05","own 10-Q","0000895421-20-000323",TRUE
+"2020 Q1","WM fee-based client assets (USD bn)","2019 Q1",1116,"2019-05-03","own filing","0001193125-19-136929",TRUE
+"2020 Q1","WM fee-based client assets (USD bn)","2019 Q2",1159,"2019-08-05","own filing","0001628280-19-009973",TRUE
+"2020 Q1","WM fee-based client assets (USD bn)","2019 Q3",1186,"2019-11-05","own filing","0001628280-19-013331",TRUE
+"2020 Q1","WM fee-based client assets (USD bn)","2019 Q4",1267,"2020-02-27","own filing","0000895421-20-000265",TRUE
+"2020 Q1","WM fee-based client assets (USD bn)","2020 Q1",1134,"2020-05-05","own filing","0000895421-20-000323",TRUE
+"2020 Q2","IS investment banking revenue (USD mn)","2019 Q3",1535,"2019-11-05","own 10-Q","0001628280-19-013331",TRUE
+"2020 Q2","IS investment banking revenue (USD mn)","2019 Q4",1576,"2020-02-27","derived Q4: latest of four supporting filings","0000895421-20-000265",TRUE
+"2020 Q2","IS investment banking revenue (USD mn)","2020 Q1",1144,"2020-05-05","own 10-Q","0000895421-20-000323",TRUE
+"2020 Q2","IS investment banking revenue (USD mn)","2020 Q2",2051,"2020-08-04","own 10-Q","0000895421-20-000429",TRUE
+"2020 Q2","WM fee-based client assets (USD bn)","2019 Q2",1159,"2019-08-05","own filing","0001628280-19-009973",TRUE
+"2020 Q2","WM fee-based client assets (USD bn)","2019 Q3",1186,"2019-11-05","own filing","0001628280-19-013331",TRUE
+"2020 Q2","WM fee-based client assets (USD bn)","2019 Q4",1267,"2020-02-27","own filing","0000895421-20-000265",TRUE
+"2020 Q2","WM fee-based client assets (USD bn)","2020 Q1",1134,"2020-05-05","own filing","0000895421-20-000323",TRUE
+"2020 Q2","WM fee-based client assets (USD bn)","2020 Q2",1236,"2020-08-04","own filing","0000895421-20-000429",TRUE
+"2020 Q3","IS investment banking revenue (USD mn)","2019 Q4",1576,"2020-02-27","derived Q4: latest of four supporting filings","0000895421-20-000265",TRUE
+"2020 Q3","IS investment banking revenue (USD mn)","2020 Q1",1144,"2020-05-05","own 10-Q","0000895421-20-000323",TRUE
+"2020 Q3","IS investment banking revenue (USD mn)","2020 Q2",2051,"2020-08-04","own 10-Q","0000895421-20-000429",TRUE
+"2020 Q3","IS investment banking revenue (USD mn)","2020 Q3",1707,"2020-11-03","own 10-Q","0000895421-20-000527",TRUE
+"2020 Q3","WM fee-based client assets (USD bn)","2019 Q3",1186,"2019-11-05","own filing","0001628280-19-013331",TRUE
+"2020 Q3","WM fee-based client assets (USD bn)","2019 Q4",1267,"2020-02-27","own filing","0000895421-20-000265",TRUE
+"2020 Q3","WM fee-based client assets (USD bn)","2020 Q1",1134,"2020-05-05","own filing","0000895421-20-000323",TRUE
+"2020 Q3","WM fee-based client assets (USD bn)","2020 Q2",1236,"2020-08-04","own filing","0000895421-20-000429",TRUE
+"2020 Q3","WM fee-based client assets (USD bn)","2020 Q3",1333,"2020-11-03","own filing","0000895421-20-000527",TRUE
+"2020 Q4","IS investment banking revenue (USD mn)","2020 Q1",1144,"2020-05-05","own 10-Q","0000895421-20-000323",TRUE
+"2020 Q4","IS investment banking revenue (USD mn)","2020 Q2",2051,"2020-08-04","own 10-Q","0000895421-20-000429",TRUE
+"2020 Q4","IS investment banking revenue (USD mn)","2020 Q3",1707,"2020-11-03","own 10-Q","0000895421-20-000527",TRUE
+"2020 Q4","IS investment banking revenue (USD mn)","2020 Q4",2302,"2021-02-26","derived Q4: latest of four supporting filings","0000895421-21-000286",TRUE
+"2020 Q4","WM fee-based client assets (USD bn)","2019 Q4",1267,"2020-02-27","own filing","0000895421-20-000265",TRUE
+"2020 Q4","WM fee-based client assets (USD bn)","2020 Q1",1134,"2020-05-05","own filing","0000895421-20-000323",TRUE
+"2020 Q4","WM fee-based client assets (USD bn)","2020 Q2",1236,"2020-08-04","own filing","0000895421-20-000429",TRUE
+"2020 Q4","WM fee-based client assets (USD bn)","2020 Q3",1333,"2020-11-03","own filing","0000895421-20-000527",TRUE
+"2020 Q4","WM fee-based client assets (USD bn)","2020 Q4",1472,"2021-02-26","own filing","0000895421-21-000286",TRUE
+"2021 Q1","IS investment banking revenue (USD mn)","2020 Q2",2051,"2020-08-04","own 10-Q","0000895421-20-000429",TRUE
+"2021 Q1","IS investment banking revenue (USD mn)","2020 Q3",1707,"2020-11-03","own 10-Q","0000895421-20-000527",TRUE
+"2021 Q1","IS investment banking revenue (USD mn)","2020 Q4",2302,"2021-02-26","derived Q4: latest of four supporting filings","0000895421-21-000286",TRUE
+"2021 Q1","IS investment banking revenue (USD mn)","2021 Q1",2613,"2021-05-03","own 10-Q","0000895421-21-000334",TRUE
+"2021 Q1","WM fee-based client assets (USD bn)","2020 Q1",1134,"2020-05-05","own filing","0000895421-20-000323",TRUE
+"2021 Q1","WM fee-based client assets (USD bn)","2020 Q2",1236,"2020-08-04","own filing","0000895421-20-000429",TRUE
+"2021 Q1","WM fee-based client assets (USD bn)","2020 Q3",1333,"2020-11-03","own filing","0000895421-20-000527",TRUE
+"2021 Q1","WM fee-based client assets (USD bn)","2020 Q4",1472,"2021-02-26","own filing","0000895421-21-000286",TRUE
+"2021 Q1","WM fee-based client assets (USD bn)","2021 Q1",1574,"2021-05-03","own filing","0000895421-21-000334",TRUE
+"2021 Q2","IS investment banking revenue (USD mn)","2020 Q3",1707,"2020-11-03","own 10-Q","0000895421-20-000527",TRUE
+"2021 Q2","IS investment banking revenue (USD mn)","2020 Q4",2302,"2021-02-26","derived Q4: latest of four supporting filings","0000895421-21-000286",TRUE
+"2021 Q2","IS investment banking revenue (USD mn)","2021 Q1",2613,"2021-05-03","own 10-Q","0000895421-21-000334",TRUE
+"2021 Q2","IS investment banking revenue (USD mn)","2021 Q2",2376,"2021-08-02","own 10-Q","0000895421-21-000425",TRUE
+"2021 Q2","WM fee-based client assets (USD bn)","2020 Q2",1236,"2020-08-04","own filing","0000895421-20-000429",TRUE
+"2021 Q2","WM fee-based client assets (USD bn)","2020 Q3",1333,"2020-11-03","own filing","0000895421-20-000527",TRUE
+"2021 Q2","WM fee-based client assets (USD bn)","2020 Q4",1472,"2021-02-26","own filing","0000895421-21-000286",TRUE
+"2021 Q2","WM fee-based client assets (USD bn)","2021 Q1",1574,"2021-05-03","own filing","0000895421-21-000334",TRUE
+"2021 Q2","WM fee-based client assets (USD bn)","2021 Q2",1680,"2021-08-02","own filing","0000895421-21-000425",TRUE
+"2021 Q3","IS investment banking revenue (USD mn)","2020 Q4",2302,"2021-02-26","derived Q4: latest of four supporting filings","0000895421-21-000286",TRUE
+"2021 Q3","IS investment banking revenue (USD mn)","2021 Q1",2613,"2021-05-03","own 10-Q","0000895421-21-000334",TRUE
+"2021 Q3","IS investment banking revenue (USD mn)","2021 Q2",2376,"2021-08-02","own 10-Q","0000895421-21-000425",TRUE
+"2021 Q3","IS investment banking revenue (USD mn)","2021 Q3",2849,"2021-11-03","own 10-Q","0000895421-21-000532",TRUE
+"2021 Q3","WM fee-based client assets (USD bn)","2020 Q3",1333,"2020-11-03","own filing","0000895421-20-000527",TRUE
+"2021 Q3","WM fee-based client assets (USD bn)","2020 Q4",1472,"2021-02-26","own filing","0000895421-21-000286",TRUE
+"2021 Q3","WM fee-based client assets (USD bn)","2021 Q1",1574,"2021-05-03","own filing","0000895421-21-000334",TRUE
+"2021 Q3","WM fee-based client assets (USD bn)","2021 Q2",1680,"2021-08-02","own filing","0000895421-21-000425",TRUE
+"2021 Q3","WM fee-based client assets (USD bn)","2021 Q3",1752,"2021-11-03","own filing","0000895421-21-000532",TRUE
+"2021 Q4","IS investment banking revenue (USD mn)","2021 Q1",2613,"2021-05-03","own 10-Q","0000895421-21-000334",TRUE
+"2021 Q4","IS investment banking revenue (USD mn)","2021 Q2",2376,"2021-08-02","own 10-Q","0000895421-21-000425",TRUE
+"2021 Q4","IS investment banking revenue (USD mn)","2021 Q3",2849,"2021-11-03","own 10-Q","0000895421-21-000532",TRUE
+"2021 Q4","IS investment banking revenue (USD mn)","2021 Q4",2434,"2022-02-24","derived Q4: latest of four supporting filings","0000895421-22-000400",TRUE
+"2021 Q4","WM fee-based client assets (USD bn)","2020 Q4",1472,"2021-02-26","own filing","0000895421-21-000286",TRUE
+"2021 Q4","WM fee-based client assets (USD bn)","2021 Q1",1574,"2021-05-03","own filing","0000895421-21-000334",TRUE
+"2021 Q4","WM fee-based client assets (USD bn)","2021 Q2",1680,"2021-08-02","own filing","0000895421-21-000425",TRUE
+"2021 Q4","WM fee-based client assets (USD bn)","2021 Q3",1752,"2021-11-03","own filing","0000895421-21-000532",TRUE
+"2021 Q4","WM fee-based client assets (USD bn)","2021 Q4",1839,"2022-02-24","own filing","0000895421-22-000400",TRUE
+"2022 Q1","IS investment banking revenue (USD mn)","2021 Q2",2376,"2021-08-02","own 10-Q","0000895421-21-000425",TRUE
+"2022 Q1","IS investment banking revenue (USD mn)","2021 Q3",2849,"2021-11-03","own 10-Q","0000895421-21-000532",TRUE
+"2022 Q1","IS investment banking revenue (USD mn)","2021 Q4",2434,"2022-02-24","derived Q4: latest of four supporting filings","0000895421-22-000400",TRUE
+"2022 Q1","IS investment banking revenue (USD mn)","2022 Q1",1634,"2022-05-04","own 10-Q","0000895421-22-000442",TRUE
+"2022 Q1","WM fee-based client assets (USD bn)","2021 Q1",1574,"2021-05-03","own filing","0000895421-21-000334",TRUE
+"2022 Q1","WM fee-based client assets (USD bn)","2021 Q2",1680,"2021-08-02","own filing","0000895421-21-000425",TRUE
+"2022 Q1","WM fee-based client assets (USD bn)","2021 Q3",1752,"2021-11-03","own filing","0000895421-21-000532",TRUE
+"2022 Q1","WM fee-based client assets (USD bn)","2021 Q4",1839,"2022-02-24","own filing","0000895421-22-000400",TRUE
+"2022 Q1","WM fee-based client assets (USD bn)","2022 Q1",1873,"2022-05-04","own filing","0000895421-22-000442",TRUE

@@ -1,0 +1,14 @@
+"rule","value","pass"
+"X_best_by_rule","G1",NA
+"D1_X_NIR_MAE_below_1.178_literal","1.547874",FALSE
+"D1_X_NIR_MAE_below_F_exact_1.1785","1.547874",FALSE
+"D2_origins_better_than_F_ge_11","2",FALSE
+"D3_X_PPNR_MAE_below_0.690_literal","0.993145",FALSE
+"D3_X_PPNR_MAE_below_F_exact_0.690386","0.993145",FALSE
+"D4_regime_groups_gain_ge_2","0",FALSE
+"F_NIR_MAE","1.1785",NA
+"F_PPNR_MAE","0.690386",NA
+"X_NIR_MAE_primary","1.547874",NA
+"X_PPNR_MAE_primary","0.993145",NA
+"X_vs_F_NIR_origins_improved","2",NA
+"D4_detail","rate=falling diff=0.464; rate=rising diff=0.226; rate=stable diff=0.466; equity=equity_up diff=0.393; cycle=gap_negative diff=0.232; cycle=gap_positive diff=0.461",NA

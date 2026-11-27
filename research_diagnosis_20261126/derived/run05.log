@@ -1,0 +1,23 @@
+A220                 lvl=  2.770 actual9q=  37.530 growth=  12.600 growth%=    50.5 share_of_frozen_err%=   42.8
+C888                 lvl=  6.176 actual9q=  66.457 growth=  10.873 growth%=    19.6 share_of_frozen_err%=   36.9
+C886                 lvl=  1.987 actual9q=  22.371 growth=   4.488 growth%=    25.1 share_of_frozen_err%=   15.2
+B492                 lvl=  0.000 actual9q=   0.000 growth=   0.000 growth%=     nan share_of_frozen_err%=    0.0
+4483                 lvl=  0.000 actual9q=   0.000 growth=   0.000 growth%=     nan share_of_frozen_err%=    0.0
+4070                 lvl=  0.000 actual9q=   0.000 growth=   0.000 growth%=     nan share_of_frozen_err%=    0.0
+C887                 lvl=  0.146 actual9q=   1.478 growth=   0.164 growth%=    12.5 share_of_frozen_err%=    0.6
+C386                 lvl=  0.000 actual9q=   0.000 growth=   0.000 growth%=     nan share_of_frozen_err%=    0.0
+C387                 lvl=  0.021 actual9q=   0.235 growth=   0.046 growth%=    24.3 share_of_frozen_err%=    0.2
+B491                 lvl=  0.000 actual9q=   0.000 growth=   0.000 growth%=     nan share_of_frozen_err%=    0.0
+B493                 lvl=  0.043 actual9q=   0.818 growth=   0.431 growth%=   111.4 share_of_frozen_err%=    1.5
+B497                 lvl=  0.655 actual9q=   4.948 growth=  -0.947 growth%=   -16.1 share_of_frozen_err%=   -3.2
+8560                 lvl= -0.048 actual9q=  -0.035 growth=   0.397 growth%=   -91.9 share_of_frozen_err%=    1.3
+8561                 lvl=  0.000 actual9q=   0.001 growth=   0.001 growth%=     nan share_of_frozen_err%=    0.0
+B496                 lvl= -0.002 actual9q=  -0.088 growth=  -0.070 growth%=   388.9 share_of_frozen_err%=   -0.2
+TOTAL_lines          lvl= 11.748 actual9q= 133.715 growth=  27.983 growth%=    26.5 share_of_frozen_err%=   95.0
+frozen_below_flat    lvl= 11.748 actual9q= 104.254 growth=  -1.478 growth%=     nan share_of_frozen_err%=    5.0
+frozen_NIR_error     lvl=    nan actual9q= 133.715 growth= -29.461 growth%=     nan share_of_frozen_err%=  100.0
+memo_C888_x0.80      lvl=  4.941 actual9q=  53.166 growth=   8.698 growth%=    19.6 share_of_frozen_err%=    nan
+frozen NIR 9q=104.2540, actual NIR 9q=133.7150, error=-29.4610; below-flat=-1.4780; line growth=27.9830
+Interest income (II)           fc= 117.805 act= 141.354 err= -23.549 (-16.66%)
+Interest expense (IE)          fc=  88.423 act= 110.574 err= -22.151 (-20.03%)
+Net interest income (II - IE)  fc=  29.382 act=  30.780 err=  -1.398 ( -4.54%)

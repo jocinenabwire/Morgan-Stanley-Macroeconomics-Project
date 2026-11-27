@@ -1,0 +1,2 @@
+n_distinct_targets,test,hac_lags,statistic,p_value,KW_H_on_target_means,KW_p_on_target_means,interpretation
+28,HAC F test of quarter effects with linear trend and mean lead,4,2.2843902660493973,0.10703540869557376,5.242083040112604,0.15490499237299427,descriptive sensitivity; target-quarter means average overlapping origins

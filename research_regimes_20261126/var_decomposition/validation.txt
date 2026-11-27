@@ -1,0 +1,15 @@
+Python 3.9.6, numpy 2.0.2, pandas 2.3.3
+Treasury/FRED overlapping, equal nonmissing daily values: 124
+Specification count: 48 (three endogenous layouts)
+FEVD total max absolute difference: 2.84e-14
+FEVD rotation invariance max absolute difference: 4.26e-14
+HD reconstruction max absolute difference: 9.95e-14
+HD rotation invariance max absolute difference: 1.08e-13
+HD zero shock path max absolute difference: 4.26e-14
+compensation additivity max absolute difference: 8.88e-16
+DGS3MO daily overlap max absolute difference: 0
+split vs line extract in USD bn max absolute difference: 0
+NNI plus NII = PPNR max absolute difference: 1.78e-15
+impact covariance max absolute difference: 4.26e-14
+HD displayed actual max absolute difference: 9.95e-14
+dollar scale bridge max absolute difference: 1.33e-15

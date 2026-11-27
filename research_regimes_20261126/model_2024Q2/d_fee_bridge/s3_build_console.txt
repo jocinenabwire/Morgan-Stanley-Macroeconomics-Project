@@ -1,0 +1,25 @@
+S3 NIR from BHCK4079 vs training 'Total noninterest income': max |diff| = 3.55e-15 bn
+S3 REST_q = NIR - C888: min 1.5210 bn over 62 quarters (must be > 0); all positive: TRUE
+S3 fee-bridge read through 2024-06-30: 42 records; training index t = fee row + 20
+S3 origin 2017 Q2 [primary]: C888_D=3.5271 C888_CF=3.3527 REST_hat(h1)=4.4127 bridge_chk=8e-15 pident=1.5e-15
+S3 origin 2017 Q3 [primary]: C888_D=3.6478 C888_CF=3.4657 REST_hat(h1)=4.2551 bridge_chk=3.6e-15 pident=2.4e-15
+S3 origin 2017 Q4 [primary]: C888_D=3.7650 C888_CF=3.5787 REST_hat(h1)=4.3809 bridge_chk=9.8e-15 pident=1.9e-15
+S3 origin 2018 Q1 [primary]: C888_D=3.8222 C888_CF=3.6912 REST_hat(h1)=5.0062 bridge_chk=7.1e-15 pident=7.5e-16
+S3 origin 2018 Q2 [primary]: C888_D=3.9300 C888_CF=3.8130 REST_hat(h1)=4.8870 bridge_chk=9.8e-15 pident=7.5e-16
+S3 origin 2018 Q3 [primary]: C888_D=4.0282 C888_CF=3.8990 REST_hat(h1)=4.4720 bridge_chk=9.8e-15 pident=1.7e-15
+S3 origin 2018 Q4 [primary]: C888_D=3.8748 C888_CF=3.9442 REST_hat(h1)=3.9246 bridge_chk=6.2e-15 pident=1e-15
+S3 origin 2019 Q1 [primary]: C888_D=3.9427 C888_CF=3.8712 REST_hat(h1)=4.6739 bridge_chk=8.9e-15 pident=1.2e-15
+S3 origin 2019 Q2 [primary]: C888_D=4.0336 C888_CF=3.9002 REST_hat(h1)=4.7369 bridge_chk=8.9e-15 pident=2.1e-15
+S3 origin 2019 Q3 [primary]: C888_D=4.1501 C888_CF=3.9932 REST_hat(h1)=4.6977 bridge_chk=7.1e-15 pident=8.6e-16
+S3 origin 2019 Q4 [primary]: C888_D=4.3832 C888_CF=4.1210 REST_hat(h1)=4.5189 bridge_chk=8e-15 pident=1.9e-15
+S3 origin 2020 Q1 [primary]: C888_D=4.1034 C888_CF=4.2218 REST_hat(h1)=4.3433 bridge_chk=7.1e-15 pident=7.9e-16
+S3 origin 2020 Q2 [primary]: C888_D=4.4580 C888_CF=4.3650 REST_hat(h1)=5.6449 bridge_chk=8.9e-15 pident=2.1e-15
+S3 origin 2020 Q3 [primary]: C888_D=4.7380 C888_CF=4.4832 REST_hat(h1)=5.0826 bridge_chk=8.9e-15 pident=1.8e-15
+S3 origin 2020 Q4 [fallback]: C888_D=4.7645 C888_CF=4.7645 REST_hat(h1)=4.9566 bridge_chk=1.6e-14 pident=0
+S3 origin 2021 Q1 [fallback]: C888_D=5.3495 C888_CF=5.3495 REST_hat(h1)=5.7456 bridge_chk=8.3e-14 pident=0
+S3 origin 2021 Q2 [fallback]: C888_D=5.8072 C888_CF=5.8072 REST_hat(h1)=5.2513 bridge_chk=7.8e-14 pident=0
+S3 origin 2021 Q3 [fallback]: C888_D=6.4207 C888_CF=6.4207 REST_hat(h1)=5.3627 bridge_chk=9.1e-14 pident=0
+S3 origin 2021 Q4 [fallback]: C888_D=6.7810 C888_CF=6.7810 REST_hat(h1)=5.0806 bridge_chk=6.4e-14 pident=0
+S3 origin 2022 Q1 [primary]: C888_D=6.9819 C888_CF=6.6725 REST_hat(h1)=5.8111 bridge_chk=7.3e-14 pident=2.6e-15
+S3 primary origins: 15; fallback origins: 5; fallback cells D==CF bitwise on PPNR: TRUE
+S3 max |C888 primary movement| as share of CF level: 6.36%; mean |movement|: 3.88%

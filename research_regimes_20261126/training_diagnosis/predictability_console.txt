@@ -1,0 +1,64 @@
+Spearman rank correlations across 20 origins (descriptive)
+  trailing asset growth vs realized annualized asset growth:       -0.57
+  trailing asset growth vs T1 scale closure (realized assets):    -0.27
+  trailing asset growth vs T1b closure (trailing-growth assets):    0.21
+  trailing equity return vs realized equity return (annualized):   -0.72
+  realized equity return vs T4 realized-equity closure:             0.17
+  trailing equity return vs T4b trailing-mean equity closure:      -0.11
+  trailing mean quarterly equity vs NIR equity beta (2pct):        0.24
+  realized equity return vs NIR equity beta (2pct):               -0.38
+  trailing rate change vs NIR error (miss sign):                    0.20
+  realized rate change vs NIR error:                                0.53
+  trailing asset growth vs NIR error (F - A):                       0.14
+  realized asset growth vs NIR error (F - A):                      -0.68
+
+Signs: equity beta (2pct spec) by origin, NIR equation
+  origin beta_eq trail_eq real_eq T4_closure
+ 2017 Q2  -0.044    0.162   0.089      -0.97
+ 2017 Q3  -0.046    0.164   0.109      -0.41
+ 2017 Q4  -0.045    0.189  -0.028      -0.43
+ 2018 Q1  -0.048    0.117   0.065       0.19
+ 2018 Q2  -0.051    0.127   0.089       0.27
+ 2018 Q3  -0.043    0.155   0.123      -0.08
+ 2018 Q4  -0.025   -0.070   0.238      -0.12
+ 2019 Q1  -0.010    0.066   0.211      -0.03
+ 2019 Q2  -0.009    0.068   0.190      -0.08
+ 2019 Q3   0.025    0.008   0.231       0.18
+ 2019 Q4   0.037    0.284   0.157       0.15
+ 2020 Q1   0.041   -0.110   0.184       0.28
+ 2020 Q2   0.053    0.044   0.061      16.50
+ 2020 Q3   0.072    0.127   0.053       0.34
+ 2020 Q4   0.074    0.187   0.021       0.12
+ 2021 Q1   0.069    0.601   0.029      -1.78
+ 2021 Q2   0.069    0.422  -0.021      -0.71
+ 2021 Q3   0.072    0.303   0.030       0.22
+ 2021 Q4   0.074    0.240   0.034      -2.58
+ 2022 Q1   0.074    0.102   0.075       0.37
+
+Medians of key sizes by origin-observable regime (origins at level)
+  RATE_O  falling         n= 6 | NIR err med -13.82 | T1 closure med  0.80 | T3 closure med -0.03 | T4 closure med  0.21 | GDP term med  0.45 | anchor med -5.95 | AR share med  0.75 | comp gap med -0.026
+  RATE_O  little change   n= 6 | NIR err med  -1.70 | T1 closure med  0.90 | T3 closure med -0.89 | T4 closure med  0.05 | GDP term med -3.61 | anchor med -3.20 | AR share med  0.92 | comp gap med -0.011
+  RATE_O  rising          n= 8 | NIR err med  -3.07 | T1 closure med  0.83 | T3 closure med -1.11 | T4 closure med -0.10 | GDP term med  0.52 | anchor med -1.74 | AR share med  0.82 | comp gap med -0.011
+  EQ_O    bear            n= 2 | NIR err med -20.02 | T1 closure med  0.61 | T3 closure med -0.20 | T4 closure med  0.08 | GDP term med  0.09 | anchor med  3.01 | AR share med  0.78 | comp gap med -0.019
+  EQ_O    bull            n=14 | NIR err med  -1.46 | T1 closure med  0.62 | T3 closure med -0.10 | T4 closure med  0.02 | GDP term med -0.20 | anchor med -3.19 | AR share med  0.83 | comp gap med -0.011
+  EQ_O    neutral         n= 4 | NIR err med  -9.31 | T1 closure med  1.36 | T3 closure med -2.07 | T4 closure med  0.07 | GDP term med -1.15 | anchor med -1.80 | AR share med  0.83 | comp gap med -0.018
+  BS_O    fast expansion  n= 4 | NIR err med  -0.96 | T1 closure med  0.25 | T3 closure med  0.37 | T4 closure med -0.30 | GDP term med -1.20 | anchor med -7.80 | AR share med  1.06 | comp gap med -0.015
+  BS_O    moderate        n=16 | NIR err med  -5.04 | T1 closure med  1.02 | T3 closure med -1.11 | T4 closure med  0.06 | GDP term med -0.17 | anchor med -2.17 | AR share med  0.81 | comp gap med -0.012
+  CYC_O   above-trend     n=14 | NIR err med  -5.04 | T1 closure med  0.78 | T3 closure med -0.82 | T4 closure med  0.06 | GDP term med -0.49 | anchor med -1.82 | AR share med  0.82 | comp gap med -0.011
+  CYC_O   below-trend     n= 6 | NIR err med  -1.89 | T1 closure med  1.13 | T3 closure med -0.19 | T4 closure med -0.30 | GDP term med  0.61 | anchor med -7.80 | AR share med  0.85 | comp gap med -0.018
+
+Medians of key sizes by realized (hindsight) regime
+  RATE_R  falling         n= 7 | NIR err med  -9.85 | T1 closure med  1.05 | T3 closure med -0.96 | T4 closure med -0.03 | GDP term med -0.47 | anchor med  0.47 | AR share med  0.82 | comp gap med -0.016
+  RATE_R  little change   n= 3 | NIR err med   3.52 | T1 closure med -0.56 | T3 closure med  1.81 | T4 closure med  0.27 | GDP term med  0.84 | anchor med -6.73 | AR share med  0.58 | comp gap med -0.007
+  RATE_R  rising          n=10 | NIR err med  -1.46 | T1 closure med  0.62 | T3 closure med -0.19 | T4 closure med -0.42 | GDP term med -0.28 | anchor med -3.70 | AR share med  0.89 | comp gap med -0.012
+  EQ_R    bull            n= 8 | NIR err med  -9.60 | T1 closure med  1.02 | T3 closure med -1.11 | T4 closure med -0.05 | GDP term med -0.44 | anchor med  0.06 | AR share med  0.83 | comp gap med -0.014
+  EQ_R    neutral         n=12 | NIR err med  -0.77 | T1 closure med  0.62 | T3 closure med -0.10 | T4 closure med  0.15 | GDP term med  0.28 | anchor med -4.90 | AR share med  0.81 | comp gap med -0.011
+  BS_R    contracting     n= 1 | NIR err med   3.25 | T1 closure med  0.94 | T3 closure med -4.53 | T4 closure med  0.37 | GDP term med -5.87 | anchor med -2.70 | AR share med  1.13 | comp gap med 0.005
+  BS_R    fast expansion  n= 6 | NIR err med  -9.60 | T1 closure med  1.06 | T3 closure med -1.11 | T4 closure med -0.05 | GDP term med -0.49 | anchor med  0.06 | AR share med  0.83 | comp gap med -0.014
+  BS_R    moderate        n=13 | NIR err med  -1.32 | T1 closure med  0.39 | T3 closure med -0.09 | T4 closure med  0.12 | GDP term med  0.12 | anchor med -3.71 | AR share med  0.80 | comp gap med -0.014
+  CYC_R   above-trend     n=15 | NIR err med  -2.17 | T1 closure med  0.94 | T3 closure med -0.25 | T4 closure med  0.12 | GDP term med -0.52 | anchor med -2.70 | AR share med  0.84 | comp gap med -0.016
+  CYC_R   below-trend     n= 5 | NIR err med  -5.53 | T1 closure med  0.61 | T3 closure med -0.68 | T4 closure med -0.03 | GDP term med  0.66 | anchor med -2.35 | AR share med  0.80 | comp gap med -0.011
+
+All 20: median NIR error -3.359  median NIE error -5.282  share of origins with NIR error of the same sign as frozen under-forecast (err<0): 0.75 
+Median T1 closure all 20: 0.896  (>=2bn only: 0.848 )
+Median T3 closure all 20: -0.468 

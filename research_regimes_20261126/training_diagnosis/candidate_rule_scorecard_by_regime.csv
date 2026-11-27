@@ -1,0 +1,71 @@
+"axis","level","n_level","candidate","kind","n_origins","n_improved","median_abs_err_change","sum_abs_err_frozen","sum_abs_err_candidate"
+"RATE_O","falling",6,"scale NIR with trailing 4q asset growth","origin-observable",6,3,-1.0959728413226,69.8484382667801,92.0249747360853
+"RATE_O","falling",6,"scale NIR with 32q average asset growth","origin-observable",6,4,-2.19240876672843,69.8484382667801,65.8903177256704
+"RATE_O","falling",6,"drop 8-quarter-mean anchor in NIR","origin-observable",6,3,-0.412031249999999,69.8484382667801,84.2909342717908
+"RATE_O","falling",6,"drop GDP term in NIR","origin-observable",6,2,0.204701478363083,69.8484382667801,78.6871721284724
+"RATE_O","falling",6,"non-negative GDP coefficient (sign gate)","origin-observable",6,0,3.03980664311509,69.8484382667801,96.7101143452805
+"RATE_O","falling",6,"trailing-mean equity path (not zero)","origin-observable",6,3,-1.54856446037701,69.8484382667801,73.1704543885758
+"RATE_O","falling",6,"NIE from cost bridge only (weight 1)","origin-observable",6,2,0.469585732761597,58.2537863386406,62.3201618599169
+"RATE_O","little change",6,"scale NIR with trailing 4q asset growth","origin-observable",6,2,6.74099889163148,30.6971214895482,93.2215693083697
+"RATE_O","little change",6,"scale NIR with 32q average asset growth","origin-observable",6,2,2.48386160028526,30.6971214895482,45.138529208404
+"RATE_O","little change",6,"drop 8-quarter-mean anchor in NIR","origin-observable",6,1,1.98642577981338,30.6971214895482,43.9294286708569
+"RATE_O","little change",6,"drop GDP term in NIR","origin-observable",6,3,-0.305415052538042,30.6971214895482,30.3350622488057
+"RATE_O","little change",6,"non-negative GDP coefficient (sign gate)","origin-observable",6,2,2.58015052912008,30.6971214895482,43.4809989703998
+"RATE_O","little change",6,"trailing-mean equity path (not zero)","origin-observable",6,1,3.88832430466462,30.6971214895482,53.4357545486182
+"RATE_O","little change",6,"NIE from cost bridge only (weight 1)","origin-observable",6,5,-2.3195880117864,39.1443314942992,23.6244253872803
+"RATE_O","rising",8,"scale NIR with trailing 4q asset growth","origin-observable",8,5,-0.726560547846899,48.1698254922098,47.4677535731281
+"RATE_O","rising",8,"scale NIR with 32q average asset growth","origin-observable",8,6,-0.54072989292059,48.1698254922098,45.0161728588953
+"RATE_O","rising",8,"drop 8-quarter-mean anchor in NIR","origin-observable",8,4,0.0271397526019208,48.1698254922098,56.0181404408095
+"RATE_O","rising",8,"drop GDP term in NIR","origin-observable",8,4,-0.19675426424096,48.1698254922098,48.2208941925913
+"RATE_O","rising",8,"non-negative GDP coefficient (sign gate)","origin-observable",8,2,1.42857796435376,48.1698254922098,53.8590393431818
+"RATE_O","rising",8,"trailing-mean equity path (not zero)","origin-observable",8,3,1.29138709522934,48.1698254922098,54.954700994205
+"RATE_O","rising",8,"NIE from cost bridge only (weight 1)","origin-observable",8,6,-1.26418672648235,41.8525151350348,31.0924432692319
+"EQ_O","bear",2,"scale NIR with trailing 4q asset growth","origin-observable",2,2,-4.24908324908294,40.0291628710534,31.5309963728875
+"EQ_O","bear",2,"scale NIR with 32q average asset growth","origin-observable",2,2,-1.66269402347532,40.0291628710534,36.7037748241028
+"EQ_O","bear",2,"drop 8-quarter-mean anchor in NIR","origin-observable",2,0,3.01246875,40.0291628710534,46.0541003710534
+"EQ_O","bear",2,"drop GDP term in NIR","origin-observable",2,1,0.0870063496074138,40.0291628710534,40.2031755702682
+"EQ_O","bear",2,"non-negative GDP coefficient (sign gate)","origin-observable",2,0,3.2535427438605,40.0291628710534,46.5362483587744
+"EQ_O","bear",2,"trailing-mean equity path (not zero)","origin-observable",2,1,0.781819072273672,40.0291628710534,41.5928010156007
+"EQ_O","bear",2,"NIE from cost bridge only (weight 1)","origin-observable",2,2,-1.88719275064342,30.0088964045238,26.234510903237
+"EQ_O","bull",14,"scale NIR with trailing 4q asset growth","origin-observable",14,5,2.65230496260759,79.9020034961445,170.830380418794
+"EQ_O","bull",14,"scale NIR with 32q average asset growth","origin-observable",14,7,0.0143444243477178,79.9020034961445,92.2052131707515
+"EQ_O","bull",14,"drop 8-quarter-mean anchor in NIR","origin-observable",14,6,1.22367577981338,79.9020034961445,99.9656256260529
+"EQ_O","bull",14,"drop GDP term in NIR","origin-observable",14,6,0.0975366752700495,79.9020034961445,86.6944101446217
+"EQ_O","bull",14,"non-negative GDP coefficient (sign gate)","origin-observable",14,4,0.648373556262108,79.9020034961445,91.2312483474069
+"EQ_O","bull",14,"trailing-mean equity path (not zero)","origin-observable",14,5,3.01597315145153,79.9020034961445,110.287012555268
+"EQ_O","bull",14,"NIE from cost bridge only (weight 1)","origin-observable",14,7,-0.139500647175526,62.0730579279149,59.9446188911856
+"EQ_O","neutral",4,"scale NIR with trailing 4q asset growth","origin-observable",4,3,-1.80320181261628,28.7842188813402,30.3529208259017
+"EQ_O","neutral",4,"scale NIR with 32q average asset growth","origin-observable",4,3,-1.01716158509006,28.7842188813402,27.1360317981154
+"EQ_O","neutral",4,"drop 8-quarter-mean anchor in NIR","origin-observable",4,2,0.055968749999999,28.7842188813402,38.2187773863509
+"EQ_O","neutral",4,"drop GDP term in NIR","origin-observable",4,2,-1.15142153307778,28.7842188813402,30.3455428549795
+"EQ_O","neutral",4,"non-negative GDP coefficient (sign gate)","origin-observable",4,0,5.09375785310639,28.7842188813402,56.2826559526808
+"EQ_O","neutral",4,"trailing-mean equity path (not zero)","origin-observable",4,1,0.254924291023862,28.7842188813402,29.6810963605305
+"EQ_O","neutral",4,"NIE from cost bridge only (weight 1)","origin-observable",4,4,-4.40300112820132,47.1686786355359,30.8579007220065
+"BS_O","fast expansion",4,"scale NIR with trailing 4q asset growth","origin-observable",4,0,25.2509723410974,22.3945090158073,109.245837619453
+"BS_O","fast expansion",4,"scale NIR with 32q average asset growth","origin-observable",4,1,3.68286975740057,22.3945090158073,30.6420782432524
+"BS_O","fast expansion",4,"drop 8-quarter-mean anchor in NIR","origin-observable",4,1,4.57375906084097,22.3945090158073,37.9410271374892
+"BS_O","fast expansion",4,"drop GDP term in NIR","origin-observable",4,1,0.204701478363083,22.3945090158073,24.3624563093836
+"BS_O","fast expansion",4,"non-negative GDP coefficient (sign gate)","origin-observable",4,1,0.345735159447997,22.3945090158073,21.6980550861775
+"BS_O","fast expansion",4,"trailing-mean equity path (not zero)","origin-observable",4,1,7.33580663009328,22.3945090158073,46.0631998735041
+"BS_O","fast expansion",4,"NIE from cost bridge only (weight 1)","origin-observable",4,2,-0.6712277577411,19.4819906189388,18.5400312215807
+"BS_O","moderate",16,"scale NIR with trailing 4q asset growth","origin-observable",16,10,-1.27536873949001,126.320876232731,123.46845999813
+"BS_O","moderate",16,"scale NIR with 32q average asset growth","origin-observable",16,11,-0.725241231720982,126.320876232731,125.402941549717
+"BS_O","moderate",16,"drop 8-quarter-mean anchor in NIR","origin-observable",16,7,0.821531250000001,126.320876232731,146.297476245968
+"BS_O","moderate",16,"drop GDP term in NIR","origin-observable",16,8,-0.171852320938131,126.320876232731,132.880672260486
+"BS_O","moderate",16,"non-negative GDP coefficient (sign gate)","origin-observable",16,3,1.93449643868581,126.320876232731,172.352097572685
+"BS_O","moderate",16,"trailing-mean equity path (not zero)","origin-observable",16,6,0.419060644425791,126.320876232731,135.497710057895
+"BS_O","moderate",16,"NIE from cost bridge only (weight 1)","origin-observable",16,11,-1.0418968622945,119.768642349036,98.4969992948483
+"CYC_O","above-trend",14,"scale NIR with trailing 4q asset growth","origin-observable",14,8,-0.726560547846899,116.732085349141,145.938455755349
+"CYC_O","above-trend",14,"scale NIR with 32q average asset growth","origin-observable",14,9,-0.54072989292059,116.732085349141,123.038529612024
+"CYC_O","above-trend",14,"drop 8-quarter-mean anchor in NIR","origin-observable",14,5,1.22367577981338,116.732085349141,135.048722352164
+"CYC_O","above-trend",14,"drop GDP term in NIR","origin-observable",14,8,-0.442313095616725,116.732085349141,116.008806484723
+"CYC_O","above-trend",14,"non-negative GDP coefficient (sign gate)","origin-observable",14,3,1.93449643868581,116.732085349141,145.596593685723
+"CYC_O","above-trend",14,"trailing-mean equity path (not zero)","origin-observable",14,5,1.32570288902776,116.732085349141,134.944771585006
+"CYC_O","above-trend",14,"NIE from cost bridge only (weight 1)","origin-observable",14,10,-1.37207972894329,104.532688039044,80.1441742229721
+"CYC_O","below-trend",6,"scale NIR with trailing 4q asset growth","origin-observable",6,2,5.8476342033466,31.9832998993966,86.7758418622343
+"CYC_O","below-trend",6,"scale NIR with 32q average asset growth","origin-observable",6,3,0.109659597876972,31.9832998993966,33.0064901809455
+"CYC_O","below-trend",6,"drop 8-quarter-mean anchor in NIR","origin-observable",6,3,0.969961313442894,31.9832998993966,49.1897810312931
+"CYC_O","below-trend",6,"drop GDP term in NIR","origin-observable",6,1,0.367208977944166,31.9832998993966,41.2343220851462
+"CYC_O","below-trend",6,"non-negative GDP coefficient (sign gate)","origin-observable",6,1,0.962225102263339,31.9832998993966,48.4535589731392
+"CYC_O","below-trend",6,"trailing-mean equity path (not zero)","origin-observable",6,2,1.45552344863127,31.9832998993966,46.6161383463931
+"CYC_O","below-trend",6,"NIE from cost bridge only (weight 1)","origin-observable",6,3,-0.10324158393648,34.7179449289308,36.8928562934568

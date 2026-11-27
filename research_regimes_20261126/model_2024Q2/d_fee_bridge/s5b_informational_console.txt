@@ -1,0 +1,10 @@
+S5b freeze check (shasum -c sha256.txt), failures: 0 of 32 lines
+S5b outcome file data_splits/test_y9c_outcomes_2024Q3_2026Q3.csv sha256: 83ecbe70d8616baca5a117dc4cddece769bcedd8f744e4814d969be7c1159be8  data_splits/test_y9c_outcomes_2024Q3_2026Q3.csv
+S5b outcome identity PPNR = II-IE+NIR-NIE: max |diff| = 3.55e-15 bn (protocol tolerance 1e-8)
+S5b realized cumulative PPNR = 52.894000 bn
+S5b repeat-last benchmark PPNR (2024 Q2) = 4.153000 bn
+S5b D PPNR: MAE 2.2339 bn, MAPE 35.249%, bias -2.2339; cum forecast 32.7893 vs actual 52.8940 (error -20.1047, -38.01%); quarters beating repeat-last 1 of 9
+S5b CF PPNR: MAE 2.6074 bn, MAPE 41.794%, bias -2.6074; cum forecast 29.4278 vs actual 52.8940 (error -23.4662, -44.36%); quarters beating repeat-last 0 of 9
+S5b repeat-last PPNR: MAE 1.7241 bn, MAPE 27.233%, bias -1.7241; cum 37.3770
+S5b descriptive only, protocol (a) MAPE < repeat-last for D: FALSE; (b) MAE < repeat-last: FALSE (no verdict)
+S5b descriptive only, protocol (a) MAPE < repeat-last for CF: FALSE; (b) MAE < repeat-last: FALSE (no verdict)

@@ -1,0 +1,10 @@
+"candidate","kind","n_origins","n_improved","median_abs_err_change","sum_abs_err_frozen","sum_abs_err_candidate","pct_abs_error_change"
+"scale NIR with trailing 4q asset growth","origin-observable",20,10,0.721348811060948,148.715385248538,232.714297617583,56.5
+"scale NIR with 32q average asset growth","origin-observable",20,12,-0.54072989292059,148.715385248538,156.04501979297,4.9
+"drop 8-quarter-mean anchor in NIR","origin-observable",20,8,1.22367577981338,148.715385248538,184.238503383457,23.9
+"drop GDP term in NIR","origin-observable",20,9,0.0975366752700495,148.715385248538,157.243128569869,5.7
+"non-negative GDP coefficient (sign gate)","origin-observable",20,4,1.53900701798161,148.715385248538,194.050152658862,30.5
+"trailing-mean equity path (not zero)","origin-observable",20,7,1.37403174282193,148.715385248538,181.560909931399,22.1
+"NIE from cost bridge only (weight 1)","origin-observable",20,13,-1.0418968622945,139.250632967975,117.037030516429,-16
+"HINDSIGHT: realized assets scale","hindsight",20,14,-2.45722391292046,148.715385248538,81.0102622555689,-45.5
+"HINDSIGHT: realized equity","hindsight",20,9,0.355797662835107,148.715385248538,144.027697521106,-3.2

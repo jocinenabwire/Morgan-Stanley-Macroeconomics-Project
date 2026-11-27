@@ -1,0 +1,19 @@
+2024 Q2 origin, origin-observable labels:
+        RATE_O EQ_O     BS_O       CYC_O
+ little change bull moderate above-trend
+  raw values: 3M change 0.10 pp; trailing equity 21.4%; trailing asset growth 4.1%; trailing GDP growth 2.97%
+
+Training origins sharing each origin-observable level (n):
+  RATE_O  little change    6 of 20
+  EQ_O    bull            14 of 20
+  BS_O    moderate        16 of 20
+  CYC_O   above-trend     14 of 20
+  RATE_O and EQ_O jointly (little change, bull): 4 origins
+
+Frozen structure at the 2024 Q2 origin (9-quarter sums, bn), origin-observable only:
+  NIR origin 11.75 ; 8-quarter mean 11.03 ; anchor (4.5 x (mean8 - origin)) = -3.22
+  frozen forecast NIR 9q sum 104.25 ; NIE 9q sum 103.40 ; NII 9q sum 29.38
+  fitted GDP coefficients at origin: 2%-spec -0.0553, Hamilton -0.0418
+  compensation share (model, mean over horizon) 0.435
+
+Training distribution for comparison (20 origins): anchor median -2.53; GDP term median -0.17; compensation share (model) median 0.447

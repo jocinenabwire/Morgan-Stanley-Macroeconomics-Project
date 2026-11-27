@@ -1,0 +1,83 @@
+=== 1. Units and identities (training rows only) ===
+1a  train 'Total noninterest income' (USD thousands, quarterly) vs de-cumulated BHCK4079: max |diff| = 0 thousand
+    -> train NIR is the quarterly difference of YTD BHCK4079; NIR units USD thousands; origin_model.R divides by 1e6 for USD bn
+1b  Y-9C BHCKC888 de-cumulated / 1000 vs CSV fr_y9c_bhckc888_value (USD mn), 2014Q1-2024Q2: max |diff| = 0 mn
+1c  Y-9C C888 range 2009Q1-2024Q2 (USD mn): min 1505, max 7224; C888 present all 62 quarters
+1d  rest-of-NIR = NIR - C888 (USD mn): min 1521, max 7263; negative quarters 0 of 62
+1e  C888 / NIR (Y-9C): min 0.248, max 0.590, median 0.442
+1f  C / (NIR + NII): not re-estimated here; F's compensation share is taken from origin_model.R (unchanged)
+
+=== 2. Coverage, 2014 Q1 - 2024 Q2 (SEC) and 2009 Q1 - 2024 Q2 (Y-9C) ===
+2   IS investment banking (SEC IS)                     42/42 quarters, first 2014 Q1, last 2024 Q2
+2   Consolidated SEC investment banking                42/42 quarters, first 2014 Q1, last 2024 Q2
+2   WM fee-based client assets (USD bn, period end)    41/42 quarters, first 2014 Q2, last 2024 Q2
+2   WM asset management revenue                        30/42 quarters, first 2014 Q1, last 2024 Q2
+2   IM asset management and related fees               14/42 quarters, first 2021 Q1, last 2024 Q2
+2   IM AUM (period end)                                28/42 quarters, first 2017 Q3, last 2024 Q2
+2   WM reported fee rate (bps, annualized)             35/42 quarters, first 2015 Q2, last 2024 Q2
+2   Y-9C C888 and NIR: 62/62 quarters (2009 Q1 - 2024 Q2); FR Y-9C is the only source before 2014
+
+=== 3. Consolidated vs IS investment-banking lines ===
+3a  IS IB minus consolidated SEC IB (USD mn): min -227, max -66; negative in 42 of 42 quarters (consolidated line is larger)
+    -> The CSV residual (c888_less_consolidated_...) uses the consolidated line. The IB part of Sol 1 is the IS line; D therefore defines residual_IS = C888 - IS IB, which differs from the CSV residual by 66-227 mn per quarter.
+3b  IS advisory share of IS IB (2014 Q1-2024 Q2): mean 0.399, min 0.184, max 0.597; underwriting = IS IB - advisory in all 42 quarters: True
+    -> An advisory-only numerator would leave on average 60% of IS IB (underwriting, private placements) inside the residual. Y-9C 5(d)(2) includes underwriting, so the brief's IS IB definition (advisory + underwriting) is kept.
+
+=== 4. Residual vs WM asset-management revenue and IM fees ===
+4a  2021 Q1-2024 Q2 (n=14): residual_IS / (WM AM + IM fees): mean 0.851, min 0.808, max 0.869
+4b  2021 Q1-2024 Q2: corr(levels) 0.964; corr(QoQ log changes, n=13) 0.882
+4d  2021 Q1-2024 Q2: (residual_IS - WM AM) / IM fees: mean 0.457, min 0.339, max 0.547; residual_IS - WM AM mn: 2021 Q1 540, 2024 Q2 568
+    -> Post-EV the residual sits above WM AM by roughly 0.4-0.5 x IM fees. Only part of IM fees appears to be inside C888, and IM fees are not on the WM FBA base.
+4c  WM-only quarters (n=16, pre-EV): residual_IS / WM AM mean 0.987, min 0.891, max 1.097
+    -> Residual is an arithmetic remainder. Deal, consulting, underwriting-advisory overlap and non-WM IM items sit inside it; no advisory numerator is identified.
+
+=== 5. Fee-based assets and the asset-rate ratio (descriptive; no forecast) ===
+5a  FBA balances present: 41/42; averages defined: 40
+5b  E*TRADE step: FBA 2020 Q3 1333 -> 2020 Q4 1472 USD bn (+10.4%); 2020 Q4 average is not defined on a single perimeter (opening 2020 Q3 is pre-close)
+5c  Eaton Vance step: IM fees 2021 Q1 1103 (one month of EV) vs 2021 Q2 1418 USD mn; residual_IS 2021 Q1 3731 vs 2021 Q2 4179
+    -> 2021 Q1 numerator is mixed; 2021 Q1 and 2020 Q4 are excluded from clean rate windows.
+5d  quarterly rate (annualized bps), pre-E*TRADE 2014 Q3-2020 Q3 (n=25): mean 95.3, sd 5.3, CV 0.056
+5e  post-EV 2021 Q2-2024 Q2 (n=13): mean 92.7, sd 6.1, CV 0.066
+    2021 Q2: rate 102.7 bps annualized (reported WM fee rate 71.0 bps)
+    2022 Q2: rate 89.9 bps annualized (reported WM fee rate 64.0 bps)
+    2023 Q2: rate 87.9 bps annualized (reported WM fee rate 64.0 bps)
+    2024 Q2: rate 84.5 bps annualized (reported WM fee rate 63.0 bps)
+    -> post-EV rate drifts down (fee compression visible in the reported bps too); a 4-quarter window lags that drift.
+
+=== 6. Clean rate windows and origin eligibility (origins 34-53 = 2017 Q2 - 2022 Q1) ===
+6a  primary asset path (4 clean quarters, 5 balances): 15 origins: 2017 Q2, 2017 Q3, 2017 Q4, 2018 Q1, 2018 Q2, 2018 Q3, 2018 Q4, 2019 Q1, 2019 Q2, 2019 Q3, 2019 Q4, 2020 Q1, 2020 Q2, 2020 Q3 (pre-E*TRADE block, 14) and 2022 Q1
+6b  fallback (window contains 2020 Q4 or 2021 Q1): 5 origins: 2020 Q4, 2021 Q1, 2021 Q2, 2021 Q3, 2021 Q4
+6c  balances available at 2017 Q2 origin: 13 quarter-ends (2014 Q2-2017 Q2); the 4-quarter rule needs 5 - sparse history is not binding for training origins
+
+=== 7. Asset-rate ratio and scaling term, training origins (no outcomes used) ===
+7a  rate over primary origins: annualized bps min 89.3, max 99.5; CV across origins 0.027
+7b  asset-scaling term D - carry-forward, as % of carry-forward C888: min -2.80%, max +6.36%, mean abs 3.88% (n=15 primary origins)
+    -> In primary origins D = carry-forward + mean residual x (FBA_o / mean window average - 1). The mechanism is a level rescaling.
+7c  per primary origin: origin | rate annualized bps | FBA_o / mean window average - 1 (%) | scaling term as % of carry-forward C888
+    2017 Q2 |   92.5 |  +8.50 |  +5.20
+    2017 Q3 |   91.9 |  +8.58 |  +5.25
+    2017 Q4 |   91.1 |  +8.49 |  +5.20
+    2018 Q1 |   91.3 |  +5.73 |  +3.55
+    2018 Q2 |   90.4 |  +5.01 |  +3.07
+    2018 Q3 |   89.3 |  +5.45 |  +3.31
+    2018 Q4 |   90.0 |  -2.87 |  -1.76
+    2019 Q1 |   90.0 |  +2.93 |  +1.85
+    2019 Q2 |   91.8 |  +5.28 |  +3.42
+    2019 Q3 |   93.0 |  +6.03 |  +3.93
+    2019 Q4 |   93.1 |  +9.76 |  +6.36
+    2020 Q1 |   94.2 |  -4.24 |  -2.80
+    2020 Q2 |   93.3 |  +3.33 |  +2.13
+    2020 Q3 |   93.6 |  +8.89 |  +5.68
+    2022 Q1 |   99.5 |  +7.11 |  +4.64
+
+=== 8. IB part: seasonality and persistence (IS segment IB, USD mn) ===
+8a  seasonal index by quarter-of-year (mean of IB_q / annual mean, 2014-2023): Q1 0.951, Q2 1.023, Q3 0.976, Q4 1.051; max deviation from 1 = 0.051
+8b  autocorrelation of IB level, 2014 Q1-2024 Q2: lag1 0.75, lag2 0.59, lag3 0.36, lag4 0.20
+    -> Trailing 4-quarter mean contains each quarter-of-year once, so it is seasonally neutral; a same-quarter mean would need 4-year history per target quarter.
+
+=== 9. SEC filing lags (filing_date minus report_period, calendar days) ===
+9a  Q1-Q3 10-Q (n=32): median 34.0, max 36
+9b  Q4 10-K (n=10): median 57.0, max 61
+    -> Origin-quarter SEC values (incl. Q4 derived from 10-K) can be filed up to ~2 months after the quarter end; the replay convention must be stated.
+
+Wrote research_regimes_20261126/model_2024Q2/d_fee_bridge/descriptive_quarterly_table.csv (42 training quarters, 2014 Q1-2024 Q2)

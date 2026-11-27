@@ -1,0 +1,27 @@
+Input-level checks for the extended replay (see inputs/download_log.csv for every download, with SHA-256)
+
+1. GDP real-time vintages (scripts/03_extract_gdp_vintages.py, run with -I)
+   - ROUTPUTQvQd.xlsx SHA-256 = 6a7971b31b7336551705465de8a0855826f3652abe112406f52b2c2ed0994c0c
+     (identical to the frozen archive hash recorded in research_training_20261122/followup/README.md).
+   - Re-extraction of the archived range 2017 Q2 - 2022 Q1: byte-identical to
+     research_training_20261122/followup/philadelphia_real_gdp_vintages.csv (cmp: identical; 2,770 rows).
+   - New range 2014 Q2 - 2017 Q1: 12 vintages, 1,470 observations, 1985 Q1 start. Each vintage holds 117 to 128 quarters
+     (2014 Q2 = 117, which is why the frozen 120-quarter guard was replaced; PREREGISTRATION.md section 1).
+
+2. SPF Median TBILL (scripts/04_build_spf_extended.R)
+   - Median_TBILL_Level.xlsx rebuilt for the 20 archived origins: max |difference| = 0 against
+     research_training_20261122/... data_splits/spf_training/spf_treasury_vintages.csv (TBILL3-6, TBILLA-D).
+   - Mean_TBILL_Level.xlsx does NOT match (max difference 0.363), so the Median series is the one used.
+   - Release dates (spf-release-dates.txt, news-release column): identical to the 20 archived Released dates.
+   - New 12 origins: news-release dates 2014-05-16 ... 2017-02-10 (see inputs/spf_treasury_median_2014Q2_2017Q1.csv).
+
+3. ALFRED as-of controls (scripts/02_fetch_alfred_extended.py)
+   - Refetch of origin 2017-06-30 with observation start 2000-01-01 (inputs/check/alfred_refetch_2017Q2_cosd2000.csv):
+     757 of 757 archived observations for that vintage match exactly (max |difference| = 0).
+   - New 12 origins: 4 series x 12 vintages = 48 cells; 46 available, 2 unavailable.
+     CIU202520A000000I (wages) returns HTTP 404 at vintages 2014-06-30 and 2014-09-30 (first ALFRED vintage for the
+     series is 2014-12-31). Those two origins (2014 Q2, 2014 Q3) take the latest-vintage wage control and are flagged.
+
+4. Frozen-spec replay (W = 32) of the TRAINING_DIAGNOSIS table, by the new engine (06_reproduce_ext.R; reproduction_checks.txt):
+   - all 20 origins: T1 15, T1b 11, T3 5, T4 10, T4b 8, T5 9 (harmful), T5b 12 (both negative), T6 8 (harmful),
+     T7 18, T8 18, T9 12, T8c 13. These match TRAINING_DIAGNOSIS.md sections 1 and 8.

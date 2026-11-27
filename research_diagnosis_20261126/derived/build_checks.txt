@@ -1,0 +1,20 @@
+Y-9C quarterly line sum minus BHCK4079 (max abs, USD bn): 0.000000000
+Y-9C vs approved outcome split (max abs diff over II/IE/NIR/NIE, USD bn): 0.000000000
+Equity convention chosen (best corr vs Fed DJ TSM, 2010Q1-2024Q2): SP500_qend
+  SP500_qavg: corr=0.4665 beta=0.9037
+  SP500_qend: corr=0.9975 beta=1.0458
+  NASDAQ_qavg: corr=0.4854 beta=0.6690
+  NASDAQ_qend: corr=0.9390 beta=0.8304
+CPI convention chosen: CPI_qavg_annualized (MAE vs Fed training 0.056 pp)
+  CPI_qavg_annualized: MAE=0.056
+  CPI_qend_annualized: MAE=0.885
+FRED-based vacancies vs training indicator file (max abs diff, log ratio): 0.000000
+FRED-based wage growth vs training indicator file (max abs diff, pp yoy): 0.000000
+CPI inflation used for 2024Q3-2025Q4: Fed 2026 rolling/jump-off vintages (Fed-published); 2026Q1-Q3: CPIAUCSL quarter-average annualized.
+Equity proxy check, 2024Q3-2025Q4 (dlog100 Fed DJ TSM vs dlog100 proxy):
+  2024 Q3: DJ=5.644 proxy=5.383
+  2024 Q4: DJ=2.344 proxy=2.047
+  2025 Q1: DJ=-5.318 proxy=-4.695
+  2025 Q2: DJ=10.181 proxy=10.047
+  2025 Q3: DJ=7.593 proxy=7.504
+  2025 Q4: DJ=2.029 proxy=2.321

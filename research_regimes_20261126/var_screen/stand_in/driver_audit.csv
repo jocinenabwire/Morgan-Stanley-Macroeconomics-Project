@@ -1,0 +1,17 @@
+variable_id,status,alias_of,category,n_timed_training_values,first_timed_training_quarter,last_timed_training_quarter,transformation_applied,screen_transform,transform_note,publication_lag_quarters,revision_status
+baa_spread,eligible_for_fit_attempt,,credit,62,2009Q1,2024Q2,quarterly mean Baa−10y spread,as_is,,0,low_revision_risk_by_metadata
+cbo_output_gap,eligible_for_fit_attempt,,activity,62,2009Q1,2024Q2,100 × (real GDP / potential − 1),as_is,,1,current_snapshot_revision_exposed
+fed_funds,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,quarterly mean rate level,diff,,0,low_revision_risk_by_metadata
+gdp_growth_yoy,eligible_for_fit_attempt,,activity,62,2009Q1,2024Q2,100 × four-quarter log difference,as_is,,1,current_snapshot_revision_exposed
+gdp_real_level,eligible_for_fit_attempt,,activity,62,2009Q1,2024Q2,real GDP level,log_diff_pct,,1,current_snapshot_revision_exposed
+ms_deposits,eligible_for_fit_attempt,,balance_sheet,60,2009Q3,2024Q2,"FR Y-9C quarter-end level, USD bn",log_diff_pct,,1,current_snapshot_revision_exposed
+ms_fee_based_assets,eligible_for_fit_attempt,,balance_sheet,39,2014Q4,2024Q2,"quarter-end level, USD bn",log_diff_pct,,1,current_snapshot_revision_exposed
+ms_total_assets,eligible_for_fit_attempt,,balance_sheet,60,2009Q3,2024Q2,"FR Y-9C quarter-end level, USD bn",log_diff_pct,,1,current_snapshot_revision_exposed
+ms_trading_assets,eligible_for_fit_attempt,,balance_sheet,60,2009Q3,2024Q2,"FR Y-9C quarter-end level, USD bn",log_diff_pct,,1,current_snapshot_revision_exposed
+nasdaq_return,eligible_for_fit_attempt,,markets,62,2009Q1,2024Q2,100 × quarterly log return from quarter-end closes,as_is,,0,low_revision_risk_by_metadata
+nfci_credit,eligible_for_fit_attempt,,credit,62,2009Q1,2024Q2,quarterly mean level,as_is,,1,current_snapshot_revision_exposed
+term_spread_10y_3m,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,10-year minus 3-month quarterly means,as_is,,0,low_revision_risk_by_metadata
+treasury_10y,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,quarterly mean rate level,diff,,0,low_revision_risk_by_metadata
+treasury_3m,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,quarterly mean rate level,diff,,0,low_revision_risk_by_metadata
+unemployment_gap,eligible_for_fit_attempt,,activity,62,2009Q1,2024Q2,quarterly mean unemployment less CBO natural rate,as_is,,1,current_snapshot_revision_exposed
+vix,eligible_for_fit_attempt,,markets,62,2009Q1,2024Q2,quarterly mean level,as_is,,0,low_revision_risk_by_metadata

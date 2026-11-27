@@ -1,0 +1,13 @@
+SPEC_V2.md sha256: 9d7e9de3f7e91a925b75b46076f2fcc98c9e00a31179148a7fc38209c1fa8f0e  research_regimes_20261126/model_2024Q2/SPEC_V2.md
+PREREGISTRATION.md sha256 (before any N1 result): 2569b79f349c2cda962dedf0a3abbe66eb42f6de92fd2bf4d9c34de87c68da1e  research_regimes_20261126/model_2024Q2/nni_direct_test/PREREGISTRATION.md
+R1c max |NIR from income=NIR call - precompute NIR| at origins 34, 53, 62: 0 0 0 bn
+R2 saved As-of credit and labor cells found: 180 of 180
+R2 max |NIR_F - saved NIR| over 180 cells = 4.97e-14 bn; max |PPNR_F - saved PPNR| = 5.33e-15 bn
+R3 2024 Q2 nine-quarter component forecasts vs freeze: max |diff| II=4.8e-14 IE=4.97e-14 NIR=3.91e-14 NIE=4.8e-14 bn
+R3 cumulative 9Q PPNR reproduced = 30.2324526978 bn (freeze file total 30.2324526978073)
+R4 training identity PPNR = II - IE + NIR - NIE on the 180 actual cells: max |diff| = 2.22e-15 bn
+R5 N1 identity: PPNR_N1 = NII_F + NNI_N1 (max diff 0); = II_F - IE_F + NIR_F - NIE_N1 (max diff 1.78e-15)
+U1 actual PPNR nonzero: min |PPNR_A| = 1.8690 bn (must be > 0); 180 pairs
+U2 all N1 and F outputs finite: TRUE
+U3 NNI history (bn/qtr, 62 quarters): min -3.8400, max 3.4490
+F-implied NNI (NIR_F - NIE_F) MAE over 180 cells: 0.654157 bn (RESULTS.md descriptive value: 0.654)

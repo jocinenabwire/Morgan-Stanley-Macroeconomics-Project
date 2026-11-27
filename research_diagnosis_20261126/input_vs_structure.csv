@@ -1,0 +1,26 @@
+Row_type,Scenario,Groups_realized,NIR_error_bn,NIE_error_bn,PPNR_error_bn,NIR_change_vs_frozen_bn,Share_of_frozen_NIR_miss_removed_pct,Shapley_NIR_change_bn,Shapley_NIE_change_bn,Shapley_PPNR_change_bn,Evidence_type,Note
+frozen,"Frozen model, all inputs projected (equity=0, CPI projected)",0,-29.4610,-8.1978,-22.6615,0.0000,0.0,,,,"real-time forecast, scored post-test",Re-run reproduces frozen_macro_vintage_forecasts_2024Q2.csv to 5e-14
+one_at_a_time,GDP (2% gap change and Hamilton specs; realized growth),1,-30.0535,-8.2622,-23.1896,-0.5925,-2.0,,,,hindsight (realized input),only this input realized; others projected
+one_at_a_time,"Credit conditions (NFCI credit, quarterly mean)",1,-28.9793,-8.1454,-22.2322,0.4818,1.6,,,,hindsight (realized input),only this input realized; others projected
+one_at_a_time,Labor: log vacancies per unemployed,1,-29.9956,-8.2560,-23.1379,-0.5345,-1.8,,,,hindsight (realized input),only this input realized; others projected
+one_at_a_time,Labor: financial wage growth (yoy),1,-29.2975,-8.1801,-22.5157,0.1636,0.6,,,,hindsight (realized input),only this input realized; others projected
+one_at_a_time,Equity return (dlog Fed Dow Jones TSM; frozen model sets future equity to 0),1,-24.9047,-7.7024,-18.6006,4.5563,15.5,,,,hindsight (realized input),only this input realized; others projected
+one_at_a_time,CPI inflation (enters NIE cost bridge only),1,-29.4610,-8.2640,-22.5954,0.0000,0.0,,,,hindsight (realized input),only this input realized; others projected
+leave_one_out,All realized except: GDP (2% gap change and Hamilton specs; realized growth),5,-24.7939,-7.7566,-18.4356,4.6671,15.8,,,,hindsight (realized inputs),
+leave_one_out,"All realized except: Credit conditions (NFCI credit, quarterly mean)",5,-25.8682,-7.8734,-19.3931,3.5929,12.2,,,,hindsight (realized inputs),
+leave_one_out,All realized except: Labor: log vacancies per unemployed,5,-24.8519,-7.7629,-18.4873,4.6092,15.6,,,,hindsight (realized inputs),
+leave_one_out,All realized except: Labor: financial wage growth (yoy),5,-25.5500,-7.8388,-19.1095,3.9111,13.3,,,,hindsight (realized inputs),
+leave_one_out,All realized except: Equity return (dlog Fed Dow Jones TSM; frozen model sets future equity to 0),5,-29.9427,-8.3164,-23.0246,-0.4817,-1.6,,,,hindsight (realized inputs),
+leave_one_out,All realized except: CPI inflation (enters NIE cost bridge only),5,-25.3864,-7.7549,-19.0298,4.0746,13.8,,,,hindsight (realized inputs),
+all_realized,"All six input paths realized, frozen coefficients and structure",6,-25.3864,-7.8210,-18.9637,4.0746,13.8,,,,hindsight (realized inputs),"Residual = structure, plus input proxies (2026 Dow Jones via S&P 500 splice; FRED revisions)"
+shapley,Shapley share: GDP (2% gap change and Hamilton specs; realized growth),,,,,,,-0.5925,-0.0644,-0.5281,hindsight (realized inputs),share of all-realized NIR change: -14.5%; the six Shapley values sum to 4.0746
+shapley,"Shapley share: Credit conditions (NFCI credit, quarterly mean)",,,,,,,0.4818,0.0524,0.4294,hindsight (realized inputs),share of all-realized NIR change: 11.8%; the six Shapley values sum to 4.0746
+shapley,Shapley share: Labor: log vacancies per unemployed,,,,,,,-0.5345,-0.0581,-0.4764,hindsight (realized inputs),share of all-realized NIR change: -13.1%; the six Shapley values sum to 4.0746
+shapley,Shapley share: Labor: financial wage growth (yoy),,,,,,,0.1636,0.0177,0.1458,hindsight (realized inputs),share of all-realized NIR change: 4.0%; the six Shapley values sum to 4.0746
+shapley,Shapley share: Equity return (dlog Fed Dow Jones TSM; frozen model sets future equity to 0),,,,,,,4.5563,0.4954,4.0610,hindsight (realized inputs),share of all-realized NIR change: 111.8%; the six Shapley values sum to 4.0746
+shapley,Shapley share: CPI inflation (enters NIE cost bridge only),,,,,,,0.0000,-0.0662,0.0662,hindsight (realized inputs),share of all-realized NIR change: 0.0%; the six Shapley values sum to 4.0746
+structure,Counterfactual: frozen NIR without the 8-quarter-mean anchor (0.5 x (mean8 - origin)),,-26.2452,,,3.2158,10.9,,,,real-time (structure of frozen equation),"anchor contributes -3.216 bn over nine quarters; a method feature, not an input error"
+structure,Scale benchmark: training-mean NIR/assets x realized quarter-end assets,,-8.9133,,,20.5477,69.7,,,,hindsight (realized assets),frozen NIR equation has no balance-sheet scale term; ratio shift remains in this benchmark
+structure,NIR/assets with real-time asset trend and flat equity (NASDAQ),,-23.7637,,,5.6973,19.3,,,,real-time-usable method; post-test choice (not validation),inputs known at 2024Q2; the specification was chosen after seeing the test miss
+structure,"As above, plus realized NASDAQ path (equity hindsight)",,-20.8564,,,8.6046,29.2,,,,hindsight (realized equity),equity hindsight adds 2.907 bn over flat equity
+robustness,CRE index change in NIE compact term (Fed CRE to 2025Q4; 2026 set to zero),,,-8.0440,,0.0000,,,,,hindsight (realized CRE),NIE change +0.1538 bn; negligible (coefficient -0.012 per index point)

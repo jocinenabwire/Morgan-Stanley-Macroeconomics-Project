@@ -1,0 +1,34 @@
+{
+  "database": "/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/var_screen/stand_in/stand_in_database",
+  "stand_in": true,
+  "cutoff": "2024-06-30",
+  "single_candidates": 16,
+  "metadata_drivers": 16,
+  "pairs": 28,
+  "pair_shortlist": [
+    "cbo_output_gap",
+    "fed_funds",
+    "gdp_growth_yoy",
+    "gdp_real_level",
+    "ms_deposits",
+    "ms_total_assets",
+    "term_spread_10y_3m",
+    "vix"
+  ],
+  "missing_anchors": [],
+  "masked_long_rows": 0,
+  "candidate_status_counts": {
+    "eligible_for_fit_attempt": 16
+  },
+  "bootstrap_draws": 199,
+  "seed": 20261127,
+  "elapsed_seconds": 26.36,
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1",
+  "tests": 80,
+  "expected_nominal_p_under_all_null": 4.0,
+  "independent_null_mean_bh_survivors": 0.05515,
+  "nominal_p_below_005": 4
+}

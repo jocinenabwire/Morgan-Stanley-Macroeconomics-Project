@@ -1,0 +1,17 @@
+variable_id,pilot_mean_r2_h1,selected_for_pairs,selection_reason
+baa_spread,-1.4537136929801553,False,
+cbo_output_gap,-3.2372330108713276,True,output_gap
+fed_funds,-1.118264218181448,True,top_four_pilot
+gdp_growth_yoy,-1.447975696148541,True,gdp_growth
+gdp_real_level,-1.2821898801779468,True,top_four_pilot
+ms_deposits,-1.2631869301540182,True,top_four_pilot
+ms_fee_based_assets,,False,
+ms_total_assets,-1.3517818282238414,True,ms_total_assets
+ms_trading_assets,-1.4103262274045787,False,
+nasdaq_return,-1.5728882011656913,False,
+nfci_credit,-1.3775731180913549,False,
+term_spread_10y_3m,-2.3167361625581124,True,term_spread
+treasury_10y,-1.3608847760045328,False,
+treasury_3m,-1.5972463868573432,False,
+unemployment_gap,-4.150600832329753,False,
+vix,-1.2848830397483213,True,top_four_pilot

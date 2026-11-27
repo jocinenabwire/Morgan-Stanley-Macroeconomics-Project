@@ -1,0 +1,1 @@
+CRE robustness (partial, 2026 = 0): cum NIE change vs frozen = 0.1538 bn; cum NIR change = 0.0000 bn

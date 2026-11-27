@@ -1,0 +1,159 @@
+{
+  "model_version": "wm_fee_engine_v1.0",
+  "mode": "informational",
+  "series": "primary",
+  "outcome": "INCONCLUSIVE",
+  "sample_sufficiency": {
+    "distinct_target_quarters": 9,
+    "distinct_target_years": 3,
+    "required": ">=12 quarters and >=4 years",
+    "met": false
+  },
+  "threshold_MAE_ratio_vs_min_naive": 0.36912531815166283,
+  "threshold_MAE_ratio_vs_CTRL": 0.6255480560606118,
+  "cond_threshold_5pct": true,
+  "R2_vs_RL_H1": 0.8680715307837378,
+  "cond_R2_positive": true,
+  "cond_robust_omit_year": true,
+  "omit_year": [
+    {
+      "omitted_year": 2024,
+      "n": 7,
+      "A_MAE": 0.07986651678280746,
+      "min_naive_MAE": 0.167,
+      "CTRL_MAE": 0.09741161380389284,
+      "R2_vs_RL": 0.8282672216358032,
+      "rule_holds": true
+    },
+    {
+      "omitted_year": 2025,
+      "n": 5,
+      "A_MAE": 0.05308614895953233,
+      "min_naive_MAE": 0.1882,
+      "CTRL_MAE": 0.10533973671424883,
+      "R2_vs_RL": 0.8882629572975876,
+      "rule_holds": true
+    },
+    {
+      "omitted_year": 2026,
+      "n": 6,
+      "A_MAE": 0.0590816506498495,
+      "min_naive_MAE": 0.18066666666666667,
+      "CTRL_MAE": 0.11269089157675838,
+      "R2_vs_RL": 0.895590648755399,
+      "rule_holds": true
+    }
+  ],
+  "paired_intervals_H1": {
+    "A_vs_pred_RL_same": {
+      "point_diff_MAE_bn": -0.11194520743464384,
+      "ci95_lo": -0.19878624219572338,
+      "ci95_hi": -0.08298440292736403,
+      "blocks": 3,
+      "n": 9
+    },
+    "A_vs_pred_SN": {
+      "point_diff_MAE_bn": -0.5913896518790882,
+      "ci95_lo": -0.7337862421957233,
+      "ci95_hi": -0.450484402927364,
+      "blocks": 3,
+      "n": 9
+    },
+    "A_vs_pred_CTRL": {
+      "point_diff_MAE_bn": -0.03920772574903518,
+      "ci95_lo": -0.11502692629685955,
+      "ci95_hi": -0.01040469539328781,
+      "blocks": 3,
+      "n": 9
+    },
+    "A_vs_pred_B": {
+      "point_diff_MAE_bn": 0.0005812445248332873,
+      "ci95_lo": -0.018902690343695516,
+      "ci95_hi": 0.011896127386110955,
+      "blocks": 3,
+      "n": 9
+    },
+    "A_vs_pred_C": {
+      "point_diff_MAE_bn": -0.7310447100545638,
+      "ci95_lo": -0.7693653046957228,
+      "ci95_hi": -0.716928777927364,
+      "blocks": 3,
+      "n": 8
+    }
+  },
+  "h1_summaries": {
+    "A": {
+      "n": 9,
+      "quarters": 9,
+      "years": 3,
+      "MAE": 0.0654992370098006,
+      "MAPE": 0.013411696812658774,
+      "bias": 0.01151250328146964,
+      "RMSE": 0.0781987582643137,
+      "R2_vs_RL": 0.8680715307837378
+    },
+    "RL_same": {
+      "n": 9,
+      "quarters": 9,
+      "years": 3,
+      "MAE": 0.17744444444444443,
+      "MAPE": 0.03660216339166102,
+      "bias": -0.17277777777777778,
+      "RMSE": 0.2152933399393075,
+      "R2_vs_RL": 0.0
+    },
+    "SN": {
+      "n": 9,
+      "quarters": 9,
+      "years": 3,
+      "MAE": 0.6568888888888889,
+      "MAPE": 0.13693071409963345,
+      "bias": -0.6568888888888889,
+      "RMSE": 0.6713338298574794,
+      "R2_vs_RL": -8.723349018724187
+    },
+    "CTRL": {
+      "n": 9,
+      "quarters": 9,
+      "years": 3,
+      "MAE": 0.1047069627588358,
+      "MAPE": 0.022036749705892564,
+      "bias": -0.08052526968850231,
+      "RMSE": 0.13181506724266437,
+      "R2_vs_RL": 0.6251401555521893
+    }
+  },
+  "component": {
+    "assets_MAE_bn_H1": 83.20555555555559,
+    "assets_MAPE_H1": 0.030703509578399506,
+    "yield_MAPE_median_H1": 0.01707722102276549,
+    "yield_MAPE_lastmatched_H1": 0.013998060643693518,
+    "n_yield": 9
+  },
+  "fallback_h1_counts": {
+    "none": 8,
+    "rate_missing_or_stale": 1
+  },
+  "qa": {
+    "fee_assets_rows": 71,
+    "fee_assets_flagged_seen": 9,
+    "fee_bridge_rows": 51,
+    "fee_bridge_flagged_seen": 9,
+    "overlap_rows": 30,
+    "overlap_mismatch": 0,
+    "fee_bridge_fill_labels": [
+      "2014 Q1",
+      "2014 Q2",
+      "2014 Q3",
+      "2014 Q4",
+      "2015 Q1",
+      "2015 Q2",
+      "2015 Q3",
+      "2021 Q4",
+      "2022 Q4"
+    ],
+    "last_label_read": "2026 Q3"
+  },
+  "seed": 20261127,
+  "n_boot": 10000
+}

@@ -1,0 +1,13 @@
+{
+  "quarter_count": 50,
+  "source_register_rows": 150,
+  "verified_8k_exhibit_rows": 50,
+  "unresolved_8k_exhibit_rows": 0,
+  "y9c_historical_first_public_dates": 0,
+  "sec_primary_filing_rows": 50,
+  "generated_at_utc": "2026-11-27T01:16:47+00:00",
+  "sec_submissions_api": "https://data.sec.gov/submissions/CIK0000895421.json",
+  "nic_portal": "https://www.ffiec.gov/npw/FinancialReport/FinancialDataDownload",
+  "fee_assets_input": "research_regimes_20261126/fee_assets_data/fee_based_assets_quarterly.csv",
+  "fee_bridge_input": "research_regimes_20261126/fee_bridge_data/fee_bridge_inputs_quarterly.csv"
+}

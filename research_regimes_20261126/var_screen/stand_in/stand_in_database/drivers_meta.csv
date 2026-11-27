@@ -1,0 +1,17 @@
+variable_id,category,transformation_applied,screen_transform,real_time_vintage_available,publication_lag_quarters,revision_risk,anchor_role,source_file_and_series
+baa_spread,credit,quarterly mean Baa−10y spread,as_is,False,0,rare,,research_drivers_20261126/haiku_episode_angle/data_public/BAA10Y.csv
+cbo_output_gap,activity,100 × (real GDP / potential − 1),as_is,False,1,unknown,output_gap,data_splits/training_macro/output_gap_indicators/GDPC1.csv | data_splits/training_macro/output_gap_indicators/GDPPOT.csv
+fed_funds,rates,quarterly mean rate level,diff,False,0,rare,,research_drivers_20261126/haiku_episode_angle/data_public/FEDFUNDS.csv
+gdp_growth_yoy,activity,100 × four-quarter log difference,as_is,False,1,unknown,gdp_growth,data_splits/training_macro/output_gap_indicators/GDPC1.csv
+gdp_real_level,activity,real GDP level,log_diff_pct,False,1,unknown,,data_splits/training_macro/output_gap_indicators/GDPC1.csv
+ms_deposits,balance_sheet,"FR Y-9C quarter-end level, USD bn",log_diff_pct,False,1,unknown,,y9c_source/Morgan_Stanley_Y9C_2009Q1_2026Q3_source.csv | BHDM6636 + BHFN6636
+ms_fee_based_assets,balance_sheet,"quarter-end level, USD bn",log_diff_pct,False,1,unknown,,research_regimes_20261126/fee_assets_data/fee_based_assets_quarterly.csv | fee_based_client_assets_USD_bn
+ms_total_assets,balance_sheet,"FR Y-9C quarter-end level, USD bn",log_diff_pct,False,1,unknown,ms_total_assets,y9c_source/Morgan_Stanley_Y9C_2009Q1_2026Q3_source.csv | BHCK2170
+ms_trading_assets,balance_sheet,"FR Y-9C quarter-end level, USD bn",log_diff_pct,False,1,unknown,,y9c_source/Morgan_Stanley_Y9C_2009Q1_2026Q3_source.csv | BHCK3545
+nasdaq_return,markets,100 × quarterly log return from quarter-end closes,as_is,False,0,rare,,research_drivers_20261126/haiku_episode_angle/data_public/NASDAQCOM.csv
+nfci_credit,credit,quarterly mean level,as_is,False,1,unknown,,research_diagnosis_20261126/data_public/NFCICREDIT.csv
+term_spread_10y_3m,rates,10-year minus 3-month quarterly means,as_is,False,0,rare,term_spread,research_drivers_20261126/haiku_episode_angle/data_public/DGS10.csv | research_drivers_20261126/haiku_episode_angle/data_public/DGS3MO.csv
+treasury_10y,rates,quarterly mean rate level,diff,False,0,rare,,research_drivers_20261126/haiku_episode_angle/data_public/DGS10.csv
+treasury_3m,rates,quarterly mean rate level,diff,False,0,rare,,research_drivers_20261126/haiku_episode_angle/data_public/DGS3MO.csv
+unemployment_gap,activity,quarterly mean unemployment less CBO natural rate,as_is,False,1,unknown,,data_splits/training_macro/output_gap_indicators/UNRATE.csv | data_splits/training_macro/output_gap_indicators/NROU.csv
+vix,markets,quarterly mean level,as_is,False,0,rare,,research_drivers_20261126/haiku_episode_angle/data_public/VIXCLS.csv

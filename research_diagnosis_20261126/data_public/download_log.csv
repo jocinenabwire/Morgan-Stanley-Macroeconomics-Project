@@ -1,0 +1,11 @@
+series_id,download_date,url,rows,status
+GDPC1,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1&cosd=2008-01-01&coed=2026-09-30,75,HTTP 200
+NASDAQCOM,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQCOM&cosd=2008-01-01&coed=2026-09-30,4890,HTTP 200
+SP500,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2008-01-01&coed=2026-09-30,2568,HTTP 200
+WILL5000INDFC,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=WILL5000INDFC&cosd=2008-01-01&coed=2026-09-30,551,HTTP 404
+NFCICREDIT,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCICREDIT&cosd=2008-01-01&coed=2026-09-30,978,HTTP 200
+JTSJOL,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=JTSJOL&cosd=2008-01-01&coed=2026-09-30,225,HTTP 200
+UNEMPLOY,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNEMPLOY&cosd=2008-01-01&coed=2026-09-30,225,HTTP 200
+CIU202520A000000I,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CIU202520A000000I&cosd=2008-01-01&coed=2026-09-30,75,HTTP 200
+CPIAUCSL,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2008-01-01&coed=2026-09-30,225,HTTP 200
+COMREPUSQ159N,2026-11-26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=COMREPUSQ159N&cosd=2008-01-01&coed=2026-09-30,73,HTTP 200

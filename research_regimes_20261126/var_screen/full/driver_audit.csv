@@ -1,0 +1,59 @@
+variable_id,status,alias_of,category,n_timed_training_values,first_timed_training_quarter,last_timed_training_quarter,transformation_applied,screen_transform,transform_note,publication_lag_quarters,revision_status
+baa_corporate_spread,eligible_for_fit_attempt,,credit,62,2009Q1,2024Q2,none,as_is,,0,vintages_flagged_but_not_replayed
+bank_deposits_growth_yoy,no_training_values,,liquidity_funding,0,,,pct_change,as_is,,1,vintages_flagged_but_not_replayed
+bank_loans_growth_qoq_ann,eligible_for_fit_attempt,,liquidity_funding,62,2009Q1,2024Q2,diff,as_is,,1,vintages_flagged_but_not_replayed
+bank_loans_log,analytically_equivalent_driver,bank_loans_growth_qoq_ann,liquidity_funding,62,2009Q1,2024Q2,log,diff,,1,vintages_flagged_but_not_replayed
+broad_dollar_log,no_training_values,,commodities_fx,0,,,log,diff,,0,vintages_flagged_but_not_replayed
+core_cpi_inflation_yoy,no_training_values,,prices,0,,,pct_change,as_is,,1,vintages_flagged_but_not_replayed
+corporate_equity_issuance_flow,no_training_values,,issuance_activity,0,,,diff,as_is,,1,vintages_flagged_but_not_replayed
+cpi_inflation_qoq_ann,eligible_for_fit_attempt,,prices,62,2009Q1,2024Q2,diff,as_is,,1,vintages_flagged_but_not_replayed
+cre_prices_yoy,no_training_values,,housing_cre,0,,,none,as_is,,1,current_snapshot_revision_exposed
+fed_funds_rate,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,none,diff,,0,vintages_flagged_but_not_replayed
+finance_wage_growth_yoy,no_training_values,,labor,0,,,pct_change,as_is,,1,vintages_flagged_but_not_replayed
+gdp_gap_cbo_log,eligible_for_fit_attempt,,output_gap,62,2009Q1,2024Q2,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_gap_cbo_pct,eligible_for_fit_attempt,,output_gap,62,2009Q1,2024Q2,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_gap_hamilton_8_4,eligible_for_fit_attempt,,output_gap,62,2009Q1,2024Q2,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_gap_hp_fullsample,two_sided_filter_uses_future_gdp,,output_gap,0,,,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_gap_hp_recursive,eligible_for_fit_attempt,,output_gap,62,2009Q1,2024Q2,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_growth_dev_trailing10y,eligible_for_fit_attempt,,output_gap,62,2009Q1,2024Q2,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_growth_minus_potential,eligible_for_fit_attempt,,output_gap,62,2009Q1,2024Q2,gap method,as_is,,1,current_snapshot_revision_exposed
+gdp_growth_qoq_ann,eligible_for_fit_attempt,,real_activity,62,2009Q1,2024Q2,diff,as_is,,1,vintages_flagged_but_not_replayed
+gdp_growth_yoy,eligible_for_fit_attempt,,real_activity,62,2009Q1,2024Q2,pct_change,as_is,,1,vintages_flagged_but_not_replayed
+gdp_level_log,analytically_equivalent_driver,gdp_growth_qoq_ann,real_activity,62,2009Q1,2024Q2,log,diff,,1,vintages_flagged_but_not_replayed
+high_yield_oas,no_training_values,,credit,0,,,none,as_is,,0,vintages_flagged_but_not_replayed
+house_prices_log,no_training_values,,housing_cre,0,,,log,diff,,1,vintages_flagged_but_not_replayed
+money_market_fund_assets_log,no_training_values,,liquidity_funding,0,,,log,diff,,1,vintages_flagged_but_not_replayed
+ms_deposits_interest_bearing,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_equity_capital,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_fee_based_client_assets,eligible_for_fit_attempt,,ms_balance_sheet,39,2014Q4,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_interest_bearing_balances,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_loans_held_for_investment,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_other_borrowed_money,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_repos,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_reverse_repos,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_securities_afs,eligible_for_fit_attempt,,ms_balance_sheet,56,2010Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_securities_htm,eligible_for_fit_attempt,,ms_balance_sheet,36,2015Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_subordinated_debt,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_total_assets,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_total_liabilities,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_trading_assets,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+ms_trading_liabilities,eligible_for_fit_attempt,,ms_balance_sheet,60,2009Q3,2024Q2,none,log_diff_pct,,1,vintages_flagged_but_not_replayed
+nasdaq_log_level,analytically_equivalent_driver,nasdaq_return_qoq,equity,62,2009Q1,2024Q2,log,log_diff_pct,Companion returns confirm the values are unlogged index closes.,0,vintages_flagged_but_not_replayed
+nasdaq_return_qoq,eligible_for_fit_attempt,,equity,62,2009Q1,2024Q2,pct_change,as_is,,0,vintages_flagged_but_not_replayed
+natural_unemployment_rate_cbo,eligible_for_fit_attempt,,labor,62,2009Q1,2024Q2,none,as_is,,1,vintages_flagged_but_not_replayed
+nfci_broad,no_training_values,,financial_conditions,0,,,none,as_is,,1,vintages_flagged_but_not_replayed
+nfci_credit_subindex,eligible_for_fit_attempt,,credit,62,2009Q1,2024Q2,none,as_is,,1,vintages_flagged_but_not_replayed
+payrolls_growth_yoy,eligible_for_fit_attempt,,labor,62,2009Q1,2024Q2,pct_change,as_is,,1,vintages_flagged_but_not_replayed
+sp500_log_level,analytically_equivalent_driver,sp500_return_qoq,equity,30,2017Q1,2024Q2,log,log_diff_pct,Companion returns confirm the values are unlogged index closes.,0,vintages_flagged_but_not_replayed
+sp500_realized_vol_q,eligible_for_fit_attempt,,volatility,31,2016Q4,2024Q2,gap method,as_is,,0,vintages_flagged_but_not_replayed
+sp500_return_qoq,eligible_for_fit_attempt,,equity,30,2017Q1,2024Q2,pct_change,as_is,,0,vintages_flagged_but_not_replayed
+spf_tbill_4q_ahead,eligible_for_fit_attempt,,expectations,33,2014Q2,2024Q2,none,as_is,,0,vintages_flagged_but_not_replayed
+spread_10y_3m,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,diff,as_is,,0,vintages_flagged_but_not_replayed
+spread_2y_10y,no_training_values,,rates,0,,,diff,as_is,,0,vintages_flagged_but_not_replayed
+treasury_10y,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,none,diff,,0,vintages_flagged_but_not_replayed
+treasury_2y,no_training_values,,rates,0,,,none,diff,,0,vintages_flagged_but_not_replayed
+treasury_3m,eligible_for_fit_attempt,,rates,62,2009Q1,2024Q2,none,diff,,0,vintages_flagged_but_not_replayed
+unemployment_gap_cbo,eligible_for_fit_attempt,,labor,62,2009Q1,2024Q2,diff,as_is,,1,vintages_flagged_but_not_replayed
+unemployment_rate,eligible_for_fit_attempt,,labor,62,2009Q1,2024Q2,none,as_is,,1,vintages_flagged_but_not_replayed
+vix_quarterly_mean,eligible_for_fit_attempt,,volatility,62,2009Q1,2024Q2,none,as_is,,0,vintages_flagged_but_not_replayed
+wti_oil_log,no_training_values,,commodities_fx,0,,,log,diff,,0,vintages_flagged_but_not_replayed

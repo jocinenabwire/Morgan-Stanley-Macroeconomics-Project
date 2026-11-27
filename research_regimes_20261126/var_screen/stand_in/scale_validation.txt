@@ -1,0 +1,4 @@
+PASS a 50-driver computational smoke test via the full-database CLI.
+Inputs consist of the 16 stand-in drivers and 34 seeded synthetic perturbations.
+50 single drivers, 28 pairs, 199 bootstrap draws and 45.02 seconds on Apple M4.
+Synthetic scores are discarded and do not inform empirical conclusions.

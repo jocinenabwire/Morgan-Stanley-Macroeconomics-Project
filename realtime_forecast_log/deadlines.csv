@@ -1,0 +1,10 @@
+target_quarter,quarter_end,earnings_release_date,deadline_utc,basis,source,y9c_due_date,y9c_expected_public_approx
+2026Q4,2026-12-31,2027-01-14,2027-01-14T00:00:00Z,announced,https://www.morganstanley.com/press-releases/morgan-stanley-schedules-4q-and-fy-2026-investor-call,2027-02-14,2027-02-21
+2027Q1,2027-03-31,2027-04-10,2027-04-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2027-05-10,2027-05-17
+2027Q2,2027-06-30,2027-07-10,2027-07-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2027-08-09,2027-08-16
+2027Q3,2027-09-30,2027-10-10,2027-10-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2027-11-09,2027-11-16
+2027Q4,2027-12-31,2028-01-10,2028-01-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2028-02-14,2028-02-21
+2028Q1,2028-03-31,2028-04-10,2028-04-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2028-05-10,2028-05-17
+2028Q2,2028-06-30,2028-07-10,2028-07-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2028-08-09,2028-08-16
+2028Q3,2028-09-30,2028-10-10,2028-10-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2028-11-09,2028-11-16
+2028Q4,2028-12-31,2029-01-10,2029-01-10T00:00:00Z,default,default: 10th of month after quarter end (not yet announced),2029-02-14,2029-02-21

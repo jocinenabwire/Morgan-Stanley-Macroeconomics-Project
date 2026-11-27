@@ -1,0 +1,3 @@
+outcome_file_sha256: 83ecbe70d8616baca5a117dc4cddece769bcedd8f744e4814d969be7c1159be8
+N1_cum_range_halfwidth: 10.295001
+F_cum_range_halfwidth_recomputed: 8.102552

@@ -1,0 +1,72 @@
+Origins per regime level
+              basis          axis          level  n
+  origin_observable          RATE        falling  6
+  origin_observable          RATE  little change  6
+  origin_observable          RATE         rising  8
+  origin_observable        EQUITY           bear  2
+  origin_observable        EQUITY           bull 14
+  origin_observable        EQUITY        neutral  4
+  origin_observable BALANCE_SHEET fast expansion  4
+  origin_observable BALANCE_SHEET       moderate 16
+  origin_observable         CYCLE    above-trend 14
+  origin_observable         CYCLE    below-trend  6
+ realized_hindsight          RATE        falling  7
+ realized_hindsight          RATE  little change  3
+ realized_hindsight          RATE         rising 10
+ realized_hindsight        EQUITY           bull  8
+ realized_hindsight        EQUITY        neutral 12
+ realized_hindsight BALANCE_SHEET    contracting  1
+ realized_hindsight BALANCE_SHEET fast expansion  6
+ realized_hindsight BALANCE_SHEET       moderate 13
+ realized_hindsight         CYCLE    above-trend 15
+ realized_hindsight         CYCLE    below-trend  5
+
+Holds / origins (all origins; >=2bn in brackets)
+              basis          axis          level                 T1               T1b               T3                T4              T4b               T5               T6                 T7                 T8
+  origin_observable           ALL all 20 origins 15/20 (12/15>=2bn) 11/20 (7/15>=2bn) 5/20 (5/15>=2bn) 10/20 (9/15>=2bn) 8/20 (6/15>=2bn) 9/20 (8/15>=2bn) 8/20 (6/15>=2bn) 18/20 (14/15>=2bn) 18/20 (14/15>=2bn)
+  origin_observable          RATE        falling     5/6 (4/4>=2bn)    5/6 (4/4>=2bn)   4/6 (4/4>=2bn)    5/6 (4/4>=2bn)   4/6 (3/4>=2bn)   2/6 (2/4>=2bn)   3/6 (3/4>=2bn)     6/6 (4/4>=2bn)     6/6 (4/4>=2bn)
+  origin_observable          RATE  little change     4/6 (4/5>=2bn)    3/6 (2/5>=2bn)   1/6 (1/5>=2bn)    3/6 (3/5>=2bn)   2/6 (1/5>=2bn)   3/6 (3/5>=2bn)   1/6 (1/5>=2bn)     5/6 (5/5>=2bn)     5/6 (5/5>=2bn)
+  origin_observable          RATE         rising     6/8 (4/6>=2bn)    3/8 (1/6>=2bn)   0/8 (0/6>=2bn)    2/8 (2/6>=2bn)   2/8 (2/6>=2bn)   4/8 (3/6>=2bn)   4/8 (2/6>=2bn)     7/8 (5/6>=2bn)     7/8 (5/6>=2bn)
+  origin_observable        EQUITY           bear     2/2 (2/2>=2bn)    1/2 (1/2>=2bn)   1/2 (1/2>=2bn)    1/2 (1/2>=2bn)   0/2 (0/2>=2bn)   1/2 (1/2>=2bn)   0/2 (0/2>=2bn)     2/2 (2/2>=2bn)     2/2 (2/2>=2bn)
+  origin_observable        EQUITY           bull   9/14 (7/10>=2bn)  8/14 (5/10>=2bn) 4/14 (4/10>=2bn)  7/14 (7/10>=2bn) 7/14 (6/10>=2bn) 6/14 (5/10>=2bn) 6/14 (4/10>=2bn)  12/14 (9/10>=2bn)  12/14 (9/10>=2bn)
+  origin_observable        EQUITY        neutral     4/4 (3/3>=2bn)    2/4 (1/3>=2bn)   0/4 (0/3>=2bn)    2/4 (1/3>=2bn)   1/4 (0/3>=2bn)   2/4 (2/3>=2bn)   2/4 (2/3>=2bn)     4/4 (3/3>=2bn)     4/4 (3/3>=2bn)
+  origin_observable BALANCE_SHEET fast expansion     2/4 (2/3>=2bn)    2/4 (2/3>=2bn)   2/4 (2/3>=2bn)    2/4 (2/3>=2bn)   2/4 (2/3>=2bn)   1/4 (1/3>=2bn)   1/4 (1/3>=2bn)     4/4 (3/3>=2bn)     4/4 (3/3>=2bn)
+  origin_observable BALANCE_SHEET       moderate 13/16 (10/12>=2bn)  9/16 (5/12>=2bn) 3/16 (3/12>=2bn)  8/16 (7/12>=2bn) 6/16 (4/12>=2bn) 8/16 (7/12>=2bn) 7/16 (5/12>=2bn) 14/16 (11/12>=2bn) 14/16 (11/12>=2bn)
+  origin_observable         CYCLE    above-trend  10/14 (9/12>=2bn)  6/14 (4/12>=2bn) 3/14 (3/12>=2bn)  7/14 (7/12>=2bn) 4/14 (3/12>=2bn) 8/14 (7/12>=2bn) 5/14 (4/12>=2bn) 12/14 (11/12>=2bn) 12/14 (11/12>=2bn)
+  origin_observable         CYCLE    below-trend     5/6 (3/3>=2bn)    5/6 (3/3>=2bn)   2/6 (2/3>=2bn)    3/6 (2/3>=2bn)   4/6 (3/3>=2bn)   1/6 (1/3>=2bn)   3/6 (2/3>=2bn)     6/6 (3/3>=2bn)     6/6 (3/3>=2bn)
+ realized_hindsight           ALL all 20 origins 15/20 (12/15>=2bn) 11/20 (7/15>=2bn) 5/20 (5/15>=2bn) 10/20 (9/15>=2bn) 8/20 (6/15>=2bn) 9/20 (8/15>=2bn) 8/20 (6/15>=2bn) 18/20 (14/15>=2bn) 18/20 (14/15>=2bn)
+ realized_hindsight          RATE        falling     7/7 (7/7>=2bn)    3/7 (3/7>=2bn)   2/7 (2/7>=2bn)    3/7 (3/7>=2bn)   1/7 (1/7>=2bn)   5/7 (5/7>=2bn)   3/7 (3/7>=2bn)     7/7 (7/7>=2bn)     7/7 (7/7>=2bn)
+ realized_hindsight          RATE  little change     1/3 (0/2>=2bn)    1/3 (0/2>=2bn)   0/3 (0/2>=2bn)    3/3 (2/2>=2bn)   3/3 (2/2>=2bn)   2/3 (2/2>=2bn)   0/3 (0/2>=2bn)     2/3 (1/2>=2bn)     2/3 (1/2>=2bn)
+ realized_hindsight          RATE         rising    7/10 (5/6>=2bn)   7/10 (4/6>=2bn)  3/10 (3/6>=2bn)   4/10 (4/6>=2bn)  4/10 (3/6>=2bn)  2/10 (1/6>=2bn)  5/10 (3/6>=2bn)    9/10 (6/6>=2bn)    9/10 (6/6>=2bn)
+ realized_hindsight        EQUITY           bull     8/8 (8/8>=2bn)    4/8 (4/8>=2bn)   2/8 (2/8>=2bn)    3/8 (3/8>=2bn)   1/8 (1/8>=2bn)   5/8 (5/8>=2bn)   4/8 (4/8>=2bn)     8/8 (8/8>=2bn)     8/8 (8/8>=2bn)
+ realized_hindsight        EQUITY        neutral    7/12 (4/7>=2bn)   7/12 (3/7>=2bn)  3/12 (3/7>=2bn)   7/12 (6/7>=2bn)  7/12 (5/7>=2bn)  4/12 (3/7>=2bn)  4/12 (2/7>=2bn)   10/12 (6/7>=2bn)   10/12 (6/7>=2bn)
+ realized_hindsight BALANCE_SHEET    contracting     1/1 (1/1>=2bn)    0/1 (0/1>=2bn)   0/1 (0/1>=2bn)    1/1 (1/1>=2bn)   0/1 (0/1>=2bn)   0/1 (0/1>=2bn)   0/1 (0/1>=2bn)     1/1 (1/1>=2bn)     1/1 (1/1>=2bn)
+ realized_hindsight BALANCE_SHEET fast expansion     6/6 (6/6>=2bn)    2/6 (2/6>=2bn)   1/6 (1/6>=2bn)    2/6 (2/6>=2bn)   1/6 (1/6>=2bn)   4/6 (4/6>=2bn)   3/6 (3/6>=2bn)     6/6 (6/6>=2bn)     6/6 (6/6>=2bn)
+ realized_hindsight BALANCE_SHEET       moderate    8/13 (5/8>=2bn)   9/13 (5/8>=2bn)  4/13 (4/8>=2bn)   7/13 (6/8>=2bn)  7/13 (5/8>=2bn)  5/13 (4/8>=2bn)  5/13 (3/8>=2bn)   11/13 (7/8>=2bn)   11/13 (7/8>=2bn)
+ realized_hindsight         CYCLE    above-trend  12/15 (9/10>=2bn) 11/15 (7/10>=2bn) 5/15 (5/10>=2bn)  8/15 (7/10>=2bn) 6/15 (4/10>=2bn) 6/15 (5/10>=2bn) 7/15 (5/10>=2bn) 14/15 (10/10>=2bn) 14/15 (10/10>=2bn)
+ realized_hindsight         CYCLE    below-trend     3/5 (3/5>=2bn)    0/5 (0/5>=2bn)   0/5 (0/5>=2bn)    2/5 (2/5>=2bn)   2/5 (2/5>=2bn)   3/5 (3/5>=2bn)   1/5 (1/5>=2bn)     4/5 (4/5>=2bn)     4/5 (4/5>=2bn)
+                T9
+ 12/20 (9/15>=2bn)
+    3/6 (2/4>=2bn)
+    6/6 (5/5>=2bn)
+    3/8 (2/6>=2bn)
+    0/2 (0/2>=2bn)
+ 10/14 (7/10>=2bn)
+    2/4 (2/3>=2bn)
+    4/4 (3/3>=2bn)
+  8/16 (6/12>=2bn)
+  8/14 (7/12>=2bn)
+    4/6 (2/3>=2bn)
+ 12/20 (9/15>=2bn)
+    4/7 (4/7>=2bn)
+    1/3 (1/2>=2bn)
+   7/10 (4/6>=2bn)
+    4/8 (4/8>=2bn)
+   8/12 (5/7>=2bn)
+    1/1 (1/1>=2bn)
+    4/6 (4/6>=2bn)
+   7/13 (4/8>=2bn)
+ 10/15 (7/10>=2bn)
+    2/5 (2/5>=2bn)
+
+Wrote research_regimes_20261126/training_diagnosis/regime_summary.csv rows: 330 

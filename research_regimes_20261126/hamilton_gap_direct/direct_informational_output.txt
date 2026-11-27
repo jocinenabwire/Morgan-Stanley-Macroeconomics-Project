@@ -1,0 +1,38 @@
+Best-by-rule spec from training: G1 
+Max |NIR_F - saved| = 3.91e-14 ; max |II_F - saved| = 4.8e-14
+
+INFORMATIONAL - test period already spent. X = G1 
+         model NIR_forecast NIR_actual NIR_abs_err PPNR_forecast PPNR_actual
+ F_slot_frozen        104.3      133.7       3.273         30.23       52.89
+   repeat_last        105.7      133.7       3.109         31.55       52.89
+    S0_primary        105.9      133.7       3.091         31.70       52.89
+     X_primary        106.2      133.7       3.060         31.95       52.89
+   X_secondary        108.9      133.7       2.758         34.37       52.89
+ PPNR_abs_err PPNR_pct_err
+        2.518        40.33
+        2.372        37.76
+        2.355        37.46
+        2.327        36.99
+        2.058        32.65
+
+Per-quarter NIR forecasts:
+ quarter NIR_forecast.X_primary NIR_forecast.X_secondary
+ 2024 Q3                  11.81                    11.87
+ 2024 Q4                  11.80                    11.92
+ 2025 Q1                  11.80                    11.98
+ 2025 Q2                  11.79                    12.03
+ 2025 Q3                  11.78                    12.08
+ 2025 Q4                  11.75                    12.11
+ 2026 Q1                  11.75                    12.18
+ 2026 Q2                  11.84                    12.33
+ 2026 Q3                  11.85                    12.40
+ NIR_forecast.S0_primary NIR_forecast.F_slot_frozen NIR_forecast.repeat_last
+                   11.77                      11.61                    11.75
+                   11.78                      11.53                    11.75
+                   11.78                      11.59                    11.75
+                   11.78                      11.58                    11.75
+                   11.77                      11.59                    11.75
+                   11.75                      11.59                    11.75
+                   11.75                      11.59                    11.75
+                   11.76                      11.59                    11.75
+                   11.76                      11.59                    11.75

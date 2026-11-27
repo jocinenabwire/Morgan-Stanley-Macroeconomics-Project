@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FR Y-9C Seasonality Charts</title>
+<style>
+:root { color-scheme: light dark; }
+body { margin: 0; color: var(--foreground); font-family: var(--font-sans); }
+main { max-width: 1040px; margin: 0 auto; padding: 8px 12px 20px; }
+h1 { font-size: 24px; margin: 8px 0 4px; }
+p { color: var(--foreground); opacity: .78; margin: 0 0 18px; }
+figure { margin: 16px 0 22px; }
+figcaption { font-size: 15px; font-weight: 600; margin: 0 0 8px; }
+img { display: block; width: 100%; height: 350px; object-fit: contain; border: 1px solid var(--border); border-radius: var(--radius); }
+figure:last-child img { height: 390px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Morgan Stanley FR Y-9C seasonality</h1>
+<p>Training-window charts through 2024 Q2; forecast errors use the 20 saved F origins and nine leads.</p>
+<figure>
+<figcaption>Quarter effects in levels (USD bn)</figcaption>
+<img src="/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/seasonality/seasonal_effects_levels_training.png" alt="Trend-adjusted seasonal effects in training levels by quarter">
+</figure>
+<figure>
+<figcaption>Quarter effects relative to total assets</figcaption>
+<img src="/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/seasonality/seasonal_effects_asset_ratio_training.png" alt="Trend-adjusted seasonal effects as percent of total assets">
+</figure>
+<figure>
+<figcaption>Frozen F PPNR forecast error by target quarter</figcaption>
+<img src="/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/seasonality/frozen_ppnr_errors_by_quarter.png" alt="Frozen F mean PPNR error by target quarter, with standard errors">
+</figure>
+</main>
+</body>
+</html>

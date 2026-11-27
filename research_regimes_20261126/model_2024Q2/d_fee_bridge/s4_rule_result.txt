@@ -1,0 +1,5 @@
+rule1_mae_D_lt_F_ref: FALSE
+rule2_mape_D_lt_F_ref: FALSE
+rule3_loyo_all_negative: FALSE
+rule4_D_below_CF_mae_and_mape: FALSE
+selected: F

@@ -1,0 +1,19 @@
+[all32] n=32 | NIR err (fcst-act) under-forecast in 22/32 | sum |NIR err| 375.4 bn | median NIR err -7.17
+   T1 closure median 0.10 (holds 12/32) | T1b median 0.05 (holds 12/32) | T4 median -0.02 | T4b median 0.01
+   comp gap (real - model) median -0.021, range [-0.062, +0.005], within 0.05: 30/32
+   T7 AR share median 0.92 (>=0.5 in 30/32) | T5 GDP harmful 17/32 | T6 anchor harmful 12/32 | T8c bridge-only better 19/32
+   largest |NIR err|: 2015 Q4 -36.91 (miss 36.91)
+[orig20] n=20 | NIR err (fcst-act) under-forecast in 14/20 | sum |NIR err| 201.8 bn | median NIR err -4.12
+   T1 closure median 0.41 (holds 10/20) | T1b median 0.29 (holds 11/20) | T4 median 0.09 | T4b median 0.08
+   comp gap (real - model) median -0.013, range [-0.027, +0.005], within 0.05: 20/20
+   T7 AR share median 0.86 (>=0.5 in 19/20) | T5 GDP harmful 11/20 | T6 anchor harmful 9/20 | T8c bridge-only better 12/20
+   largest |NIR err|: 2020 Q3 28.00 (miss -28.00)
+[new12] n=12 | NIR err (fcst-act) under-forecast in 8/12 | sum |NIR err| 173.6 bn | median NIR err -14.73
+   T1 closure median -0.00 (holds 2/12) | T1b median -0.06 (holds 1/12) | T4 median -0.04 | T4b median 0.00
+   comp gap (real - model) median -0.036, range [-0.062, -0.018], within 0.05: 10/12
+   T7 AR share median 0.95 (>=0.5 in 11/12) | T5 GDP harmful 6/12 | T6 anchor harmful 3/12 | T8c bridge-only better 7/12
+   largest |NIR err|: 2015 Q4 -36.91 (miss 36.91)
+
+Window sensitivity, original 20 (W=32 frozen vs W=20 replay): sum |NIR err| 148.7 vs 201.8; sign of NIR err changed in 3/20 origins; |err| changed by more than 5 bn in 7/20
+   T1 holds W=32 15/20 vs W=20 10/20 | T4 10/20 vs 10/20 | T5 harmful 9/20 vs 11/20 | T6 harmful 8/20 vs 9/20
+   GDP coef negative both specs W=32 12/20 vs W=20 19/20

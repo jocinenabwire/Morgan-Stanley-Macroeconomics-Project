@@ -1,0 +1,6 @@
+PASS 45 perturbed post-cutoff driver rows leave every origin snapshot and shortlist unchanged
+PASS appended post-cutoff bank rows leave all training target ratios unchanged
+PASS dated revisions obey the origin date, quarter lag and final vintage cutoff
+Checking full_v2 results
+PASS single result coverage, SSE-based scores, cutoff, bootstrap bands and FEVD reconciliation
+PASS pairs result coverage, SSE-based scores, cutoff, bootstrap bands and FEVD reconciliation

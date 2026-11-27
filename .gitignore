@@ -4,3 +4,7 @@
 .DS_Store
 y9c_source/ffiec_bulk_archives/
 .Ruserdata
+
+# Local download caches (large, reproducible)
+.sec_cache/
+.bac_refresh/

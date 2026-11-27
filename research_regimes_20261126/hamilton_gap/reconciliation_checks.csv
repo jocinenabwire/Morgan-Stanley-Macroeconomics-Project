@@ -1,0 +1,14 @@
+"check","target","spec","base","leads","n_origins","mae_spec","mae_base","pct_change","origins_improved","origins_worse"
+"C1: NIR, lead 4, lag-1 gap vs no gap","T1_NIR_USD","S1","S0","4-4",20,1.186,1.3159,-9.8738,10,10
+"C4 split: NIR lead 4, origins 2017Q2-2020Q3 (14)","T1_NIR_USD","S1","S0","4-4",14,1.2558,1.3919,-9.7781,6,8
+"C4 split: NIR lead 4, origins 2020Q4-2022Q1 (6)","T1_NIR_USD","S1","S0","4-4",6,1.0231,1.1386,-10.1469,4,2
+"NIR all leads, origins 2017Q2-2020Q3 (14)","T1_NIR_USD","S1","S0","1-9",14,1.367,1.5189,-10.0022,9,5
+"NIR all leads, origins 2020Q4-2022Q1 (6)","T1_NIR_USD","S1","S0","1-9",6,0.9731,1.0374,-6.1986,5,1
+"NIR all leads vs frozen F, 2017Q2-2020Q3","T1_NIR_USD","S1","F_slot","1-9",14,1.367,1.2755,7.1707,4,10
+"NIR all leads vs frozen F, 2020Q4-2022Q1","T1_NIR_USD","S1","F_slot","1-9",6,0.9731,0.9521,2.2121,2,4
+"NIR lead 4, DL gap vs no gap","T1_NIR_USD","S5","S0","4-4",20,1.3626,1.3159,3.5529,10,10
+"C2: C888 (IB line), lead 4, DL vs no gap","T4_C888_TA","S5","S0","4-4",20,0.7089,0.6627,6.9744,12,8
+"C2 check: C888, lead 4, lag-1 vs no gap","T4_C888_TA","S1","S0","4-4",20,0.6022,0.6627,-9.1168,13,7
+"C888 all leads, DL vs no gap","T4_C888_TA","S5","S0","1-9",20,0.9692,0.6705,44.5516,13,7
+"C888 lead 4 DL, 2017Q2-2020Q3","T4_C888_TA","S5","S0","4-4",14,0.5224,0.4565,14.4511,9,5
+"C888 lead 4 DL, 2020Q4-2022Q1","T4_C888_TA","S5","S0","4-4",6,1.1439,1.1438,0.0119,3,3

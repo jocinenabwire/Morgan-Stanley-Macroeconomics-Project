@@ -1,0 +1,120 @@
+--- run_screen.py	2026-11-27 02:17:28
++++ v2/run_screen_lagged.py	2026-11-27 02:29:36
+@@ -1,6 +1,13 @@
+ #!/usr/bin/env python3
+-"""Run the Morgan Stanley driver screen from the full database or the local stand-in."""
++"""Run the Morgan Stanley driver screen with a choice of bank-ratio denominator timing.
+ 
++COPY of var_screen/run_screen.py (see COMPARISON.md for the exact diff). The only behavioural
++addition is --asset-timing: "same" reproduces the original (bank ratio = outcome / total assets of the
++same quarter); "lagged" divides every bank ratio by total assets of the PREVIOUS quarter. Driver
++handling is unchanged apart from a check that no driver is asset-scaled (none is in the current database).
++Default output is var_screen/v2/full_lagged, never var_screen/full.
++"""
++
+ import argparse
+ from hashlib import blake2b
+ import itertools
+@@ -8,9 +15,14 @@
+ import os
+ from pathlib import Path
+ import platform
++import re
+ import sys
+ import time
+ 
++# Import the unchanged pipeline modules from var_screen (this script lives in var_screen/v2).
++VAR_SCREEN = Path(__file__).resolve().parents[1]
++sys.path.insert(0, str(VAR_SCREEN))
++
+ # Keep small least-squares problems single-threaded.
+ sys.dont_write_bytecode = True
+ for engine in ("OPENBLAS", "VECLIB_MAXIMUM", "OMP", "MKL"):
+@@ -23,7 +35,7 @@
+ 
+ from screen_data import (
+     ANCHORS, BANK_CALENDAR, CANDIDATE_ALIASES, CUTOFF, END, HERE, LINES, OUTCOMES, PILOT_CUTOFF, REPO,
+-    anchor_for, load_bank, load_drivers, make_standin, sha,
++    START, anchor_for, dates, load_bank, load_drivers, make_standin, sha,
+ )
+ from var_model import (
+     HORIZONS, FitError, diagnostics, equation_stats, fit_var, forecast, root_radius,
+@@ -323,8 +335,36 @@
+         survivors.extend(np.max(np.where(p <= 0.05 * rank/tests, rank, 0), axis=1))
+     return {"tests": tests, "expected_nominal_p_under_all_null": tests*0.05,
+             "independent_null_mean_bh_survivors": float(np.mean(survivors))}
++
++
++ASSET_SCALED_PATTERN = re.compile(r"per_assets?|to_assets?|over_assets?|of_assets|assets_ratio|ratio_to_assets|pct_assets")
++
++
++def asset_scaled_drivers(drivers):
++    """Names of drivers that are ratios to total assets (none in the current database)."""
++    flagged = []
++    for name, driver in drivers.items():
++        text = " ".join(str(driver.metadata.get(field, "")) for field in ("variable_id", "units", "name"))
++        if ASSET_SCALED_PATTERN.search(re.sub(r"[^a-z0-9]+", "_", text.lower())):
++            flagged.append(name)
++    return sorted(flagged)
+ 
+ 
++def load_bank_timed(repo, timing):
++    """Bank ratios in bps. 'same': original definition. 'lagged': denominator is previous quarter's total assets."""
++    same = load_bank(repo)  # validated same-quarter ratios; denominator is total assets of quarter t
++    if timing == "same":
++        return same
++    lines = pd.read_csv(repo / LINES)
++    stamps = dates(lines["Date"]).dt.normalize()
++    lines = lines.loc[stamps.between(START.start_time, CUTOFF)].copy()
++    lines.index = stamps.loc[lines.index].dt.to_period("Q")
++    asset_t = lines["Total_assets_pit"].reindex(BANK_CALENDAR).astype(float)
++    asset_lag = asset_t.shift(1)  # BANK_CALENDAR has no gaps, so a positional shift is one quarter.
++    numerator_bn = same.mul(asset_t / 1e4, axis=0)  # undo the same-quarter division: outcome in USD bn
++    return numerator_bn.div(asset_lag, axis=0) * 1e4  # 2009 Q1 is undefined (no 2008 Q4 assets in the extract)
++
++
+ def main():
+     parser = argparse.ArgumentParser(description=__doc__)
+     parser.add_argument("--repo", type=Path, default=REPO)
+@@ -332,6 +372,8 @@
+     group.add_argument("--driver-dir", type=Path)
+     group.add_argument("--stand-in", action="store_true")
+     parser.add_argument("--out", type=Path, help="Output directory within var_screen")
++    parser.add_argument("--asset-timing", choices=("same", "lagged"), default="lagged",
++                        help="Denominator for bank ratios: same-quarter (original) or previous-quarter total assets")
+     parser.add_argument("--bootstrap", type=int, default=199)
+     parser.add_argument("--seed", type=int, default=20261127)
+     args = parser.parse_args()
+@@ -340,7 +382,8 @@
+ 
+     start = time.perf_counter()
+     repo = args.repo.resolve()
+-    out = (args.out or HERE / ("stand_in" if args.stand_in else "full")).resolve()
++    # Changed default: var_screen/v2/full_<timing> so this copy can never overwrite var_screen/full.
++    out = (args.out or VAR_SCREEN / "v2" / ("stand_in" if args.stand_in else f"full_{args.asset_timing}")).resolve()
+     if HERE not in [out, *out.parents]:
+         parser.error("--out must be inside var_screen")
+     driver_dir = (args.driver_dir or repo / "research_regimes_20261126/driver_database").resolve()
+@@ -350,8 +393,11 @@
+     if not all((driver_dir / filename).is_file() for filename in ("drivers_long.csv", "drivers_meta.csv")):
+         parser.error(f"Missing drivers_long.csv or drivers_meta.csv in {driver_dir}")
+ 
+-    bank = load_bank(repo)
++    bank = load_bank_timed(repo, args.asset_timing)
+     drivers, masked = load_drivers(driver_dir)
++    scaled = asset_scaled_drivers(drivers)
++    if scaled and args.asset_timing == "lagged":
++        parser.error(f"Drivers ratio-scaled by total assets would need rescaling (not implemented): {scaled}")
+     snapshots = snapshot_cache(drivers)
+     out.mkdir(parents=True, exist_ok=True)
+     inputs = [repo / OUTCOMES, repo / LINES, driver_dir / "drivers_long.csv", driver_dir / "drivers_meta.csv"]
+@@ -405,7 +451,8 @@
+     null["nominal_p_below_005"] = int((raw_p.lt(0.05) & single["granger_bh_q"].notna()).sum())
+     charts(out, single, pair, args.stand_in)
+     runtime = time.perf_counter() - start
+-    info = {"database": str(driver_dir), "stand_in": args.stand_in, "cutoff": str(CUTOFF.date()),
++    info = {"database": str(driver_dir), "stand_in": args.stand_in, "asset_timing": args.asset_timing,
++            "asset_scaled_drivers": scaled, "cutoff": str(CUTOFF.date()),
+             "single_candidates": len(eligible), "metadata_drivers": len(drivers), "pairs": len(pairs),
+             "pair_shortlist": selected, "missing_anchors": missing_anchors, "masked_long_rows": masked,
+             "candidate_status_counts": pd.DataFrame(audit)["status"].value_counts().to_dict(),

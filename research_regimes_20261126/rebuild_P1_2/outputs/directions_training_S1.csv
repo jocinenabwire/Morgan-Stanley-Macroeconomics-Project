@@ -1,0 +1,10 @@
+sample,rule,n_nonzero_actual,hits,hit_rate,distinct_target_quarters
+H1,A_engine,9,7,0.7778,9
+H1,seasonal_sign,9,3,0.3333,9
+H1,majority_sign,9,7,0.7778,9
+ALL,A_engine,63,48,0.7619,12
+ALL,seasonal_sign,63,30,0.4762,12
+ALL,majority_sign,63,48,0.7619,12
+PATH,A_engine,0,0,,0
+PATH,seasonal_sign,0,0,,0
+PATH,majority_sign,0,0,,0

@@ -1,0 +1,17 @@
+flagged origins (wages from latest vintage): 2014 Q2, 2014 Q3
+origins with |NIR miss| < 2 bn: 4 of 32 (2016 Q4, 2017 Q2, 2021 Q1, 2021 Q2)
+T1 closure, all 32: holds 12/32 (median 0.10); on the >= 2 bn subset (28 origins): holds 10/28 (median 0.10)
+T1b closure on the >= 2 bn subset: holds 10/28
+
+Overall holds, 30 origins without flagged: T1 11/30, T1b 12/30, T3 8/30, T4 11/30, T4b 11/30, T5 16/30 harmful, T5b 23/30, T6 11/30 harmful, T7 29/30, T8 25/30, T9 14/30
+
+Asset-path rules on 30 origins (groups tested: 14):
+  R0_flat              NIR MAE 1.267 vs flat 1.267 (+0.0%), groups beating flat 0, wins 0/30, verdict on 30: NOT USABLE
+  R1_med4_full         NIR MAE 1.328 vs flat 1.267 (+4.8%), groups beating flat 6, wins 19/30, verdict on 30: NOT USABLE
+  R1_med4_half         NIR MAE 1.253 vs flat 1.267 (-1.1%), groups beating flat 7, wins 19/30, verdict on 30: USABLE
+  R2_med16_full        NIR MAE 1.250 vs flat 1.267 (-1.4%), groups beating flat 9, wins 15/30, verdict on 30: NOT USABLE
+  R2_med16_half        NIR MAE 1.248 vs flat 1.267 (-1.5%), groups beating flat 10, wins 17/30, verdict on 30: NOT USABLE
+  R3_deposit_growth    NIR MAE 2.282 vs flat 1.267 (+80.1%), groups beating flat 3, wins 13/30, verdict on 30: NOT USABLE
+  R4_equity_return     NIR MAE 2.189 vs flat 1.267 (+72.7%), groups beating flat 1, wins 9/30, verdict on 30: NOT USABLE
+  R5_window_mean_growth NIR MAE 1.336 vs flat 1.267 (+5.4%), groups beating flat 6, wins 20/30, verdict on 30: NOT USABLE
+R1 (4q median, halved) minus flat, NIR MAE by lead, 32 origins (bn; negative = R1 better): h1 -0.031, h2 -0.065, h3 -0.085, h4 -0.071, h5 -0.048, h6 +0.041, h7 +0.077, h8 +0.051, h9 +0.006

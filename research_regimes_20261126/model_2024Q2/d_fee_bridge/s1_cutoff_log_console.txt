@@ -1,0 +1,13 @@
+S1 fee-bridge bounded read: records consumed = 42; rows = 42; last report_period = 2024-06-30; last quarter = 2024 Q2
+S1 fee-bridge: 42 consecutive quarter rows 2014 Q1..2024 Q2; after_2024Q2 = FALSE for all; labels verified
+S1 Y-9C bounded read: records consumed = 62; rows = 62; last ReportDate = 2024-06-30
+S1 Y-9C: 62 rows 2009 Q1..2024 Q2, same quarter order as the fee-bridge CSV; RSSD 2162966 for all rows
+S1 C888 check: max |Y-9C-derived quarterly C888 (USD mn) - CSV fr_y9c_bhckc888_value| = 2.73e-12
+S1 quarterly C888 2014Q1-2024Q2 (USD bn): min 2.9360 max 7.2240; quarterly total NIR min 6.3370
+S1 Q4 IB dating: latest of same-year Q1-Q3 10-Q dates and the Q4 10-K date; Q4 rows = 10; every Q4 date equals its 10-K filing_date: TRUE
+S1 rate-eligible quarters (2017 Q2..2022 Q1 window span): 2016 Q3; 2016 Q4; 2017 Q1; 2017 Q2; 2017 Q3; 2017 Q4; 2018 Q1; 2018 Q2; 2018 Q3; 2018 Q4; 2019 Q1; 2019 Q2; 2019 Q3; 2019 Q4; 2020 Q1; 2020 Q2; 2020 Q3; 2021 Q2; 2021 Q3; 2021 Q4; 2022 Q1
+S1 not rate-eligible in that span: 2020 Q4; 2021 Q1
+S1 branch counts over 20 origins: primary = 15; fallback = 5
+S1 fallback origins: 2020 Q4; 2021 Q1; 2021 Q2; 2021 Q3; 2021 Q4
+S1 T_SEC(o) inside lead-1 calendar quarter: 20 of 20 origins; actual issue status UNKNOWN (not claimed)
+S1 all SEC and balance inputs admissible (date <= T_SEC(o)): TRUE

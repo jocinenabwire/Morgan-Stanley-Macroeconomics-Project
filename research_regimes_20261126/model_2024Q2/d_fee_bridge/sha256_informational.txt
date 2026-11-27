@@ -1,0 +1,8 @@
+# SHA-256 for the Step 5 informational run (written after the training freeze in sha256.txt; not part of that freeze).
+# Informational — previously used period. Descriptive D and CF scores; F is cited from final_test_protocol/FINAL_primary/report.md (not re-scored).
+36f42823c664c64d2b937dca546441d90009443ed61e8f9c807e2121d4947427  research_regimes_20261126/model_2024Q2/d_fee_bridge/scripts/s5b_informational_DCF.R
+c0edf976dafeeb406e08029534728037cf1ccc67f67db29ff04997cda21d9b6a  research_regimes_20261126/model_2024Q2/d_fee_bridge/s5b_informational_DCF_scores.csv
+7d5a0708d5d906ad8d88e42b04923a04a9c58bb0294310ee15f938dfa7791335  research_regimes_20261126/model_2024Q2/d_fee_bridge/s5b_informational_DCF_per_quarter.csv
+dda062443f98877b7e6828e2483766715e283e16bb7b8f1b2fbababd4493de04  research_regimes_20261126/model_2024Q2/d_fee_bridge/s5b_informational_console.txt
+83ecbe70d8616baca5a117dc4cddece769bcedd8f744e4814d969be7c1159be8  data_splits/test_y9c_outcomes_2024Q3_2026Q3.csv
+924a479d65d64a81fcd012b5f3f02dabbf861b45d508c9a459671bf32066b079  final_test_protocol/FINAL_primary/report.md

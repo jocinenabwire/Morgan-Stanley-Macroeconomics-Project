@@ -1,0 +1,12 @@
+# SHA-256 record: 2024 Q2 K-vs-F training decision and frozen selected forecast (SPEC_V2)
+# Selected model: F (GDP, credit and labor vintages). K not selected (decision.md).
+# Format: sha256  path
+9d7e9de3f7e91a925b75b46076f2fcc98c9e00a31179148a7fc38209c1fa8f0e  research_regimes_20261126/model_2024Q2/SPEC_V2.md
+96245a61c75f93c28acf70d92ceb0d9f8151137166e57078abbee870c0d04d4b  research_regimes_20261126/model_2024Q2/k_test/decision.md
+ca8907ab2719d113485857b716b7fdbe576c54b5e697607793a24f40295f4c4e  research_regimes_20261126/model_2024Q2/k_test/frozen_F_2024Q2.csv
+0ef10b368c0bdb50338814c4880571d7fb581b89610861111d00b1f6dcdc63fd  research_training_20261122/followup/frozen_macro_vintage_forecasts_2024Q2.csv   (source rows; pinned in final_test_protocol/TEST_PROTOCOL.md section 2)
+21439f06c4f450169383f1c7af910709bb50b10937522ac9d47960fc418871a7  research_regimes_20261126/model_2024Q2/k_test/run_k_test.R
+0d0aef996a07d5d5131e98817a0b319c65647cb63fedffba3d0ac3d7e12b3498  research_regimes_20261126/model_2024Q2/k_test/freeze_selected.R
+8ea07388d4d642038d97917404f294032dff902e788c2bf987df28ab97f1b5c9  research_regimes_20261126/model_2024Q2/k_test/reproduction_checks.txt
+4c0d531b7d96eb5fdfc365d98f7b7fa1de980c7bbd304bd06e46bf230fb0f92f  research_regimes_20261126/model_2024Q2/k_test/rule_result.txt
+a9aaf6e89d28012f9c1106c2b83346aa76e0033f0d754b5c1661faeff263d045  research_regimes_20261126/model_2024Q2/k_test/CUTOFF_LOG.md

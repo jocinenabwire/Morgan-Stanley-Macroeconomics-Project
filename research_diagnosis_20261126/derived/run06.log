@@ -1,0 +1,25 @@
+frozen         Frozen model, all inputs projected (equity=0, CPI projected)   NIR= -29.4610 NIE=  -8.1978 removed%=   0.0 shapNIR=         
+one_at_a_time  GDP (2% gap change and Hamilton specs; realized growth)        NIR= -30.0535 NIE=  -8.2622 removed%=  -2.0 shapNIR=         
+one_at_a_time  Credit conditions (NFCI credit, quarterly mean)                NIR= -28.9793 NIE=  -8.1454 removed%=   1.6 shapNIR=         
+one_at_a_time  Labor: log vacancies per unemployed                            NIR= -29.9956 NIE=  -8.2560 removed%=  -1.8 shapNIR=         
+one_at_a_time  Labor: financial wage growth (yoy)                             NIR= -29.2975 NIE=  -8.1801 removed%=   0.6 shapNIR=         
+one_at_a_time  Equity return (dlog Fed Dow Jones TSM; frozen model sets futur NIR= -24.9047 NIE=  -7.7024 removed%=  15.5 shapNIR=         
+one_at_a_time  CPI inflation (enters NIE cost bridge only)                    NIR= -29.4610 NIE=  -8.2640 removed%=   0.0 shapNIR=         
+leave_one_out  All realized except: GDP (2% gap change and Hamilton specs; re NIR= -24.7939 NIE=  -7.7566 removed%=  15.8 shapNIR=         
+leave_one_out  All realized except: Credit conditions (NFCI credit, quarterly NIR= -25.8682 NIE=  -7.8734 removed%=  12.2 shapNIR=         
+leave_one_out  All realized except: Labor: log vacancies per unemployed       NIR= -24.8519 NIE=  -7.7629 removed%=  15.6 shapNIR=         
+leave_one_out  All realized except: Labor: financial wage growth (yoy)        NIR= -25.5500 NIE=  -7.8388 removed%=  13.3 shapNIR=         
+leave_one_out  All realized except: Equity return (dlog Fed Dow Jones TSM; fr NIR= -29.9427 NIE=  -8.3164 removed%=  -1.6 shapNIR=         
+leave_one_out  All realized except: CPI inflation (enters NIE cost bridge onl NIR= -25.3864 NIE=  -7.7549 removed%=  13.8 shapNIR=         
+all_realized   All six input paths realized, frozen coefficients and structur NIR= -25.3864 NIE=  -7.8210 removed%=  13.8 shapNIR=         
+shapley        Shapley share: GDP (2% gap change and Hamilton specs; realized NIR=          NIE=          removed%=       shapNIR=  -0.5925
+shapley        Shapley share: Credit conditions (NFCI credit, quarterly mean) NIR=          NIE=          removed%=       shapNIR=   0.4818
+shapley        Shapley share: Labor: log vacancies per unemployed             NIR=          NIE=          removed%=       shapNIR=  -0.5345
+shapley        Shapley share: Labor: financial wage growth (yoy)              NIR=          NIE=          removed%=       shapNIR=   0.1636
+shapley        Shapley share: Equity return (dlog Fed Dow Jones TSM; frozen m NIR=          NIE=          removed%=       shapNIR=   4.5563
+shapley        Shapley share: CPI inflation (enters NIE cost bridge only)     NIR=          NIE=          removed%=       shapNIR=   0.0000
+structure      Counterfactual: frozen NIR without the 8-quarter-mean anchor ( NIR= -26.2452 NIE=          removed%=  10.9 shapNIR=         
+structure      Scale benchmark: training-mean NIR/assets x realized quarter-e NIR=  -8.9133 NIE=          removed%=  69.7 shapNIR=         
+structure      NIR/assets with real-time asset trend and flat equity (NASDAQ) NIR= -23.7637 NIE=          removed%=  19.3 shapNIR=         
+structure      As above, plus realized NASDAQ path (equity hindsight)         NIR= -20.8564 NIE=          removed%=  29.2 shapNIR=         
+robustness     CRE index change in NIE compact term (Fed CRE to 2025Q4; 2026  NIR=          NIE=  -8.0440 removed%=       shapNIR=         

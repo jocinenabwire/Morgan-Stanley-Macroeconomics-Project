@@ -1,0 +1,40 @@
+{
+  "database": "/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/driver_database",
+  "stand_in": false,
+  "asset_timing": "lagged",
+  "asset_scaled_drivers": [],
+  "cutoff": "2024-06-30",
+  "single_candidates": 44,
+  "metadata_drivers": 60,
+  "pairs": 28,
+  "pair_shortlist": [
+    "gdp_gap_cbo_log",
+    "gdp_growth_minus_potential",
+    "gdp_growth_qoq_ann",
+    "ms_deposits_interest_bearing",
+    "ms_interest_bearing_balances",
+    "ms_subordinated_debt",
+    "ms_total_assets",
+    "spread_10y_3m"
+  ],
+  "missing_anchors": [],
+  "masked_long_rows": 540,
+  "candidate_status_counts": {
+    "eligible_for_fit_attempt": 44,
+    "no_training_values": 10,
+    "analytically_equivalent_driver": 4,
+    "unknown_transform": 1,
+    "two_sided_filter_uses_future_gdp": 1
+  },
+  "bootstrap_draws": 199,
+  "seed": 20261127,
+  "elapsed_seconds": 42.59,
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "scipy": "1.13.1",
+  "tests": 220,
+  "expected_nominal_p_under_all_null": 11.0,
+  "independent_null_mean_bh_survivors": 0.0551,
+  "nominal_p_below_005": 26
+}

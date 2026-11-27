@@ -1,0 +1,8 @@
+"Series","Cumulative_bn"
+"Frozen NIE error",-8.19781268878686
+"AR compact only (75% weight) error",-6.66270339216424
+"Bridge only, frozen revenue error",-12.8031405786548
+"Bridge only, realized revenue error",0.628436517550673
+"Compensation error, frozen revenue",-8.82786502889121
+"Compensation error, realized revenue",4.60371206731427
+"Other (non-comp) NIE error",-3.9752755497636
