@@ -1,0 +1,5 @@
+term,expected,coef,ci95,sign_matches,ci_excludes_zero
+fund_term_x2,negative (designated),8.006910010533094,"(np.float64(-101.40938759525679), np.float64(117.42320761632297))",False,False
+dlogL_lag1,positive (designated),-18.601753260799782,"(np.float64(-86.25026649734008), np.float64(49.046759975740514))",False,False
+dR_t,two-sided,-2.25603563792816,"(np.float64(-31.291020423751327), np.float64(26.778949147895005))",,
+dlogA_lag1,two-sided,13.767322596997229,"(np.float64(-50.67649961010264), np.float64(78.2111448040971))",,

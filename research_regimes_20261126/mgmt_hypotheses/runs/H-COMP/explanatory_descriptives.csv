@@ -1,0 +1,3 @@
+regime,n_quarters,comp_over_rev_median,comp_over_rev_mean,comp_over_nie_median,nonpay_share_nie_median,nonpay_share_nie_mean,denominator_note
+2009Q1-2016Q4,32,0.5060422423378577,0.5282096925871058,0.621960834902183,0.378039165097817,0.3867909326274621,"quarters with Comp, R=NII+NIR, NIE in USD bn"
+2017Q1-2024Q2,30,0.44073213672501166,0.439013751003553,0.6120565841227807,0.38794341587721926,0.3908411631667294,"quarters with Comp, R=NII+NIR, NIE in USD bn"

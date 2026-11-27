@@ -1,0 +1,15 @@
+quarter,MS_IS_IB_bn,filing_date,accession,public_by,document,source
+2023 Q1,1.247,2023-05-02,0000895421-23-000315,2023-05-02,SEC Form 10-Q; first public release date not audited,"ms_sec_training.csv (training perimeter, <=2024 Q2)"
+2023 Q2,1.075,2023-08-03,0000895421-23-000374,2023-08-03,SEC Form 10-Q; first public release date not audited,"ms_sec_training.csv (training perimeter, <=2024 Q2)"
+2023 Q3,0.938,2023-11-03,0000895421-23-000441,2023-11-03,SEC Form 10-Q; first public release date not audited,"ms_sec_training.csv (training perimeter, <=2024 Q2)"
+2023 Q4,1.318,2024-02-22,0000895421-24-000300,2024-02-22,Derived Q4 from 10-K annual less Q1-Q3 10-Qs; first public release date not audited,"ms_sec_training.csv (training perimeter, <=2024 Q2)"
+2024 Q1,1.447,2024-05-03,0000895421-24-000322,2024-05-03,SEC Form 10-Q; first public release date not audited,"ms_sec_training.csv (training perimeter, <=2024 Q2)"
+2024 Q2,1.619,2024-08-05,0000895421-24-000403,2024-08-05,SEC Form 10-Q; first public release date not audited,"ms_sec_training.csv (training perimeter, <=2024 Q2)"
+2024 Q3,1.463,2024-11-04,0000895421-24-000491,2024-11-04,SEC Form 10-Q; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2024 Q4,1.641,2025-02-21,0000895421-25-000304,2025-02-21,Derived Q4 from 10-K annual less Q1-Q3 10-Qs; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2025 Q1,1.559,2025-05-05,0000895421-25-000343,2025-05-05,SEC Form 10-Q; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2025 Q2,1.54,2025-08-04,0000895421-25-000440,2025-08-04,SEC Form 10-Q; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2025 Q3,2.108,2025-11-03,0000895421-25-000539,2025-11-03,SEC Form 10-Q; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2025 Q4,2.412,2026-02-19,0000895421-26-000086,2026-02-19,Derived Q4 from 10-K annual less Q1-Q3 10-Qs; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2026 Q1,2.116,2026-05-05,0000895421-26-000121,2026-05-05,SEC Form 10-Q; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)
+2026 Q2,2.437,2026-08-04,0000895421-26-000212,2026-08-04,SEC Form 10-Q; first public release date not audited,fee_bridge_inputs_quarterly.csv (IS IB = advisory + equity UW + FI UW)

@@ -1,0 +1,4 @@
+source rows in key window (origin 2017Q2-2022Q1, target<=2024Q2) = 33120; selected V10/ensemble rows = 360
+V10: rows=180 unique origin-target=180 (expect 180)
+ensemble: rows=180 unique origin-target=180 (expect 180)
+alignment mismatches = 0

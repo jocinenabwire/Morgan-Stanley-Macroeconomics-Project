@@ -1,0 +1,190 @@
+"Model","Scope","Horizon","Origins","MAPE","MAE_USD_bn"
+"Last observed PPNR","All",1,20,16.7425150340859,0.5732
+"Last observed PPNR","All",2,20,20.5796251918486,0.68945
+"Last observed PPNR","All",3,20,25.4665326408924,0.84155
+"Last observed PPNR","All",4,20,24.8487369842614,0.900050000000001
+"Last observed PPNR","All",5,20,28.9744807115161,1.0497
+"Last observed PPNR","All",6,20,33.4760265365273,1.23015
+"Last observed PPNR","All",7,20,37.1862463975725,1.29505
+"Last observed PPNR","All",8,20,37.2108743243859,1.3419
+"Last observed PPNR","All",9,20,33.6819071070059,1.24505
+"Last observed PPNR","Calibration",1,5,11.313548052832,0.3558
+"Last observed PPNR","Calibration",2,5,27.8782059978759,0.7048
+"Last observed PPNR","Calibration",3,5,28.551515892864,0.6844
+"Last observed PPNR","Calibration",4,5,15.9011997590115,0.402200000000001
+"Last observed PPNR","Calibration",5,5,18.132599396942,0.4536
+"Last observed PPNR","Calibration",6,5,22.3876584961474,0.550400000000001
+"Last observed PPNR","Calibration",7,5,17.5938040254451,0.471200000000001
+"Last observed PPNR","Calibration",8,5,19.9351589910666,0.6386
+"Last observed PPNR","Calibration",9,5,9.54588742101031,0.3656
+"Last observed PPNR","Later",1,7,13.0772673315359,0.558857142857143
+"Last observed PPNR","Later",2,7,18.4887163554937,0.757428571428572
+"Last observed PPNR","Later",3,7,26.9771410305949,0.966285714285714
+"Last observed PPNR","Later",4,7,29.9633281857331,1.09928571428571
+"Last observed PPNR","Later",5,7,38.2518867820616,1.31928571428571
+"Last observed PPNR","Later",6,7,40.9901416863922,1.37785714285714
+"Last observed PPNR","Later",7,7,50.9636152100418,1.41357142857143
+"Last observed PPNR","Later",8,7,46.1837627655904,1.28485714285714
+"Last observed PPNR","Later",9,7,42.8743318559368,1.18
+"Seasonal PPNR","All",1,20,19.9295172634615,0.738
+"Seasonal PPNR","All",2,20,21.8433339853043,0.8062
+"Seasonal PPNR","All",3,20,24.887387176882,0.8964
+"Seasonal PPNR","All",4,20,24.8487369842614,0.900050000000001
+"Seasonal PPNR","All",5,20,29.8829529420234,1.1547
+"Seasonal PPNR","All",6,20,31.4714076186101,1.211
+"Seasonal PPNR","All",7,20,37.0239176218275,1.3305
+"Seasonal PPNR","All",8,20,37.2108743243859,1.3419
+"Seasonal PPNR","All",9,20,32.3221433823268,1.22075
+"Seasonal PPNR","Calibration",1,5,11.4823556977662,0.343200000000001
+"Seasonal PPNR","Calibration",2,5,16.4411029159174,0.4286
+"Seasonal PPNR","Calibration",3,5,18.1179592731752,0.4862
+"Seasonal PPNR","Calibration",4,5,15.9011997590115,0.402200000000001
+"Seasonal PPNR","Calibration",5,5,12.0496665067535,0.301
+"Seasonal PPNR","Calibration",6,5,10.2705653413264,0.2474
+"Seasonal PPNR","Calibration",7,5,14.3472905548659,0.3702
+"Seasonal PPNR","Calibration",8,5,19.9351589910666,0.6386
+"Seasonal PPNR","Calibration",9,5,23.3406716637736,0.820200000000001
+"Seasonal PPNR","Later",1,7,24.5207060209868,1.12585714285714
+"Seasonal PPNR","Later",2,7,25.4782682855357,1.11157142857143
+"Seasonal PPNR","Later",3,7,27.7160820974781,1.00985714285714
+"Seasonal PPNR","Later",4,7,29.9633281857331,1.09928571428571
+"Seasonal PPNR","Later",5,7,36.3832325585869,1.38371428571429
+"Seasonal PPNR","Later",6,7,37.0444760028369,1.30257142857143
+"Seasonal PPNR","Later",7,7,49.0095532411396,1.37485714285714
+"Seasonal PPNR","Later",8,7,46.1837627655904,1.28485714285714
+"Seasonal PPNR","Later",9,7,34.2189408903689,1.00157142857143
+"Old selected OLS (AR1 inputs)","All",1,20,20.8402477716858,0.703312591853814
+"Old selected OLS (AR1 inputs)","All",2,20,23.3009971685161,0.755441670716918
+"Old selected OLS (AR1 inputs)","All",3,20,29.6585318765885,0.916720239977046
+"Old selected OLS (AR1 inputs)","All",4,20,34.9205649086775,1.10287670873343
+"Old selected OLS (AR1 inputs)","All",5,20,37.4103109268539,1.19969741443882
+"Old selected OLS (AR1 inputs)","All",6,20,48.3407614955328,1.49481087386018
+"Old selected OLS (AR1 inputs)","All",7,20,47.7233534039409,1.5099364298692
+"Old selected OLS (AR1 inputs)","All",8,20,50.71476704759,1.52345969163617
+"Old selected OLS (AR1 inputs)","All",9,20,48.1465766428241,1.53891294912483
+"Old selected OLS (AR1 inputs)","Calibration",1,5,12.0537098220384,0.358707888401996
+"Old selected OLS (AR1 inputs)","Calibration",2,5,32.3099822681878,0.789358563998295
+"Old selected OLS (AR1 inputs)","Calibration",3,5,36.1761965744295,0.803651842000755
+"Old selected OLS (AR1 inputs)","Calibration",4,5,39.0302346762896,0.934361872049929
+"Old selected OLS (AR1 inputs)","Calibration",5,5,45.87099507579,1.20537826044927
+"Old selected OLS (AR1 inputs)","Calibration",6,5,64.642666495172,1.53946985818035
+"Old selected OLS (AR1 inputs)","Calibration",7,5,63.0943966693954,1.6923475565961
+"Old selected OLS (AR1 inputs)","Calibration",8,5,63.8259501520731,1.72561190946409
+"Old selected OLS (AR1 inputs)","Calibration",9,5,69.0714827898285,2.00545699044868
+"Old selected OLS (AR1 inputs)","Later",1,7,15.2348735617763,0.63539945091285
+"Old selected OLS (AR1 inputs)","Later",2,7,23.0598069899569,0.934075037439477
+"Old selected OLS (AR1 inputs)","Later",3,7,32.001342461168,1.14078847578592
+"Old selected OLS (AR1 inputs)","Later",4,7,37.8703567893478,1.319125938092
+"Old selected OLS (AR1 inputs)","Later",5,7,47.3711606023078,1.62288551118735
+"Old selected OLS (AR1 inputs)","Later",6,7,55.5917412081033,1.81010510967376
+"Old selected OLS (AR1 inputs)","Later",7,7,68.8415169375372,2.05894210209673
+"Old selected OLS (AR1 inputs)","Later",8,7,71.1128629931844,1.94388935967656
+"Old selected OLS (AR1 inputs)","Later",9,7,62.0553137135862,1.82989772074207
+"Old selected OLS (flat inputs)","All",1,20,31.7172982953997,1.11120041912537
+"Old selected OLS (flat inputs)","All",2,20,36.5452917209633,1.35034500764925
+"Old selected OLS (flat inputs)","All",3,20,43.78767050589,1.68934315168095
+"Old selected OLS (flat inputs)","All",4,20,57.8614160732981,2.22802839553055
+"Old selected OLS (flat inputs)","All",5,20,68.7341827905163,2.52920495784753
+"Old selected OLS (flat inputs)","All",6,20,85.7537473355711,3.07873598887774
+"Old selected OLS (flat inputs)","All",7,20,91.2376137534156,3.2132734622986
+"Old selected OLS (flat inputs)","All",8,20,102.353584737495,3.64048991527222
+"Old selected OLS (flat inputs)","All",9,20,122.428917986556,4.10978034944923
+"Old selected OLS (flat inputs)","Calibration",1,5,21.3848011000877,0.613928350122851
+"Old selected OLS (flat inputs)","Calibration",2,5,39.3781250812621,0.918812024809879
+"Old selected OLS (flat inputs)","Calibration",3,5,41.4471803455624,0.908153154011139
+"Old selected OLS (flat inputs)","Calibration",4,5,43.6989661541916,1.09500327342356
+"Old selected OLS (flat inputs)","Calibration",5,5,53.0245074567846,1.33614770441744
+"Old selected OLS (flat inputs)","Calibration",6,5,61.5313633304784,1.53799230009824
+"Old selected OLS (flat inputs)","Calibration",7,5,60.4635533684241,1.60016379475173
+"Old selected OLS (flat inputs)","Calibration",8,5,54.8477437915224,1.46116193198334
+"Old selected OLS (flat inputs)","Calibration",9,5,50.5998238292907,1.51067974082228
+"Old selected OLS (flat inputs)","Later",1,7,27.7806534241161,1.22458953617869
+"Old selected OLS (flat inputs)","Later",2,7,38.4449820377579,1.81866776424579
+"Old selected OLS (flat inputs)","Later",3,7,53.2853692268031,2.42693606968903
+"Old selected OLS (flat inputs)","Later",4,7,70.8381540510918,3.03524628245658
+"Old selected OLS (flat inputs)","Later",5,7,98.4936464838698,3.65037247435692
+"Old selected OLS (flat inputs)","Later",6,7,121.336941455995,4.19437060887603
+"Old selected OLS (flat inputs)","Later",7,7,146.457394240174,4.66743460557544
+"Old selected OLS (flat inputs)","Later",8,7,150.889000538039,5.41363315066868
+"Old selected OLS (flat inputs)","Later",9,7,202.900712240514,6.46153163933085
+"Best guarded mix (all origins)","All",1,20,19.67158839321,0.658006319102923
+"Best guarded mix (all origins)","All",2,20,17.5997380269517,0.602588127365233
+"Best guarded mix (all origins)","All",3,20,16.9608602779332,0.576842531508872
+"Best guarded mix (all origins)","All",4,20,24.1991829877344,0.856931139991458
+"Best guarded mix (all origins)","All",5,20,22.6892692873488,0.773137711823338
+"Best guarded mix (all origins)","All",6,20,19.2874725726105,0.736677432503931
+"Best guarded mix (all origins)","All",7,20,26.8703083548419,0.973553374709346
+"Best guarded mix (all origins)","All",8,20,28.6586354298285,1.04884277372939
+"Best guarded mix (all origins)","All",9,20,34.2243413218682,1.34994202810637
+"Best guarded mix (all origins)","Calibration",1,5,18.2401937407543,0.548091257206077
+"Best guarded mix (all origins)","Calibration",2,5,19.0144013729323,0.515746792261265
+"Best guarded mix (all origins)","Calibration",3,5,22.0204192696832,0.521258683182777
+"Best guarded mix (all origins)","Calibration",4,5,24.4171738849081,0.594585221543139
+"Best guarded mix (all origins)","Calibration",5,5,19.6262993693692,0.495965194233047
+"Best guarded mix (all origins)","Calibration",6,5,15.0433664769526,0.362325470704201
+"Best guarded mix (all origins)","Calibration",7,5,23.5668650967299,0.63198442428661
+"Best guarded mix (all origins)","Calibration",8,5,28.7501341424018,0.778542021480957
+"Best guarded mix (all origins)","Calibration",9,5,12.6115638536174,0.426423625080327
+"Best guarded mix (all origins)","Later",1,7,12.8631306750012,0.573262541146477
+"Best guarded mix (all origins)","Later",2,7,15.1707216616349,0.658764413573579
+"Best guarded mix (all origins)","Later",3,7,21.1209086431285,0.8590316643082
+"Best guarded mix (all origins)","Later",4,7,21.7625494035676,0.866608747804057
+"Best guarded mix (all origins)","Later",5,7,11.0897645473035,0.358611133048803
+"Best guarded mix (all origins)","Later",6,7,11.8285542866392,0.366321901242184
+"Best guarded mix (all origins)","Later",7,7,23.1868229775337,0.652676022442969
+"Best guarded mix (all origins)","Later",8,7,23.5758548159971,0.655826974815935
+"Best guarded mix (all origins)","Later",9,7,29.0161238151404,0.854456708785351
+"Frozen mix (early origins)","All",1,20,15.5481590506878,0.51008066291669
+"Frozen mix (early origins)","All",2,20,18.6843022705503,0.619132759492866
+"Frozen mix (early origins)","All",3,20,24.2373237255734,0.829468023914001
+"Frozen mix (early origins)","All",4,20,24.6536363510391,0.876391210418466
+"Frozen mix (early origins)","All",5,20,28.8211547728557,1.05206068452893
+"Frozen mix (early origins)","All",6,20,32.5849630195586,1.21561153444421
+"Frozen mix (early origins)","All",7,20,37.8286277078747,1.37533612770566
+"Frozen mix (early origins)","All",8,20,37.2046290500992,1.37275987591026
+"Frozen mix (early origins)","All",9,20,36.6331625130186,1.35845341731804
+"Frozen mix (early origins)","Calibration",1,5,12.705578021312,0.391320880488232
+"Frozen mix (early origins)","Calibration",2,5,23.461334892156,0.598176678575308
+"Frozen mix (early origins)","Calibration",3,5,22.1017646008958,0.574593323701439
+"Frozen mix (early origins)","Calibration",4,5,14.4332318688385,0.355221373437616
+"Frozen mix (early origins)","Calibration",5,5,10.7017089291361,0.254944664263248
+"Frozen mix (early origins)","Calibration",6,5,15.9787906458149,0.367945923433476
+"Frozen mix (early origins)","Calibration",7,5,8.76399187995051,0.235123860075121
+"Frozen mix (early origins)","Calibration",8,5,13.6574684210579,0.488656896218614
+"Frozen mix (early origins)","Calibration",9,5,15.7190914415963,0.560165731077624
+"Frozen mix (early origins)","Later",1,7,9.44447189151173,0.423964270109319
+"Frozen mix (early origins)","Later",2,7,14.3247561537381,0.579410114581487
+"Frozen mix (early origins)","Later",3,7,22.9943712853321,0.833268725628349
+"Frozen mix (early origins)","Later",4,7,26.9222425087077,0.945646288728321
+"Frozen mix (early origins)","Later",5,7,34.341725720351,1.16555356438803
+"Frozen mix (early origins)","Later",6,7,35.2278338979061,1.13557043893842
+"Frozen mix (early origins)","Later",7,7,50.0176441186787,1.44624472560913
+"Frozen mix (early origins)","Later",8,7,49.3422364583957,1.37524865245501
+"Frozen mix (early origins)","Later",9,7,46.6786158721515,1.26427104144447
+"Direct PPNR AR(1)","All",1,20,33.0647510386462,1.19564340838869
+"Direct PPNR AR(1)","All",2,20,38.7851841433963,1.43719803576673
+"Direct PPNR AR(1)","All",3,20,40.808603597483,1.5372508022787
+"Direct PPNR AR(1)","All",4,20,41.1386840206788,1.56701703398255
+"Direct PPNR AR(1)","All",5,20,40.7906060400192,1.56996910146475
+"Direct PPNR AR(1)","All",6,20,41.007710518986,1.593475327042
+"Direct PPNR AR(1)","All",7,20,43.9009038974684,1.68914589473339
+"Direct PPNR AR(1)","All",8,20,44.6724245803389,1.747450788851
+"Direct PPNR AR(1)","All",9,20,45.5023374989934,1.80626786570693
+"Direct PPNR AR(1)","Calibration",1,5,44.1680974772365,1.27998760129996
+"Direct PPNR AR(1)","Calibration",2,5,41.6346281034792,1.21572030497786
+"Direct PPNR AR(1)","Calibration",3,5,44.2602044404398,1.32635996228828
+"Direct PPNR AR(1)","Calibration",4,5,42.7606677099601,1.21063244014963
+"Direct PPNR AR(1)","Calibration",5,5,41.5238171152523,1.14448038594387
+"Direct PPNR AR(1)","Calibration",6,5,41.0194171514587,1.11208546413885
+"Direct PPNR AR(1)","Calibration",7,5,44.403289397665,1.22448601610962
+"Direct PPNR AR(1)","Calibration",8,5,48.3187217649796,1.53708607703246
+"Direct PPNR AR(1)","Calibration",9,5,50.2342598596196,1.6624860838177
+"Direct PPNR AR(1)","Later",1,7,30.1920754378439,1.42808121563103
+"Direct PPNR AR(1)","Later",2,7,34.5879364409725,1.65678658781319
+"Direct PPNR AR(1)","Later",3,7,33.5429732577241,1.52828078855576
+"Direct PPNR AR(1)","Later",4,7,32.2098738468006,1.44339733819281
+"Direct PPNR AR(1)","Later",5,7,27.7228884786597,1.18217088508866
+"Direct PPNR AR(1)","Later",6,7,24.5884135941186,0.95729220584789
+"Direct PPNR AR(1)","Later",7,7,25.7135188960028,0.824885616178115
+"Direct PPNR AR(1)","Later",8,7,27.0654192212778,0.911177594859518
+"Direct PPNR AR(1)","Later",9,7,28.5773975618305,0.999081859240618

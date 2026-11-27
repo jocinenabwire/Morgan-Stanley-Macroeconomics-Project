@@ -1,0 +1,7 @@
+family,item,raw_p,applicable,note
+H-TRD,explanatory_claim,0.5103063913661277,True,"HAC Wald chi2(2) two-sided, claim block (dlog shares, dlog VIX)"
+H-TRD,explanatory_stability,0.5965710274486313,True,"pooled interaction post2016 x claim block, HAC chi2(2), two-sided"
+H-TRD,utility_EVE,0.6314368563143685,True,assumption_based_eve (deadline-assumed Y-9C) and association market clock; max over native RL/SR/NC + PPNR vs aggregate base and SR
+H-TRD,utility_h1,0.9188081191880811,True,"association/Q pseudo-real-time; max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR"
+H-TRD,utility_h4,0.9245075492450755,True,"association/Q pseudo-real-time; max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR"
+H-TRD,utility_path,0.9874012598740126,True,"association/Q pseudo-real-time; max over PPNR vs F, aggregate RL, aggregate SR on the complete 9-lead grid; NIR guardrail separate"

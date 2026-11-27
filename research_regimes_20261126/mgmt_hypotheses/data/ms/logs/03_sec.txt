@@ -1,0 +1,5 @@
+primary research_regimes_20261126/fee_bridge_data/fee_bridge_inputs_quarterly.csv: in-range records=42, out-of-range records skipped=9 (not tokenized into values)
+cross research_regimes_20261126/ms_issue_dates/fee_banking_bridge_quarterly.csv: in-range records=41, out-of-range records skipped=9
+cross-file value checks: 574 pairs; mismatches=0 []
+IS IB identity residual (USD mn; IB - advisory - equity UW - FI UW) range: min=0.0 max=0.0 n=42
+quarters with |residual|>1 USD mn: []

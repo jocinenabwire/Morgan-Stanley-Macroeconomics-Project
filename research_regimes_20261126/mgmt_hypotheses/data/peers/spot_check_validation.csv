@@ -1,0 +1,33 @@
+bank,fiscal_quarter,metric,expected_release_value_usd_bn,panel_value_usd_bn,check_result,reconciliation,source_url,source_table_row
+GS,2014Q1,ib,1.779,1.779,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312514146728/d700887dex991.htm,HTML table row Total Investment Banking
+GS,2014Q1,equity,1.596,1.596,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312514146728/d700887dex991.htm,HTML table row Total Equities
+GS,2024Q2,ib,1.733,1.733,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312524178830/d839513dex991.htm,HTML table row Investment banking fees
+GS,2024Q2,equity,3.169,3.169,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312524178830/d839513dex991.htm,HTML table row Equities
+JPM,2014Q1,ib,1.420,1.42,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961714000328/a1q14erfexhibit992suppleme.htm,Consolidated income-statement row Investment banking fees
+JPM,2014Q1,equity,1.295,1.295,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961714000328/a1q14erfexhibit992suppleme.htm,HTML table row Equity Markets
+JPM,2024Q2,ib,2.304,2.304,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961724000446/a2q24erfex992supplement.htm,HTML table row Investment banking fees
+JPM,2024Q2,equity,2.971,2.971,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961724000446/a2q24erfex992supplement.htm,HTML table row Equity Markets
+BAC,2014Q1,ib,1.5,1.5,match_rounded,match,https://www.sec.gov/Archives/edgar/data/70858/000007085814000044/bac-3312014ex991.htm,release narrative firmwide fees
+BAC,2014Q1,equity,1.2,1.2,match,match,https://www.sec.gov/Archives/edgar/data/70858/000007085814000044/thepresentationmaterials.htm,slide business-line row Equities (excl. net DVA)
+BAC,2024Q2,equity,1.943,1.943,match,match,https://www.sec.gov/Archives/edgar/data/70858/000007085824000186/bac06302024ex992.htm,slide business-line row Equities (excl. net DVA)
+C,2014Q1,ib,0.957,0.957,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465914027417/a14-10491_1ex99d2.htm,HTML table 38 row Investment Banking
+C,2014Q1,equity,0.883,0.883,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465914027417/a14-10491_1ex99d1.htm,HTML table row Equity Markets
+C,2024Q2,ib,0.935,0.935,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465924079431/c-20240712xex99d1.htm,HTML table row Investment Banking fees
+C,2024Q2,equity,1.522,1.522,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465924079431/c-20240712xex99d1.htm,HTML table row Equity markets
+BAC,2024Q2,ib,,,not_admitted,correctly_missing,https://www.sec.gov/Archives/edgar/data/70858/000007085824000186/bac06302024ex991.htm,release 99.1 narrative and 99.2 supplement
+GS,2014Q4,ib,1.440,1.44,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312515012516/d846191dex991.htm,HTML table row Investment banking
+GS,2014Q4,equity,1.931,1.931,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312515012516/d846191dex991.htm,HTML table row Total Equities
+GS,2015Q1,ib,1.905,1.905,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312515132213/d894434dex991.htm,HTML table row Investment banking
+GS,2015Q1,equity,2.325,2.325,match,match,https://www.sec.gov/Archives/edgar/data/886982/000119312515132213/d894434dex991.htm,HTML table row Total Equities
+JPM,2014Q4,ib,1.833,1.833,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961715000045/a4q14erfexhibit992suppleme.htm,Consolidated income-statement row Investment banking fees
+JPM,2014Q4,equity,1.105,1.105,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961715000045/a4q14erfexhibit992suppleme.htm,Corporate & Investment Bank financial highlights row Equity Markets
+JPM,2015Q1,ib,1.794,1.794,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961715000301/a1q15erfexhibit992suppleme.htm,Consolidated income-statement row Investment banking fees
+JPM,2015Q1,equity,1.609,1.609,match,match,https://www.sec.gov/Archives/edgar/data/19617/000001961715000301/a1q15erfexhibit992suppleme.htm,Corporate & Investment Bank financial highlights row Equity Markets
+C,2014Q4,ib,1.008,1.008,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465915002497/a15-2336_1ex99d2.htm,quarterly trend row Investment Banking
+C,2014Q4,equity,0.471,0.471,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465915002497/a15-2336_1ex99d1.htm,HTML table row Equity Markets
+C,2015Q1,ib,1.134,1.134,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465915027834/a15-9209_1ex99d2.htm,quarterly trend row Investment Banking
+C,2015Q1,equity,0.873,0.873,match,match,https://www.sec.gov/Archives/edgar/data/831001/000110465915027834/a15-9209_1ex99d1.htm,HTML table row Equity Markets
+BAC,2014Q4,ib,1.5,1.5,match_rounded,match,https://www.sec.gov/Archives/edgar/data/70858/000162828015000120/bac-12312014xexhibit991.htm,release narrative firmwide fees
+BAC,2015Q1,ib,1.5,1.5,match_rounded,match,https://www.sec.gov/Archives/edgar/data/70858/000007085815000036/bac-3312015ex991.htm,release narrative firmwide fees
+BAC,2014Q4,equity,,,not_admitted,correctly_missing,https://www.sec.gov/Archives/edgar/data/70858/000162828015000120/bac-12312014xexhibit991.htm,source review of exhibits 99.1 and 99.2
+BAC,2015Q1,equity,,,not_admitted,correctly_missing,https://www.sec.gov/Archives/edgar/data/70858/000007085815000036/bac-3312015ex991.htm,source review of exhibits 99.1 and 99.2

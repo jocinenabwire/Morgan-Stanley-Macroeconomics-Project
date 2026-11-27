@@ -1,0 +1,112 @@
+{
+  "prediction_freeze_utc": "2026-11-27T04:14:04+00:00",
+  "adapter": "test_scoring_v2/build_test_forecasts_v2.py",
+  "adapter_code_sha256": "9e7c9b7cbb2ad9de421712fb93884071d6510ec41fbf5fe82dddb2e04a45b66b",
+  "python": "3.9.6",
+  "lead_decisions": [
+    "MS SEC IS IB after 2024 Q2 admitted from fee_bridge at 10-Q/10-K filing date (Q4 = 10-K date)",
+    "DGS3MO assumption_market_data_unrevised: next business day public; claim model for all origins"
+  ],
+  "inputs_sha256": {
+    "FROZEN_REPLAY.json": "9866b9aa7a78a9ba7ab2722cc47071ec97a9a855f8f87b4ee89db5010cbbdf95",
+    "sha256.txt": "dd3f8b814a08da1d27dab826a84fd93e0aa17c49a676c0d752c01bc8f0902adb",
+    "fee_bridge_inputs_quarterly.csv": "8d8bfec783a202987413164e9f375afb4f45f0a7b088fe4abb9dc1ad26ae642d",
+    "ms_quarterly_lines_2009Q1_2026Q3.csv": "1bbbcedc40f515c67b474128681f47a9ab4a3e10844e24b14d4d73f0e5b36707",
+    "Morgan_Stanley_Balance_Sheet.csv": "bf2dabda6da00aa25a3313d27490910f168972dd4a9a47c8c9815d7ee4f57d94",
+    "DGS3MO_local_driver_db_raw.csv": "d8cbdaceaba5ec5772f050591a9c1f0f89042daeb976a686f1f0bc1ece6a87cb",
+    "DGS3MO_fred_2024-06-01_2025-06-30.csv": "feb317d93031b857a973a019989d25bb11e48006261ca79b01b3021005496fe7",
+    "release_register.csv": "98dc95eb6256e590244269fb2c21b4ac8a80e1e0c0dd664bc935509c7ffeff7c",
+    "peer_release_panel.csv": "1dc2608a21bf7f44ccd82a722463a216df5b321e4071210781cd39555d2b8195",
+    "f_path_2024q2.csv": "6f4b485f2ba6263794ece476a7e64cc4a5199ff38679ce378f90ea2b61625af8",
+    "ms_clock.csv": "7b5b2c78208605b3f3455dda7e3a1d8a718788ab507951589783f2fcc41d6968",
+    "ms_sec_training.csv": "c0b7038b9125f9823b0be56d3aa83671d6ec89917e4e2d134d6938047f66925d",
+    "peer_capital_markets_training.csv": "8f9e05ee3baeab1c8e934a6db126487484ea7813034f1055a57d6b8e72b666b9",
+    "exclusion_register.csv": "3443571b6c41a67c0a6d0690de776399858fc7ddb6c63b4bf5a9b87745dded74",
+    "H-IB forecasts.csv (training reproduction only)": "a85c3d922e568cfca65eb0a2ca614d28ec49fafb4e7bcbe2e1254a589e4a36b4"
+  },
+  "outputs_sha256": {
+    "forecast_hcomp_path_v2.csv": "858fae1b32191375dba66e4dbda90b5ed539b060513263105d62bf682538d919",
+    "forecast_hnii_h4_v2.csv": "3755d6659574ea898d80a5cab18d270db74ee8b21e029f8c86f60dbd4e8833bd",
+    "forecast_hib_eve_v2.csv": "11b8f53dfef651b028cc6071c83d03adf1acf1ee48f3093be906ac602ec77d10",
+    "input_ledger_ms_is_ib_v2.csv": "fb4f5a5057f8ede5230aa28100e2bca072cd072513f3de5040f5f668e793c1ba",
+    "input_ledger_ms_is_ib_admitted_v2.csv": "ee8fbc86182a2af4c9a03c7b3256f4e4b3287ac0f3632f4a024cae30b11e8118",
+    "input_ledger_peer_ib_v2.csv": "0185f1cda5c54356d51acd08b295a27986a9f7a0de3017499962cabad722b49c",
+    "input_ledger_dgs3mo_quarterly_v2.csv": "257e72939db87d6ca5ebc57543ff7a2432727ad81e041d086adb93c7e4514f45",
+    "input_ledger_ynine_balance_nii_v2.csv": "beb14701afaa22625a9a0972b07d74040d3e8963cc1b25eaea56ef5736f1f678",
+    "input_repro_hnii_frozen_origins_v2.csv": "3151a9e94557082367489b75fbee090a75cc0a42e9459085e8f0c26fca230e7a",
+    "input_ledger_eve_clock_v2.csv": "c7f1d93a7e3aab7d2b64a0ce3ae3727d5d258223d2ab627d3025e65b249cea9f"
+  },
+  "reproductions": {
+    "H_IB_2024Q2_training_row": {
+      "training_candidate_IS": 1.6332002402060426,
+      "adapter_candidate_IS": 1.6332002402060426,
+      "training_noclaim_IS": 1.5490045818475706,
+      "adapter_noclaim_IS": 1.5490045818475706,
+      "training_factor": 0.3072339065831276,
+      "adapter_factor": 0.3072339065831276,
+      "training_dA": 0.129,
+      "adapter_dA": 0.129
+    },
+    "H_NII_frozen_origins_2023Q3_to_2024Q2": [
+      {
+        "origin": "2023 Q3",
+        "target": "2024 Q3",
+        "recomputed_candidate_NII": 2.5778886321052012,
+        "frozen_candidate_NII": 2.5778886321052012,
+        "diff_candidate": 0.0,
+        "recomputed_noclaim_NII": 2.8172341055288936,
+        "frozen_noclaim_NII": 2.8172341055288936,
+        "diff_noclaim": 0.0,
+        "claim_features": "0.487749615975;0.129371574851;0.0117878439482;0.00351511379437"
+      },
+      {
+        "origin": "2023 Q4",
+        "target": "2024 Q4",
+        "recomputed_candidate_NII": 2.7123785362277273,
+        "frozen_candidate_NII": 2.7123785362277273,
+        "diff_candidate": 0.0,
+        "recomputed_noclaim_NII": 2.6366963133459462,
+        "frozen_noclaim_NII": 2.6366963133459462,
+        "diff_noclaim": 0.0,
+        "claim_features": "0.266031746032;0.0712000509475;0.014390700178;0.0208920599377"
+      },
+      {
+        "origin": "2024 Q1",
+        "target": "2025 Q1",
+        "recomputed_candidate_NII": 2.818536472186385,
+        "frozen_candidate_NII": 2.818536472186385,
+        "diff_candidate": 0.0,
+        "recomputed_noclaim_NII": 2.6407805362362233,
+        "frozen_noclaim_NII": 2.6407805362362233,
+        "diff_noclaim": 0.0,
+        "claim_features": "-0.0110394265233;-0.0441400975057;0.00791897938851;0.0287444919969"
+      },
+      {
+        "origin": "2024 Q2",
+        "target": "2025 Q2",
+        "recomputed_candidate_NII": 3.292354714666658,
+        "frozen_candidate_NII": 3.292354714666658,
+        "diff_candidate": 0.0,
+        "recomputed_noclaim_NII": 3.3212425842639477,
+        "frozen_noclaim_NII": 3.3212425842639477,
+        "diff_noclaim": 0.0,
+        "claim_features": "-0.0702538339503;-0.0129089854805;0.0622792707484;-0.0131557234446"
+      }
+    ],
+    "DGS3MO_reconstruction_vs_training": {
+      "n_quarters_checked": 66,
+      "max_abs_diff_pct": 0.0
+    },
+    "balance_and_NII_vs_training_le_2024Q2": {
+      "n": 62,
+      "max_abs_A": 0.0,
+      "max_abs_D": 0.0,
+      "max_abs_L": 0.0,
+      "max_abs_NII": 0.0,
+      "max_abs_NII_vs_ms_y9c": 1.3322676295501878e-15
+    }
+  },
+  "fee_bridge_rows_skipped_by_gate": 1,
+  "lines_rows_skipped_by_gate": null,
+  "outcome_file_opened": false
+}

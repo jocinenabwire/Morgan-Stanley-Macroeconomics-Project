@@ -1,0 +1,73 @@
+{
+  "prediction_freeze_utc": "2026-11-27T04:03:10+00:00",
+  "adapter_code_sha256": "5726e31d7820ade1a9ef85810fa70c69222aabc8db22ba645e62489f0ea9b73d",
+  "python": "3.9.6",
+  "inputs_sha256": {
+    "mgmt_hypotheses/central/FROZEN_REPLAY.json": "9866b9aa7a78a9ba7ab2722cc47071ec97a9a855f8f87b4ee89db5010cbbdf95",
+    "mgmt_hypotheses/central/sha256.txt": "dd3f8b814a08da1d27dab826a84fd93e0aa17c49a676c0d752c01bc8f0902adb",
+    "mgmt_hypotheses/data/ms/ms_sec_training.csv": "c0b7038b9125f9823b0be56d3aa83671d6ec89917e4e2d134d6938047f66925d",
+    "mgmt_hypotheses/data/ms/ms_clock.csv": "7b5b2c78208605b3f3455dda7e3a1d8a718788ab507951589783f2fcc41d6968",
+    "mgmt_hypotheses/data/ms/ms_y9c_training.csv": "5f94f5795b4b85253e36c9774749bd3ee7ae459a786e89816bc2ba40c94cddd5",
+    "mgmt_hypotheses/data/ms/f_path_2024q2.csv": "6f4b485f2ba6263794ece476a7e64cc4a5199ff38679ce378f90ea2b61625af8",
+    "mgmt_hypotheses/data/peers/peer_capital_markets_training.csv": "8f9e05ee3baeab1c8e934a6db126487484ea7813034f1055a57d6b8e72b666b9",
+    "mgmt_hypotheses/data/peers/exclusion_register.csv": "3443571b6c41a67c0a6d0690de776399858fc7ddb6c63b4bf5a9b87745dded74",
+    "peer_release_panel/peer_release_panel.csv": "1dc2608a21bf7f44ccd82a722463a216df5b321e4071210781cd39555d2b8195",
+    "peer_release_panel/release_register.csv": "98dc95eb6256e590244269fb2c21b4ac8a80e1e0c0dd664bc935509c7ffeff7c",
+    "mgmt_hypotheses/runs/H-IB/forecasts.csv": "a85c3d922e568cfca65eb0a2ca614d28ec49fafb4e7bcbe2e1254a589e4a36b4"
+  },
+  "forecasts_sha256": {
+    "forecast_hcomp_path.csv": "6436e5c2ebdf1ae80a03b0d9fc0652ff89489841838e1d4a7a2b0e41259db5f5",
+    "forecast_hnii_h4.csv": "07b92a09d0eaa1271ff5f4022e895d898274dc3f4720f51832c30c6b73900eb7",
+    "forecast_hib_eve.csv": "bc6e0fa30621224729b4bc0340b2522fab1b980dfb9472d587c7303cf5e60f5d",
+    "input_ledger_peer_ib.csv": "0185f1cda5c54356d51acd08b295a27986a9f7a0de3017499962cabad722b49c",
+    "input_ledger_ms_is_ib.csv": "151097c9a5bcd20d02586995a64a563923d23171a025d7427ed5420fc8b77071"
+  },
+  "settings": {
+    "family_settings": {
+      "H_IB": {
+        "fit": "frozen June-30 EVE fit, label_cutoff 2024-06-30, calibration n=24",
+        "scales": "frozen mean/SD, population SD",
+        "lambda_": 1.0,
+        "active_claim_features": [
+          "dA",
+          "f"
+        ]
+      },
+      "H_NII": {
+        "fallback": "B for both fits (rate vintage unproved)"
+      },
+      "H_COMP": {
+        "source": "FROZEN_REPLAY.json H-COMP_Q_path"
+      }
+    },
+    "eve_rule": {
+      "peer_operand_admission": [
+        "value>0",
+        "not in exclusion register",
+        "accepted <= EVE cut (NY 23:59:59)",
+        "exhibit filename date within 45 days of acceptance",
+        "accession present in evidence URL"
+      ]
+    },
+    "ms_is_perimeter": "IS_IB_revenue from ms_sec_training.csv, filing-date bound; post-2024Q2 not admitted"
+  },
+  "in_period_reproduction_H_IB_2024Q2": {
+    "training_candidate_IS": 1.6332002402060426,
+    "adapter_candidate_IS": 1.6332002402060426,
+    "training_noclaim_IS": 1.5490045818475706,
+    "adapter_noclaim_IS": 1.5490045818475706,
+    "training_factor": 0.3072339065831276,
+    "adapter_factor": 0.3072339065831276,
+    "training_banks": "C;GS;JPM",
+    "adapter_banks": "C;GS;JPM",
+    "training_dA": 0.129,
+    "adapter_dA": 0.129
+  },
+  "release_panel_concordance_pre_cutoff": {
+    "pairs": 125,
+    "max_abs_rel_diff": 0.0,
+    "within_1pct": 125
+  },
+  "release_panel_post_cutoff_IB_rows_read": 36,
+  "outcome_file_opened": false
+}

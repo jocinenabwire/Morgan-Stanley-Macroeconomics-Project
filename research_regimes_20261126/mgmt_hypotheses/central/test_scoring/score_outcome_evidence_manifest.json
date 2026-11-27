@@ -1,0 +1,47 @@
+{
+  "label": "descriptive \u2014 test period previously used for F; no promotion possible",
+  "outcome_file": "data_splits/test_y9c_outcomes_2024Q3_2026Q3.csv",
+  "outcome_sha256": "83ecbe70d8616baca5a117dc4cddece769bcedd8f744e4814d969be7c1159be8",
+  "outcome_read_utc": "2026-11-27T04:04:14+00:00",
+  "outcome_columns": [
+    "Date",
+    "Total interest income",
+    "Total interest expense",
+    "Total noninterest income",
+    "Total noninterest expense",
+    "Net interest income",
+    "PPNR"
+  ],
+  "outcome_units": "file in USD thousands; scored in USD bn (/1e6)",
+  "forecast_manifest_freeze_utc": "2026-11-27T04:03:10+00:00",
+  "forecast_hashes_verified": {
+    "forecast_hcomp_path.csv": "6436e5c2ebdf1ae80a03b0d9fc0652ff89489841838e1d4a7a2b0e41259db5f5",
+    "forecast_hnii_h4.csv": "07b92a09d0eaa1271ff5f4022e895d898274dc3f4720f51832c30c6b73900eb7",
+    "forecast_hib_eve.csv": "bc6e0fa30621224729b4bc0340b2522fab1b980dfb9472d587c7303cf5e60f5d",
+    "input_ledger_peer_ib.csv": "0185f1cda5c54356d51acd08b295a27986a9f7a0de3017499962cabad722b49c",
+    "input_ledger_ms_is_ib.csv": "151097c9a5bcd20d02586995a64a563923d23171a025d7427ed5420fc8b77071"
+  },
+  "adapter_code_sha256": "5726e31d7820ade1a9ef85810fa70c69222aabc8db22ba645e62489f0ea9b73d",
+  "hcomp_cumulative": {
+    "actual_cum_9q_bn": 52.894000000000005,
+    "candidate_cum_9q_bn": 30.49512522104629,
+    "twin_F_cum_9q_bn": 30.23245269781,
+    "RL_cum_9q_bn": 37.376999999999995,
+    "SR_cum_9q_bn": 31.074999999999996
+  },
+  "hcomp_small_PPNR_sensitivity": {
+    "cases_abs_PPNR_below_0_5bn": 0,
+    "MAPE_all_pct": 39.910385306338505,
+    "MAPE_without_small_cases_pct": 39.910385306338505
+  },
+  "hnii_missing_targets": [
+    "2025 Q3",
+    "2025 Q4",
+    "2026 Q1",
+    "2026 Q2",
+    "2026 Q3"
+  ],
+  "hnii_admitted_equals_RL": true,
+  "hib_scored_cells": 0,
+  "hib_forecast_cells": 1
+}

@@ -1,0 +1,5 @@
+lines file: in-range rows parsed = 62; out-of-range leading-field rows skipped (no payload parsed) = 9
+training rows = 62, first=2009 Q1, last=2024 Q2, consecutive=True
+max abs diff training-vs-lines (USD bn): II=0.000000, IE=0.000000, NIR=0.000000, NIE=0.000000, NII=0.000000, PPNR=0.000000
+reconciliation failures (>0.001bn or identity breaks): 0
+wrote /Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/ms/ms_y9c_training.csv rows=62

@@ -1,0 +1,3 @@
+contrast,n,MAE_cand,MAE_bench,"gain_pct(descriptive,zero_weight)"
+stale_u=t-1_vs_RL,26,1.006397,1.042654,3.477366
+stale_u=t-1_vs_noclaim,26,1.006397,0.932124,-7.968142

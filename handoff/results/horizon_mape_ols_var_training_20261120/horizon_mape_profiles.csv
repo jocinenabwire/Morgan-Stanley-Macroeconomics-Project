@@ -1,0 +1,73 @@
+"Component","Component_Label","Method","Horizon","MAPE_pct","Origin_Count"
+"II","Interest income (II)","OLS (conditional)",1,8.42029289545058,20
+"II","Interest income (II)","OLS (conditional)",2,9.0189809156616,20
+"II","Interest income (II)","OLS (conditional)",3,9.73034516783141,20
+"II","Interest income (II)","OLS (conditional)",4,8.79074622638531,20
+"II","Interest income (II)","OLS (conditional)",5,7.88605489528489,20
+"II","Interest income (II)","OLS (conditional)",6,9.15964513796311,20
+"II","Interest income (II)","OLS (conditional)",7,8.94955750606847,20
+"II","Interest income (II)","OLS (conditional)",8,7.26947327225388,20
+"II","Interest income (II)","OLS (conditional)",9,8.74990285222906,20
+"II","Interest income (II)","VAR (recursive)",1,12.6112342372099,20
+"II","Interest income (II)","VAR (recursive)",2,24.6410254592654,20
+"II","Interest income (II)","VAR (recursive)",3,34.0310286471113,20
+"II","Interest income (II)","VAR (recursive)",4,42.8429140140667,20
+"II","Interest income (II)","VAR (recursive)",5,50.5562837514952,20
+"II","Interest income (II)","VAR (recursive)",6,58.9135735792324,20
+"II","Interest income (II)","VAR (recursive)",7,66.914360718609,20
+"II","Interest income (II)","VAR (recursive)",8,72.2998226242015,20
+"II","Interest income (II)","VAR (recursive)",9,72.3565356543768,20
+"IE","Interest expense (IE)","OLS (conditional)",1,15.8470786535571,20
+"IE","Interest expense (IE)","OLS (conditional)",2,16.9352739560846,20
+"IE","Interest expense (IE)","OLS (conditional)",3,17.104991111857,20
+"IE","Interest expense (IE)","OLS (conditional)",4,14.3784137881458,20
+"IE","Interest expense (IE)","OLS (conditional)",5,18.4945210800555,20
+"IE","Interest expense (IE)","OLS (conditional)",6,20.4642480775747,20
+"IE","Interest expense (IE)","OLS (conditional)",7,21.9228454599101,20
+"IE","Interest expense (IE)","OLS (conditional)",8,23.098173924226,20
+"IE","Interest expense (IE)","OLS (conditional)",9,20.8162004756219,20
+"IE","Interest expense (IE)","VAR (recursive)",1,30.1139795725904,20
+"IE","Interest expense (IE)","VAR (recursive)",2,66.9588106344643,20
+"IE","Interest expense (IE)","VAR (recursive)",3,107.55884387332,20
+"IE","Interest expense (IE)","VAR (recursive)",4,157.595512556997,20
+"IE","Interest expense (IE)","VAR (recursive)",5,215.094241956453,20
+"IE","Interest expense (IE)","VAR (recursive)",6,307.633731242612,20
+"IE","Interest expense (IE)","VAR (recursive)",7,407.765899108543,20
+"IE","Interest expense (IE)","VAR (recursive)",8,514.553919735353,20
+"IE","Interest expense (IE)","VAR (recursive)",9,598.406148952291,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",1,6.73818869761065,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",2,8.16700624192528,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",3,7.84792380119154,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",4,6.73093519860887,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",5,7.22160432917055,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",6,8.06173290877181,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",7,4.76564469794538,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",8,5.80262206553183,20
+"NII","Non-interest income (NII / NIR)","OLS (conditional)",9,6.28482063748208,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",1,10.0224397974632,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",2,10.7767564555906,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",3,12.1379000593635,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",4,11.8994915403179,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",5,13.5489496079346,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",6,14.2381535410462,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",7,16.317359612425,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",8,16.993998139197,20
+"NII","Non-interest income (NII / NIR)","VAR (recursive)",9,16.1988029375378,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",1,5.05060577649905,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",2,5.58688507069984,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",3,4.33500248279223,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",4,4.74744126582879,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",5,5.06854598515862,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",6,4.09496144703734,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",7,4.5912561714232,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",8,5.32594460956717,20
+"NIE","Non-interest expense (NIE)","OLS (conditional)",9,4.6764184972992,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",1,7.41739626177959,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",2,6.78135689819536,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",3,6.62560313189102,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",4,7.70224168314257,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",5,8.75152992153411,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",6,8.62285534354023,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",7,9.7469181067622,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",8,11.1795453271734,20
+"NIE","Non-interest expense (NIE)","VAR (recursive)",9,11.7742599007916,20

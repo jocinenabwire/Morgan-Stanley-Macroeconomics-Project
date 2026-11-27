@@ -1,0 +1,5 @@
+slot,MAE_candidate,MAE_twin,MAE_RL,candidate_beats_twin_MAE,candidate_beats_RL_MAE_and_SSE,candidate_beats_RL_on_quarters,label
+H-IB EVE (9),0.2217789090150153,0.17874062746705327,0.24466666666666656,False,True,5,descriptive — test period previously used for F; no promotion possible
+H-IB EVE claim-active (7),0.2300014544478768,0.17466652102906852,0.25942857142857134,False,True,5,descriptive — test period previously used for F; no promotion possible
+H-NII h4 NII (9),0.258516901891435,0.27104867161190893,0.484,True,True,8,descriptive — test period previously used for F; no promotion possible
+"H-COMP path PPNR (9, carry-forward)",2.488763864328189,2.5179497002433333,1.7241111111111114,True,False,0,descriptive — test period previously used for F; no promotion possible

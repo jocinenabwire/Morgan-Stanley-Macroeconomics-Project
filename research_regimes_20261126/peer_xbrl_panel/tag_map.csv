@@ -1,0 +1,55 @@
+bank,cik,concept,tag,namespace,label,eligible_duration_observations,eligible_quarter_ends,units_seen,coverage_quarters,coverage_pct_of_67,selection
+MS,0000895421,total_net_revenue,RevenuesNetOfInterestExpense,us-gaap,"Revenues, Net of Interest Expense",195,52,USD,51,76.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,net_interest_income,InterestIncomeExpenseNet,us-gaap,"Interest Income (Expense), Net",294,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,noninterest_revenue,NoninterestIncome,us-gaap,Noninterest Income,294,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,trading_principal_revenue,TradingGainsLosses,us-gaap,Trading Gain (Loss),210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,investment_banking_revenue,InvestmentBankingRevenue,us-gaap,Investment Banking Revenue,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,asset_management_fiduciary_fees,InvestmentAdvisoryManagementAndAdministrativeFees,us-gaap,"Investment Advisory, Management and Administrative Fees (Deprecated 2018-01-31)",58,23,USD,22,32.8,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,brokerage_commissions,BrokerageCommissionsRevenue,us-gaap,Brokerage Commissions Revenue,108,38,USD,37,55.2,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,noninterest_expense,NoninterestExpense,us-gaap,Noninterest Expense,294,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+MS,0000895421,compensation_and_benefits,LaborAndRelatedExpense,us-gaap,Labor and Related Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,total_net_revenue,RevenuesNetOfInterestExpense,us-gaap,"Revenues, Net of Interest Expense",173,58,USD,57,85.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,net_interest_income,InterestIncomeExpenseNet,us-gaap,"Interest Income (Expense), Net",173,58,USD,57,85.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,noninterest_revenue,NoninterestIncome,us-gaap,Noninterest Income,173,58,USD,57,85.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,trading_principal_revenue,TradingGainsLosses,us-gaap,Trading Gain (Loss),69,26,USD,25,37.3,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,investment_banking_revenue,InvestmentBankingRevenue,us-gaap,Investment Banking Revenue,173,58,USD,57,85.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,asset_management_fiduciary_fees,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+GS,0000886982,brokerage_commissions,BrokerageCommissionsRevenue,us-gaap,Brokerage Commissions Revenue,177,60,USD,59,88.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,noninterest_expense,NoninterestExpense,us-gaap,Noninterest Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+GS,0000886982,compensation_and_benefits,LaborAndRelatedExpense,us-gaap,Labor and Related Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,total_net_revenue,RevenuesNetOfInterestExpense,us-gaap,"Revenues, Net of Interest Expense",153,52,USD,51,76.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,net_interest_income,InterestIncomeExpenseNet,us-gaap,"Interest Income (Expense), Net",210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,noninterest_revenue,NoninterestIncome,us-gaap,Noninterest Income,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,trading_principal_revenue,PrincipalTransactionsRevenue,us-gaap,"Principal Transactions Revenue, Net",210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,investment_banking_revenue,InvestmentBankingRevenue,us-gaap,Investment Banking Revenue,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,asset_management_fiduciary_fees,AssetManagementFees,us-gaap,Asset Management Fees (Deprecated 2013-01-31),36,14,USD,14,20.9,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,brokerage_commissions,BrokerageCommissionsRevenue,us-gaap,Brokerage Commissions Revenue,209,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,noninterest_expense,NoninterestExpense,us-gaap,Noninterest Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+JPM,0000019617,compensation_and_benefits,LaborAndRelatedExpense,us-gaap,Labor and Related Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,total_net_revenue,Revenues,us-gaap,Revenues,211,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,net_interest_income,InterestIncomeExpenseNet,us-gaap,"Interest Income (Expense), Net",210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,noninterest_revenue,NoninterestIncome,us-gaap,Noninterest Income,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,trading_principal_revenue,TradingGainsLosses,us-gaap,Trading Gain (Loss),207,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,investment_banking_revenue,InvestmentBankingRevenue,us-gaap,Investment Banking Revenue,63,24,USD,23,34.3,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,asset_management_fiduciary_fees,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+BAC,0000070858,brokerage_commissions,BrokerageCommissionsRevenue,us-gaap,Brokerage Commissions Revenue,101,35,USD,35,52.2,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,noninterest_expense,NoninterestExpense,us-gaap,Noninterest Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+BAC,0000070858,compensation_and_benefits,LaborAndRelatedExpense,us-gaap,Labor and Related Expense,210,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+C,0000831001,total_net_revenue,Revenues,us-gaap,Revenues,292,64,USD,64,95.5,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+C,0000831001,net_interest_income,InterestIncomeExpenseNet,us-gaap,"Interest Income (Expense), Net",200,64,USD,64,95.5,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+C,0000831001,noninterest_revenue,NoninterestIncome,us-gaap,Noninterest Income,200,64,USD,64,95.5,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+C,0000831001,trading_principal_revenue,PrincipalTransactionsRevenue,us-gaap,"Principal Transactions Revenue, Net",200,64,USD,64,95.5,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+C,0000831001,investment_banking_revenue,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+C,0000831001,asset_management_fiduciary_fees,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+C,0000831001,brokerage_commissions,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+C,0000831001,noninterest_expense,NoninterestExpense,us-gaap,Noninterest Expense,189,49,USD,47,70.1,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+C,0000831001,compensation_and_benefits,LaborAndRelatedExpense,us-gaap,Labor and Related Expense,200,64,USD,64,95.5,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+SCHW,0000316709,total_net_revenue,Revenues,us-gaap,Revenues,292,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+SCHW,0000316709,net_interest_income,InterestIncomeExpenseNet,us-gaap,"Interest Income (Expense), Net",208,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+SCHW,0000316709,noninterest_revenue,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+SCHW,0000316709,trading_principal_revenue,TradingGainsLosses,us-gaap,Trading Gain (Loss),57,21,USD,21,31.3,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+SCHW,0000316709,investment_banking_revenue,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+SCHW,0000316709,asset_management_fiduciary_fees,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+SCHW,0000316709,brokerage_commissions,,,,0,0,,0,0.0,no eligible us-gaap candidate in companyfacts
+SCHW,0000316709,noninterest_expense,NoninterestExpense,us-gaap,Noninterest Expense,292,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties
+SCHW,0000316709,compensation_and_benefits,LaborAndRelatedExpense,us-gaap,Labor and Related Expense,208,67,USD,67,100.0,highest count of unique eligible quarter-end periods; observation count then preferred tag order break ties

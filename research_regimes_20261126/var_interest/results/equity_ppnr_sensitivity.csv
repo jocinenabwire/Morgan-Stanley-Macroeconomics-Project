@@ -1,0 +1,449 @@
+system,index,condition,outcome,bridge,scope,excluded_target_year,n,r2_vs_parent
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2017,23,-0.023146063396
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2018,22,-0.0250790691711
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2019,22,-0.0353295503085
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2020,22,0.0224196281949
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2021,22,-0.0384255777304
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2022,22,-0.0371167229434
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h1,2023,23,-0.0275176403958
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2018,22,-0.00669629623482
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2019,22,-0.00530917684567
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2020,22,-0.00658231807425
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2021,22,0.0120784767043
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2022,22,-0.0218703387269
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2023,22,-0.00765804620321
+Fees C888,DJIA,endogenous,C888,quarterly asset bp,h4,2024,24,-0.00703450756006
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2017,23,-0.0218435027464
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2018,22,-0.0225973340231
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2019,22,-0.0360081894603
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2020,22,0.0187764727663
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2021,22,-0.0462054785749
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2022,22,-0.0245165373062
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h1,2023,23,-0.0221876697178
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2018,22,0.00671111539212
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2019,22,0.00772249143483
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2020,22,0.00474538616074
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2021,22,0.0251181849132
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2022,22,-0.00990874345032
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2023,22,0.00487011042647
+Fees C888,Fed total stock,endogenous,C888,quarterly asset bp,h4,2024,24,0.00451233482866
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2017,23,-0.0136997835524
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2018,22,-0.0149651125563
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2019,22,-0.0287231803923
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2020,22,0.016840898243
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2021,22,-0.0487218065065
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2022,22,-0.00247551564207
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h1,2023,23,-0.00654957173552
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2018,22,0.0243084239794
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2019,22,0.026144056099
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2020,22,0.0220388126144
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2021,22,0.0425167175869
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2022,22,0.00258126323179
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2023,22,0.022102384475
+Fees C888,Nasdaq,endogenous,C888,quarterly asset bp,h4,2024,24,0.0192199742576
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2017,23,-0.0241720244441
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2018,22,-0.02535537207
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2019,22,-0.0367817750528
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2020,22,0.0114816092169
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2021,22,-0.0461587106319
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2022,22,-0.0247827434235
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h1,2023,23,-0.0247936984223
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2018,22,0.00396251339721
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2019,22,0.00456052695942
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2020,22,0.00246249973128
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2021,22,0.0203357000835
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2022,22,-0.0119379676117
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2023,22,0.00230949662691
+Fees C888,S&P 500,endogenous,C888,quarterly asset bp,h4,2024,24,0.00194780384554
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2017,23,-0.0472289700144
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2018,22,-0.0579570702655
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2019,22,-0.0517872811818
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2020,22,-0.0669374966934
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2021,22,-0.0227792789511
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2022,22,-0.0415849096015
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h1,2023,23,-0.0426836635675
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2018,22,-0.00341898318246
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2019,22,-0.00272079512034
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2020,22,-0.00119459922748
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2021,22,-0.00298468765889
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2022,22,-0.00281674254873
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2023,22,-0.00174659316973
+Noninterest joint,DJIA,endogenous,NIE,quarterly asset bp,h4,2024,24,-0.00229823186917
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2017,23,-0.279461591981
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2018,22,-0.289670626545
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2019,22,-0.18994986324
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2020,22,-0.118070097005
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2021,22,-0.322819471437
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2022,22,-0.273855977725
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h1,2023,23,-0.259231154728
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2018,22,0.0103958551636
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2019,22,0.0131805691458
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2020,22,0.00514228925905
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2021,22,0.0112183603936
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2022,22,0.0117211205995
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2023,22,0.0111927143784
+Noninterest joint,DJIA,endogenous,NIR,quarterly asset bp,h4,2024,24,0.0109087901001
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2017,23,-0.270164445471
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2018,22,-0.26270750387
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2019,22,-0.117385710019
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2020,22,-0.0690991339364
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2021,22,-0.259016196201
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2022,22,-0.238688207522
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h1,2023,23,-0.231443370626
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2018,22,0.00436265766128
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2019,22,0.00543165276483
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2020,22,-0.00492489759524
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2021,22,0.00326552586377
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2022,22,0.00396009801909
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2023,22,0.00503077382799
+Noninterest joint,DJIA,endogenous,NNI,quarterly asset bp,h4,2024,24,0.00372596690457
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2017,23,-0.0528084242586
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2018,22,-0.0670853589241
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2019,22,-0.0555096869496
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2020,22,-0.0610394969739
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2021,22,-0.0256720763175
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2022,22,-0.0497691391246
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h1,2023,23,-0.0531195925754
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2018,22,-0.00210936085674
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2019,22,-0.00135215249846
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2020,22,-0.000271643284435
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2021,22,-0.00140002279464
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2022,22,-0.00137350478441
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2023,22,-0.0007043502498
+Noninterest joint,Fed total stock,endogenous,NIE,quarterly asset bp,h4,2024,24,-0.00111423505747
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2017,23,-0.24658977172
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2018,22,-0.24856111147
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2019,22,-0.155273432307
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2020,22,-0.135524055434
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2021,22,-0.289578430023
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2022,22,-0.253197475513
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h1,2023,23,-0.228178081942
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2018,22,0.00617162640977
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2019,22,0.0108305620684
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2020,22,-3.2518702467e-05
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2021,22,0.00797274911148
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2022,22,0.00779838894271
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2023,22,0.00755611163464
+Noninterest joint,Fed total stock,endogenous,NIR,quarterly asset bp,h4,2024,24,0.00721639956706
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2017,23,-0.227137954757
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2018,22,-0.215508873887
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2019,22,-0.0887790989244
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2020,22,-0.0844107374275
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2021,22,-0.234449363148
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2022,22,-0.217247809123
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h1,2023,23,-0.19262434036
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2018,22,0.000973302581501
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2019,22,0.00351642663252
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2020,22,-0.00785539265919
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2021,22,0.000158557645606
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2022,22,0.000522860153115
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2023,22,0.00155120583082
+Noninterest joint,Fed total stock,endogenous,NNI,quarterly asset bp,h4,2024,24,0.000562583481479
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2017,23,-0.0790892075252
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2018,22,-0.105788181458
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2019,22,-0.0627754690459
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2020,22,-0.0494873847197
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2021,22,-0.100678366966
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2022,22,-0.0819358031031
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h1,2023,23,-0.100169533826
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2018,22,0.00362333057753
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2019,22,0.00406970306221
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2020,22,0.00336690273501
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2021,22,0.00359407107695
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2022,22,0.00400057125231
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2023,22,0.00449777036263
+Noninterest joint,Nasdaq,endogenous,NIE,quarterly asset bp,h4,2024,24,0.00436952920745
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2017,23,-0.205401436163
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2018,22,-0.227536276862
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2019,22,-0.0913957203514
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2020,22,-0.181711198401
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2021,22,-0.257648735329
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2022,22,-0.235323750935
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h1,2023,23,-0.192490341642
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2018,22,0.00349620483342
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2019,22,0.00668283080499
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2020,22,-8.95213449654e-05
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2021,22,0.00505014046405
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2022,22,0.00446939039632
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2023,22,0.0043631412132
+Noninterest joint,Nasdaq,endogenous,NIR,quarterly asset bp,h4,2024,24,0.00424601543725
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2017,23,-0.158091981669
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2018,22,-0.157720494819
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2019,22,-0.0462279704227
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2020,22,-0.114079064381
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2021,22,-0.171387638887
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2022,22,-0.167790472829
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h1,2023,23,-0.130755834971
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2018,22,0.000910279275966
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2019,22,0.00242692846372
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2020,22,-0.00266876828109
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2021,22,0.00103300352141
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2022,22,0.000621852904373
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2023,22,0.000805290108088
+Noninterest joint,Nasdaq,endogenous,NNI,quarterly asset bp,h4,2024,24,0.000601957394421
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2017,23,-0.0562041781008
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2018,22,-0.0681443162095
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2019,22,-0.0579531001725
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2020,22,-0.0580044572892
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2021,22,-0.0420483461876
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2022,22,-0.0539784199495
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h1,2023,23,-0.0580840994152
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2018,22,-0.0010862460215
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2019,22,-0.000357823576626
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2020,22,0.000384833517111
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2021,22,-0.000390719673179
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2022,22,-0.00032333662931
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2023,22,0.00063049014738
+Noninterest joint,S&P 500,endogenous,NIE,quarterly asset bp,h4,2024,24,-4.90686853594e-06
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2017,23,-0.224618044568
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2018,22,-0.22988928954
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2019,22,-0.142556955184
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2020,22,-0.126742554207
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2021,22,-0.266344884537
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2022,22,-0.232603227763
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h1,2023,23,-0.209190997983
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2018,22,0.00681319018319
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2019,22,0.0109428615753
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2020,22,0.00104355138715
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2021,22,0.00834342764144
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2022,22,0.00832240440118
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2023,22,0.00811989031025
+Noninterest joint,S&P 500,endogenous,NIR,quarterly asset bp,h4,2024,24,0.00774496887741
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2017,23,-0.194215317055
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2018,22,-0.190141411438
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2019,22,-0.0756283577756
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2020,22,-0.0740083659115
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2021,22,-0.202528011552
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2022,22,-0.188380819253
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h1,2023,23,-0.163672892948
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2018,22,0.00131343854508
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2019,22,0.00339857482795
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2020,22,-0.0069019556225
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2021,22,0.000390512586061
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2022,22,0.000895925757262
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2023,22,0.00213012770189
+Noninterest joint,S&P 500,endogenous,NNI,quarterly asset bp,h4,2024,24,0.000958476987462
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2017,23,-0.339032444439
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2018,22,-0.308919477323
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2019,22,-0.208856474577
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2020,22,-0.047563938899
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2021,22,-0.365026423804
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2022,22,-0.243602387268
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h1,2023,23,-0.267004775565
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2018,22,0.0182012627259
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2019,22,0.0186028014069
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2020,22,0.0175316024678
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2021,22,0.0349931356842
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2022,22,0.0220280645812
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2023,22,0.021898182489
+PPNR direct,DJIA,endogenous,PPNR,USD bn,h4,2024,24,0.021307387498
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.431192448352
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.379584235167
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.225003940141
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.043593925834
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.375337535126
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.282388326474
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.301419842799
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2018,22,0.0272286027592
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2019,22,0.027692854318
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2020,22,0.0269549602363
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2021,22,0.0434937345236
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2022,22,0.0322101864139
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2023,22,0.0318538359671
+PPNR direct,DJIA,endogenous,PPNR,quarterly asset bp,h4,2024,24,0.0313251386142
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2017,23,-0.265269871141
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2018,22,-0.246441951807
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2019,22,-0.147395665344
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2020,22,-0.0431356686187
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2021,22,-0.314123384145
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2022,22,-0.171870532838
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h1,2023,23,-0.203575469323
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2018,22,0.0206862117242
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2019,22,0.0219271886006
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2020,22,0.019182811057
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2021,22,0.038733448133
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2022,22,0.024164873292
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2023,22,0.0243349898745
+PPNR direct,Fed total stock,endogenous,PPNR,USD bn,h4,2024,24,0.023530940026
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.348154566579
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.314080813254
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.162222397978
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0465127439751
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.32203397615
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.212324473369
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.240347491199
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2018,22,0.0296791453155
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2019,22,0.0317938091962
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2020,22,0.0282619269508
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2021,22,0.0466961407968
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2022,22,0.0344131688403
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2023,22,0.0343680272951
+PPNR direct,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2024,24,0.0336615790283
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2017,23,-0.178270947471
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2018,22,-0.171630037011
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2019,22,-0.0573075852996
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2020,22,-0.0796887657788
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2021,22,-0.191053921589
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2022,22,-0.0884697092246
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h1,2023,23,-0.120126462926
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2018,22,0.0132936413839
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2019,22,0.0144415465869
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2020,22,0.0118603459586
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2021,22,0.0242372510764
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2022,22,0.0153521681302
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2023,22,0.0153533931842
+PPNR direct,Nasdaq,endogenous,PPNR,USD bn,h4,2024,24,0.0146603254145
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.228908314314
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.214780265366
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.0436589978803
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0717361860836
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.188303418114
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.108944391176
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.138854987104
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2018,22,0.0184884320781
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2019,22,0.02056545006
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2020,22,0.0169281879079
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2021,22,0.0285497163689
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2022,22,0.021300008178
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2023,22,0.0212110267751
+PPNR direct,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2024,24,0.0206007208144
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2017,23,-0.245066953243
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2018,22,-0.227674235439
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2019,22,-0.135521784054
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2020,22,-0.0385104622599
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2021,22,-0.290496914323
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2022,22,-0.152903182304
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h1,2023,23,-0.186418993089
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2018,22,0.0206662825275
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2019,22,0.0215617076184
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2020,22,0.0194251800388
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2021,22,0.0378992908848
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2022,22,0.023895367275
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2023,22,0.0241550415131
+PPNR direct,S&P 500,endogenous,PPNR,USD bn,h4,2024,24,0.0232631226671
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.320339600429
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.288995562066
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.147490031801
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0388410533319
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.295167762858
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.18901640341
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.218736403699
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2018,22,0.0296427775078
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2019,22,0.0310803544781
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2020,22,0.0284201914826
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2021,22,0.0457544938145
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2022,22,0.0339608574898
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2023,22,0.034004462023
+PPNR direct,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2024,24,0.0332226108008
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2017,23,-0.163072920437
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2018,22,-0.167322569327
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2019,22,-0.155716825604
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2020,22,-0.0252293383578
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2021,22,-0.196277600036
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2022,22,-0.184579762718
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h1,2023,23,-0.165888693025
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2018,22,-0.110302242074
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2019,22,-0.10608875039
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2020,22,-0.0736438180281
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2021,22,-0.0674210221522
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2022,22,-0.105847017769
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2023,22,-0.139806915086
+PPNR rates and credit,DJIA,endogenous,PPNR,USD bn,h4,2024,24,-0.109635046362
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.205598364247
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.213496452165
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.201608561379
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0272189086379
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.229349479462
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.219660212058
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.199865521541
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2018,22,-0.163534962756
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2019,22,-0.1523205993
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2020,22,-0.111140559035
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2021,22,-0.101355564322
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2022,22,-0.150442794264
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2023,22,-0.188430223609
+PPNR rates and credit,DJIA,endogenous,PPNR,quarterly asset bp,h4,2024,24,-0.153297165018
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2017,23,-0.139368362621
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2018,22,-0.140477070193
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2019,22,-0.128744740434
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2020,22,-0.00769661619833
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2021,22,-0.188496494622
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2022,22,-0.171063948569
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h1,2023,23,-0.127713569976
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2018,22,-0.081486059974
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2019,22,-0.0762591521939
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2020,22,-0.0345734603766
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2021,22,-0.0210068438829
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2022,22,-0.0751069644152
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2023,22,-0.1278562288
+PPNR rates and credit,Fed total stock,endogenous,PPNR,USD bn,h4,2024,24,-0.0819872212962
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.186035638776
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.188904369468
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.177776936126
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0192037623829
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.223909339954
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.208764150308
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.170350819977
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2018,22,-0.130881995929
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2019,22,-0.118174371503
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2020,22,-0.0645833974982
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2021,22,-0.0585834672111
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2022,22,-0.116303844973
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2023,22,-0.173141931286
+PPNR rates and credit,Fed total stock,endogenous,PPNR,quarterly asset bp,h4,2024,24,-0.12164595966
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2017,23,-0.0828877982922
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2018,22,-0.0834696242232
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2019,22,-0.0625376137023
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2020,22,-0.0354417829709
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2021,22,-0.111814282572
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2022,22,-0.117652260773
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h1,2023,23,-0.0499986283488
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2018,22,-0.0259200002293
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2019,22,-0.0208427638713
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2020,22,0.0151802064843
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2021,22,0.0165030736132
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2022,22,-0.0228370971182
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2023,22,-0.077315251758
+PPNR rates and credit,Nasdaq,endogenous,PPNR,USD bn,h4,2024,24,-0.0317026641057
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.111093560867
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.113828184251
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.086242268903
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0471428689094
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.133467919911
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.135712692259
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.0822149332479
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2018,22,-0.0625098490041
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2019,22,-0.0512651700855
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2020,22,-0.00655895416047
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2021,22,-0.0237672380139
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2022,22,-0.0560580076028
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2023,22,-0.113857996395
+PPNR rates and credit,Nasdaq,endogenous,PPNR,quarterly asset bp,h4,2024,24,-0.0629488642944
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2017,23,-0.12414195893
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2018,22,-0.126813834197
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2019,22,-0.118432706386
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2020,22,-0.00804540708357
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2021,22,-0.167845451376
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2022,22,-0.150317077137
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h1,2023,23,-0.113940734763
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2018,22,-0.0745071064924
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2019,22,-0.0703203454046
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2020,22,-0.0311848105572
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2021,22,-0.0201125301902
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2022,22,-0.0693328608537
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2023,22,-0.118423014043
+PPNR rates and credit,S&P 500,endogenous,PPNR,USD bn,h4,2024,24,-0.0760157665524
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2017,23,-0.16334503832
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2018,22,-0.16871339866
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2019,22,-0.161858664068
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2020,22,-0.0151191653222
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2021,22,-0.1972493173
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2022,22,-0.181774137255
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h1,2023,23,-0.15009375837
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2018,22,-0.119808379687
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2019,22,-0.109324595723
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2020,22,-0.059032123769
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2021,22,-0.055878842809
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2022,22,-0.107657166155
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2023,22,-0.1605295443
+PPNR rates and credit,S&P 500,endogenous,PPNR,quarterly asset bp,h4,2024,24,-0.112824419791

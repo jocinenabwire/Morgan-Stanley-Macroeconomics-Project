@@ -1,0 +1,15 @@
+source,read_mode,in_period_records_used,out_of_period_records_skipped,note
+data_splits/train_y9c_outcomes_2009Q1_2024Q2.csv,full read,62,0,in-period label file; no later payloads
+research_diagnosis_20261126/derived/ms_quarterly_lines_2009Q1_2026Q3.csv,header line; record gate on leading Quarter field; leading field of every row scanned,62,9,the 9 out-of-period records were not parsed or stored; line text was held only long enough to read the key
+research_regimes_20261126/ms_issue_dates/issue_date_calendar.csv,header line; leading field of every row scanned; in-range rows parsed,41,9,out-of-period rows not parsed or stored
+research_regimes_20261126/peer_release_panel/release_register.csv,full tokenize; MS rows kept only for fiscal quarters in window; peers ignored,42,9,"DISCLOSED SLIP: the first inspection printed MS filing dates for 2024Q3–2026Q3 (dates only, no financial values). Not persisted, not used."
+research_regimes_20261126/model_2024Q2/d_fee_bridge/s2_F_cells_180.csv,full read; all rows in-period,180,0,actual columns used for label reconciliation only
+research_regimes_20261126/model_2024Q2/d_fee_bridge/s2_F_forecast_2024Q2.csv,full read,9,0,"forecast values for 2024Q3–2026Q3 target dates displayed once in the transcript; forecasts, not outcomes; target dates used only as scheduling metadata"
+research_regimes_20261126/var_interest/results/rolling_forecasts.csv,full tokenize for key survey (origin/target counts only); then key-gated selection of V10/ensemble,360,0,key survey printed counts and one 2017 sample row; no post-2024Q2 target key was found
+research_regimes_20261126/fee_bridge_data/fee_bridge_inputs_quarterly.csv,record gate on leading quarter; header line; a malformed-row check printed lengths and a few continuation-line text fragments,42,9,"post-cutoff records skipped at key gate; continuation fragments were URL/text fragments, no values"
+research_regimes_20261126/ms_issue_dates/fee_banking_bridge_quarterly.csv,record gate on leading quarter; header line; wc -l,41,9,cross-check only
+research_training_20261122/followup/origin_model.R (grep only),code lines grep,0,0,code audit; not executed
+research_training_20261122/followup/alfred_control_inputs.R (head),code lines,0,0,code audit; not executed
+"model_2024Q2/d_fee_bridge/scripts/s2_reproduce_F.R (sed 1-60, grep)",code lines,0,0,audit; not executed
+one-line headers of 12 transitive inputs,head -n 1,0,0,structural line only
+"model_2024Q2/SPEC_V2.md, fee_bridge_data/definitions_and_breaks.md, ms_issue_dates/BRIDGE_NOTES.md",full read (documentation),0,0,"documentation, no outcomes"

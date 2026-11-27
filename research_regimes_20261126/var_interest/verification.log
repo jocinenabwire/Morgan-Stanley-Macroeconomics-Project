@@ -1,0 +1,5 @@
+Deposit VAR R-squared and adjusted R-squared independently reproduced.
+Full BVAR rate FEVD at h1/h4/h8 and normalized short-rate responses independently reproduced.
+Archived matched targets, benchmark scores and first origin-only dollar forecast reproduced.
+All historical decompositions reconcile through 2026 Q3.
+DJIA NII and both PPNR comparisons independently reproduced on matched training targets.

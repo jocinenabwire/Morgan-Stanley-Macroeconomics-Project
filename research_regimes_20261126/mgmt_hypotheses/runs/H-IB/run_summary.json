@@ -1,0 +1,301 @@
+{
+ "rejected_after_cutoff_records": {
+  "ms_sec": 0,
+  "ms_clock": 0,
+  "peers": 0,
+  "exclusion_register": 0,
+  "definition_breaks": 0,
+  "macro_activity": 0
+ },
+ "input_sha256": {
+  "ms_sec": "c0b7038b9125f9823b0be56d3aa83671d6ec89917e4e2d134d6938047f66925d",
+  "ms_clock": "7b5b2c78208605b3f3455dda7e3a1d8a718788ab507951589783f2fcc41d6968",
+  "peer_panel": "8f9e05ee3baeab1c8e934a6db126487484ea7813034f1055a57d6b8e72b666b9",
+  "exclusion_register": "3443571b6c41a67c0a6d0690de776399858fc7ddb6c63b4bf5a9b87745dded74",
+  "definition_breaks": "7b4764647838917638c643994cd3ed39551f9a7995cf5d557f2f1fd8e492b17d",
+  "macro_activity": "0afcd2c327c6149656337d9f0448460332a4464052f14a2675032489055b82d2"
+ },
+ "mechanism_nonblank_counts": {
+  "ipo_proceeds_bn": 0,
+  "corporate_bond_issue_bn": 0,
+  "completed_ma_bn": 0
+ },
+ "subline_nonblank_counts": {
+  "IS_equity_underwriting_revenue": 42,
+  "IS_fixed_income_underwriting_revenue": 42,
+  "IS_advisory_revenue": 42
+ },
+ "IS_meta_restatement_values": {
+  "restatement": [
+   "UNKNOWN"
+  ],
+  "restated_value_nonblank": 0
+ },
+ "explanatory_primary": {
+  "scenario": "primary",
+  "n": 38,
+  "k_no_claim": 5,
+  "k_aug": 6,
+  "df_resid_aug": 32,
+  "adj_r2_no_claim": -0.012365766770654929,
+  "adj_r2_aug": 0.24573908300125125,
+  "delta_adj_r2": 0.2581048497719062,
+  "claim_wald_chi2_1": 5.480902698604023,
+  "claim_p_two_sided": 0.019225328297437408,
+  "claim_coef": 0.602957490654564,
+  "claim_ci_lo": 0.07834640181167007,
+  "claim_ci_hi": 1.1275685794974581,
+  "claim_expected_sign": "+",
+  "claim_sign_matches": true,
+  "claim_ci_excludes_zero": true,
+  "first_row": "2015 Q1",
+  "last_row": "2024 Q2",
+  "banks_per_row_min": 2,
+  "banks_per_row_max": 4
+ },
+ "stability": {
+  "era_rows": {
+   "2015Q1-2016Q4 (2009-2016 era, IS data from 2014Q1)": 8,
+   "2017Q1-2024Q2": 30
+  },
+  "era_support_ok": false,
+  "p": 1.0,
+  "reason": "era_support_insufficient: 2015Q1-2016Q4 has 8 rows (<12 or <6 residual df); IS and peer history begin 2014Q1; stability unresolved (p=1)"
+ },
+ "cov_primary": {
+  "EVE|full_grid_with_fallback": {
+   "n_paired": 26,
+   "scheduled": 26,
+   "coverage": 1.0,
+   "n_targets": 26,
+   "n_years": 7,
+   "claim_operational_share": 0.6538461538461539,
+   "feature_avail_share": 0.8461538461538461,
+   "n_feature_eligible": 17,
+   "n_RL_eq_SR": 0
+  },
+  "EVE|feature_eligible": {
+   "n_paired": 17,
+   "scheduled": 26,
+   "coverage": 0.6538461538461539,
+   "n_targets": 17,
+   "n_years": 6,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 17,
+   "n_RL_eq_SR": 0
+  },
+  "h1|full_grid_with_fallback": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "claim_operational_share": 0.55,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 11,
+   "n_RL_eq_SR": 0
+  },
+  "h1|feature_eligible": {
+   "n_paired": 11,
+   "scheduled": 20,
+   "coverage": 0.55,
+   "n_targets": 11,
+   "n_years": 4,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 11,
+   "n_RL_eq_SR": 0
+  },
+  "h4|full_grid_with_fallback": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "claim_operational_share": 0.4,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8,
+   "n_RL_eq_SR": 0
+  },
+  "h4|feature_eligible": {
+   "n_paired": 8,
+   "scheduled": 20,
+   "coverage": 0.4,
+   "n_targets": 8,
+   "n_years": 3,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8,
+   "n_RL_eq_SR": 0
+  },
+  "path|full_grid_with_fallback": {
+   "n_paired": 180,
+   "scheduled": 180,
+   "coverage": 1.0
+  },
+  "path|feature_eligible": {
+   "n_paired": 63,
+   "scheduled": 180,
+   "coverage": 0.35
+  },
+  "h1_secondary|full_grid_with_fallback": {
+   "n_paired": 8,
+   "scheduled": 8,
+   "coverage": 1.0,
+   "n_targets": 8,
+   "n_years": 3,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8,
+   "n_RL_eq_SR": 0
+  },
+  "h1_secondary|feature_eligible": {
+   "n_paired": 8,
+   "scheduled": 8,
+   "coverage": 1.0,
+   "n_targets": 8,
+   "n_years": 3,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8,
+   "n_RL_eq_SR": 0
+  },
+  "h4_secondary|full_grid_with_fallback": {
+   "n_paired": 5,
+   "scheduled": 5,
+   "coverage": 1.0,
+   "n_targets": 5,
+   "n_years": 2,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 5,
+   "n_RL_eq_SR": 0
+  },
+  "h4_secondary|feature_eligible": {
+   "n_paired": 5,
+   "scheduled": 5,
+   "coverage": 1.0,
+   "n_targets": 5,
+   "n_years": 2,
+   "claim_operational_share": 1.0,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 5,
+   "n_RL_eq_SR": 0
+  }
+ },
+ "raw": [
+  {
+   "hypothesis_id": "IB",
+   "item": "explanatory_claim",
+   "raw_p": 0.019225328297437408,
+   "applicable": true,
+   "note": "HAC Wald chi2(1), two-sided, peer IB YoY log factor, primary sample n=38"
+  },
+  {
+   "hypothesis_id": "IB",
+   "item": "explanatory_stability",
+   "raw_p": 1.0,
+   "applicable": true,
+   "note": "era support insufficient (2015Q1-2016Q4 n=8 < 12); stability unresolved -> p = 1 per brief"
+  },
+  {
+   "hypothesis_id": "IB-IPO",
+   "item": "mechanism_equity_underwriting_vs_IPO",
+   "raw_p": NaN,
+   "applicable": false,
+   "note": "data_unavailable: IPO proceeds series not built (D02 coverage: 0 quarters); p = NA by lead decision (brief would give 1)"
+  },
+  {
+   "hypothesis_id": "IB-BOND",
+   "item": "mechanism_fixed_income_vs_corporate_bond_issue",
+   "raw_p": NaN,
+   "applicable": false,
+   "note": "data_unavailable: SIFMA gross corporate issuance not built (D02 coverage: 0 quarters); p = NA by lead decision"
+  },
+  {
+   "hypothesis_id": "IB-MA",
+   "item": "mechanism_advisory_vs_completed_MA",
+   "raw_p": NaN,
+   "applicable": false,
+   "note": "data_unavailable: completed M&A series not built (D02 coverage: 0 quarters); p = NA by lead decision"
+  },
+  {
+   "hypothesis_id": "IB",
+   "item": "utility_EVE",
+   "raw_p": 0.609039096090391,
+   "applicable": true,
+   "note": "native IS vs RL, SR, no-claim; assumption_based_eve label (no Y-9C input); no aggregate (unbridged)"
+  },
+  {
+   "hypothesis_id": "IB",
+   "item": "utility_h1",
+   "raw_p": 0.7934206579342066,
+   "applicable": true,
+   "note": "native IS vs RL, SR, no-claim; Q_documented clock; no aggregate (unbridged)"
+  },
+  {
+   "hypothesis_id": "IB",
+   "item": "utility_h4",
+   "raw_p": 0.9191080891910809,
+   "applicable": true,
+   "note": "native IS vs RL, SR, no-claim; Q_documented clock; no aggregate (unbridged)"
+  },
+  {
+   "hypothesis_id": "IB",
+   "item": "utility_path",
+   "raw_p": 1.0,
+   "applicable": true,
+   "note": "UNSCORABLE: unbridged subline (no PPNR identity); p = 1 (inapplicable)"
+  }
+ ],
+ "gates": [
+  {
+   "slot": "EVE",
+   "gate1_coverage_support_clock": false,
+   "gate1_strict_PROGRAM_clock": true,
+   "gate2_comparators_and_NC": false,
+   "raw_p": 0.609039096090391,
+   "detail": "coverage 1.00 (26/26); targets 26; years 7; claim operational (fit) share 0.65; feature-available share 0.85; feature-eligible cells 17 | C_RL: gain -4.54%, OOS R2 -0.055, LOYO all neg False, valid 1.000, p 0.6090, n 26, targets 26 | C_SR: gain 37.19%, OOS R2 0.687, LOYO all neg True, valid 1.000, p 0.0296, n 26, targets 26 | C_NC: gain -1.87%, OOS R2 -0.049, LOYO all neg False, valid 1.000, p 0.5678, n 26, targets 26 | feature-eligible candidate vs no-claim D_MAE 0.0085 (n 17)"
+  },
+  {
+   "slot": "h1",
+   "gate1_coverage_support_clock": false,
+   "gate1_strict_PROGRAM_clock": true,
+   "gate2_comparators_and_NC": false,
+   "raw_p": 0.7934206579342066,
+   "detail": "coverage 1.00 (20/20); targets 20; years 6; claim operational (fit) share 0.55; feature-available share 1.00; feature-eligible cells 11 | C_RL: gain -7.15%, OOS R2 -0.286, LOYO all neg False, valid 1.000, p 0.7902, n 20, targets 20 | C_SR: gain 7.65%, OOS R2 0.067, LOYO all neg False, valid 1.000, p 0.3349, n 20, targets 20 | C_NC: gain -4.49%, OOS R2 -0.172, LOYO all neg False, valid 1.000, p 0.7934, n 20, targets 20 | feature-eligible candidate vs no-claim D_MAE 0.0310 (n 11)"
+  },
+  {
+   "slot": "h4",
+   "gate1_coverage_support_clock": false,
+   "gate1_strict_PROGRAM_clock": true,
+   "gate2_comparators_and_NC": false,
+   "raw_p": 0.9191080891910809,
+   "detail": "coverage 1.00 (20/20); targets 20; years 6; claim operational (fit) share 0.40; feature-available share 1.00; feature-eligible cells 8 | C_RL: gain -7.12%, OOS R2 -0.216, LOYO all neg False, valid 1.000, p 0.9191, n 20, targets 20 | C_SR: gain -12.42%, OOS R2 -0.423, LOYO all neg False, valid 1.000, p 0.7965, n 20, targets 20 | C_NC: gain 1.17%, OOS R2 0.042, LOYO all neg False, valid 1.000, p 0.3270, n 20, targets 20 | feature-eligible candidate vs no-claim D_MAE -0.0208 (n 8)"
+  },
+  {
+   "slot": "path",
+   "gate1_coverage_support_clock": false,
+   "gate1_strict_PROGRAM_clock": false,
+   "gate2_comparators_and_NC": false,
+   "raw_p": 1.0,
+   "detail": "UNSCORABLE: subline-only (D00 bridge verdict 'unbridged'); no validated regulatory PPNR identity -> p = 1 (inapplicable)"
+  }
+ ],
+ "grid": {
+  "path_complete_nine_lead_origins": 20,
+  "path_origins_all_nine_fit": 3
+ },
+ "clock_comparison": {
+  "rows": 336,
+  "disagreements": 0,
+  "rejected_after_cutoff": 0
+ },
+ "seed": 20261127,
+ "bootstrap_draws": 10000,
+ "blas_check": {
+  "max_abs_diff_matmul_vs_explicit_sum": 0.0,
+  "all_products_finite": true
+ }
+}

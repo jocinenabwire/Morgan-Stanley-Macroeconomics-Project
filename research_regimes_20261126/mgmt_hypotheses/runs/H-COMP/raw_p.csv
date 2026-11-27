@@ -1,0 +1,7 @@
+family,item,raw_p,applicable,note
+H-COMP,explanatory_claim,0.004681355473110017,True,"HAC Wald chi2(1) two-sided, claim = dR, expected +"
+H-COMP,explanatory_stability,0.09078432800405185,True,"pooled interaction post2016 x claim, HAC, two-sided"
+H-COMP,utility_EVE,0.9837016298370163,True,"assumption_based_eve (deadline-assumed Y-9C availability, lead decision); max over native RL/SR/NC + PPNR bridged contrasts"
+H-COMP,utility_h1,0.9162083791620838,True,"max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR (bridged, definitional Comp-in-NIE)"
+H-COMP,utility_h4,1.0,True,"max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR (bridged, definitional Comp-in-NIE)"
+H-COMP,utility_path,0.45725427457254275,True,"max over PPNR vs F, aggregate RL, aggregate SR on the complete 9-lead grid; NIE guardrail separate"

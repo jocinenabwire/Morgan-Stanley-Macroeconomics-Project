@@ -1,0 +1,13 @@
+"Sensitivity","Nine_Q_NII","Change_vs_original"
+"Original 2024 Q2 seed",21.0407188341022,0
+"Lowest margin in last 12 training quarters as seed",21.0368761562819,-0.00384267782022718
+"Highest margin in last 12 training quarters as seed",21.0407188341022,-3.5527136788005e-15
+"Seed plus 100 bp at 2024 Q2",21.0539153999272,0.013196565824984
+"Seed plus 100 bp at Fed jump-off",23.2800965286465,2.23937769454433
+"Restore last reported 2024 Q2 margin at Fed jump-off",21.5285984006087,0.487879566506521
+"Use Fed-implied asset scale, same margin forecast",24.642980727795,3.6022618936928
+"Repeat observed 2024 Q2 dollar NII",29.484,8.44328116589784
+"Re-estimate on last 16 training quarters",24.939204513271,3.89848567916885
+"Re-estimate on last 24 training quarters",24.0553986577257,3.01467982362348
+"Re-estimate on last 40 training quarters",18.7535779053136,-2.28714092878857
+"Re-estimate on last 60 training quarters",17.3009036437301,-3.7398151903721

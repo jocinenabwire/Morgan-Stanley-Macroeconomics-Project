@@ -1,0 +1,12 @@
+gate stats {"ms_y9c": {"kept": 62, "skipped_out_of_window": 0, "unkeyed": 0}, "f_train": {"kept": 180, "skipped_out_of_window": 0, "unkeyed": 0}, "ms_clock": {"kept": 62, "skipped_out_of_window": 0, "unkeyed": 0}, "peer_panel": {"kept": 336, "skipped_out_of_window": 0, "unkeyed": 0}, "exclusion_register": {"kept": 49, "skipped_out_of_window": 0, "unkeyed": 0}, "definition_breaks": {"kept": 10, "skipped_out_of_window": 0, "unkeyed": 0}}
+usable peer rows 287 recon max 2.220446049250313e-15
+explanatory n 34
+explanatory summary {"n": 34, "n_nc": 34, "df_aug": 28, "adj_r2_aug": 0.533678346874494, "adj_r2_nc": 0.4054049892959939, "delta_adj_r2": 0.1282733575785001, "claim_coef": 2.1323791138723855, "claim_ci": [0.6877594845414825, 3.576998743203289], "claim_p": 0.005298107929313258, "stability": "pre_2017_era_n=4<12", "stability_p": 1.0, "n_pre": 4, "n_post": 30, "first_row": "2015 Q1", "last_row": "2024 Q2"}
+cells 206 Q feat share 1.0 EVE feat share 0.8461538461538461
+EVE slot max p (0.8884111588841116, True)
+H1 slot max p (0.9877012298770123, False)
+H4 slot max p (0.9993000699930007, True)
+PATH slot max p (0.9744025597440256, False)
+break-removed explanatory claim coef 2.105003 p 0.008024 n 33
+post-2017 era n 30 claim coef 2.097108 p 0.009788
+done

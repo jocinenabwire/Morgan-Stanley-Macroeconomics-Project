@@ -1,0 +1,5 @@
+gap_bucket,n_EVE_cells,mean_gap_days,MAE_gain_RL_minus_cand_usd_bn(descriptive)
+<=7d,22,1.39,0.125133
+7-14d,0,NA,NA
+14-30d,0,NA,NA
+>30d,0,NA,NA

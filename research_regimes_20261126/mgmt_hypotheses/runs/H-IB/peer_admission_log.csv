@@ -1,0 +1,169 @@
+bank,quarter,raw_value_usd_bn,status,rounded_precision,source_label,accepted_et,exclusion_register,exclusion_reason,definition_break_cell,admitted_primary,admitted_S1,admitted_S3,eve_clock_accepted_by_cutoff,q_clock_accepted_by_quarter_end
+GS,2014 Q1,1.779,spot_checked_match,False,Investment banking,2014-04-17 07:50:36,False,,False,True,True,True,False,False
+GS,2014 Q2,1.781,candidate_unverified,False,Investment banking,2014-07-15 07:48:12,False,,False,True,True,True,True,False
+GS,2014 Q3,1.464,candidate_unverified,False,Investment banking,2014-10-16 07:57:37,False,,False,True,True,True,True,False
+GS,2014 Q4,1.44,spot_checked_match,False,Investment banking,2015-01-16 07:51:00,False,,False,True,True,True,True,False
+GS,2015 Q1,1.905,spot_checked_match,False,Investment banking,2015-04-16 07:39:30,False,,False,True,True,True,True,False
+GS,2015 Q2,2.019,candidate_unverified,False,Investment banking,2015-07-16 07:38:36,False,,False,True,True,True,True,False
+GS,2015 Q3,1.556,candidate_unverified,False,Investment banking,2015-10-15 07:38:36,False,,False,True,True,True,True,False
+GS,2015 Q4,1.547,candidate_unverified,False,Investment banking,2016-01-20 07:39:39,False,,False,True,True,True,False,False
+GS,2016 Q1,1.463,candidate_unverified,False,Investment banking,2016-04-19 07:41:07,False,,False,True,True,True,False,False
+GS,2016 Q2,1.787,candidate_unverified,False,Investment banking,2016-07-19 07:38:04,False,,False,True,True,True,True,False
+GS,2016 Q3,1.537,candidate_unverified,False,Investment banking,2016-10-18 07:39:32,False,,False,True,True,True,True,False
+GS,2016 Q4,1.486,candidate_unverified,False,Investment banking,2017-01-18 07:40:03,False,,False,True,True,True,False,False
+GS,2017 Q1,1.703,candidate_unverified,False,Investment banking,2017-04-18 07:41:33,False,,False,True,True,True,True,False
+GS,2017 Q2,1.73,candidate_unverified,False,Investment banking,2017-07-18 07:39:03,False,,False,True,True,True,True,False
+GS,2017 Q3,1.797,candidate_unverified,False,Investment banking,2017-10-17 07:41:33,False,,False,True,True,True,False,False
+GS,2017 Q4,2.141,candidate_unverified,False,Investment banking,2018-01-17 07:38:33,False,,False,True,True,True,True,False
+GS,2018 Q1,1.793,candidate_unverified,False,Investment banking,2018-04-17 07:39:04,False,,False,True,True,True,True,False
+GS,2018 Q2,2.045,candidate_unverified,False,Investment banking,2018-07-17 07:37:07,False,,False,True,True,True,True,False
+GS,2018 Q3,1.98,candidate_unverified,False,Investment banking,2018-10-16 07:38:37,False,,False,True,True,True,False,False
+GS,2018 Q4,2.044,candidate_unverified,False,Investment banking,2019-01-16 07:41:12,False,,False,True,True,True,True,False
+GS,2019 Q1,1.81,candidate_unverified,False,Investment banking,2019-04-15 07:29:43,False,,False,True,True,True,True,False
+GS,2019 Q2,1.863,candidate_unverified,False,Investment banking,2019-07-16 07:30:00,False,,False,True,True,True,True,False
+GS,2019 Q3,1.687,candidate_unverified,False,Investment banking,2019-10-15 08:05:32,False,,False,True,True,True,True,False
+GS,2019 Q4,1.832,candidate_unverified,False,Investment banking,2020-01-15 07:38:26,False,,False,True,True,True,True,False
+GS,2020 Q1,1.742,candidate_unverified,False,Investment banking,2020-04-15 07:32:20,False,,False,True,True,True,True,False
+GS,2020 Q2,2.733,candidate_unverified,False,Investment banking,2020-07-15 07:33:13,False,,False,True,True,True,True,False
+GS,2020 Q3,1.934,candidate_unverified,False,Investment banking,2020-10-14 07:32:09,False,,False,True,True,True,True,False
+GS,2020 Q4,2.732,candidate_unverified,False,Investment banking,2021-01-19 07:30:09,False,,False,True,True,True,True,False
+GS,2021 Q1,3.566,candidate_unverified,False,Investment banking,2021-04-14 07:33:40,False,,False,True,True,True,True,False
+GS,2021 Q2,3.45,candidate_unverified,False,Investment banking,2021-07-13 07:37:10,False,,False,True,True,True,True,False
+GS,2021 Q3,3.548,candidate_unverified,False,Investment banking,2021-10-15 08:34:11,False,,False,True,True,True,False,False
+GS,2021 Q4,3.604,candidate_unverified,False,Investment banking,2022-01-18 07:34:07,False,,False,True,True,True,True,False
+GS,2022 Q1,2.131,candidate_unverified,False,Investment banking,2022-04-14 07:50:17,False,,False,True,True,True,False,False
+GS,2022 Q2,1.785,candidate_unverified,False,Investment banking,2022-07-18 07:31:44,False,,False,True,True,True,False,False
+GS,2022 Q3,1.541,candidate_unverified,False,Investment banking,2022-10-18 07:29:47,False,,False,True,True,True,False,False
+GS,2022 Q4,1.873,candidate_unverified,False,Investment banking fees,2023-01-17 07:25:45,False,,True,True,False,True,False,False
+GS,2023 Q1,1.579,candidate_unverified,False,Investment banking fees,2023-04-18 07:30:37,False,,False,True,True,True,True,False
+GS,2023 Q2,1.431,candidate_unverified,False,Investment banking fees,2023-07-19 07:33:59,False,,False,True,True,True,False,False
+GS,2023 Q3,1.554,candidate_unverified,False,Investment banking fees,2023-10-17 07:32:36,False,,False,True,True,True,True,False
+GS,2023 Q4,1.652,candidate_unverified,False,Investment banking fees,2024-01-16 07:34:01,False,,False,True,True,True,False,False
+GS,2024 Q1,2.08,candidate_unverified,False,Investment banking fees,2024-04-15 07:32:59,False,,False,True,True,True,True,False
+GS,2024 Q2,1.733,spot_checked_match,False,Investment banking fees,2024-07-15 07:38:09,False,,False,True,True,True,True,False
+JPM,2014 Q1,1.42,spot_checked_match,False,Investment banking fees,2014-04-11 07:03:23,False,,True,True,False,True,True,False
+JPM,2014 Q2,1.751,candidate_unverified,False,Investment banking fees,2014-07-15 07:02:27,False,,False,True,True,True,True,False
+JPM,2014 Q3,1.538,candidate_unverified,False,Investment banking fees,2014-10-14 06:41:51,False,,False,True,True,True,True,False
+JPM,2014 Q4,1.833,spot_checked_match,False,Investment banking fees,2015-01-14 07:01:36,False,,False,True,True,True,True,False
+JPM,2015 Q1,1.794,spot_checked_match,False,Investment banking fees,2015-04-14 07:02:33,False,,False,True,True,True,True,False
+JPM,2015 Q2,1.833,candidate_unverified,False,Investment banking fees,2015-07-14 07:02:58,False,,False,True,True,True,True,False
+JPM,2015 Q3,1.604,candidate_unverified,False,Investment banking fees,2015-10-13 16:15:59,False,,False,True,True,True,True,False
+JPM,2015 Q4,1.52,candidate_unverified,False,Investment banking fees,2016-01-14 06:39:39,False,,False,True,True,True,True,False
+JPM,2016 Q1,1.333,candidate_unverified,False,Investment banking fees,2016-04-13 06:40:38,False,,False,True,True,True,True,False
+JPM,2016 Q2,1.644,candidate_unverified,False,Investment banking fees,2016-07-14 06:40:31,False,,False,True,True,True,True,False
+JPM,2016 Q3,1.866,candidate_unverified,False,Investment banking fees,2016-10-14 06:39:54,False,,False,True,True,True,True,False
+JPM,2016 Q4,1.605,candidate_unverified,False,Investment banking fees,2017-01-13 07:54:39,False,,False,True,True,True,True,False
+JPM,2017 Q1,1.817,candidate_unverified,False,Investment banking fees,2017-04-13 06:40:13,False,,False,True,True,True,True,False
+JPM,2017 Q2,1.81,candidate_unverified,False,Investment banking fees,2017-07-14 06:54:55,False,,False,True,True,True,True,False
+JPM,2017 Q3,1.843,candidate_unverified,False,Investment banking fees,2017-10-12 06:48:05,False,,False,True,True,True,True,False
+JPM,2017 Q4,1.778,candidate_unverified,False,Investment banking fees,2018-01-12 06:46:59,False,,False,True,True,True,True,False
+JPM,2018 Q1,1.736,candidate_unverified,False,Investment banking fees,2018-04-13 06:47:36,False,,False,True,True,True,True,False
+JPM,2018 Q2,2.168,candidate_unverified,False,Investment banking fees,2018-07-13 06:45:51,False,,False,True,True,True,True,False
+JPM,2018 Q3,1.832,candidate_unverified,False,Investment banking fees,2018-10-12 06:46:51,False,,False,True,True,True,True,False
+JPM,2018 Q4,1.814,candidate_unverified,False,Investment banking fees,2019-01-15 06:46:00,False,,False,True,True,True,True,False
+JPM,2019 Q1,1.84,candidate_unverified,False,Investment banking fees,2019-04-12 06:46:08,False,,False,True,True,True,True,False
+JPM,2019 Q2,1.851,candidate_unverified,False,Investment banking fees,2019-07-16 06:45:52,False,,False,True,True,True,True,False
+JPM,2019 Q3,1.967,candidate_unverified,False,Investment banking fees,2019-10-15 06:44:31,False,,False,True,True,True,True,False
+JPM,2019 Q4,1.843,candidate_unverified,False,Investment banking fees,2020-01-14 06:46:00,False,,False,True,True,True,True,False
+JPM,2020 Q1,1.866,candidate_unverified,False,Investment banking fees,2020-04-14 06:43:57,False,,False,True,True,True,True,False
+JPM,2020 Q2,2.85,candidate_unverified,False,Investment banking fees,2020-07-14 06:45:40,False,,False,True,True,True,True,False
+JPM,2020 Q3,2.187,candidate_unverified,False,Investment banking fees,2020-10-13 06:45:49,False,,False,True,True,True,True,False
+JPM,2020 Q4,2.583,candidate_unverified,False,Investment banking fees,2021-01-15 06:45:52,False,,False,True,True,True,True,False
+JPM,2021 Q1,2.97,candidate_unverified,False,Investment banking fees,2021-04-14 06:45:37,False,,False,True,True,True,True,False
+JPM,2021 Q2,3.47,candidate_unverified,False,Investment banking fees,2021-07-13 06:45:46,False,,False,True,True,True,True,False
+JPM,2021 Q3,3.282,candidate_unverified,False,Investment banking fees,2021-10-13 06:45:50,False,,False,True,True,True,True,False
+JPM,2021 Q4,3.494,candidate_unverified,False,Investment banking fees,2022-01-14 06:45:48,False,,False,True,True,True,True,False
+JPM,2022 Q1,2.008,candidate_unverified,False,Investment banking fees,2022-04-13 06:46:25,False,,False,True,True,True,True,False
+JPM,2022 Q2,1.586,candidate_unverified,False,Investment banking fees,2022-07-14 06:45:42,False,,False,True,True,True,False,False
+JPM,2022 Q3,1.674,candidate_unverified,False,Investment banking fees,2022-10-14 06:45:32,False,,False,True,True,True,False,False
+JPM,2022 Q4,1.418,candidate_unverified,False,Investment banking fees,2023-01-13 06:45:26,False,,False,True,True,True,True,False
+JPM,2023 Q1,1.649,candidate_unverified,False,Investment banking fees,2023-04-14 06:48:57,False,,False,True,True,True,True,False
+JPM,2023 Q2,1.513,candidate_unverified,False,Investment banking fees,2023-07-14 06:46:08,False,,False,True,True,True,True,False
+JPM,2023 Q3,1.722,candidate_unverified,False,Investment banking fees,2023-10-13 06:47:21,False,,False,True,True,True,True,False
+JPM,2023 Q4,1.635,candidate_unverified,False,Investment banking fees,2024-01-12 06:47:22,False,,False,True,True,True,True,False
+JPM,2024 Q1,1.954,candidate_unverified,False,Investment banking fees,2024-04-12 06:45:53,False,,False,True,True,True,True,False
+JPM,2024 Q2,2.304,spot_checked_match,False,Investment banking fees,2024-07-12 06:46:30,False,,False,True,True,True,True,False
+BAC,2014 Q1,1.5,spot_checked_match_rounded,True,Firmwide investment banking fees,2014-04-16 07:01:36,False,,True,True,False,False,True,False
+BAC,2014 Q2,1.6,candidate_unverified_rounded,True,Firmwide investment banking fees,2014-07-16 07:01:16,False,,False,True,True,False,True,False
+BAC,2014 Q3,,missing,False,,2014-10-15 07:01:47,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2014 Q4,1.5,spot_checked_match_rounded,True,Firmwide investment banking fees,2015-01-15 07:01:30,False,,False,True,True,False,True,False
+BAC,2015 Q1,1.5,spot_checked_match_rounded,True,Firmwide investment banking fees,2015-04-15 07:02:05,False,,False,True,True,False,True,False
+BAC,2015 Q2,1.5,candidate_unverified_rounded,True,Firmwide investment banking fees,2015-07-15 07:02:27,False,,False,True,True,False,True,False
+BAC,2015 Q3,1.3,candidate_unverified_rounded,True,Firmwide investment banking fees,2015-10-14 07:02:58,False,,False,True,True,False,True,False
+BAC,2015 Q4,,missing,False,,2016-01-19 06:51:37,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2016 Q1,,missing,False,,2016-04-14 06:47:07,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2016 Q2,,missing,False,,2016-07-18 07:01:12,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2016 Q3,,missing,False,,2016-10-17 06:51:49,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2016 Q4,,missing,False,,2017-01-13 06:47:06,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2017 Q1,1.6,candidate_unverified_rounded,True,Firmwide investment banking fees,2017-04-18 06:52:13,False,,False,True,True,False,True,False
+BAC,2017 Q2,1.5,candidate_unverified_rounded,True,Firmwide investment banking fees,2017-07-18 06:52:04,False,,False,True,True,False,True,False
+BAC,2017 Q3,1.5,candidate_unverified_rounded,True,Firmwide investment banking fees,2017-10-13 06:52:43,False,,False,True,True,False,True,False
+BAC,2017 Q4,,missing,False,,2018-01-17 06:55:00,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2018 Q1,,missing,False,,2018-04-16 06:45:33,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2018 Q2,1.4,candidate_unverified_rounded,True,Firmwide investment banking fees,2018-07-16 06:52:32,False,,False,True,True,False,True,False
+BAC,2018 Q3,,missing,False,,2018-10-15 06:49:09,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2018 Q4,,missing,False,,2019-01-16 06:46:08,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2019 Q1,,missing,False,,2019-04-16 06:45:07,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2019 Q2,1.4,candidate_unverified_rounded,True,Firmwide investment banking fees,2019-07-17 06:46:09,False,,False,True,True,False,True,False
+BAC,2019 Q3,,missing,False,,2019-10-16 06:56:38,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2019 Q4,1.5,candidate_unverified_rounded,True,Firmwide investment banking fees,2020-01-15 06:46:08,False,,False,True,True,False,True,False
+BAC,2020 Q1,,missing,False,,2020-04-15 06:46:04,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2020 Q2,,missing,False,,2020-07-16 06:45:55,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2020 Q3,,missing,False,,2020-10-14 06:46:17,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2020 Q4,,missing,False,,2021-01-19 06:45:43,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2021 Q1,,missing,False,,2021-04-15 06:17:59,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2021 Q2,,missing,False,,2021-07-14 06:48:51,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2021 Q3,,missing,False,,2021-10-14 06:46:02,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2021 Q4,,missing,False,,2022-01-19 06:47:02,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2022 Q1,,missing,False,,2022-04-18 06:47:53,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2022 Q2,,missing,False,,2022-07-18 06:45:52,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2022 Q3,,missing,False,,2022-10-17 06:46:33,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2022 Q4,,missing,False,,2023-01-13 06:46:07,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2023 Q1,,missing,False,,2023-04-18 06:47:41,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2023 Q2,,missing,False,,2023-07-18 06:46:16,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2023 Q3,,missing,False,,2023-10-17 06:48:23,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2023 Q4,,missing,False,,2024-01-12 06:45:43,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,True,False
+BAC,2024 Q1,,missing,False,,2024-04-16 06:45:39,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+BAC,2024 Q2,,missing,False,,2024-07-16 06:45:46,True,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.,False,False,False,False,False,False
+C,2014 Q1,0.957,spot_checked_match,False,Investment Banking,2014-04-14 08:28:09,False,,False,True,True,True,True,False
+C,2014 Q2,1.257,candidate_unverified,False,Investment Banking,2014-07-14 08:13:46,False,,False,True,True,True,True,False
+C,2014 Q3,1.047,candidate_unverified,False,Investment Banking,2014-10-14 08:09:56,False,,False,True,True,True,True,False
+C,2014 Q4,1.008,spot_checked_match,False,Investment Banking,2015-01-15 09:27:42,False,,False,True,True,True,True,False
+C,2015 Q1,1.134,spot_checked_match,False,Investment Banking,2015-04-16 08:11:40,False,,False,True,True,True,True,False
+C,2015 Q2,1.12,candidate_unverified,False,Investment Banking,2015-07-16 08:05:28,False,,False,True,True,True,True,False
+C,2015 Q3,0.828,candidate_unverified,False,Investment Banking,2015-10-15 08:15:20,False,,False,True,True,True,True,False
+C,2015 Q4,1.028,candidate_unverified,False,Investment Banking,2016-01-15 08:13:14,False,,False,True,True,True,True,False
+C,2016 Q1,0.74,candidate_unverified,False,Investment Banking,2016-04-15 08:03:44,False,,False,True,True,True,True,False
+C,2016 Q2,1.029,candidate_unverified,False,Investment Banking,2016-07-15 08:13:11,False,,False,True,True,True,True,False
+C,2016 Q3,0.917,candidate_unverified,False,Investment Banking,2016-10-14 08:09:12,False,,False,True,True,True,True,False
+C,2016 Q4,0.969,candidate_unverified,False,Investment Banking,2017-01-18 09:16:47,False,,False,True,True,True,False,False
+C,2017 Q1,1.044,candidate_unverified,False,Investment Banking,2017-04-13 09:06:03,False,,False,True,True,True,True,False
+C,2017 Q2,1.18,candidate_unverified,False,Investment Banking,2017-07-14 07:55:30,False,,False,True,True,True,True,False
+C,2017 Q3,1.099,candidate_unverified,False,Investment Banking,2017-10-12 08:25:06,False,,False,True,True,True,True,False
+C,2017 Q4,1.081,candidate_unverified,False,Investment Banking,2018-01-16 09:26:14,False,,False,True,True,True,True,False
+C,2018 Q1,0.985,candidate_unverified,False,Investment Banking,2018-04-13 08:14:15,False,,False,True,True,True,True,False
+C,2018 Q2,1.246,candidate_unverified,False,Investment Banking,2018-07-13 08:21:36,False,,False,True,True,True,True,False
+C,2018 Q3,1.029,candidate_unverified,False,Investment Banking,2018-10-12 09:11:15,False,,False,True,True,True,True,False
+C,2018 Q4,1.092,candidate_unverified,False,Investment Banking,2019-01-14 08:31:41,False,,False,True,True,True,True,False
+C,2019 Q1,1.112,candidate_unverified,False,Investment Banking,2019-04-15 09:25:22,False,,False,True,True,True,True,False
+C,2019 Q2,1.1,candidate_unverified,False,Investment Banking,2019-07-15 09:59:47,False,,False,True,True,True,True,False
+C,2019 Q3,1.044,candidate_unverified,False,Investment Banking,2019-10-15 08:28:55,False,,False,True,True,True,True,False
+C,2019 Q4,1.181,candidate_unverified,False,Investment Banking,2020-01-14 08:35:35,False,,False,True,True,True,True,False
+C,2020 Q1,1.231,candidate_unverified,False,Investment Banking,2020-04-15 08:28:12,False,,False,True,True,True,True,False
+C,2020 Q2,1.526,candidate_unverified,False,Investment Banking,2020-07-14 09:37:10,False,,False,True,True,True,True,False
+C,2020 Q3,1.145,candidate_unverified,False,Investment banking,2020-10-13 10:26:06,False,,True,True,False,True,True,False
+C,2020 Q4,1.107,candidate_unverified,False,Investment banking,2021-01-15 08:13:34,False,,False,True,True,True,True,False
+C,2021 Q1,,missing,False,,,True,Existing register did not confirm the Item 2.02 exhibit; no release value admitted.,False,False,False,False,False,False
+C,2021 Q2,1.575,candidate_unverified,False,Investment banking,2021-07-14 08:36:13,False,,False,True,True,True,True,False
+C,2021 Q3,1.692,candidate_unverified,False,Investment banking,2021-10-14 09:34:47,False,,False,True,True,True,False,False
+C,2021 Q4,1.674,candidate_unverified,False,Investment banking,2022-01-14 10:06:34,False,,False,True,True,True,True,False
+C,2022 Q1,1.039,candidate_unverified,False,Investment banking,2022-04-14 09:08:27,False,,False,True,True,True,False,False
+C,2022 Q2,0.99,candidate_unverified,False,Investment banking,2022-07-15 09:01:00,False,,False,True,True,True,False,False
+C,2022 Q3,0.816,candidate_unverified,False,Investment banking fees(1),2022-10-14 08:29:37,False,,True,True,False,True,False,False
+C,2022 Q4,0.728,candidate_unverified,False,Investment banking fees(1),2023-01-13 09:55:04,False,,False,True,True,True,True,False
+C,2023 Q1,0.834,candidate_unverified,False,Investment banking fees(1),2023-04-14 09:30:56,False,,False,True,True,True,True,False
+C,2023 Q2,0.686,candidate_unverified,False,Investment banking fees(1),2023-07-14 09:25:49,False,,False,True,True,True,True,False
+C,2023 Q3,0.805,candidate_unverified,False,Investment banking fees(1),2023-10-13 08:40:36,False,,False,True,True,True,True,False
+C,2023 Q4,0.706,candidate_unverified,False,Investment Banking fees,2024-01-12 10:52:37,False,,True,True,False,True,True,False
+C,2024 Q1,0.977,candidate_unverified,False,Investment Banking fees,2024-04-12 10:15:18,False,,False,True,True,True,True,False
+C,2024 Q2,0.935,spot_checked_match,False,Investment Banking fees,2024-07-12 10:07:48,False,,False,True,True,True,True,False

@@ -1,0 +1,4 @@
+slot,scheduled_cells,actuals_available,base_available,claim_revision_operational,intersection_cells,distinct_targets,target_years,claim_operational_share,coverage_pass
+utility_EVE,26,20,23,0,17,17,6,0.0,False
+utility_h1,20,14,17,0,12,12,5,0.0,False
+utility_h4,20,15,17,0,12,12,5,0.0,False

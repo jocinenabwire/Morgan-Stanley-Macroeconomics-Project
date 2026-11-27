@@ -1,0 +1,5 @@
+label,class_,series,n,MAE,bias,MAPE_pct,MAPE_nonzero_denominators,SSE,R2_vs_RL
+descriptive — test period previously used for F; no promotion possible,H-COMP Q path PPNR (9 targets),candidate,9,2.4887638643281895,-2.4887638643281895,39.910385306338505,9,69.55355206537517,-0.9532932616108842
+descriptive — test period previously used for F; no promotion possible,H-COMP Q path PPNR (9 targets),twin_F,9,2.5179497002433333,-2.5179497002433333,40.32841358794708,9,71.52525854707066,-1.0086652860468233
+descriptive — test period previously used for F; no promotion possible,H-COMP Q path PPNR (9 targets),RL,9,1.7241111111111114,-1.7241111111111114,27.23329240873031,9,35.60835099999999,0.0
+descriptive — test period previously used for F; no promotion possible,H-COMP Q path PPNR (9 targets),SR,9,2.4243333333333332,-2.4243333333333332,40.2722313858493,9,62.65160499999999,-0.759463812295043

@@ -1,0 +1,9 @@
+key,value
+scope,2014Q1-2024Q2; GS/JPM/BAC/C; IB and Equities
+python,3.9.6
+sec_user_agent,research@example.org
+release_clock,SEC acceptance timestamp of original 8-K exhibit; issuer publication times unverified
+Q_cutoff,"same financial quarter end, 23:59:59 America/New_York"
+EVE_cutoff,23:59:59 America/New_York on day before MS results 8-K acceptance date
+Q_feature_timing,latest completed peer quarter with source 8-K public by the MS origin quarter-end; latest joint source quarter retained for same-bank IB+Equity
+method_limit,IB seeded from inherited unverified generic parser; Equity auto-extracts exact-row candidates; no 10-Q supplement or model fit

@@ -8,3 +8,12 @@ y9c_source/ffiec_bulk_archives/
 # Local download caches (large, reproducible)
 .sec_cache/
 .bac_refresh/
+
+# Bulk raw model-run outputs (multi-GB, several files >100 MB GitHub limit; reproducible from the R scripts)
+results/ols_noninterest_all_variables_20261119/
+results/ols_origin_only_stage2_expanded_20261121/
+results/ols_origin_only_exploration_20261121/
+results/ii_origin_only_preparation_20261120/
+results/rolling_backtest/*.rds
+results/rolling_backtest/*.csv
+Rplots.pdf

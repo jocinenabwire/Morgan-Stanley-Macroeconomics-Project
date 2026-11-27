@@ -1,0 +1,5 @@
+slot,scheduled_cells,feature_available,fitted,fallback_reasons
+EVE,26,22,12,"{""rows_lt_16"": 10, ""fit"": 12, ""issue_feature_unavailable"": 4}"
+H1,20,20,12,"{""rows_lt_16"": 8, ""fit"": 12}"
+H4,20,20,9,"{""rows_lt_16"": 11, ""fit"": 9}"
+PATH,180,180,72,"{""rows_lt_16"": 108, ""fit"": 72}"

@@ -1,0 +1,2 @@
+model,sample,n,k,df_resid,claim_slope_era_A,claim_slope_era_A_ci,claim_slope_diff_post,claim_slope_diff_ci,claim_slope_era_B,stab_wald_chi2,stab_p
+pooled_interaction,2009Q3-2024Q2,60,12,48,0.1939868807320125,"(np.float64(-0.00980536994871628), np.float64(0.3977791314127413))",0.22204322184420613,"(np.float64(-0.041927964771807796), np.float64(0.48601440846022004))",0.41603010257621864,2.860410496335811,0.09078432800405185

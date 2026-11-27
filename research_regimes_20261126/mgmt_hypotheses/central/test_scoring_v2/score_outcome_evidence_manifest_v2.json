@@ -1,0 +1,29 @@
+{
+  "label": "descriptive \u2014 test period previously used for F; no promotion possible",
+  "title": "Previously used historical test, 2024 Q3\u20132026 Q3 (descriptive)",
+  "outcome_file": "handoff/final_evaluation/test_y9c_outcomes_2024Q3_2026Q3.csv",
+  "outcome_sha256": "83ecbe70d8616baca5a117dc4cddece769bcedd8f744e4814d969be7c1159be8",
+  "outcome_read_utc": "2026-11-27T04:15:15+00:00",
+  "prediction_freeze_utc": "2026-11-27T04:14:04+00:00",
+  "forecast_hashes_verified": {
+    "forecast_hcomp_path_v2.csv": "858fae1b32191375dba66e4dbda90b5ed539b060513263105d62bf682538d919",
+    "forecast_hnii_h4_v2.csv": "3755d6659574ea898d80a5cab18d270db74ee8b21e029f8c86f60dbd4e8833bd",
+    "forecast_hib_eve_v2.csv": "11b8f53dfef651b028cc6071c83d03adf1acf1ee48f3093be906ac602ec77d10",
+    "input_ledger_ms_is_ib_v2.csv": "fb4f5a5057f8ede5230aa28100e2bca072cd072513f3de5040f5f668e793c1ba",
+    "input_ledger_ms_is_ib_admitted_v2.csv": "ee8fbc86182a2af4c9a03c7b3256f4e4b3287ac0f3632f4a024cae30b11e8118",
+    "input_ledger_peer_ib_v2.csv": "0185f1cda5c54356d51acd08b295a27986a9f7a0de3017499962cabad722b49c",
+    "input_ledger_dgs3mo_quarterly_v2.csv": "257e72939db87d6ca5ebc57543ff7a2432727ad81e041d086adb93c7e4514f45",
+    "input_ledger_ynine_balance_nii_v2.csv": "beb14701afaa22625a9a0972b07d74040d3e8963cc1b25eaea56ef5736f1f678",
+    "input_repro_hnii_frozen_origins_v2.csv": "3151a9e94557082367489b75fbee090a75cc0a42e9459085e8f0c26fca230e7a",
+    "input_ledger_eve_clock_v2.csv": "c7f1d93a7e3aab7d2b64a0ce3ae3727d5d258223d2ab627d3025e65b249cea9f"
+  },
+  "adapter_code_sha256": "9e7c9b7cbb2ad9de421712fb93884071d6510ec41fbf5fe82dddb2e04a45b66b",
+  "outcome_units": "thousands USD in file; scored in USD bn (/1e6); IS IB actuals from fee bridge (USD mn /1000)",
+  "hib_scored": 9,
+  "hib_claim_active": 7,
+  "hnii_nii_scored": 9,
+  "hnii_claim_revision_nonzero": 9,
+  "hnii_fallback_rows": 0,
+  "hnii_ppnr_matched_keys": 1,
+  "hcomp_scored": 9
+}

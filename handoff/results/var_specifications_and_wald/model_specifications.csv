@@ -1,0 +1,8 @@
+Model_ID,Role,Pair,Endogenous_Variables,Lag_Order,Deterministic,Window_Quarters,Window_Start,Window_End,First_Dependent_Quarter,Effective_N,Residual_DF,Max_Root,Stable
+II_D__IE_G2__d_Term_Spread_and_d_BBB_Spread__VAR2,PPNR holdout baseline,Interest,d_II + ddlog_IE + d_Term_Spread + d_BBB_Spread,2,Constant,32,2016 Q3,2024 Q2,2017 Q1,30,21,0.7455665261253416,TRUE
+NIR_D__NIE_G__d_Rate_10Y__VAR3,PPNR holdout baseline / Training rank 1 for NIE,Noninterest,d_NIR + g_NIE + d_Rate_10Y,3,Constant,32,2016 Q3,2024 Q2,2017 Q2,29,19,1.0408749540253792,FALSE
+II_D__IE_G2__Base__VAR1,Training rank 1 for II,Interest,d_II + ddlog_IE,1,Constant,32,2016 Q3,2024 Q2,2016 Q4,31,28,0.5959087961542632,TRUE
+II_D__IE_G2__d_Rate_10Y__VAR2,Training rank 1 for IE,Interest,d_II + ddlog_IE + d_Rate_10Y,2,Constant,32,2016 Q3,2024 Q2,2017 Q1,30,23,0.6001495292568041,TRUE
+NIR_D__NIE_D__d_Rate_10Y__VAR3,Training rank 1 for NIR,Noninterest,d_NIR + d_NIE + d_Rate_10Y,3,Constant,32,2016 Q3,2024 Q2,2017 Q2,29,19,1.0370145464017184,FALSE
+II_D__IE_G2__d_Term_Spread_and_d_BBB_Spread__VAR2__Assets,Balance sheet sensitivity,Interest,d_II + ddlog_IE + d_Term_Spread + d_BBB_Spread + g_Total_Assets,2,Constant,32,2016 Q3,2024 Q2,2017 Q1,30,19,0.7069907108869042,TRUE
+NIR_D__NIE_G__d_Rate_10Y__VAR3__Assets,Balance sheet sensitivity,Noninterest,d_NIR + g_NIE + d_Rate_10Y + g_Total_Assets,3,Constant,32,2016 Q3,2024 Q2,2017 Q2,29,16,1.026821837992471,FALSE

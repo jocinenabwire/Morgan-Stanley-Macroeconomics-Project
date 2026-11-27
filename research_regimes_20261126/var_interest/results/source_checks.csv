@@ -1,0 +1,39 @@
+check,matched,missing_disagreement,discrepancies,max_abs_difference
+raw-to-bucket NII,62,0,0,0
+raw-to-bucket afs_secs,62,0,0,0
+raw-to-bucket dep_int_bearing_domestic,62,0,0,0
+raw-to-bucket dep_int_bearing_foreign,62,0,0,0
+raw-to-bucket htm_secs,38,0,0,0
+raw-to-bucket ie_fed_funds_repo,62,0,0,0
+raw-to-bucket ie_foreign_dep,62,0,0,0
+raw-to-bucket ie_other,62,0,0,0
+raw-to-bucket ie_other_borrowed,62,0,0,0
+raw-to-bucket ie_other_dom_dep,62,0,0,0
+raw-to-bucket ie_sub_debt,62,0,0,0
+raw-to-bucket ii_depository_bal,62,0,0,0
+raw-to-bucket ii_fed_funds_repo,62,0,0,0
+raw-to-bucket ii_mbs,62,0,0,0
+raw-to-bucket ii_other,62,0,0,0
+raw-to-bucket ii_other_sec,62,0,0,0
+raw-to-bucket ii_trading_assets,62,0,0,0
+raw-to-bucket ii_ust_agency,62,0,0,0
+raw-to-bucket loans_hfi,62,0,0,0
+raw-to-bucket other_borrowed_bs,62,0,0,0
+raw-to-bucket repos_bs,62,0,0,0
+raw-to-bucket reverse_repos,62,0,0,0
+raw-to-bucket tot_int_expense,62,0,0,0
+raw-to-bucket tot_int_income,62,0,0,0
+raw-to-bucket total_assets,62,0,0,0
+raw-to-bucket total_liabilities,62,0,0,0
+raw-to-bucket trading_assets_bs,62,0,0,0
+raw-to-bucket trading_liab_bs,62,0,0,0
+full aggregate II,71,0,0,0
+full aggregate IE,71,0,0,0
+full aggregate NII,71,0,0,0
+full aggregate Total_assets_pit,71,0,0,0
+quarterly interest identity,71,0,0,0
+database-vs-daily/monthly treasury_3m,66,0,0,4.4408920985e-16
+database-vs-daily/monthly treasury_10y,66,0,0,4.4408920985e-16
+database-vs-daily/monthly fed_funds_rate,66,0,0,2.22044604925e-16
+Treasury splice overlap DGS3MO,2,0,0,0
+Treasury splice overlap DGS10,2,0,0,0

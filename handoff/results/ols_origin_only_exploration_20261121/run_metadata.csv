@@ -1,0 +1,2 @@
+"Training_Start","Training_End","Training_Observations","Window_Quarters","Forecast_Horizon","Rolling_Origins","Origin_First","Origin_Last","Candidate_Terms","Stage1_Maximum_Terms","Stage2_Shortlist_Size","Maximum_Terms_Including_Target_Lag","Predictor_Path_Methods","Workers","Holdout_Loaded","Realized_Future_Predictors_Used"
+"2009 Q1","2024 Q2",62,32,9,20,"2017 Q2","2022 Q1",75,3,10,6,"AR1, LastValue",8,FALSE,FALSE

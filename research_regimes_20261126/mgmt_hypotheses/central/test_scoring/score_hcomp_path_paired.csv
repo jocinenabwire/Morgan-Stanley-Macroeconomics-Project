@@ -1,0 +1,4 @@
+label,comparison,n,MAE_difference_candidate_minus_comparator,R2_candidate_vs_comparator,candidate_closer_quarters,comparator_closer_quarters,ties
+descriptive — test period previously used for F; no promotion possible,candidate vs twin_F,9,-0.029185835915143787,0.027566576084418037,5,4,0
+descriptive — test period previously used for F; no promotion possible,candidate vs SR,9,0.0644305309948563,-0.11016393060281837,4,5,0
+descriptive — test period previously used for F; no promotion possible,candidate vs RL,9,0.7646527532170782,-0.9532932616108842,0,9,0

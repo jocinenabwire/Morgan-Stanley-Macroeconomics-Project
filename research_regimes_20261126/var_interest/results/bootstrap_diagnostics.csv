@@ -1,0 +1,5 @@
+model,successful,unstable,requested
+VAR:deposits:joint:main,399,0,399
+BVAR:full:joint:main,399,0,399
+VARX:deposits:joint:main,399,0,399
+BVARX:full:joint:main,399,0,399

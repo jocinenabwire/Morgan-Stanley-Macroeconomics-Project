@@ -1,0 +1,34 @@
+role,path,sha256,note
+input,data/ms/ms_sec_training.csv,c0b7038b9125f9823b0be56d3aa83671d6ec89917e4e2d134d6938047f66925d,"D00 SEC segment lines; IS_IB_revenue target; gated quarter col 2; kept 588, rejected 0"
+input,data/ms/ms_clock.csv,7b5b2c78208605b3f3455dda7e3a1d8a718788ab507951589783f2fcc41d6968,"D00 MS results date and EVE cutoffs; gated target_quarter; kept 62, rejected 0"
+input,data/peers/peer_capital_markets_training.csv,8f9e05ee3baeab1c8e934a6db126487484ea7813034f1055a57d6b8e72b666b9,"D01 peer release panel (IB used); gated fiscal_quarter; kept 336, rejected 0"
+input,data/peers/exclusion_register.csv,3443571b6c41a67c0a6d0690de776399858fc7ddb6c63b4bf5a9b87745dded74,"D01 exclusion register (ib rows applied); gated fiscal_quarter; kept 49, rejected 0"
+input,data/peers/definition_breaks.csv,7b4764647838917638c643994cd3ed39551f9a7995cf5d557f2f1fd8e492b17d,D01 definition breaks (ib rows; sensitivities S1/S2); gated first_quarter; rejected 0
+input,data/peers/availability.csv,bb9fc5a8ca22b1d519b9af89903ae8858eb1f1854a0b010a572f104aeec732f7,D01 provisional availability (comparison only); gated fiscal_quarter; rejected 0
+input,data/drivers/macro_activity_training.csv,0afcd2c327c6149656337d9f0448460332a4464052f14a2675032489055b82d2,D02 IPO/bond/M&A columns: non-blank counts only (all 0); gated quarter; rejected 0
+code,runs/H-IB/code/load_inputs.py,ec4e4436c0c20ac05dea040ac22a6f348702c2e8ee1d85c981dc0d37269e96ef,H-IB code
+code,runs/H-IB/code/hib_run.py,a95ddc39f6ed8ba1685683e164860c04cf87a2f7af62be6d7e008dc0043fe884,H-IB code
+code,runs/H-IB/code/scan_inputs.py,4fbe5043348247a9c9f7edaa279983462a1f08524fb85f7f083b3d1b33d843e3,H-IB code
+code,runs/H-IB/code/make_manifest.py,72b23ee1fad7ca6c6a07c206757a1fd509af27ea2d0aca03ecfaf594f1047702,H-IB code
+output,runs/H-IB/audit.md,ce68ded60b2df476bfb3a262db3e07bf242f1d9b8d3d8e6d52853153aed64015,
+output,runs/H-IB/clock_recompute_vs_D01_availability.csv,2b66c5da389494b47d89d99bfd02476fbb16f0e3d2b4100cc623597671e4a1b2,
+output,runs/H-IB/explanatory.csv,451d5341045eaa062c1108ba03377a741c27607b4f5e687b7ad96c3b55a6cf7b,
+output,runs/H-IB/explanatory_coefficients.csv,c64f8ce86ef51f4e4ec39847931d1096af8f61927fe7570e1d57a5739bce6b9d,
+output,runs/H-IB/explanatory_loyo_descriptive.csv,e5859d6b3761349f5b0302845153b7788b97a39f06daaff1036ddb5199f4feaa,
+output,runs/H-IB/explanatory_rows.csv,40544a8ae062750f323b4b52a97911c08ddc55e535a67c57cbca988163b3d641,
+output,runs/H-IB/explanatory_stability.csv,461b3ace2b07cf71d4c93a9947dba289f73b262d87801382f3565a5a63443c04,
+output,runs/H-IB/factor_by_quarter.csv,da5731a99edf8ca2dfd00a60bd23635303e7243ef9423a3e9c0df25a11417a38,
+output,runs/H-IB/fallback_cells.csv,91a2b4ccd9a6c2c4b71f5ada9e0442422c47fd51e62454a3fba14931be62f46d,
+output,runs/H-IB/fit.csv,4068d46cdab98369c47ba4aa0d59dbe07159b718515232a1f6ee02e91c73ef89,
+output,runs/H-IB/forecasts.csv,a85c3d922e568cfca65eb0a2ca614d28ec49fafb4e7bcbe2e1254a589e4a36b4,
+output,runs/H-IB/forecasts_sensitivity_S1.csv,557b09391ef89f69c23adfb56f5fbc3b169f2c37e4903417e9d5185ccc67a2e6,
+output,runs/H-IB/forecasts_sensitivity_S2.csv,2e343ad0e3692083f2543f1d47407c916179c35891a46d3c9b36e2ab6a884506,
+output,runs/H-IB/forecasts_sensitivity_S3.csv,1c8151779449d96a579a8e6b4feaff02d78dc56bc973784195a03e8c0c927cb0,
+output,runs/H-IB/gates_local.csv,f1218e542bd17ee65f0c7200f6f27fd52f43f8e441e1028dfacb2db818737d43,
+output,runs/H-IB/grid_counts.csv,0b12f975304d70df4dcb71e44584d148ec2ca41a40d584ba70fe1f3074c1143c,
+output,runs/H-IB/path_coverage_unscorable.csv,6f642d9803429d714ad679aeaaadadc7f4caeb2eca4fa13b62721d5ed5840a87,
+output,runs/H-IB/peer_admission_log.csv,c52702e5e4e04819357e360830af28abdea46bd052ddfe6ca7d250495ff4c0d7,
+output,runs/H-IB/raw_p.csv,007d3deac9f77f51b7863e9609553b81a9f6df130a2aa5eaa9bbd085bd58cef2,
+output,runs/H-IB/run_summary.json,bc911b99ea29a37ff2d85ab7d5ccbb2d5ebeca6917153921ab5a56d74d12ec24,
+output,runs/H-IB/scores.csv,fc864e5825020c0fb9d619f83944b766afc47caa3d6b22fe3b6a9d2be4b2d5d5,
+output,runs/H-IB/training_decision.md,c05cc5d01fa8ba032b42c725652b8ccb78419970812a0c3f1e61f4edc82894d6,

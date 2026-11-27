@@ -1,0 +1,121 @@
+{
+  "explanatory_primary": {
+    "sample": "2009Q1-2024Q2 primary",
+    "n": 4,
+    "k_aug": 7,
+    "df_resid": -3,
+    "status": "insufficient_support",
+    "reason": "n=4 < 12 or residual df=-3 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",
+    "raw_p": 1.0
+  },
+  "explanatory_sensitivity": {
+    "sample": "2009Q1-2024Q2 sensitivity (adds D00 derived Q4)",
+    "n": 10,
+    "k_aug": 7,
+    "df_resid": 3,
+    "status": "insufficient_support",
+    "reason": "n=10 < 12 or residual df=3 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",
+    "raw_p": 1.0
+  },
+  "stability": [
+    {
+      "sample": "2009Q1-2016Q4",
+      "n": 1,
+      "k_aug": 7,
+      "df_resid": -6,
+      "status": "insufficient_support",
+      "reason": "n=1 < 12 or residual df=-6 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",
+      "raw_p": 1.0
+    },
+    {
+      "sample": "2017Q1-2024Q2",
+      "n": 3,
+      "k_aug": 7,
+      "df_resid": -4,
+      "status": "insufficient_support",
+      "reason": "n=3 < 12 or residual df=-4 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",
+      "raw_p": 1.0
+    }
+  ],
+  "rank_primary": {
+    "n": 4,
+    "k_nc": 5,
+    "k_aug": 7,
+    "rank_nc": 2,
+    "rank_aug": 4,
+    "corr_M_G": 0.730881691249249
+  },
+  "rank_sensitivity": {
+    "n": 10,
+    "k_nc": 5,
+    "k_aug": 7,
+    "rank_nc": 4,
+    "rank_aug": 6,
+    "corr_M_G": -0.28653194911961394
+  },
+  "era_n": {
+    "2009Q1-2016Q4": 1,
+    "2017Q1-2024Q2": 3
+  },
+  "n_recs": 206,
+  "n_Q": 180,
+  "n_EVE": 26,
+  "n_scorable_EVE": 17,
+  "n_scorable_Q": 114,
+  "n_fitted": 0,
+  "fit_reasons": {
+    "claim_block_unavailable:no_4_consecutive_released_flow_quarters | fewer_than_16_complete_matured_rows(n=0)": 176,
+    "claim_block_unavailable:no_4_consecutive_released_flow_quarters | no_eligible_yield_observation;no_4_consecutive_released_flow_quarters": 30
+  },
+  "gates": [
+    {
+      "slot": "utility_EVE",
+      "scheduled_cells": 26,
+      "actuals_available": 20,
+      "base_available": 23,
+      "claim_revision_operational": 0,
+      "intersection_cells": 17,
+      "distinct_targets": 17,
+      "target_years": 6,
+      "claim_operational_share": 0.0,
+      "coverage_pass": false
+    },
+    {
+      "slot": "utility_h1",
+      "scheduled_cells": 20,
+      "actuals_available": 14,
+      "base_available": 17,
+      "claim_revision_operational": 0,
+      "intersection_cells": 12,
+      "distinct_targets": 12,
+      "target_years": 5,
+      "claim_operational_share": 0.0,
+      "coverage_pass": false
+    },
+    {
+      "slot": "utility_h4",
+      "scheduled_cells": 20,
+      "actuals_available": 15,
+      "base_available": 17,
+      "claim_revision_operational": 0,
+      "intersection_cells": 12,
+      "distinct_targets": 12,
+      "target_years": 5,
+      "claim_operational_share": 0.0,
+      "coverage_pass": false
+    }
+  ],
+  "d02_d00_overlap": 16,
+  "d02_d00_max_abs_diff": 0.0,
+  "primary_targets": 26,
+  "primary_sources": {
+    "D00_gapfill_10Q_or_extract": 10,
+    "D02_verified": 16
+  },
+  "sensitivity_targets": 29,
+  "firewall_max_target": "2024 Q2",
+  "flow_four_consecutive_windows_2009_2024Q2": 0,
+  "flow_Q4_values_present": 0,
+  "flow_quarters_present": 25,
+  "WM_Q4_primary_targets": 0
+}

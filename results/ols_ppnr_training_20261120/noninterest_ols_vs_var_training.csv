@@ -1,0 +1,3 @@
+"Target","OLS_Model_ID","OLS_MAPE_pct","OLS_MAE_Billions","Best_Feasible_VAR_Model_ID","VAR_MAPE_pct","VAR_MAE_Billions","Origins","Forecast_Rows","Interpretation"
+"NIR","Stage2_0to6_shortlist25_NIR_Difference_0085795",6.84671984202645,0.669287845311223,"NIR_D__NIE_D__d_Rate_10Y__VAR3",13.5574209198432,1.45147769671875,20,180,"Conditional OLS uses realized future macro/balance inputs; VAR forecasts endogenous system. Not an equal-information-set comparison."
+"NIE","Stage2_0to6_shortlist25_NIE_Difference_0067283",4.83078458958949,0.434737408649267,"NIR_D__NIE_G__d_Rate_10Y__VAR3",8.73352295275667,0.807107249576974,20,180,"Conditional OLS uses realized future macro/balance inputs; VAR forecasts endogenous system. Not an equal-information-set comparison."

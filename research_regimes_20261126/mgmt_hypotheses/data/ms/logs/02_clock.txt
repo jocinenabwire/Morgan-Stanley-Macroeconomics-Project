@@ -1,0 +1,6 @@
+calendar in-range rows = 41 (2014 Q2..2024 Q2); out-of-range skipped = 9
+register rows scanned=255; MS rows in label window = 42 (2014 Q1..2024 Q2)
+calendar-vs-register 8-K date mismatches (2014Q2+): 0 []
+target quarters with clock rows = 62
+quarters with margin < 30 days: []
+margin days min=58 max=71 (computed quarters n=42)

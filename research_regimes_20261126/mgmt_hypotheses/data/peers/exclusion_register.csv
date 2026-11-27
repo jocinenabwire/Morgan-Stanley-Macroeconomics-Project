@@ -1,0 +1,50 @@
+bank,fiscal_quarter,metric,accession,reason
+GS,2014Q2,equity,0001193125-14-268452,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2014Q3,equity,0001193125-14-373243,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2015Q2,equity,0001193125-15-254329,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2015Q3,equity,0001193125-15-344246,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2016Q2,equity,0001193125-16-650708,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2016Q3,equity,0001193125-16-740207,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2017Q2,equity,0001193125-17-229806,Ambiguous same-vintage source rows; withheld pending definition/column review.
+GS,2017Q3,equity,0001193125-17-311348,Ambiguous same-vintage source rows; withheld pending definition/column review.
+JPM,2015Q2,equity,0000019617-15-000362,No exact matching row in the training-period release exhibits.
+JPM,2015Q3,equity,0000019617-15-000421,No exact matching row in the training-period release exhibits.
+JPM,2015Q4,equity,0000019617-16-000642,No exact matching row in the training-period release exhibits.
+BAC,2014Q3,ib,0000070858-14-000124,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2014Q4,equity,0001628280-15-000120,No exact matching row in the training-period release exhibits.
+BAC,2015Q1,equity,0000070858-15-000036,No exact matching row in the training-period release exhibits.
+BAC,2015Q2,equity,0000070858-15-000063,No exact matching row in the training-period release exhibits.
+BAC,2015Q3,equity,0000070858-15-000098,No exact matching row in the training-period release exhibits.
+BAC,2015Q4,ib,0000070858-16-000118,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2015Q4,equity,0000070858-16-000118,No exact matching row in the training-period release exhibits.
+BAC,2016Q1,ib,0000070858-16-000153,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2016Q1,equity,0000070858-16-000153,No exact matching row in the training-period release exhibits.
+BAC,2016Q2,ib,0000070858-16-000191,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2016Q3,ib,0000070858-16-000216,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2016Q4,ib,0000070858-17-000004,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2017Q4,ib,0000070858-18-000002,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2018Q1,ib,0000070858-18-000013,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2018Q3,ib,0000070858-18-000034,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2018Q4,ib,0000070858-19-000003,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2019Q1,ib,0000070858-19-000021,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2019Q3,ib,0000070858-19-000053,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2020Q1,ib,0000070858-20-000018,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2020Q2,ib,0000070858-20-000034,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2020Q3,ib,0000070858-20-000065,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2020Q4,ib,0000070858-21-000004,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2021Q1,ib,0000070858-21-000048,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2021Q2,ib,0000070858-21-000079,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2021Q3,ib,0000070858-21-000098,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2021Q4,ib,0000070858-22-000009,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2022Q1,ib,0000070858-22-000079,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2022Q2,ib,0000070858-22-000105,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2022Q3,ib,0000070858-22-000125,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2022Q4,ib,0000070858-23-000005,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2023Q1,ib,0000070858-23-000131,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2023Q2,ib,0000070858-23-000166,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2023Q3,ib,0000070858-23-000264,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2023Q4,ib,0000070858-24-000011,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2024Q1,ib,0000070858-24-000144,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+BAC,2024Q2,ib,0000070858-24-000186,Exact firmwide release amount not extracted; no economic-zero inference. The 10-Q/XBRL is not used as a release value.
+C,2021Q1,ib,,Existing register did not confirm the Item 2.02 exhibit; no release value admitted.
+C,2021Q1,equity,,No exact matching row in the training-period release exhibits.

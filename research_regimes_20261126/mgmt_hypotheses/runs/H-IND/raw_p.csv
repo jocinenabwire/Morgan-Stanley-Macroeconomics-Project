@@ -1,0 +1,7 @@
+registry_slot,definition,raw_p,note,contrast_detail
+explanatory_claim,H-IND claim block (factor),0.005298,n=34,signed_coef=2.1324
+explanatory_stability,H-IND pooled era interaction,1.000000,unavailable,pre_2017_era_n=4<12
+EVE,max over applicable contrasts,0.888411,design_flaw_any=True,NIR/vs_RL=0.159184; NIR/vs_SR=0.076892; NIR/vs_noclaim=0.501850; PPNR/vs_aggregate_base(RL components)=0.888411; PPNR/vs_RL=NA; PPNR/vs_SR=0.311069
+H1,max over applicable contrasts,0.987701,design_flaw_any=False,NIR/vs_RL=0.987701; NIR/vs_SR=0.368863; NIR/vs_noclaim=0.781622; NIR/vs_F=0.947505; PPNR/vs_aggregate_base(F)=0.938606; PPNR/vs_RL=0.906709; PPNR/vs_SR=0.892011
+H4,max over applicable contrasts,0.999300,design_flaw_any=True,NIR/vs_RL=0.927207; NIR/vs_SR=NA; NIR/vs_noclaim=0.755724; NIR/vs_F=0.999300; PPNR/vs_aggregate_base(F)=0.897410; PPNR/vs_RL=0.602540; PPNR/vs_SR=NA
+PATH,max over applicable contrasts,0.974403,design_flaw_any=False,PPNR/vs_aggregate_base(F)=0.974403; PPNR/vs_RL=0.022598; PPNR/vs_SR=0.029297

@@ -1,0 +1,2 @@
+scenario,era_rows,era_support_ok,p,reason
+primary,"{'2015Q1-2016Q4 (2009-2016 era, IS data from 2014Q1)': 8, '2017Q1-2024Q2': 30}",False,1.0,era_support_insufficient: 2015Q1-2016Q4 has 8 rows (<12 or <6 residual df); IS and peer history begin 2014Q1; stability unresolved (p=1)

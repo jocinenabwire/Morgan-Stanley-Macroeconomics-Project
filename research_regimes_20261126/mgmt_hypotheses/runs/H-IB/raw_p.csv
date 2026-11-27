@@ -1,0 +1,10 @@
+hypothesis_id,item,raw_p,applicable,note
+IB,explanatory_claim,0.019225328297437408,True,"HAC Wald chi2(1), two-sided, peer IB YoY log factor, primary sample n=38"
+IB,explanatory_stability,1.0,True,era support insufficient (2015Q1-2016Q4 n=8 < 12); stability unresolved -> p = 1 per brief
+IB-IPO,mechanism_equity_underwriting_vs_IPO,,False,data_unavailable: IPO proceeds series not built (D02 coverage: 0 quarters); p = NA by lead decision (brief would give 1)
+IB-BOND,mechanism_fixed_income_vs_corporate_bond_issue,,False,data_unavailable: SIFMA gross corporate issuance not built (D02 coverage: 0 quarters); p = NA by lead decision
+IB-MA,mechanism_advisory_vs_completed_MA,,False,data_unavailable: completed M&A series not built (D02 coverage: 0 quarters); p = NA by lead decision
+IB,utility_EVE,0.609039096090391,True,"native IS vs RL, SR, no-claim; assumption_based_eve label (no Y-9C input); no aggregate (unbridged)"
+IB,utility_h1,0.7934206579342066,True,"native IS vs RL, SR, no-claim; Q_documented clock; no aggregate (unbridged)"
+IB,utility_h4,0.9191080891910809,True,"native IS vs RL, SR, no-claim; Q_documented clock; no aggregate (unbridged)"
+IB,utility_path,1.0,True,UNSCORABLE: unbridged subline (no PPNR identity); p = 1 (inapplicable)

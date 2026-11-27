@@ -1,0 +1,5 @@
+"Model","Scope","Rows_per_Model","NIR_APE","NIR_AE","PPNR_APE","PPNR_AE","Family","Form"
+"Compact OLS","Later 7 origins",63,11.960775479278,1.30614929646962,23.6584995034259,0.782447952593912,"Benchmark","Existing"
+"Eight-quarter revenue blend","Later 7 origins",63,10.5967224619765,1.19724630065891,23.3944724426231,0.898777175857944,"Benchmark","Existing"
+"Repeat last PPNR","Later 7 origins",63,12.7006934834206,1.39049206349206,34.1966879114868,1.10638095238095,"Benchmark","Existing"
+"Treasury net issuance pulse | Year-on-year growth","Later 7 origins",63,21.5816539917036,2.3865138809576,56.1825301203507,1.94320874791658,"Treasury","Year-on-year growth"

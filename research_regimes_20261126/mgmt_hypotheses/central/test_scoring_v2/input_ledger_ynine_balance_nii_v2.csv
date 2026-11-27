@@ -1,0 +1,12 @@
+quarter,NII_bn,II_bn,IE_bn,PPNR_bn,total_assets_bn_balance_file,total_assets_bn_lines_file,assets_abs_diff,interest_bearing_deposits_bn_balance_file,loans_hfi_bn_balance_file,y9c_deadline_nominal,public_by_status
+2023 Q1,2.75,11.274,8.524,4.025,1199.904,1199.904,0.000000000,342.07,240.994,2023-05-10,"training window; prior-release proof not in repo (deadline basis, lead decision)"
+2023 Q2,2.662,12.7,10.038,2.948,1164.911,1164.911,0.000000000,343.292,244.569,2023-08-09,"training window; prior-release proof not in repo (deadline basis, lead decision)"
+2023 Q3,2.639,13.967,11.328,3.293,1169.013,1169.013,0.000000000,341.314,247.469,2023-11-09,"training window; prior-release proof not in repo (deadline basis, lead decision)"
+2023 Q4,2.311,14.472,12.161,2.107,1193.693,1193.693,0.000000000,347.124,251.056,2024-02-14,"training window; prior-release proof not in repo (deadline basis, lead decision)"
+2024 Q1,2.498,13.632,11.134,4.338,1228.503,1228.503,0.000000000,348.145,253.052,2024-05-10,"training window; prior-release proof not in repo (deadline basis, lead decision)"
+2024 Q2,3.276,14.738,11.462,4.153,1212.447,1212.447,0.000000000,345.151,269.313,2024-08-09,"training window; prior-release proof not in repo (deadline basis, lead decision)"
+2024 Q3,2.908,14.897,11.989,4.318,1258.027,1258.027,0.000000000,359.449,272.632,2024-11-09,deadline basis (lead decision 2026-11-27)
+2024 Q4,3.102,14.041,10.939,5.019,1215.071,1215.071,0.000000000,371.783,283.162,2025-02-14,deadline basis (lead decision 2026-11-27)
+2025 Q1,3.096,14.491,11.395,5.685,1300.296,1300.296,0.000000000,377.353,291.077,2025-05-10,deadline basis (lead decision 2026-11-27)
+2025 Q2,3.362,15.92,12.558,4.839,1353.87,1353.87,0.000000000,384.697,308.761,2025-08-09,deadline basis (lead decision 2026-11-27)
+2025 Q3,3.232,16.197,12.965,6.063,1364.806,1364.806,0.000000000,400.335,326.729,2025-11-09,deadline basis (lead decision 2026-11-27)

@@ -1,0 +1,2 @@
+label,target,n,actual_PPNR_bn,candidate_F_PPNR_bn,twin_F_PPNR_bn,RL_PPNR_bn,SR_PPNR_bn,err_candidate,err_RL,note
+descriptive — test period previously used for F; no promotion possible,2025 Q2,1,4.839,3.47521810728,3.47521810728,4.153,4.153,-1.3637818927200005,-0.6860000000000008,"single matched key; point comparison only, no conclusion drawn"

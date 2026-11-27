@@ -1,0 +1,229 @@
+{
+ "expl": {
+  "claim_p": 0.004681355473110017,
+  "stab_p": 0.09078432800405185,
+  "sign": {
+   "claim_slope": 0.240647096739796,
+   "ci": [
+    0.07005382789474424,
+    0.4112403655848478
+   ],
+   "expected_sign": "+",
+   "sign_matches": true,
+   "ci_excludes_zero": true,
+   "ci_excludes_one": true
+  },
+  "stab": {
+   "model": "pooled_interaction",
+   "sample": "2009Q3-2024Q2",
+   "n": 60,
+   "k": 12,
+   "df_resid": 48,
+   "claim_slope_era_A": 0.1939868807320125,
+   "claim_slope_era_A_ci": [
+    -0.00980536994871628,
+    0.3977791314127413
+   ],
+   "claim_slope_diff_post": 0.22204322184420613,
+   "claim_slope_diff_ci": [
+    -0.041927964771807796,
+    0.48601440846022004
+   ],
+   "claim_slope_era_B": 0.41603010257621864,
+   "stab_wald_chi2": 2.860410496335811,
+   "stab_p": 0.09078432800405185
+  }
+ },
+ "signs": {
+  "n_eligible_fits": 174,
+  "x_slope_pos": 98,
+  "x_slope_neg": 76,
+  "n_fallback": 0,
+  "n_cells": 219
+ },
+ "cov": {
+  "EVE|full_grid_with_fallback": {
+   "n_paired": 26,
+   "scheduled": 26,
+   "coverage": 1.0,
+   "n_targets": 26,
+   "n_years": 7,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 26
+  },
+  "EVE|feature_eligible": {
+   "n_paired": 26,
+   "scheduled": 26,
+   "coverage": 1.0,
+   "n_targets": 26,
+   "n_years": 7,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 26
+  },
+  "h1|full_grid_with_fallback": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 20
+  },
+  "h1|feature_eligible": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 20
+  },
+  "h4|full_grid_with_fallback": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 0
+  },
+  "path|full_grid_with_fallback": {
+   "n_paired": 180,
+   "scheduled": 180,
+   "coverage": 1.0,
+   "n_targets": 28,
+   "n_years": 8,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 140,
+   "complete_nine_lead_origins": 20
+  },
+  "path|feature_eligible": {
+   "n_paired": 140,
+   "scheduled": 180,
+   "coverage": 0.7777777777777778,
+   "n_targets": 28,
+   "n_years": 8,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 140,
+   "complete_nine_lead_origins": 0
+  },
+  "h1_secondary|full_grid_with_fallback": {
+   "n_paired": 8,
+   "scheduled": 8,
+   "coverage": 1.0,
+   "n_targets": 8,
+   "n_years": 3,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8
+  },
+  "h1_secondary|feature_eligible": {
+   "n_paired": 8,
+   "scheduled": 8,
+   "coverage": 1.0,
+   "n_targets": 8,
+   "n_years": 3,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8
+  },
+  "h4_secondary|full_grid_with_fallback": {
+   "n_paired": 5,
+   "scheduled": 5,
+   "coverage": 1.0,
+   "n_targets": 5,
+   "n_years": 2,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 0
+  }
+ },
+ "nc_eligible": {
+  "EVE": {
+   "n": 26,
+   "D_MAE_candidate_minus_nc": 0.036193041770602674,
+   "gain_pct": -8.760481802400903
+  },
+  "h1": {
+   "n": 20,
+   "D_MAE_candidate_minus_nc": 0.030368330659736598,
+   "gain_pct": -6.416500461396788
+  },
+  "h1_secondary": {
+   "n": 8,
+   "D_MAE_candidate_minus_nc": 0.03335679447143869,
+   "gain_pct": -25.403692876615285
+  }
+ },
+ "raw": [
+  {
+   "family": "H-COMP",
+   "item": "explanatory_claim",
+   "raw_p": 0.004681355473110017,
+   "applicable": true,
+   "note": "HAC Wald chi2(1) two-sided, claim = dR, expected +"
+  },
+  {
+   "family": "H-COMP",
+   "item": "explanatory_stability",
+   "raw_p": 0.09078432800405185,
+   "applicable": true,
+   "note": "pooled interaction post2016 x claim, HAC, two-sided"
+  },
+  {
+   "family": "H-COMP",
+   "item": "utility_EVE",
+   "raw_p": 0.9837016298370163,
+   "applicable": true,
+   "note": "assumption_based_eve (deadline-assumed Y-9C availability, lead decision); max over native RL/SR/NC + PPNR bridged contrasts"
+  },
+  {
+   "family": "H-COMP",
+   "item": "utility_h1",
+   "raw_p": 0.9162083791620838,
+   "applicable": true,
+   "note": "max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR (bridged, definitional Comp-in-NIE)"
+  },
+  {
+   "family": "H-COMP",
+   "item": "utility_h4",
+   "raw_p": 1.0,
+   "applicable": true,
+   "note": "max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR (bridged, definitional Comp-in-NIE)"
+  },
+  {
+   "family": "H-COMP",
+   "item": "utility_path",
+   "raw_p": 0.45725427457254275,
+   "applicable": true,
+   "note": "max over PPNR vs F, aggregate RL, aggregate SR on the complete 9-lead grid; NIE guardrail separate"
+  }
+ ],
+ "gates": [
+  {
+   "slot": "EVE",
+   "gate1_coverage_support": true,
+   "gate2_comparators_and_guardrail": false,
+   "raw_p_max": 0.9837016298370163,
+   "detail": "C_RL: gain 17.37%, R2 0.210, loyo_neg=True, valid 1.000, p=0.0006 | C_SR: gain 14.53%, R2 0.349, loyo_neg=True, valid 1.000, p=0.1013 | C_NC: gain -8.76%, R2 -0.167, loyo_neg=False, valid 1.000, p=0.9837 | PBASE: gain -1.38%, R2 0.005, loyo_neg=False, valid 1.000, p=0.7139 | PSR: gain 15.49%, R2 0.253, loyo_neg=True, valid 1.000, p=0.1977 | NIE guardrail deterioration 6.47% (limit 10%)"
+  },
+  {
+   "slot": "h1",
+   "gate1_coverage_support": true,
+   "gate2_comparators_and_guardrail": false,
+   "raw_p_max": 0.9162083791620838,
+   "detail": "C_RL: gain 16.15%, R2 0.185, loyo_neg=True, valid 1.000, p=0.0002 | C_SR: gain 12.55%, R2 0.363, loyo_neg=True, valid 1.000, p=0.1325 | C_NC: gain -6.42%, R2 -0.150, loyo_neg=False, valid 1.000, p=0.9162 | PF: gain -2.51%, R2 -0.053, loyo_neg=False, valid 1.000, p=0.8552 | PRL: gain -21.99%, R2 -0.320, loyo_neg=False, valid 1.000, p=0.8153 | PSR: gain 5.25%, R2 0.167, loyo_neg=True, valid 1.000, p=0.2890 | NIE guardrail deterioration 4.89% (limit 10%)"
+  },
+  {
+   "slot": "h4",
+   "gate1_coverage_support": true,
+   "gate2_comparators_and_guardrail": false,
+   "raw_p_max": 1.0,
+   "detail": "C_RL: gain -3.87%, R2 0.084, loyo_neg=False, valid 1.000, p=0.6377 | C_SR: gain -3.87%, R2 0.084, loyo_neg=False, valid 1.000, p=0.6377 | C_NC: gain 0.00%, R2 0.000, loyo_neg=False, valid 1.000, p=1.0000 | PF: gain 0.00%, R2 0.000, loyo_neg=True, valid 1.000, p=0.1075 | PRL: gain 27.66%, R2 0.428, loyo_neg=True, valid 1.000, p=0.0607 | PSR: gain 27.66%, R2 0.428, loyo_neg=True, valid 1.000, p=0.0607 | NIE guardrail deterioration 0.00% (limit 10%) | ZERO-VARIANCE FEATURE: x identically 0 on every scored cell of this slot (SR quarter = last observed quarter), slot inapplicable, p=1"
+  },
+  {
+   "slot": "path",
+   "gate1_coverage_support": true,
+   "gate2_comparators_and_guardrail": false,
+   "raw_p_max": 0.45725427457254275,
+   "detail": "PF: gain 0.14%, R2 -0.021, loyo_neg=False, valid 1.000, p=0.4573 | PRL: gain 30.37%, R2 0.504, loyo_neg=True, valid 1.000, p=0.0143 | PSR: gain 31.01%, R2 0.512, loyo_neg=True, valid 1.000, p=0.0293 | NIE guardrail deterioration 1.81% (limit 10%)"
+  }
+ ]
+}

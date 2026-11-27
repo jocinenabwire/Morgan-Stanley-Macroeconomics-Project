@@ -1,0 +1,63 @@
+# Management hypotheses program audit
+
+**Decision, 2026-11-27.** Zero promotions. Three explanatory rows pass BH at q ≤ 0.10 and none pass BY. The descriptive selection is frozen separately in [TEST_SELECTION.md](TEST_SELECTION.md). The review used the Forecasts checkout, the in-period snapshots, and the D00 forecast-only export for the 2024 Q2 origin. No 2024 Q3–2026 Q3 realized outcome was opened, joined or scored in this review.
+
+## Registry and promotion
+
+[REGISTRY.csv](REGISTRY.csv) contains 39 unique slots (6 claim, 6 stability, 3 IB mechanisms, 24 utility). It preserves every submitted raw p or NA. The adjustment column uses p = 1 for an unavailable, inapplicable or inadmissible slot under PROGRAM §§2–4. This resolves the lead's NA convention for the three IB mechanism rows without shrinking the 39-test family. The same treatment applies to FEE's three all-fallback slots and two unestimable fits, both unbridged SEC paths, and unestimable stability fits. A placeholder conveys the test's status and does not estimate a probability.
+
+Exact design duplicates receive contrast-level NA. EVE PPNR base and aggregate RL coincide for COMP/TRD/NII/IND. Native and aggregate SR equal RL at regulatory h4. H-IB's SEC release lag makes its h4 SR distinct. I omit duplicate comparisons from the maximum because their forecast-error series are already represented. The submitted COMP/TRD maxima for otherwise estimable slots are unchanged by de-duplication. COMP h4 is degenerate at the **slot** level. On all 20 cells, the claim regressor and candidate-minus-twin are exactly zero. The maximum candidate-versus-exported-F difference is $8.71×10⁻¹¹ bn, attributable to printed component precision. Its slot uses the p = 1 placeholder. COMP h8 likewise carries zero claim revision and remains part of the full path.
+
+The deadline assumption enabled descriptive EVE calculations and gives no strict public-by evidence. Regulatory EVE slots use an adjustment input of 1. H-TRD has unverified Cboe/VIX historical publication clocks for Q as well. D02 also gives the DGS3MO mean no documented historical release vintage. H-NII's one-quarter Q lag is conservative, so I retain the Q scores as timing-assumed and use p = 1 for the strict utility registry. H-IB's EVE label is carried through from the lead, with its separate SEC and peer evidence bounds and no Y-9C deadline dependence. The provisional IB/IND same-scope and verification qualifications below still apply. Keeping all submitted numerical timing diagnostics in the adjustment column instead would leave the same BH and BY survivors.
+
+BH is the backward cumulative minimum of 39p/rank, capped at one. BY multiplies the ranked value by the harmonic sum through 39 before applying the same operation. Each of these three rows has BH q = 0.068874 and BY q = 0.292959.
+
+| BH-only slot | Raw p | Interpretation |
+|---|---:|---|
+| H-NII stability | 0.002370 | Evidence of a change in slopes across eras, with the pooled rate/funding/lending block unsupported. |
+| H-COMP claim | 0.004681 | Positive estimated compensation response, bounded below one on the pooled 95% HAC interval. |
+| H-IND claim | 0.005298 | Positive association in the delivered peer panel. Early-era and source/perimeter limits remain material. |
+
+H-IND uses a two-sided HAC t(28) reference for the single coefficient, equivalent to an F(1,28) Wald reference. The other families report chi-square references. I retained the submitted finite-sample p. Each submitted utility maximum that has a genuine comparison exceeds 0.10, so none can qualify on BH regardless of the timing and missingness placeholders. The coverage and point-skill failures summarized below give independent reasons for zero promotions.
+
+## Execution and custody
+
+| Family | Design and timing review | Promotion gate review |
+|---|---|---|
+| H-COMP | Revenue is regulatory NII + NIR. The issue feature is half the historical seasonal-minus-last revenue spread. Saved F enters at Q. Prior Y-9C at EVE is labeled deadline-assumed. BHCK4135 is treated as a definitional NIE constituent under the brief. The training subset and accounting identity support the mechanical translation; the magnitude of inclusion alone would not validate a cross-scope bridge. | Path has 140/180 operational revisions and 20 complete origins, with +0.14% versus F and negative F-relative R². EVE fails the strict clock and the twin comparison. h1 fails skill and h4 is degenerate. The first two local coverage checks are interpreted with the strict-clock and operational-share requirements applied. |
+| H-TRD | A220, the quarterly Cboe and VIX log changes, and direct ridge follow the brief. D02 lacks independent daily-volume total reconciliation and public-by proof for the two tape series. A220 enters NIR only as a regulatory constituent per the program. Saved F only at Q. EVE is deadline-assumed and the tape is association-only at both clocks. | EVE's large native RL gain disappears against the twin. h1/h4 fail comparator skill. Path loses to F by 6.64%. |
+| H-FEE | Original SEC filing bounds and break exclusions are recorded, with D00 gap-fill on comparable non-Q4 values. The brief's equity/flow terms cannot be jointly estimated or supplied on the predictive grid. A Nasdaq observation date alone does not establish strict market availability. The resulting base-only EVE forecasts use SEC inputs. No F or regulatory translation. | Zero operational revisions in 206 scheduled forecast cells across all leads and clocks. Coverage counts named `feature_eligible_intersection` in the export are actually **scorable fallback/benchmark intersections**, as the forecast flags confirm. 17/26 EVE and 12/20 at each h1/h4 give descriptive base scores. |
+| H-IB | SEC IS from original-filing bounds, including standalone Q4 derived from annual minus Q1–Q3, uses the documented substitute and native scope. Exact Q4 operand vintage still needs review. The code recomputes the cutoff and never carries an isolated stale peer forward. EVE lead label is preserved with documentary release inputs. The primary factor applies D01 exclusions, positivity and timestamps. It does not impose a complete per-bank pairwise perimeter check across definition changes, and only 15 of 137 admitted IB values were independently spot-checked. No F or aggregate pass-through. | Operational shares 17/26 EVE, 11/20 h1, 8/20 h4. All fall short of 75%. EVE and h1 lose to the twin, h4 loses to RL and SR. Mechanism tests lack market-side data. |
+| H-NII | Uses quarterly DGS3MO means from D02 `macro_activity_training.csv`, containing the brief's series, and the stipulated Q origin balances. Exposure is interest-bearing deposits divided by assets. Margin-scale fit converts to dollars using origin assets. NII is a definitional component of PPNR and the revision leaves F II fixed. Only saved F, V10 and ensemble exports were used. The Q rate lag assumes conservative publication timing; EVE also depends on the Y-9C deadline. | EVE, h1 and h4 underperform the twin in R² with less than 5% MAE gain. h4 loses to saved V10 and ensemble. Path has 29.55% NII guardrail deterioration and loses to F. |
+| H-IND | Uses dated paired peer IB plus Equity, fixed roster, at least two banks, and Q vintage-matched saved F cells. It checks positive sums, sources, exclusions and timestamps. There is no explicit pairwise same-perimeter check in `factor_at`. Primary results include candidate values with limited verification (29 of 287 spot-checked). Exact break-cell exclusions are only a sensitivity. EVE is deadline-assumed. | Operational shares 12/26 EVE, 12/20 h1, 9/20 h4, 72/180 path. All fall short of 75%. EVE gains over naive controls vanish against its twin. Path loses to F by 16.02%. |
+
+The source evidence and exact label mapping for WM and IB do not give a certified regulatory bridge. No SEC series entered PPNR. D00 validated the frozen 180-cell F training export and its PPNR identity. No family ran the F reproduction script. D00's transitive-read audit shows mixed outcome data and uncontrolled historical vintages in that script. Hash validation and an internally reconciled saved forecast establish custody of F, with exact replay still unavailable.
+
+**SHA-256.** Five standalone decisions passed (COMP, FEE, IB, NII, TRD). Their manifests matched 28, 29, 33, 8 and 31 listed files, respectively. H-IND has no standalone `training_decision.md`, `training_decision.sha256` or `gates_local.csv` in this checkout. Its `audit.md` §7 contains the local decision. Its output manifest verified 22 entries including that audit, and its input manifest verified six entries. This supports the reported zero-winner result with an explicit gap in standalone sign-off. No run artifact was altered.
+
+## Independent score checks
+
+Recomputed from the original forecast rows with period-key checks before parsing each payload. All six files ended by 2024 Q2. Primary grids use only their scheduled origins and fallback rows. FEE uses its explicitly flagged complete-case intersection. Path rows use weights of one divided by the number of cells for that target. MAE and RMSE are USD bn. R² is relative to the listed comparator on the same rows. These checks rescore examples and do not recompute the paired bootstrap.
+
+| Family and slot | Comparator | Cells / distinct targets | MAE candidate / comparator | RMSE | MAPE | Relative R² |
+|---|---|---:|---:|---:|---:|---:|
+| COMP Q path PPNR | F | 180 / 28 | 0.676063 / 0.677033 | 0.874174 | 19.4493% | −0.021147 |
+| TRD EVE A220 | RL | 26 / 26 | 0.454194 / 0.840500 | 0.775392 | 15.3749% | +0.458526 |
+| FEE EVE WM fees, fallback only | No-claim = B | 17 / 17 | 0.185650 / 0.185650 | 0.246971 | 6.8613% | 0.000000 |
+| IB EVE IS IB | No-claim | 26 / 26 | 0.302999 / 0.297450 | 0.379332 | 19.9224% | −0.049489 |
+| NII Q h4 PPNR | F | 20 / 20 | 0.574104 / 0.651052 | 0.676368 | 15.9793% | +0.374568 |
+| IND Q path PPNR | F | 180 / 28 | 0.785513 / 0.677033 | 1.023615 | 22.0179% | −0.400123 |
+
+All six samples match the saved scores within export precision. The current matched, target-weighted F path MAE is 0.677033. The historical summary figure in PROGRAM §6 is background and is not the denominator for the 20×9 matched comparisons here.
+
+## Firewall incidents and impact
+
+- **D00** printed MS filing dates for 2024 Q3–2026 Q3 during a release-register inspection. Its `read_skip_log.csv` records dates only and reports neither persistence nor use. It also inspected header lines, row counts and URL/text continuation fragments. The 2024 Q2-origin output with later target dates is forecast-only.
+- **D02** initially materialized out-of-window rows from fee, balance and Y-9C inputs before filtering. It printed one 2024 Q4 fee row and printed initial rows from non-training SEC workbook sheets that included 2025 entries. Its `coverage_report.md` records both incidents and says later values were excluded from the distributed snapshots, with no model fitting or scoring by D02.
+- **Family-side procedures.** COMP and IND tokenize records before their date checks, on bounded inputs. TRD's first market-snapshot check used an ungated read; the later gate confirms all rows were in period. TRD's line count and FEE's F header reads exposed structure only. FEE's two short continuation-line fragments contained URLs within in-period records. These procedural deviations did not add out-of-window outcome rows to any reported fit. H-NII and H-IB disclose the D02 incidents by reference.
+
+The D02 diagnostic exposure is a real breach of the upstream blind-reading requirement, and the D00 release-date exposure is a metadata breach. The final snapshots, maturity rules, model inputs and forecast grids show no identified transmission into the six training decisions. Hashes establish content integrity of the checked artifacts and cannot establish what was seen outside them. The already reused F period has descriptive status independently of these breaches.
+
+## Files reviewed
+
+Review scope includes PROGRAM, USEFULNESS_CRITERIA, briefs 10–15 and the D00/D01/D02 coverage, bridge, provenance and checksum records. Within all six family directories I reviewed the audits, available signed decisions and manifests, code and input gates, p-value and score exports, training forecast rows, and supporting fit, grid and explanatory output. The freeze reads the three selected family implementations and designated training snapshots, plus `data/ms/f_path_2024q2.csv`, verified against D00's SHA-256. No upstream mixed-period source file or historic test score file was opened. See [source hashes](sha256.txt) for the exact frozen selection inputs and artifacts.

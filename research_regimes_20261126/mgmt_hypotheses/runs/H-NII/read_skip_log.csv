@@ -1,0 +1,7 @@
+file,key_field,out_of_period_records_skipped
+ms_y9c_training.csv,quarter,0
+balance_training.csv,quarter,0
+macro_activity_training.csv,quarter,0
+ms_clock.csv,target_quarter,0
+f_train.csv,origin/target,0
+nii_controls_train.csv,origin/target,0

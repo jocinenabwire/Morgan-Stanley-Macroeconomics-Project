@@ -1,0 +1,55 @@
+"Scope","Macro_Method","Expense_Model","MAE_USD_bn","H7_9_MAE_USD_bn"
+"All","Anchored","BBB - faster",2.44148001462214,3.83113278947519
+"All","Flat","BBB - faster",2.4291140005711,3.98992488782749
+"All","Realized macro diagnostic","BBB - faster",1.10416454589647,1.6273338242824
+"All","Anchored","BBB - slower",2.41721538493243,3.85822388132419
+"All","Flat","BBB - slower",2.41788123067568,4.00120168264804
+"All","Realized macro diagnostic","BBB - slower",1.30286537118108,1.99254229878661
+"All","Anchored","Last observed expense",2.50200555555556,4.25701666666667
+"All","Flat","Last observed expense",2.50200555555556,4.25701666666667
+"All","Realized macro diagnostic","Last observed expense",2.50200555555556,4.25701666666667
+"All","Anchored","One-factor expense",2.42972366907603,3.81014364765963
+"All","Flat","One-factor expense",2.41694738327043,4.01655358464888
+"All","Realized macro diagnostic","One-factor expense",0.816896378294884,1.10958601536953
+"All","Anchored","Short - faster",2.46156867574064,3.85859792849012
+"All","Flat","Short - faster",2.4506077662052,4.01003988113115
+"All","Realized macro diagnostic","Short - faster",1.12571201149505,1.66900997773277
+"All","Anchored","Short - slower",2.43373616019541,3.88238899626677
+"All","Flat","Short - slower",2.43497431803906,4.01976982270167
+"All","Realized macro diagnostic","Short - slower",1.33609970793756,2.03972711145444
+"Early","Anchored","BBB - faster",1.31983949244169,1.4065836127634
+"Early","Flat","BBB - faster",1.23612810774447,1.34255522286836
+"Early","Realized macro diagnostic","BBB - faster",1.01009103951242,1.06984001643333
+"Early","Anchored","BBB - slower",1.26912402133739,1.38812141829359
+"Early","Flat","BBB - slower",1.19886541238358,1.33131206134354
+"Early","Realized macro diagnostic","BBB - slower",1.00117734565123,1.08470138161144
+"Early","Anchored","Last observed expense",1.05971111111111,1.2676
+"Early","Flat","Last observed expense",1.05971111111111,1.2676
+"Early","Realized macro diagnostic","Last observed expense",1.05971111111111,1.2676
+"Early","Anchored","One-factor expense",1.26937967032905,1.33908628877588
+"Early","Flat","One-factor expense",1.20632583900748,1.30976885209467
+"Early","Realized macro diagnostic","One-factor expense",1.04329279063303,1.1277093198816
+"Early","Anchored","Short - faster",1.31620916429811,1.39888132246499
+"Early","Flat","Short - faster",1.23962823079643,1.33914833780982
+"Early","Realized macro diagnostic","Short - faster",1.01731532696305,1.06980459834847
+"Early","Anchored","Short - slower",1.26637581665598,1.38158720898789
+"Early","Flat","Short - slower",1.20118036892694,1.32804260699904
+"Early","Realized macro diagnostic","Short - slower",1.00810954691287,1.08788952172613
+"Later","Anchored","BBB - faster",4.30372765927034,7.76420019052418
+"Later","Flat","BBB - faster",4.39336854676443,8.2122377680756
+"Later","Realized macro diagnostic","BBB - faster",1.6940377271669,3.11644135860277
+"Later","Anchored","BBB - slower",4.30175490321395,7.8378353734944
+"Later","Flat","BBB - slower",4.39561138371168,8.23584627387336
+"Later","Realized macro diagnostic","BBB - slower",2.15673183157517,3.96459665487012
+"Later","Anchored","Last observed expense",4.53966666666667,8.61438095238095
+"Later","Flat","Last observed expense",4.53966666666667,8.61438095238095
+"Later","Realized macro diagnostic","Last observed expense",4.53966666666667,8.61438095238095
+"Later","Anchored","One-factor expense",4.29138444097843,7.68716408990018
+"Later","Flat","One-factor expense",4.37573055198162,8.22042143886448
+"Later","Realized macro diagnostic","One-factor expense",1.00115933281612,1.64815928330973
+"Later","Anchored","Short - faster",4.34833186758103,7.81566177547041
+"Later","Flat","Short - faster",4.42933727747832,8.23167618164528
+"Later","Realized macro diagnostic","Short - faster",1.74181508901033,3.20078978413584
+"Later","Anchored","Short - slower",4.33676279400526,7.88187213358889
+"Later","Flat","Short - slower",4.42320005593708,8.25345008875962
+"Later","Realized macro diagnostic","Short - slower",2.23153823613545,4.0616469367201

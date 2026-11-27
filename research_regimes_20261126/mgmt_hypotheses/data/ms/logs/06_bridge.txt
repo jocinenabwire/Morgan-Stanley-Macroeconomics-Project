@@ -1,0 +1,5 @@
+quarters in window: 42; C888 fee-file vs lines extract: n=42 max|diff|=0.0000 bn (diff = source transcription check)
+residual C888 - consolidated SEC IB / consolidated SEC AM: n=42, median=0.777, min=0.639, max=0.826
+  pre-2020Q4 median=0.708 (n=27); 2021Q1+ median=0.811 (n=14)
+IS IB share of C888: min=0.182 max=0.434 (n=42)
+  => the residual/AM ratio is an arithmetic relation, not an identified mapping: it mixes deal fees, IM fees and advisory; perimeter breaks shift the level.

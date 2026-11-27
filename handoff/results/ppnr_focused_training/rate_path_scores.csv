@@ -1,0 +1,55 @@
+"Rate","Path","Horizon","MAE_percentage_points"
+"bbb","Anchored AR(1)",1,0.406955494204697
+"rate3m","Anchored AR(1)",1,0.32784375
+"bbb","Damped recent trend",1,0.38625
+"rate3m","Damped recent trend",1,0.2025
+"bbb","Flat rates",1,0.345
+"rate3m","Flat rates",1,0.25
+"bbb","Anchored AR(1)",2,0.714160410038627
+"rate3m","Anchored AR(1)",2,0.6966984375
+"bbb","Damped recent trend",2,0.702125
+"rate3m","Damped recent trend",2,0.468
+"bbb","Flat rates",2,0.615
+"rate3m","Flat rates",2,0.565
+"bbb","Anchored AR(1)",3,0.999990535100137
+"rate3m","Anchored AR(1)",3,1.067437890625
+"bbb","Damped recent trend",3,0.9989125
+"rate3m","Damped recent trend",3,0.81835
+"bbb","Flat rates",3,0.925
+"rate3m","Flat rates",3,0.925
+"bbb","Anchored AR(1)",4,1.22380719005649
+"rate3m","Anchored AR(1)",4,1.41677900390625
+"bbb","Damped recent trend",4,1.20583125
+"rate3m","Damped recent trend",4,1.1833375
+"bbb","Flat rates",4,1.19
+"rate3m","Flat rates",4,1.265
+"bbb","Anchored AR(1)",5,1.40360580854667
+"rate3m","Anchored AR(1)",5,1.71402409160156
+"bbb","Damped recent trend",5,1.458255875
+"rate3m","Damped recent trend",5,1.57533625
+"bbb","Flat rates",5,1.42
+"rate3m","Flat rates",5,1.62
+"bbb","Anchored AR(1)",6,1.53917330939051
+"rate3m","Anchored AR(1)",6,1.96755300961914
+"bbb","Damped recent trend",6,1.6910291125
+"rate3m","Damped recent trend",6,1.971764625
+"bbb","Flat rates",6,1.625
+"rate3m","Flat rates",6,1.955
+"bbb","Anchored AR(1)",7,1.63593986646833
+"rate3m","Anchored AR(1)",7,2.1420039889585
+"bbb","Damped recent trend",7,1.82529361375
+"rate3m","Damped recent trend",7,2.3132352375
+"bbb","Flat rates",7,1.725
+"rate3m","Flat rates",7,2.255
+"bbb","Anchored AR(1)",8,1.69097562178582
+"rate3m","Anchored AR(1)",8,2.27542214061472
+"bbb","Damped recent trend",8,2.028779130375
+"rate3m","Damped recent trend",8,2.6291762645
+"bbb","Flat rates",8,1.81
+"rate3m","Flat rates",8,2.525
+"bbb","Anchored AR(1)",9,1.77196278384302
+"rate3m","Anchored AR(1)",9,2.37753420017904
+"bbb","Damped recent trend",9,2.2438659240125
+"rate3m","Damped recent trend",9,2.90792338515
+"bbb","Flat rates",9,1.95
+"rate3m","Flat rates",9,2.68

@@ -1,0 +1,234 @@
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:205: RuntimeWarning: divide by zero encountered in matmul
+  XtXi = np.linalg.inv(X.T @ X)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:205: RuntimeWarning: overflow encountered in matmul
+  XtXi = np.linalg.inv(X.T @ X)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:205: RuntimeWarning: invalid value encountered in matmul
+  XtXi = np.linalg.inv(X.T @ X)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:206: RuntimeWarning: divide by zero encountered in matmul
+  b = XtXi @ X.T @ y
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:206: RuntimeWarning: overflow encountered in matmul
+  b = XtXi @ X.T @ y
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:206: RuntimeWarning: invalid value encountered in matmul
+  b = XtXi @ X.T @ y
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:212: RuntimeWarning: divide by zero encountered in matmul
+  S_ = u.T @ u
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:212: RuntimeWarning: overflow encountered in matmul
+  S_ = u.T @ u
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:212: RuntimeWarning: invalid value encountered in matmul
+  S_ = u.T @ u
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:494: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:496: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-TRD/code/htrd_run.py:500: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc

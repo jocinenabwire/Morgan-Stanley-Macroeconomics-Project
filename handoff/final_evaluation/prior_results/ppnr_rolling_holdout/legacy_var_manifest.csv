@@ -1,0 +1,3 @@
+Pair,Model_ID,Endogenous_Variables,VAR_Lag_Order,Training_Window,Training_Origin,Final_Fit_Max_Root,Final_Fit_Stable,Training_Selection_Rule
+Interest,II_D__IE_G2__d_Term_Spread_and_d_BBB_Spread__VAR2,d_II + ddlog_IE + d_Term_Spread + d_BBB_Spread,2,32,2024 Q2,0.7455665261253416,TRUE,Lowest joint MASE among feasible models stable at all common origins
+Noninterest,NIR_D__NIE_G__d_Rate_10Y__VAR3,d_NIR + g_NIE + d_Rate_10Y,3,32,2024 Q2,1.0408749540253792,FALSE,Lowest joint MASE among feasible models stable at all common origins

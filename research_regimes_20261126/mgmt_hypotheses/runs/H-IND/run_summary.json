@@ -1,0 +1,68 @@
+{
+  "usable_peer_rows": 287,
+  "recon_max_abs": 2.220446049250313e-15,
+  "gate_stats": {
+    "ms_y9c": {
+      "kept": 62,
+      "skipped_out_of_window": 0,
+      "unkeyed": 0
+    },
+    "f_train": {
+      "kept": 180,
+      "skipped_out_of_window": 0,
+      "unkeyed": 0
+    },
+    "ms_clock": {
+      "kept": 62,
+      "skipped_out_of_window": 0,
+      "unkeyed": 0
+    },
+    "peer_panel": {
+      "kept": 336,
+      "skipped_out_of_window": 0,
+      "unkeyed": 0
+    },
+    "exclusion_register": {
+      "kept": 49,
+      "skipped_out_of_window": 0,
+      "unkeyed": 0
+    },
+    "definition_breaks": {
+      "kept": 10,
+      "skipped_out_of_window": 0,
+      "unkeyed": 0
+    }
+  },
+  "explanatory": {
+    "n": 34,
+    "n_nc": 34,
+    "df_aug": 28,
+    "adj_r2_aug": 0.533678346874494,
+    "adj_r2_nc": 0.4054049892959939,
+    "delta_adj_r2": 0.1282733575785001,
+    "claim_coef": 2.1323791138723855,
+    "claim_ci": [
+      0.6877594845414825,
+      3.576998743203289
+    ],
+    "claim_p": 0.005298107929313258,
+    "stability": "pre_2017_era_n=4<12",
+    "stability_p": 1.0,
+    "n_pre": 4,
+    "n_post": 30,
+    "first_row": "2015 Q1",
+    "last_row": "2024 Q2"
+  },
+  "slot_p": {
+    "EVE": 0.8884111588841116,
+    "H1": 0.9877012298770123,
+    "H4": 0.9993000699930007,
+    "PATH": 0.9744025597440256
+  },
+  "slot_design_flaw": {
+    "EVE": true,
+    "H1": false,
+    "H4": true,
+    "PATH": false
+  }
+}

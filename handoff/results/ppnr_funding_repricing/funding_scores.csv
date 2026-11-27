@@ -1,0 +1,253 @@
+"Group","Macro_Method","Origins","Forecast","MAE","H7_9_MAE"
+"All 20","Anchored",20,"LineLast",0.481138888888889,0.828
+"All 20","Anchored",20,"LineFitted",0.48845559478968,0.747061263645771
+"All 20","Anchored",20,"SignedLast",1.10606111111111,1.81308333333333
+"All 20","Anchored",20,"SignedFitted",1.07442732455892,1.71892250914848
+"All 20","Anchored",20,"CombinedLast",1.57933333333333,2.63095
+"All 20","Anchored",20,"CombinedSeparate",1.55888764172711,2.46315948524611
+"All 20","Anchored",20,"CombinedMerged",1.53868688732061,2.46265256532979
+"All 20","Anchored",20,"ShortRate_pp",1.55392183477825,2.26498677658409
+"All 20","Anchored",20,"IELast",2.50200555555555,4.25701666666667
+"All 20","Anchored",20,"IEOneFactor",2.42972366907603,3.81014364765963
+"All 20","Anchored",20,"IESeparate",2.50770144894165,4.12347364263578
+"All 20","Anchored",20,"IEMerged",2.48419202151842,4.11893156959006
+"All 20","Flat",20,"LineLast",0.481138888888889,0.828
+"All 20","Flat",20,"LineFitted",0.489720750948235,0.776181079550696
+"All 20","Flat",20,"SignedLast",1.10606111111111,1.81308333333333
+"All 20","Flat",20,"SignedFitted",1.09406296543011,1.84525450166383
+"All 20","Flat",20,"CombinedLast",1.57933333333333,2.63095
+"All 20","Flat",20,"CombinedSeparate",1.57393296362397,2.6128362181973
+"All 20","Flat",20,"CombinedMerged",1.56009499063673,2.62641732944007
+"All 20","Flat",20,"ShortRate_pp",1.56,2.48666666666667
+"All 20","Flat",20,"IELast",2.50200555555555,4.25701666666667
+"All 20","Flat",20,"IEOneFactor",2.41694738327043,4.01655358464888
+"All 20","Flat",20,"IESeparate",2.52712853278487,4.3474448780207
+"All 20","Flat",20,"IEMerged",2.50846569312225,4.35535080953842
+"All 20","Realized macro diagnostic",20,"LineLast",0.481138888888889,0.828
+"All 20","Realized macro diagnostic",20,"LineFitted",0.305959424250931,0.437421869055123
+"All 20","Realized macro diagnostic",20,"SignedLast",1.10606111111111,1.81308333333333
+"All 20","Realized macro diagnostic",20,"SignedFitted",0.39189798337333,0.622699408740635
+"All 20","Realized macro diagnostic",20,"CombinedLast",1.57933333333333,2.63095
+"All 20","Realized macro diagnostic",20,"CombinedSeparate",0.683463984616556,1.03858792363916
+"All 20","Realized macro diagnostic",20,"CombinedMerged",0.650195161495964,0.984658331435324
+"All 20","Realized macro diagnostic",20,"ShortRate_pp",0,0
+"All 20","Realized macro diagnostic",20,"IELast",2.50200555555555,4.25701666666667
+"All 20","Realized macro diagnostic",20,"IEOneFactor",0.816896378294884,1.10958601536953
+"All 20","Realized macro diagnostic",20,"IESeparate",1.0113000495688,1.67346474339353
+"All 20","Realized macro diagnostic",20,"IEMerged",0.965494617113731,1.60481924270745
+"At origin Rising","Anchored",9,"LineLast",0.24679012345679,0.364925925925926
+"At origin Rising","Anchored",9,"LineFitted",0.233494593191154,0.334738996544282
+"At origin Rising","Anchored",9,"SignedLast",0.623617283950617,0.896888888888889
+"At origin Rising","Anchored",9,"SignedFitted",0.585775881209084,0.892805663804196
+"At origin Rising","Anchored",9,"CombinedLast",0.859222222222222,1.24114814814815
+"At origin Rising","Anchored",9,"CombinedSeparate",0.816905988851891,1.22126846579706
+"At origin Rising","Anchored",9,"CombinedMerged",0.841351567437222,1.29330754735208
+"At origin Rising","Anchored",9,"ShortRate_pp",1.01035810708381,1.30086916537758
+"At origin Rising","Anchored",9,"IELast",1.31392592592593,1.90807407407407
+"At origin Rising","Anchored",9,"IEOneFactor",1.26608928737327,1.59005650830794
+"At origin Rising","Anchored",9,"IESeparate",1.31046486243691,1.99324472005335
+"At origin Rising","Anchored",9,"IEMerged",1.328069013035,2.05631679465414
+"At origin Rising","Flat",9,"LineLast",0.24679012345679,0.364925925925926
+"At origin Rising","Flat",9,"LineFitted",0.248527422165813,0.37461552714443
+"At origin Rising","Flat",9,"SignedLast",0.623617283950617,0.896888888888889
+"At origin Rising","Flat",9,"SignedFitted",0.625729480882499,1.01212947327062
+"At origin Rising","Flat",9,"CombinedLast",0.859222222222222,1.24114814814815
+"At origin Rising","Flat",9,"CombinedSeparate",0.872715138149292,1.38627975446983
+"At origin Rising","Flat",9,"CombinedMerged",0.90584818520962,1.47096361855453
+"At origin Rising","Flat",9,"ShortRate_pp",1.0320987654321,1.4962962962963
+"At origin Rising","Flat",9,"IELast",1.31392592592593,1.90807407407407
+"At origin Rising","Flat",9,"IEOneFactor",1.30446414604616,1.74743618426675
+"At origin Rising","Flat",9,"IESeparate",1.37546928222398,2.20979376870898
+"At origin Rising","Flat",9,"IEMerged",1.40113930076856,2.28186612229358
+"At origin Rising","Realized macro diagnostic",9,"LineLast",0.24679012345679,0.364925925925926
+"At origin Rising","Realized macro diagnostic",9,"LineFitted",0.137393964970903,0.199594526718374
+"At origin Rising","Realized macro diagnostic",9,"SignedLast",0.623617283950617,0.896888888888889
+"At origin Rising","Realized macro diagnostic",9,"SignedFitted",0.347841598622055,0.566209367388953
+"At origin Rising","Realized macro diagnostic",9,"CombinedLast",0.859222222222222,1.24114814814815
+"At origin Rising","Realized macro diagnostic",9,"CombinedSeparate",0.471735753830944,0.756372516438275
+"At origin Rising","Realized macro diagnostic",9,"CombinedMerged",0.563007444223554,0.917930681269185
+"At origin Rising","Realized macro diagnostic",9,"ShortRate_pp",0,0
+"At origin Rising","Realized macro diagnostic",9,"IELast",1.31392592592593,1.90807407407407
+"At origin Rising","Realized macro diagnostic",9,"IEOneFactor",0.816677838710842,0.906316099115185
+"At origin Rising","Realized macro diagnostic",9,"IESeparate",0.637120586049813,1.0104986618448
+"At origin Rising","Realized macro diagnostic",9,"IEMerged",0.697691661753862,1.13935480782628
+"At origin Falling","Anchored",6,"LineLast",0.331925925925926,0.691333333333333
+"At origin Falling","Anchored",6,"LineFitted",0.437280525044245,0.577503042145758
+"At origin Falling","Anchored",6,"SignedLast",0.8185,1.72183333333333
+"At origin Falling","Anchored",6,"SignedFitted",0.836356975628954,1.51272591728138
+"At origin Falling","Anchored",6,"CombinedLast",1.14442592592593,2.41038888888889
+"At origin Falling","Anchored",6,"CombinedSeparate",1.26497431108791,2.09022895942713
+"At origin Falling","Anchored",6,"CombinedMerged",1.22922761757882,2.06731752930333
+"At origin Falling","Anchored",6,"ShortRate_pp",1.24169527249093,1.99981509356872
+"At origin Falling","Anchored",6,"IELast",1.78922222222222,3.71333333333333
+"At origin Falling","Anchored",6,"IEOneFactor",1.96748364227737,3.19501430166622
+"At origin Falling","Anchored",6,"IESeparate",1.92560135680251,3.34199836371914
+"At origin Falling","Anchored",6,"IEMerged",1.88985466329342,3.31908693359534
+"At origin Falling","Flat",6,"LineLast",0.331925925925926,0.691333333333333
+"At origin Falling","Flat",6,"LineFitted",0.409715428112092,0.595908111164505
+"At origin Falling","Flat",6,"SignedLast",0.8185,1.72183333333333
+"At origin Falling","Flat",6,"SignedFitted",0.801547504679947,1.68522744562263
+"At origin Falling","Flat",6,"CombinedLast",1.14442592592593,2.41038888888889
+"At origin Falling","Flat",6,"CombinedSeparate",1.18635840835999,2.25316888231421
+"At origin Falling","Flat",6,"CombinedMerged",1.15729529297573,2.2529604179479
+"At origin Falling","Flat",6,"ShortRate_pp",1.15185185185185,2.32777777777778
+"At origin Falling","Flat",6,"IELast",1.78922222222222,3.71333333333333
+"At origin Falling","Flat",6,"IEOneFactor",1.78281826641069,3.4728755344495
+"At origin Falling","Flat",6,"IESeparate",1.81888516242482,3.62453287489224
+"At origin Falling","Flat",6,"IEMerged",1.78982204704056,3.62432441052593
+"At origin Falling","Realized macro diagnostic",6,"LineLast",0.331925925925926,0.691333333333333
+"At origin Falling","Realized macro diagnostic",6,"LineFitted",0.312061380019013,0.364268015391201
+"At origin Falling","Realized macro diagnostic",6,"SignedLast",0.8185,1.72183333333333
+"At origin Falling","Realized macro diagnostic",6,"SignedFitted",0.276122003044782,0.521023826923622
+"At origin Falling","Realized macro diagnostic",6,"CombinedLast",1.14442592592593,2.41038888888889
+"At origin Falling","Realized macro diagnostic",6,"CombinedSeparate",0.577184502357985,0.87135088806027
+"At origin Falling","Realized macro diagnostic",6,"CombinedMerged",0.531175478730398,0.769110149613564
+"At origin Falling","Realized macro diagnostic",6,"ShortRate_pp",0,0
+"At origin Falling","Realized macro diagnostic",6,"IELast",1.78922222222222,3.71333333333333
+"At origin Falling","Realized macro diagnostic",6,"IEOneFactor",0.613646635027322,0.820896497765096
+"At origin Falling","Realized macro diagnostic",6,"IESeparate",0.807830790942313,1.38634500499941
+"At origin Falling","Realized macro diagnostic",6,"IEMerged",0.761821767314726,1.2841042665527
+"Over horizon Rising","Anchored",10,"LineLast",0.668555555555556,1.24346666666667
+"Over horizon Rising","Anchored",10,"LineFitted",0.651150297993791,1.06156748955507
+"Over horizon Rising","Anchored",10,"SignedLast",1.49272222222222,2.6919
+"Over horizon Rising","Anchored",10,"SignedFitted",1.42115710026318,2.45099715417416
+"Over horizon Rising","Anchored",10,"CombinedLast",2.15487777777778,3.9319
+"Over horizon Rising","Anchored",10,"CombinedSeparate",2.06637208347602,3.51256464372923
+"Over horizon Rising","Anchored",10,"CombinedMerged",2.02031592658846,3.46225254498169
+"Over horizon Rising","Anchored",10,"ShortRate_pp",1.98475691165537,3.17588777522653
+"Over horizon Rising","Anchored",10,"IELast",3.47731111111111,6.49693333333333
+"Over horizon Rising","Anchored",10,"IEOneFactor",3.40549048830183,5.89560752050605
+"Over horizon Rising","Anchored",10,"IESeparate",3.38395526404945,6.02052525132544
+"Over horizon Rising","Anchored",10,"IEMerged",3.33688020873665,5.9702131525779
+"Over horizon Rising","Flat",10,"LineLast",0.668555555555556,1.24346666666667
+"Over horizon Rising","Flat",10,"LineFitted",0.643302073877838,1.08895833240828
+"Over horizon Rising","Flat",10,"SignedLast",1.49272222222222,2.6919
+"Over horizon Rising","Flat",10,"SignedFitted",1.4293034960238,2.59981693713549
+"Over horizon Rising","Flat",10,"CombinedLast",2.15487777777778,3.9319
+"Over horizon Rising","Flat",10,"CombinedSeparate",2.0538313318447,3.67199526486002
+"Over horizon Rising","Flat",10,"CombinedMerged",2.01200859572338,3.63898188067283
+"Over horizon Rising","Flat",10,"ShortRate_pp",1.98444444444444,3.45333333333333
+"Over horizon Rising","Flat",10,"IELast",3.47731111111111,6.49693333333333
+"Over horizon Rising","Flat",10,"IEOneFactor",3.40343460945437,6.24830551114607
+"Over horizon Rising","Flat",10,"IESeparate",3.37781862986498,6.28999386473674
+"Over horizon Rising","Flat",10,"IEMerged",3.32896118671953,6.24963626303215
+"Over horizon Rising","Realized macro diagnostic",10,"LineLast",0.668555555555556,1.24346666666667
+"Over horizon Rising","Realized macro diagnostic",10,"LineFitted",0.419854759472989,0.622367592237302
+"Over horizon Rising","Realized macro diagnostic",10,"SignedLast",1.49272222222222,2.6919
+"Over horizon Rising","Realized macro diagnostic",10,"SignedFitted",0.424875091229359,0.740336676662631
+"Over horizon Rising","Realized macro diagnostic",10,"CombinedLast",2.15487777777778,3.9319
+"Over horizon Rising","Realized macro diagnostic",10,"CombinedSeparate",0.81895362090143,1.32149301799329
+"Over horizon Rising","Realized macro diagnostic",10,"CombinedMerged",0.690430819017147,1.09170192050967
+"Over horizon Rising","Realized macro diagnostic",10,"ShortRate_pp",0,0
+"Over horizon Rising","Realized macro diagnostic",10,"IELast",3.47731111111111,6.49693333333333
+"Over horizon Rising","Realized macro diagnostic",10,"IEOneFactor",0.996000585313324,1.56079943825539
+"Over horizon Rising","Realized macro diagnostic",10,"IESeparate",1.2463895877958,2.27918573694048
+"Over horizon Rising","Realized macro diagnostic",10,"IEMerged",1.1034483669659,2.02928462141568
+"Over horizon Falling","Anchored",8,"LineLast",0.319625,0.477208333333333
+"Over horizon Falling","Anchored",8,"LineFitted",0.329417432495391,0.468959291976522
+"Over horizon Falling","Anchored",8,"SignedLast",0.7485,1.04654166666667
+"Over horizon Falling","Anchored",8,"SignedFitted",0.767527394821324,1.11027722251366
+"Over horizon Falling","Anchored",8,"CombinedLast",1.06040277777778,1.51458333333333
+"Over horizon Falling","Anchored",8,"CombinedSeparate",1.09638866214179,1.57821445182772
+"Over horizon Falling","Anchored",8,"CombinedMerged",1.12737547699811,1.66296300813483
+"Over horizon Falling","Anchored",8,"ShortRate_pp",1.11410519773462,1.44374751161205
+"Over horizon Falling","Anchored",8,"IELast",1.56380555555555,2.213875
+"Over horizon Falling","Anchored",8,"IEOneFactor",1.40598500794553,1.75397752292954
+"Over horizon Falling","Anchored",8,"IESeparate",1.65997951817981,2.41791203231019
+"Over horizon Falling","Anchored",8,"IEMerged",1.68401470659181,2.49271200499159
+"Over horizon Falling","Flat",8,"LineLast",0.319625,0.477208333333333
+"Over horizon Falling","Flat",8,"LineFitted",0.350620055827218,0.515860754306091
+"Over horizon Falling","Flat",8,"SignedLast",0.7485,1.04654166666667
+"Over horizon Falling","Flat",8,"SignedFitted",0.840235473578675,1.28820083198057
+"Over horizon Falling","Flat",8,"CombinedLast",1.06040277777778,1.51458333333333
+"Over horizon Falling","Flat",8,"CombinedSeparate",1.1898709123206,1.80406158628666
+"Over horizon Falling","Flat",8,"CombinedMerged",1.23153921911115,1.90049501863291
+"Over horizon Falling","Flat",8,"ShortRate_pp",1.21805555555556,1.77083333333333
+"Over horizon Falling","Flat",8,"IELast",1.56380555555555,2.213875
+"Over horizon Falling","Flat",8,"IEOneFactor",1.44451955136737,1.92451587214331
+"Over horizon Falling","Flat",8,"IESeparate",1.79324148091557,2.76092557851668
+"Over horizon Falling","Flat",8,"IEMerged",1.8333102306031,2.85735901086293
+"Over horizon Falling","Realized macro diagnostic",8,"LineLast",0.319625,0.477208333333333
+"Over horizon Falling","Realized macro diagnostic",8,"LineFitted",0.194837400046359,0.266205134225043
+"Over horizon Falling","Realized macro diagnostic",8,"SignedLast",0.7485,1.04654166666667
+"Over horizon Falling","Realized macro diagnostic",8,"SignedFitted",0.399311399972741,0.562763938728183
+"Over horizon Falling","Realized macro diagnostic",8,"CombinedLast",1.06040277777778,1.51458333333333
+"Over horizon Falling","Realized macro diagnostic",8,"CombinedSeparate",0.591158637003709,0.828969072953226
+"Over horizon Falling","Realized macro diagnostic",8,"CombinedMerged",0.670085046846107,0.960465820619789
+"Over horizon Falling","Realized macro diagnostic",8,"ShortRate_pp",0,0
+"Over horizon Falling","Realized macro diagnostic",8,"IELast",1.56380555555555,2.213875
+"Over horizon Falling","Realized macro diagnostic",8,"IEOneFactor",0.596210164074583,0.609256305510429
+"Over horizon Falling","Realized macro diagnostic",8,"IESeparate",0.832791226423356,1.2108592873555
+"Over horizon Falling","Realized macro diagnostic",8,"IEMerged",0.905284696620365,1.34235603502206
+"2019 Q4","Anchored",1,"LineLast",0.335444444444445,0.404
+"2019 Q4","Anchored",1,"LineFitted",0.455570853074404,0.539146215273323
+"2019 Q4","Anchored",1,"SignedLast",0.825888888888889,0.905
+"2019 Q4","Anchored",1,"SignedFitted",0.967423056796793,1.0996404158564
+"2019 Q4","Anchored",1,"CombinedLast",1.16133333333333,1.309
+"2019 Q4","Anchored",1,"CombinedSeparate",1.4229939098712,1.63878663112972
+"2019 Q4","Anchored",1,"CombinedMerged",1.41803971512117,1.64281008990764
+"2019 Q4","Anchored",1,"ShortRate_pp",1.59537019387873,1.7567087253862
+"2019 Q4","Anchored",1,"IELast",1.89133333333333,2.15933333333333
+"2019 Q4","Anchored",1,"IEOneFactor",2.01149136509804,2.36142530416072
+"2019 Q4","Anchored",1,"IESeparate",2.21676973248704,2.58418796297428
+"2019 Q4","Anchored",1,"IEMerged",2.21181553773702,2.58821142175219
+"2019 Q4","Flat",1,"LineLast",0.335444444444445,0.404
+"2019 Q4","Flat",1,"LineFitted",0.428269035560849,0.499865068848307
+"2019 Q4","Flat",1,"SignedLast",0.825888888888889,0.905
+"2019 Q4","Flat",1,"SignedFitted",0.880631829758249,0.966920761755509
+"2019 Q4","Flat",1,"CombinedLast",1.16133333333333,1.309
+"2019 Q4","Flat",1,"CombinedSeparate",1.3089008653191,1.46678583060382
+"2019 Q4","Flat",1,"CombinedMerged",1.31026410011155,1.47800147004292
+"2019 Q4","Flat",1,"ShortRate_pp",1.38888888888889,1.46666666666667
+"2019 Q4","Flat",1,"IELast",1.89133333333333,2.15933333333333
+"2019 Q4","Flat",1,"IEOneFactor",1.80902997137546,2.07702997137546
+"2019 Q4","Flat",1,"IESeparate",2.0380296265638,2.31231521426419
+"2019 Q4","Flat",1,"IEMerged",2.03939286135626,2.3235308537033
+"2019 Q4","Realized macro diagnostic",1,"LineLast",0.335444444444445,0.404
+"2019 Q4","Realized macro diagnostic",1,"LineFitted",0.242208267177036,0.260053237418931
+"2019 Q4","Realized macro diagnostic",1,"SignedLast",0.825888888888889,0.905
+"2019 Q4","Realized macro diagnostic",1,"SignedFitted",0.22724853702674,0.194432074897935
+"2019 Q4","Realized macro diagnostic",1,"CombinedLast",1.16133333333333,1.309
+"2019 Q4","Realized macro diagnostic",1,"CombinedSeparate",0.460969279925574,0.454485312316866
+"2019 Q4","Realized macro diagnostic",1,"CombinedMerged",0.520810521215015,0.53651473069146
+"2019 Q4","Realized macro diagnostic",1,"ShortRate_pp",0,0
+"2019 Q4","Realized macro diagnostic",1,"IELast",1.89133333333333,2.15933333333333
+"2019 Q4","Realized macro diagnostic",1,"IEOneFactor",0.491751765121585,0.638917317668715
+"2019 Q4","Realized macro diagnostic",1,"IESeparate",0.732202823347439,0.725832743101584
+"2019 Q4","Realized macro diagnostic",1,"IEMerged",0.79204406463688,0.807862161476178
+"2022 Q1","Anchored",1,"LineLast",1.62022222222222,2.344
+"2022 Q1","Anchored",1,"LineFitted",1.49941160063686,2.18901859728695
+"2022 Q1","Anchored",1,"SignedLast",3.13511111111111,3.67266666666667
+"2022 Q1","Anchored",1,"SignedFitted",3.14202122530215,3.70558581149181
+"2022 Q1","Anchored",1,"CombinedLast",4.75533333333333,6.01666666666667
+"2022 Q1","Anchored",1,"CombinedSeparate",4.64143282593901,5.89460440877876
+"2022 Q1","Anchored",1,"CombinedMerged",4.56094415272955,5.84101477574893
+"2022 Q1","Anchored",1,"ShortRate_pp",4.0810184302727,5.0783543626931
+"2022 Q1","Anchored",1,"IELast",8.06388888888889,11.1516666666667
+"2022 Q1","Anchored",1,"IEOneFactor",7.65976152896117,10.8188888444393
+"2022 Q1","Anchored",1,"IESeparate",7.98055995203149,11.0839846716722
+"2022 Q1","Anchored",1,"IEMerged",7.90007127882203,11.0303950386423
+"2022 Q1","Flat",1,"LineLast",1.62022222222222,2.344
+"2022 Q1","Flat",1,"LineFitted",1.48350042334062,2.16159965419542
+"2022 Q1","Flat",1,"SignedLast",3.13511111111111,3.67266666666667
+"2022 Q1","Flat",1,"SignedFitted",3.07839310574064,3.61254723085075
+"2022 Q1","Flat",1,"CombinedLast",4.75533333333333,6.01666666666667
+"2022 Q1","Flat",1,"CombinedSeparate",4.56189352908125,5.77414688504617
+"2022 Q1","Flat",1,"CombinedMerged",4.47483014116267,5.71181515344099
+"2022 Q1","Flat",1,"ShortRate_pp",3.97777777777778,4.93333333333333
+"2022 Q1","Flat",1,"IELast",8.06388888888889,11.1516666666667
+"2022 Q1","Flat",1,"IEOneFactor",7.48345453079242,10.5712323085702
+"2022 Q1","Flat",1,"IESeparate",7.84745009761945,10.8814301921835
+"2022 Q1","Flat",1,"IEMerged",7.76038670970087,10.8190984605783
+"2022 Q1","Realized macro diagnostic",1,"LineLast",1.62022222222222,2.344
+"2022 Q1","Realized macro diagnostic",1,"LineFitted",0.823357555185513,1.08469286166541
+"2022 Q1","Realized macro diagnostic",1,"SignedLast",3.13511111111111,3.67266666666667
+"2022 Q1","Realized macro diagnostic",1,"SignedFitted",0.655227478757227,0.561719276351546
+"2022 Q1","Realized macro diagnostic",1,"CombinedLast",4.75533333333333,6.01666666666667
+"2022 Q1","Realized macro diagnostic",1,"CombinedSeparate",1.39120538108171,1.38427317943386
+"2022 Q1","Realized macro diagnostic",1,"CombinedMerged",0.987658606865548,0.912993592447314
+"2022 Q1","Realized macro diagnostic",1,"ShortRate_pp",0,0
+"2022 Q1","Realized macro diagnostic",1,"IELast",8.06388888888889,11.1516666666667
+"2022 Q1","Realized macro diagnostic",1,"IEOneFactor",1.35551903348035,2.14643868370756
+"2022 Q1","Realized macro diagnostic",1,"IESeparate",2.56994875241199,3.52024463180116
+"2022 Q1","Realized macro diagnostic",1,"IEMerged",2.16910656415191,3.04896504481462

@@ -1,0 +1,388 @@
+"Target","Method","Model","Scope","MAPE","MAE_USD_bn","Valid_Origins"
+"II","Flat rates","Last","All",39.8495343242325,2.45486666666667,20
+"II","Flat rates","Last","Calibration",25.6278342082809,1.11508888888889,5
+"II","Flat rates","Last","Later",46.1295231530102,4.76560317460317,7
+"II","Flat rates","Seasonal","All",45.7138827325763,2.65048333333333,20
+"II","Flat rates","Seasonal","Calibration",34.5877466705922,1.50753333333333,5
+"II","Flat rates","Seasonal","Later",49.3896825516202,4.84111111111111,7
+"II","Flat rates","II_AR_log","All",NA,NA,16
+"II","Flat rates","II_AR_log","Calibration",37.6751101269629,1.61454532073414,5
+"II","Flat rates","II_AR_log","Later",44.3080626910795,4.63663589903992,7
+"II","Flat rates","II_AR_level","All",NA,NA,13
+"II","Flat rates","II_AR_level","Calibration",NA,NA,3
+"II","Flat rates","II_AR_level","Later",44.0008017571197,4.61532523249732,7
+"II","Flat rates","II_rate_lagged","All",44.7018444052829,2.66074305319954,20
+"II","Flat rates","II_rate_lagged","Calibration",19.1506296666976,0.773785239096809,5
+"II","Flat rates","II_rate_lagged","Later",58.572537343935,5.39854032024563,7
+"II","Flat rates","II_lending_exposure","All",42.5184795890774,2.60918937478491,20
+"II","Flat rates","II_lending_exposure","Calibration",22.210657141318,0.947364678383813,5
+"II","Flat rates","II_lending_exposure","Later",57.1090488338554,5.3407924507873,7
+"II","Flat rates","II_lending_and_rate","All",38.5139489724108,2.38753475281989,20
+"II","Flat rates","II_lending_and_rate","Calibration",22.6424191363841,0.974963972468307,5
+"II","Flat rates","II_lending_and_rate","Later",46.8102833301508,4.73285633125621,7
+"II","Flat rates","II_lending_and_rate_lagged","All",38.9143999469717,2.35575078853665,20
+"II","Flat rates","II_lending_and_rate_lagged","Calibration",19.4918044806807,0.788593256536891,5
+"II","Flat rates","II_lending_and_rate_lagged","Later",45.3039751281907,4.6281758292771,7
+"II","Flat rates","II_liquid_and_rate","All",43.4259243756272,2.6085563023369,20
+"II","Flat rates","II_liquid_and_rate","Calibration",20.3114594702356,0.840461204682113,5
+"II","Flat rates","II_liquid_and_rate","Later",55.5638818411016,5.24605031240763,7
+"II","Flat rates","II_change_rate","All",41.8876469020725,2.47095255976893,20
+"II","Flat rates","II_change_rate","Calibration",25.9050605873507,1.12310032354504,5
+"II","Flat rates","II_change_rate","Later",43.8941207455804,4.5943627151234,7
+"II","Flat rates","II_change_exposure","All",42.1793793147596,2.48151184801722,20
+"II","Flat rates","II_change_exposure","Calibration",25.9472341726388,1.12742871554705,5
+"II","Flat rates","II_change_exposure","Later",43.9594495054843,4.60003538398304,7
+"II","Flat rates","II_lending_no_lag","All",42.0664989657383,2.61020099816831,20
+"II","Flat rates","II_lending_no_lag","Calibration",24.6817727648885,1.07466596952422,5
+"II","Flat rates","II_lending_no_lag","Later",58.9983620577509,5.39671562910319,7
+"IE","Flat rates","Last","All",175.061320503761,2.50200555555556,20
+"IE","Flat rates","Last","Calibration",47.8494623976641,1.05971111111111,5
+"IE","Flat rates","Last","Later",70.0429081328767,4.53966666666667,7
+"IE","Flat rates","Seasonal","All",214.119123309377,2.70596111111111,20
+"IE","Flat rates","Seasonal","Calibration",55.0024768767816,1.33231111111111,5
+"IE","Flat rates","Seasonal","Later",117.350525139915,4.63825396825397,7
+"IE","Flat rates","IE_AR_log","All",174.606782121136,2.5278779263119,20
+"IE","Flat rates","IE_AR_log","Calibration",49.6700781480593,1.21484731053258,5
+"IE","Flat rates","IE_AR_log","Later",72.0079397163411,4.52858705172162,7
+"IE","Flat rates","IE_AR_level","All",NA,NA,14
+"IE","Flat rates","IE_AR_level","Calibration",NA,NA,4
+"IE","Flat rates","IE_AR_level","Later",72.9145001850033,4.450055282236,7
+"IE","Flat rates","IE_rate","All",210.068733405926,2.54372775355534,20
+"IE","Flat rates","IE_rate","Calibration",52.9520180487083,0.733784657748633,5
+"IE","Flat rates","IE_rate","Later",83.1132175871686,4.41574761133246,7
+"IE","Flat rates","IE_funding_exposure","All",213.328771860743,2.53905683748065,20
+"IE","Flat rates","IE_funding_exposure","Calibration",52.4939361834631,0.723981458062802,5
+"IE","Flat rates","IE_funding_exposure","Later",86.2900244245413,4.38236598309576,7
+"IE","Flat rates","IE_borrowing_exposure","All",211.283165658822,2.53427699348812,20
+"IE","Flat rates","IE_borrowing_exposure","Calibration",51.5624483586758,0.71309468923264,5
+"IE","Flat rates","IE_borrowing_exposure","Later",85.3225569452235,4.40026510965729,7
+"IE","Flat rates","IE_funding_and_rate","All",192.411268249002,2.54504751977898,20
+"IE","Flat rates","IE_funding_and_rate","Calibration",44.3582836572393,0.754465297677729,5
+"IE","Flat rates","IE_funding_and_rate","Later",72.1134753111231,4.5846466703525,7
+"IE","Flat rates","IE_funding_and_BBB","All",182.257879211448,2.47050545154868,20
+"IE","Flat rates","IE_funding_and_BBB","Calibration",48.4392733176765,0.718880126717142,5
+"IE","Flat rates","IE_funding_and_BBB","Later",66.0565079122925,4.48375661154024,7
+"IE","Flat rates","IE_rate_deposits","All",152.696938598064,2.39719727773243,20
+"IE","Flat rates","IE_rate_deposits","Calibration",44.178306546558,0.929884584088543,5
+"IE","Flat rates","IE_rate_deposits","Later",67.9821189566931,4.55989421768468,7
+"IE","Flat rates","IE_change_rate","All",163.498616516754,2.50130824664686,20
+"IE","Flat rates","IE_change_rate","Calibration",48.4675467415996,1.11636963098261,5
+"IE","Flat rates","IE_change_rate","Later",70.8728011288709,4.63842671173193,7
+"IE","Flat rates","IE_change_exposure","All",162.170338979147,2.49761320805858,20
+"IE","Flat rates","IE_change_exposure","Calibration",48.306030984762,1.11546715286591,5
+"IE","Flat rates","IE_change_exposure","Later",71.0270699739027,4.64539962320945,7
+"IE","Flat rates","IE_funding_no_lag","All",170.454813978131,2.41694738327043,20
+"IE","Flat rates","IE_funding_no_lag","Calibration",50.9726137026089,1.20632583900748,5
+"IE","Flat rates","IE_funding_no_lag","Later",94.3870850616772,4.37573055198162,7
+"NIR","Flat rates","Last","All",14.8375094430907,1.60287777777778,20
+"NIR","Flat rates","Last","Calibration",9.90934647089108,0.863844444444444,5
+"NIR","Flat rates","Last","Later",12.7006934834206,1.39049206349206,7
+"NIR","Flat rates","Seasonal","All",15.9197319093282,1.74761666666667,20
+"NIR","Flat rates","Seasonal","Calibration",9.24196687833538,0.822955555555555,5
+"NIR","Flat rates","Seasonal","Later",13.4418267714917,1.52639682539683,7
+"NIR","Flat rates","NIR_AR_level","All",17.9948408212977,2.00326274104773,20
+"NIR","Flat rates","NIR_AR_level","Calibration",11.7245923815035,1.06661686156287,5
+"NIR","Flat rates","NIR_AR_level","Later",14.2684123252299,1.65376433187705,7
+"NIR","Flat rates","NIR_AR_log","All",19.2116284533801,2.1356186558555,20
+"NIR","Flat rates","NIR_AR_log","Calibration",12.4097059318869,1.12761714690804,5
+"NIR","Flat rates","NIR_AR_log","Later",16.5169919821587,1.91054551778101,7
+"NIR","Flat rates","NIR_equities","All",20.3493735124847,2.27443642936237,20
+"NIR","Flat rates","NIR_equities","Calibration",10.9262125664401,0.994583976061158,5
+"NIR","Flat rates","NIR_equities","Later",21.0382294943633,2.41451212129463,7
+"NIR","Flat rates","NIR_volatility","All",17.7974526392442,1.97342035722136,20
+"NIR","Flat rates","NIR_volatility","Calibration",11.2877647823582,1.02675605182992,5
+"NIR","Flat rates","NIR_volatility","Later",15.3624182789187,1.77694167471739,7
+"NIR","Flat rates","NIR_activity","All",21.3126348886231,2.37665406830207,20
+"NIR","Flat rates","NIR_activity","Calibration",11.3517854011897,1.03359527391095,5
+"NIR","Flat rates","NIR_activity","Later",15.3712851622959,1.78245945671166,7
+"NIR","Flat rates","NIR_equities_and_GDP","All",22.9943808123746,2.5050804160591,20
+"NIR","Flat rates","NIR_equities_and_GDP","Calibration",15.6453181173572,1.41345241088737,5
+"NIR","Flat rates","NIR_equities_and_GDP","Later",15.6059497726085,1.76640266772878,7
+"NIR","Flat rates","NIR_equities_change","All",14.5653842342304,1.56447645887582,20
+"NIR","Flat rates","NIR_equities_change","Calibration",10.9021586435326,0.908082951546928,5
+"NIR","Flat rates","NIR_equities_change","Later",11.960775479278,1.30614929646962,7
+"NIR","Flat rates","NIR_volatility_change","All",15.5170876816978,1.67667998176529,20
+"NIR","Flat rates","NIR_volatility_change","Calibration",9.16585086950468,0.800148420801482,5
+"NIR","Flat rates","NIR_volatility_change","Later",16.4336197950108,1.78618180432566,7
+"NIE","Flat rates","Last","All",10.0777937569783,0.933361111111111,20
+"NIE","Flat rates","Last","Calibration",6.63641387986581,0.503466666666667,5
+"NIE","Flat rates","Last","Later",6.68859141984935,0.673253968253968,7
+"NIE","Flat rates","Seasonal","All",11.8276604400072,1.10345,20
+"NIE","Flat rates","Seasonal","Calibration",7.61471092111345,0.584888888888889,5
+"NIE","Flat rates","Seasonal","Later",8.94421898073216,0.899746031746032,7
+"NIE","Flat rates","NIE_AR_level","All",18.2992207850291,1.74029298972073,20
+"NIE","Flat rates","NIE_AR_level","Calibration",8.62388742103092,0.667094273711742,5
+"NIE","Flat rates","NIE_AR_level","Later",22.2330148662265,2.24656573990029,7
+"NIE","Flat rates","NIE_AR_log","All",18.769301609191,1.78310627628563,20
+"NIE","Flat rates","NIE_AR_log","Calibration",9.0660574494183,0.700394592874362,5
+"NIE","Flat rates","NIE_AR_log","Later",22.8253983384448,2.3063100245196,7
+"NIE","Flat rates","NIE_assets","All",10.5776354835634,0.989518947950515,20
+"NIE","Flat rates","NIE_assets","Calibration",6.20642354448718,0.479932678168545,5
+"NIE","Flat rates","NIE_assets","Later",9.06374276241183,0.895077263304051,7
+"NIE","Flat rates","NIE_activity","All",19.5935809475372,1.87049016734095,20
+"NIE","Flat rates","NIE_activity","Calibration",7.27181955444433,0.564251867774867,5
+"NIE","Flat rates","NIE_activity","Later",22.509926256743,2.27329817787358,7
+"NIE","Flat rates","NIE_change_assets","All",9.03039871690761,0.836042542458142,20
+"NIE","Flat rates","NIE_change_assets","Calibration",5.93952465734313,0.446409662992337,5
+"NIE","Flat rates","NIE_change_assets","Later",5.73010727516674,0.573724340351309,7
+"NIE","Flat rates","NIE_change_trading","All",9.16950744558335,0.849584986930465,20
+"NIE","Flat rates","NIE_change_trading","Calibration",5.89582214980687,0.443682424129098,5
+"NIE","Flat rates","NIE_change_trading","Later",6.13600318870663,0.611704119831905,7
+"II","Anchored AR(1)","Last","All",39.8495343242325,2.45486666666667,20
+"II","Anchored AR(1)","Last","Calibration",25.6278342082809,1.11508888888889,5
+"II","Anchored AR(1)","Last","Later",46.1295231530102,4.76560317460317,7
+"II","Anchored AR(1)","Seasonal","All",45.7138827325763,2.65048333333333,20
+"II","Anchored AR(1)","Seasonal","Calibration",34.5877466705922,1.50753333333333,5
+"II","Anchored AR(1)","Seasonal","Later",49.3896825516202,4.84111111111111,7
+"II","Anchored AR(1)","II_AR_log","All",NA,NA,16
+"II","Anchored AR(1)","II_AR_log","Calibration",37.6751101269629,1.61454532073414,5
+"II","Anchored AR(1)","II_AR_log","Later",44.3080626910795,4.63663589903992,7
+"II","Anchored AR(1)","II_AR_level","All",NA,NA,13
+"II","Anchored AR(1)","II_AR_level","Calibration",NA,NA,3
+"II","Anchored AR(1)","II_AR_level","Later",44.0008017571197,4.61532523249732,7
+"II","Anchored AR(1)","II_rate_lagged","All",40.0842410605726,2.49519960875326,20
+"II","Anchored AR(1)","II_rate_lagged","Calibration",22.3434594489477,0.976767280321001,5
+"II","Anchored AR(1)","II_rate_lagged","Later",51.9891214487338,5.06854691433065,7
+"II","Anchored AR(1)","II_lending_exposure","All",38.1865156225322,2.44676101132343,20
+"II","Anchored AR(1)","II_lending_exposure","Calibration",27.8955990978555,1.24921677890872,5
+"II","Anchored AR(1)","II_lending_exposure","Later",48.2798709000816,4.90050546378699,7
+"II","Anchored AR(1)","II_lending_and_rate","All",36.1328497691998,2.29304335170514,20
+"II","Anchored AR(1)","II_lending_and_rate","Calibration",28.5136631302702,1.27894231467942,5
+"II","Anchored AR(1)","II_lending_and_rate","Later",42.604903863086,4.45691023352525,7
+"II","Anchored AR(1)","II_lending_and_rate_lagged","All",36.1528367907169,2.24254144554053,20
+"II","Anchored AR(1)","II_lending_and_rate_lagged","Calibration",22.7172856682083,0.988995252012297,5
+"II","Anchored AR(1)","II_lending_and_rate_lagged","Later",42.682672093808,4.40815688290035,7
+"II","Anchored AR(1)","II_liquid_and_rate","All",38.8304601898565,2.47199175256638,20
+"II","Anchored AR(1)","II_liquid_and_rate","Calibration",27.2517812198486,1.22550692112859,5
+"II","Anchored AR(1)","II_liquid_and_rate","Later",49.8160922719671,4.96661099886716,7
+"II","Anchored AR(1)","II_change_rate","All",42.8567394824363,2.47501755796439,20
+"II","Anchored AR(1)","II_change_rate","Calibration",29.5319697113442,1.31028166549775,5
+"II","Anchored AR(1)","II_change_rate","Later",43.3312494101151,4.45098617937572,7
+"II","Anchored AR(1)","II_change_exposure","All",43.105862556213,2.47776824959777,20
+"II","Anchored AR(1)","II_change_exposure","Calibration",29.7031733922673,1.3213047068984,5
+"II","Anchored AR(1)","II_change_exposure","Later",43.3929369350031,4.43549832722747,7
+"II","Anchored AR(1)","II_lending_no_lag","All",38.0906320988579,2.46198110540491,20
+"II","Anchored AR(1)","II_lending_no_lag","Calibration",31.1964596919825,1.40154668567796,5
+"II","Anchored AR(1)","II_lending_no_lag","Later",49.3260206996339,4.9282537431621,7
+"IE","Anchored AR(1)","Last","All",175.061320503761,2.50200555555556,20
+"IE","Anchored AR(1)","Last","Calibration",47.8494623976641,1.05971111111111,5
+"IE","Anchored AR(1)","Last","Later",70.0429081328767,4.53966666666667,7
+"IE","Anchored AR(1)","Seasonal","All",214.119123309377,2.70596111111111,20
+"IE","Anchored AR(1)","Seasonal","Calibration",55.0024768767816,1.33231111111111,5
+"IE","Anchored AR(1)","Seasonal","Later",117.350525139915,4.63825396825397,7
+"IE","Anchored AR(1)","IE_AR_log","All",174.606782121136,2.5278779263119,20
+"IE","Anchored AR(1)","IE_AR_log","Calibration",49.6700781480593,1.21484731053258,5
+"IE","Anchored AR(1)","IE_AR_log","Later",72.0079397163411,4.52858705172162,7
+"IE","Anchored AR(1)","IE_AR_level","All",NA,NA,14
+"IE","Anchored AR(1)","IE_AR_level","Calibration",NA,NA,4
+"IE","Anchored AR(1)","IE_AR_level","Later",72.9145001850033,4.450055282236,7
+"IE","Anchored AR(1)","IE_rate","All",219.201847918264,2.50025499215245,20
+"IE","Anchored AR(1)","IE_rate","Calibration",47.061513107847,0.749592028400879,5
+"IE","Anchored AR(1)","IE_rate","Later",107.737420944991,4.32722506860992,7
+"IE","Anchored AR(1)","IE_funding_exposure","All",226.76921718043,2.49487883130428,20
+"IE","Anchored AR(1)","IE_funding_exposure","Calibration",46.5944128889339,0.740458462905494,5
+"IE","Anchored AR(1)","IE_funding_exposure","Later",118.347581613851,4.27433702321088,7
+"IE","Anchored AR(1)","IE_borrowing_exposure","All",222.1716620847,2.49419482080647,20
+"IE","Anchored AR(1)","IE_borrowing_exposure","Calibration",46.074841912373,0.737418192062448,5
+"IE","Anchored AR(1)","IE_borrowing_exposure","Later",112.790620869455,4.30620518795836,7
+"IE","Anchored AR(1)","IE_funding_and_rate","All",200.145393663886,2.50444913244721,20
+"IE","Anchored AR(1)","IE_funding_and_rate","Calibration",42.985062110622,0.837242843800477,5
+"IE","Anchored AR(1)","IE_funding_and_rate","Later",85.3456131789927,4.44080154470328,7
+"IE","Anchored AR(1)","IE_funding_and_BBB","All",201.529960995886,2.43106157864131,20
+"IE","Anchored AR(1)","IE_funding_and_BBB","Calibration",40.3030967054903,0.753371898867516,5
+"IE","Anchored AR(1)","IE_funding_and_BBB","Later",90.8994264012803,4.30675831367448,7
+"IE","Anchored AR(1)","IE_rate_deposits","All",142.44341814404,2.38178331784061,20
+"IE","Anchored AR(1)","IE_rate_deposits","Calibration",48.3004394602671,1.2433689541389,5
+"IE","Anchored AR(1)","IE_rate_deposits","Later",72.432763210968,4.51411946210482,7
+"IE","Anchored AR(1)","IE_change_rate","All",NA,NA,19
+"IE","Anchored AR(1)","IE_change_rate","Calibration",51.7342326486877,1.31285073064333,5
+"IE","Anchored AR(1)","IE_change_rate","Later",NA,NA,6
+"IE","Anchored AR(1)","IE_change_exposure","All",NA,NA,19
+"IE","Anchored AR(1)","IE_change_exposure","Calibration",51.3986633604414,1.30906827699246,5
+"IE","Anchored AR(1)","IE_change_exposure","Later",NA,NA,6
+"IE","Anchored AR(1)","IE_funding_no_lag","All",192.090247042812,2.42972366907603,20
+"IE","Anchored AR(1)","IE_funding_no_lag","Calibration",51.1825680098874,1.26937967032905,5
+"IE","Anchored AR(1)","IE_funding_no_lag","Later",131.405410376574,4.29138444097843,7
+"NIR","Anchored AR(1)","Last","All",14.8375094430907,1.60287777777778,20
+"NIR","Anchored AR(1)","Last","Calibration",9.90934647089108,0.863844444444444,5
+"NIR","Anchored AR(1)","Last","Later",12.7006934834206,1.39049206349206,7
+"NIR","Anchored AR(1)","Seasonal","All",15.9197319093282,1.74761666666667,20
+"NIR","Anchored AR(1)","Seasonal","Calibration",9.24196687833538,0.822955555555555,5
+"NIR","Anchored AR(1)","Seasonal","Later",13.4418267714917,1.52639682539683,7
+"NIR","Anchored AR(1)","NIR_AR_level","All",17.9948408212977,2.00326274104773,20
+"NIR","Anchored AR(1)","NIR_AR_level","Calibration",11.7245923815035,1.06661686156287,5
+"NIR","Anchored AR(1)","NIR_AR_level","Later",14.2684123252299,1.65376433187705,7
+"NIR","Anchored AR(1)","NIR_AR_log","All",19.2116284533801,2.1356186558555,20
+"NIR","Anchored AR(1)","NIR_AR_log","Calibration",12.4097059318869,1.12761714690804,5
+"NIR","Anchored AR(1)","NIR_AR_log","Later",16.5169919821587,1.91054551778101,7
+"NIR","Anchored AR(1)","NIR_equities","All",20.3493735124847,2.27443642936237,20
+"NIR","Anchored AR(1)","NIR_equities","Calibration",10.9262125664401,0.994583976061158,5
+"NIR","Anchored AR(1)","NIR_equities","Later",21.0382294943633,2.41451212129463,7
+"NIR","Anchored AR(1)","NIR_volatility","All",17.7974526392442,1.97342035722136,20
+"NIR","Anchored AR(1)","NIR_volatility","Calibration",11.2877647823582,1.02675605182992,5
+"NIR","Anchored AR(1)","NIR_volatility","Later",15.3624182789187,1.77694167471739,7
+"NIR","Anchored AR(1)","NIR_activity","All",21.3126348886231,2.37665406830207,20
+"NIR","Anchored AR(1)","NIR_activity","Calibration",11.3517854011897,1.03359527391095,5
+"NIR","Anchored AR(1)","NIR_activity","Later",15.3712851622959,1.78245945671166,7
+"NIR","Anchored AR(1)","NIR_equities_and_GDP","All",22.9943808123746,2.5050804160591,20
+"NIR","Anchored AR(1)","NIR_equities_and_GDP","Calibration",15.6453181173572,1.41345241088737,5
+"NIR","Anchored AR(1)","NIR_equities_and_GDP","Later",15.6059497726085,1.76640266772878,7
+"NIR","Anchored AR(1)","NIR_equities_change","All",14.5653842342304,1.56447645887582,20
+"NIR","Anchored AR(1)","NIR_equities_change","Calibration",10.9021586435326,0.908082951546928,5
+"NIR","Anchored AR(1)","NIR_equities_change","Later",11.960775479278,1.30614929646962,7
+"NIR","Anchored AR(1)","NIR_volatility_change","All",15.5170876816978,1.67667998176529,20
+"NIR","Anchored AR(1)","NIR_volatility_change","Calibration",9.16585086950468,0.800148420801482,5
+"NIR","Anchored AR(1)","NIR_volatility_change","Later",16.4336197950108,1.78618180432566,7
+"NIE","Anchored AR(1)","Last","All",10.0777937569783,0.933361111111111,20
+"NIE","Anchored AR(1)","Last","Calibration",6.63641387986581,0.503466666666667,5
+"NIE","Anchored AR(1)","Last","Later",6.68859141984935,0.673253968253968,7
+"NIE","Anchored AR(1)","Seasonal","All",11.8276604400072,1.10345,20
+"NIE","Anchored AR(1)","Seasonal","Calibration",7.61471092111345,0.584888888888889,5
+"NIE","Anchored AR(1)","Seasonal","Later",8.94421898073216,0.899746031746032,7
+"NIE","Anchored AR(1)","NIE_AR_level","All",18.2992207850291,1.74029298972073,20
+"NIE","Anchored AR(1)","NIE_AR_level","Calibration",8.62388742103092,0.667094273711742,5
+"NIE","Anchored AR(1)","NIE_AR_level","Later",22.2330148662265,2.24656573990029,7
+"NIE","Anchored AR(1)","NIE_AR_log","All",18.769301609191,1.78310627628563,20
+"NIE","Anchored AR(1)","NIE_AR_log","Calibration",9.0660574494183,0.700394592874362,5
+"NIE","Anchored AR(1)","NIE_AR_log","Later",22.8253983384448,2.3063100245196,7
+"NIE","Anchored AR(1)","NIE_assets","All",10.5776354835634,0.989518947950515,20
+"NIE","Anchored AR(1)","NIE_assets","Calibration",6.20642354448718,0.479932678168545,5
+"NIE","Anchored AR(1)","NIE_assets","Later",9.06374276241183,0.895077263304051,7
+"NIE","Anchored AR(1)","NIE_activity","All",19.5935809475372,1.87049016734095,20
+"NIE","Anchored AR(1)","NIE_activity","Calibration",7.27181955444433,0.564251867774867,5
+"NIE","Anchored AR(1)","NIE_activity","Later",22.509926256743,2.27329817787358,7
+"NIE","Anchored AR(1)","NIE_change_assets","All",9.03039871690761,0.836042542458142,20
+"NIE","Anchored AR(1)","NIE_change_assets","Calibration",5.93952465734313,0.446409662992337,5
+"NIE","Anchored AR(1)","NIE_change_assets","Later",5.73010727516674,0.573724340351309,7
+"NIE","Anchored AR(1)","NIE_change_trading","All",9.16950744558335,0.849584986930465,20
+"NIE","Anchored AR(1)","NIE_change_trading","Calibration",5.89582214980687,0.443682424129098,5
+"NIE","Anchored AR(1)","NIE_change_trading","Later",6.13600318870663,0.611704119831905,7
+"II","Damped recent trend","Last","All",39.8495343242325,2.45486666666667,20
+"II","Damped recent trend","Last","Calibration",25.6278342082809,1.11508888888889,5
+"II","Damped recent trend","Last","Later",46.1295231530102,4.76560317460317,7
+"II","Damped recent trend","Seasonal","All",45.7138827325763,2.65048333333333,20
+"II","Damped recent trend","Seasonal","Calibration",34.5877466705922,1.50753333333333,5
+"II","Damped recent trend","Seasonal","Later",49.3896825516202,4.84111111111111,7
+"II","Damped recent trend","II_AR_log","All",NA,NA,16
+"II","Damped recent trend","II_AR_log","Calibration",37.6751101269629,1.61454532073414,5
+"II","Damped recent trend","II_AR_log","Later",44.3080626910795,4.63663589903992,7
+"II","Damped recent trend","II_AR_level","All",NA,NA,13
+"II","Damped recent trend","II_AR_level","Calibration",NA,NA,3
+"II","Damped recent trend","II_AR_level","Later",44.0008017571197,4.61532523249732,7
+"II","Damped recent trend","II_rate_lagged","All",49.0632046097816,2.77413043934474,20
+"II","Damped recent trend","II_rate_lagged","Calibration",19.1592736895404,0.682991495701042,5
+"II","Damped recent trend","II_rate_lagged","Later",59.6882615070915,5.43316320134725,7
+"II","Damped recent trend","II_lending_exposure","All",45.5448755838972,2.66964574721865,20
+"II","Damped recent trend","II_lending_exposure","Calibration",18.1720557210951,0.68840578402884,5
+"II","Damped recent trend","II_lending_exposure","Later",58.5019797479397,5.37762483947633,7
+"II","Damped recent trend","II_lending_and_rate","All",40.8363574552231,2.4253892737809,20
+"II","Damped recent trend","II_lending_and_rate","Calibration",17.4842229164797,0.673543289439121,5
+"II","Damped recent trend","II_lending_and_rate","Later",47.9900549040778,4.76538321571674,7
+"II","Damped recent trend","II_lending_and_rate_lagged","All",42.1870497627746,2.43488385584422,20
+"II","Damped recent trend","II_lending_and_rate_lagged","Calibration",19.0248861579514,0.681431913249371,5
+"II","Damped recent trend","II_lending_and_rate_lagged","Later",45.8033838726097,4.64187473249588,7
+"II","Damped recent trend","II_liquid_and_rate","All",53.6492027868051,2.91176759267413,20
+"II","Damped recent trend","II_liquid_and_rate","Calibration",26.2523392194574,0.94109958457492,5
+"II","Damped recent trend","II_liquid_and_rate","Later",56.2936420897971,5.26258910692563,7
+"II","Damped recent trend","II_change_rate","All",41.6374732940215,2.44080522405951,20
+"II","Damped recent trend","II_change_rate","Calibration",21.192182676929,0.877994860143226,5
+"II","Damped recent trend","II_change_rate","Later",44.5835021535067,4.61143024270541,7
+"II","Damped recent trend","II_change_exposure","All",42.0783501528216,2.4534329355133,20
+"II","Damped recent trend","II_change_exposure","Calibration",21.1823448074051,0.87822430979657,5
+"II","Damped recent trend","II_change_exposure","Later",44.7088811070143,4.61549816185762,7
+"II","Damped recent trend","II_lending_no_lag","All",44.3405870498928,2.63919085074908,20
+"II","Damped recent trend","II_lending_no_lag","Calibration",18.0097453817578,0.714745676836199,5
+"II","Damped recent trend","II_lending_no_lag","Later",60.4782596783756,5.43395679653499,7
+"IE","Damped recent trend","Last","All",175.061320503761,2.50200555555556,20
+"IE","Damped recent trend","Last","Calibration",47.8494623976641,1.05971111111111,5
+"IE","Damped recent trend","Last","Later",70.0429081328767,4.53966666666667,7
+"IE","Damped recent trend","Seasonal","All",214.119123309377,2.70596111111111,20
+"IE","Damped recent trend","Seasonal","Calibration",55.0024768767816,1.33231111111111,5
+"IE","Damped recent trend","Seasonal","Later",117.350525139915,4.63825396825397,7
+"IE","Damped recent trend","IE_AR_log","All",174.606782121136,2.5278779263119,20
+"IE","Damped recent trend","IE_AR_log","Calibration",49.6700781480593,1.21484731053258,5
+"IE","Damped recent trend","IE_AR_log","Later",72.0079397163411,4.52858705172162,7
+"IE","Damped recent trend","IE_AR_level","All",NA,NA,14
+"IE","Damped recent trend","IE_AR_level","Calibration",NA,NA,4
+"IE","Damped recent trend","IE_AR_level","Later",72.9145001850033,4.450055282236,7
+"IE","Damped recent trend","IE_rate","All",212.985939581657,2.59498888480569,20
+"IE","Damped recent trend","IE_rate","Calibration",63.8950047619282,0.793248409169704,5
+"IE","Damped recent trend","IE_rate","Later",76.9945954632129,4.39414097839935,7
+"IE","Damped recent trend","IE_funding_exposure","All",214.547823611822,2.58494604312707,20
+"IE","Damped recent trend","IE_funding_exposure","Calibration",63.8107314983468,0.793176298721826,5
+"IE","Damped recent trend","IE_funding_exposure","Later",78.4320324726454,4.35075506321619,7
+"IE","Damped recent trend","IE_borrowing_exposure","All",213.606171085436,2.58234692792555,20
+"IE","Damped recent trend","IE_borrowing_exposure","Calibration",62.3357421241299,0.771449750382783,5
+"IE","Damped recent trend","IE_borrowing_exposure","Later",78.5932813493072,4.37527546953777,7
+"IE","Damped recent trend","IE_funding_and_rate","All",194.120485731901,2.55725965534475,20
+"IE","Damped recent trend","IE_funding_and_rate","Calibration",47.7751780478222,0.680430648572597,5
+"IE","Damped recent trend","IE_funding_and_rate","Later",73.7949279963657,4.59192109420723,7
+"IE","Damped recent trend","IE_funding_and_BBB","All",NA,NA,17
+"IE","Damped recent trend","IE_funding_and_BBB","Calibration",62.0090433591302,0.788507986863875,5
+"IE","Damped recent trend","IE_funding_and_BBB","Later",NA,NA,4
+"IE","Damped recent trend","IE_rate_deposits","All",196.735910683627,2.65338509236226,20
+"IE","Damped recent trend","IE_rate_deposits","Calibration",56.3943167414029,0.778687668094274,5
+"IE","Damped recent trend","IE_rate_deposits","Later",67.537664267368,4.55800148027795,7
+"IE","Damped recent trend","IE_change_rate","All",NA,NA,19
+"IE","Damped recent trend","IE_change_rate","Calibration",43.9578722099178,0.855322787675582,5
+"IE","Damped recent trend","IE_change_rate","Later",NA,NA,6
+"IE","Damped recent trend","IE_change_exposure","All",NA,NA,19
+"IE","Damped recent trend","IE_change_exposure","Calibration",44.0900399352392,0.859639333911947,5
+"IE","Damped recent trend","IE_change_exposure","Later",NA,NA,6
+"IE","Damped recent trend","IE_funding_no_lag","All",161.1426467955,2.36383745401273,20
+"IE","Damped recent trend","IE_funding_no_lag","Calibration",50.1445045378397,1.11298895393245,5
+"IE","Damped recent trend","IE_funding_no_lag","Later",85.9189559329566,4.33985476799126,7
+"NIR","Damped recent trend","Last","All",14.8375094430907,1.60287777777778,20
+"NIR","Damped recent trend","Last","Calibration",9.90934647089108,0.863844444444444,5
+"NIR","Damped recent trend","Last","Later",12.7006934834206,1.39049206349206,7
+"NIR","Damped recent trend","Seasonal","All",15.9197319093282,1.74761666666667,20
+"NIR","Damped recent trend","Seasonal","Calibration",9.24196687833538,0.822955555555555,5
+"NIR","Damped recent trend","Seasonal","Later",13.4418267714917,1.52639682539683,7
+"NIR","Damped recent trend","NIR_AR_level","All",17.9948408212977,2.00326274104773,20
+"NIR","Damped recent trend","NIR_AR_level","Calibration",11.7245923815035,1.06661686156287,5
+"NIR","Damped recent trend","NIR_AR_level","Later",14.2684123252299,1.65376433187705,7
+"NIR","Damped recent trend","NIR_AR_log","All",19.2116284533801,2.1356186558555,20
+"NIR","Damped recent trend","NIR_AR_log","Calibration",12.4097059318869,1.12761714690804,5
+"NIR","Damped recent trend","NIR_AR_log","Later",16.5169919821587,1.91054551778101,7
+"NIR","Damped recent trend","NIR_equities","All",20.3493735124847,2.27443642936237,20
+"NIR","Damped recent trend","NIR_equities","Calibration",10.9262125664401,0.994583976061158,5
+"NIR","Damped recent trend","NIR_equities","Later",21.0382294943633,2.41451212129463,7
+"NIR","Damped recent trend","NIR_volatility","All",17.7974526392442,1.97342035722136,20
+"NIR","Damped recent trend","NIR_volatility","Calibration",11.2877647823582,1.02675605182992,5
+"NIR","Damped recent trend","NIR_volatility","Later",15.3624182789187,1.77694167471739,7
+"NIR","Damped recent trend","NIR_activity","All",21.3126348886231,2.37665406830207,20
+"NIR","Damped recent trend","NIR_activity","Calibration",11.3517854011897,1.03359527391095,5
+"NIR","Damped recent trend","NIR_activity","Later",15.3712851622959,1.78245945671166,7
+"NIR","Damped recent trend","NIR_equities_and_GDP","All",22.9943808123746,2.5050804160591,20
+"NIR","Damped recent trend","NIR_equities_and_GDP","Calibration",15.6453181173572,1.41345241088737,5
+"NIR","Damped recent trend","NIR_equities_and_GDP","Later",15.6059497726085,1.76640266772878,7
+"NIR","Damped recent trend","NIR_equities_change","All",14.5653842342304,1.56447645887582,20
+"NIR","Damped recent trend","NIR_equities_change","Calibration",10.9021586435326,0.908082951546928,5
+"NIR","Damped recent trend","NIR_equities_change","Later",11.960775479278,1.30614929646962,7
+"NIR","Damped recent trend","NIR_volatility_change","All",15.5170876816978,1.67667998176529,20
+"NIR","Damped recent trend","NIR_volatility_change","Calibration",9.16585086950468,0.800148420801482,5
+"NIR","Damped recent trend","NIR_volatility_change","Later",16.4336197950108,1.78618180432566,7
+"NIE","Damped recent trend","Last","All",10.0777937569783,0.933361111111111,20
+"NIE","Damped recent trend","Last","Calibration",6.63641387986581,0.503466666666667,5
+"NIE","Damped recent trend","Last","Later",6.68859141984935,0.673253968253968,7
+"NIE","Damped recent trend","Seasonal","All",11.8276604400072,1.10345,20
+"NIE","Damped recent trend","Seasonal","Calibration",7.61471092111345,0.584888888888889,5
+"NIE","Damped recent trend","Seasonal","Later",8.94421898073216,0.899746031746032,7
+"NIE","Damped recent trend","NIE_AR_level","All",18.2992207850291,1.74029298972073,20
+"NIE","Damped recent trend","NIE_AR_level","Calibration",8.62388742103092,0.667094273711742,5
+"NIE","Damped recent trend","NIE_AR_level","Later",22.2330148662265,2.24656573990029,7
+"NIE","Damped recent trend","NIE_AR_log","All",18.769301609191,1.78310627628563,20
+"NIE","Damped recent trend","NIE_AR_log","Calibration",9.0660574494183,0.700394592874362,5
+"NIE","Damped recent trend","NIE_AR_log","Later",22.8253983384448,2.3063100245196,7
+"NIE","Damped recent trend","NIE_assets","All",10.5776354835634,0.989518947950515,20
+"NIE","Damped recent trend","NIE_assets","Calibration",6.20642354448718,0.479932678168545,5
+"NIE","Damped recent trend","NIE_assets","Later",9.06374276241183,0.895077263304051,7
+"NIE","Damped recent trend","NIE_activity","All",19.5935809475372,1.87049016734095,20
+"NIE","Damped recent trend","NIE_activity","Calibration",7.27181955444433,0.564251867774867,5
+"NIE","Damped recent trend","NIE_activity","Later",22.509926256743,2.27329817787358,7
+"NIE","Damped recent trend","NIE_change_assets","All",9.03039871690761,0.836042542458142,20
+"NIE","Damped recent trend","NIE_change_assets","Calibration",5.93952465734313,0.446409662992337,5
+"NIE","Damped recent trend","NIE_change_assets","Later",5.73010727516674,0.573724340351309,7
+"NIE","Damped recent trend","NIE_change_trading","All",9.16950744558335,0.849584986930465,20
+"NIE","Damped recent trend","NIE_change_trading","Calibration",5.89582214980687,0.443682424129098,5
+"NIE","Damped recent trend","NIE_change_trading","Later",6.13600318870663,0.611704119831905,7

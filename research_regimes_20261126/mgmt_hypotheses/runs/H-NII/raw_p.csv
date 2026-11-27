@@ -1,0 +1,7 @@
+family,item,raw_p,applicable,basis
+H-NII,explanatory_claim,0.9504114637178583,True,"full-sample augmented OLS, HAC lag-4 Bartlett, Wald chi2(4) on claim block"
+H-NII,explanatory_stability,0.0023695761053500923,True,"pooled model with all controls x post and claim x post, Wald chi2(4) on claim x post"
+H-NII,utility_EVE,0.4654534546545345,True,max over 5 applicable required contrasts | assumption_based_eve: fails strict gate 1
+H-NII,utility_h1,0.8127187281271873,True,max over 9 applicable required contrasts
+H-NII,utility_h4,0.8924107589241076,True,max over 7 applicable required contrasts
+H-NII,utility_path,0.9536046395360464,True,max over 3 applicable required contrasts

@@ -1,0 +1,10 @@
+label,target,status,candidate_IS_bn,noclaim_IS_bn,RL_IS_bn,SR_IS_bn,actual_IS_IB_bn,scored,reason
+descriptive — test period previously used for F; no promotion possible,2024 Q3,forecast,1.5625346510851883,1.4898520820210581,1.619,0.938,NOT SUPPLIED,no,no SEC IS IB actual in the outcome file (it contains Y-9C components only) and no custodian SEC actual was supplied
+descriptive — test period previously used for F; no promotion possible,2024 Q4,missing,,,,1.318,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2025 Q1,missing,,,,1.447,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2025 Q2,missing,,,,1.619,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2025 Q3,missing,,,,,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2025 Q4,missing,,,,,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2026 Q1,missing,,,,,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2026 Q2,missing,,,,,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)
+descriptive — test period previously used for F; no promotion possible,2026 Q3,missing,,,,,NOT SUPPLIED,no,B unavailable: UNAVAILABLE (MS SEC IS IB for quarters after 2024 Q2 is not admitted in the training perimeter)

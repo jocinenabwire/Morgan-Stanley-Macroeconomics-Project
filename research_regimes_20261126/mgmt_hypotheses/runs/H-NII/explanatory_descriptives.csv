@@ -1,0 +1,18 @@
+item,value
+corr_dR_t_vs_r_t,0.36811165330497725
+corr_dR_t_vs_fund_term_x2,0.9761625463400855
+corr_dR_t_vs_dlogL_lag1,-0.21245264296423783
+corr_dR_t_vs_dlogA_lag1,-0.251677988439415
+corr_S_prev_vs_dR_t,0.31743103889457397
+corr_S_prev_vs_r_t,0.6149667514527467
+corr_S_prev_vs_fund_term_x2,0.34525760873989164
+corr_S_prev_vs_dlogL_lag1,-0.32384739670800844
+corr_S_prev_vs_dlogA_lag1,0.05442261175045459
+corr_fund_term_x2_vs_r_t,0.36833838288622267
+corr_dlogL_lag1_vs_r_t,-0.2902075826894572
+corr_dlogL_lag1_vs_fund_term_x2,-0.20787150876786506
+corr_dlogA_lag1_vs_r_t,-0.08878728296025679
+corr_dlogA_lag1_vs_fund_term_x2,-0.24961612656485255
+corr_dlogA_lag1_vs_dlogL_lag1,0.2480526143229585
+condition_number_standardised_claim_block(4 terms),9.609908334176154
+"condition_number_standardised_full_design(const,dummies,lag,claim)",10.256009438697511

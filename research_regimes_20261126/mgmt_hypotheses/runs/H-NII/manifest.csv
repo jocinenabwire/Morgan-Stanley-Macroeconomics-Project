@@ -1,0 +1,9 @@
+file,path,sha256
+ms_y9c_training.csv,/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/ms/ms_y9c_training.csv,5f94f5795b4b85253e36c9774749bd3ee7ae459a786e89816bc2ba40c94cddd5
+balance_training.csv,/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/drivers/balance_training.csv,500b416b795184c5672c08395312e3bb4c9c41693076592d1703510d3da71799
+macro_activity_training.csv (DGS3MO quarter means),/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/drivers/macro_activity_training.csv,0afcd2c327c6149656337d9f0448460332a4464052f14a2675032489055b82d2
+ms_clock.csv,/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/ms/ms_clock.csv,7b5b2c78208605b3f3455dda7e3a1d8a718788ab507951589783f2fcc41d6968
+f_train.csv (saved F training cells),/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/ms/f_train.csv,d8b94902884e6c295099d571b8c9ee756cf3d461c974250a1b9f106293b75c4a
+"nii_controls_train.csv (V10, ensemble)",/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/data/ms/nii_controls_train.csv,b638333280ceab7bd7c3e9e80f4f6cc82bd8853f763f364b619a2e0a992327ed
+code/load_inputs.py,/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/load_inputs.py,60eb479f178ea5b18a4957f609e967a737df343128594fddc0d67cb0a887e323
+code/hnii_run.py,/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py,02f25d999b5aea1a0348c703f576b974c84ae506c62d6eca3256eea78d495f30

@@ -1,0 +1,144 @@
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:245: RuntimeWarning: divide by zero encountered in matmul
+  XtXi = np.linalg.inv(X.T @ X)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:245: RuntimeWarning: overflow encountered in matmul
+  XtXi = np.linalg.inv(X.T @ X)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:245: RuntimeWarning: invalid value encountered in matmul
+  XtXi = np.linalg.inv(X.T @ X)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:246: RuntimeWarning: divide by zero encountered in matmul
+  b = XtXi @ X.T @ y
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:246: RuntimeWarning: overflow encountered in matmul
+  b = XtXi @ X.T @ y
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:246: RuntimeWarning: invalid value encountered in matmul
+  b = XtXi @ X.T @ y
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:252: RuntimeWarning: divide by zero encountered in matmul
+  Sm = u.T @ u
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:252: RuntimeWarning: overflow encountered in matmul
+  Sm = u.T @ u
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:252: RuntimeWarning: invalid value encountered in matmul
+  Sm = u.T @ u
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:247: RuntimeWarning: divide by zero encountered in matmul
+  e = y - X @ b
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:247: RuntimeWarning: overflow encountered in matmul
+  e = y - X @ b
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:247: RuntimeWarning: invalid value encountered in matmul
+  e = y - X @ b
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:262: RuntimeWarning: divide by zero encountered in matmul
+  V = XtXi @ Sm @ XtXi * n / (n - k)        # finite-sample n/(n-k) correction
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:262: RuntimeWarning: overflow encountered in matmul
+  V = XtXi @ Sm @ XtXi * n / (n - k)        # finite-sample n/(n-k) correction
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:262: RuntimeWarning: invalid value encountered in matmul
+  V = XtXi @ Sm @ XtXi * n / (n - k)        # finite-sample n/(n-k) correction
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:111: RuntimeWarning: divide by zero encountered in matmul
+  beta = np.linalg.solve(X.T @ X + Lam, X.T @ y)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:111: RuntimeWarning: overflow encountered in matmul
+  beta = np.linalg.solve(X.T @ X + Lam, X.T @ y)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:111: RuntimeWarning: invalid value encountered in matmul
+  beta = np.linalg.solve(X.T @ X + Lam, X.T @ y)
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: divide by zero encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: overflow encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:517: RuntimeWarning: invalid value encountered in matmul
+  denom = cnt @ W
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: divide by zero encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: overflow encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:519: RuntimeWarning: invalid value encountered in matmul
+  mc = (cnt @ Ac)[valid] / denom[valid]; mb = (cnt @ Ab)[valid] / denom[valid]
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: divide by zero encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: overflow encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc
+/Users/vorosbenjamin/Desktop/Codex Agents/Morgan-Stanley-Macroeconomics-Project/research_regimes_20261126/mgmt_hypotheses/runs/H-NII/code/hnii_run.py:523: RuntimeWarning: invalid value encountered in matmul
+  sb = cnt @ Sb; sc = cnt @ Sc

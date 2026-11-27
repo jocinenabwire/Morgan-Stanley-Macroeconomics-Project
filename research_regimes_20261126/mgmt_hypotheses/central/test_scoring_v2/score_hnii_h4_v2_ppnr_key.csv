@@ -1,0 +1,2 @@
+origin,target,h,actual_PPNR,F_PPNR,candidate_PPNR,noclaim_PPNR,RL_PPNR,SR_PPNR,label,err_candidate_bn,err_F_bn,err_RL_bn,err_SR_bn,err_noclaim_bn,matched_N
+2024 Q2,2025 Q2,4,4.839,3.47521810728,3.44633023768271,3.47521810728,4.153,4.153,descriptive — test period previously used for F; no promotion possible,-1.3926697623172903,-1.3637818927200005,-0.6860000000000008,-0.6860000000000008,-1.3637818927200005,1

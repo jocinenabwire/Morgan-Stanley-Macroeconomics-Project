@@ -1,0 +1,17 @@
+{
+  "origin": "2024 Q1",
+  "target": "2024 Q2",
+  "h": 1,
+  "recomputed_candidate_C": 6.646233469721077,
+  "saved_candidate_C": 6.646233469721077,
+  "recomputed_noclaim_C": 6.608421407289908,
+  "saved_noclaim_C": 6.608421407289908,
+  "RL_C": 6.693,
+  "saved_base_B_RL_C": 6.693,
+  "training_rows": 24,
+  "first_origin": "2018 Q1",
+  "last_target": "2024 Q1",
+  "max_abs_diff": 0.0,
+  "note": "run after the scoring step; no forecast, score or input was changed by this check",
+  "pass": true
+}

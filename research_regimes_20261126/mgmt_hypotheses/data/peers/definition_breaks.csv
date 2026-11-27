@@ -1,0 +1,11 @@
+bank,metric,first_quarter,observed_change,interpretation,status
+GS,ib,2022Q4,Source label changes from Investment banking to Investment banking fees,May be label-only or fee-only perimeter; not harmonized without row and definition review,retain both source labels and do not pool as proven identical
+GS,equity,2019Q4,Source label changes from Total Equities to Equities,Could reflect label or reporting-table reorganization; not assumed identical based on text alone,retain both labels and mark break for review
+JPM,ib,2014Q1,Consolidated income-statement fees differ from CIB financial-highlight fees,Observed different scope in same release (2014Q1 $1.420bn vs $1.444bn),Use the consistent consolidated line in the release panel; do not substitute CIB value
+JPM,equity,2015Q2,Exact row extractor has a three-quarter 2015 gap,No economic-zero or permanent-series inference; candidate documents need source-level follow-up,leave missing
+BAC,ib,2014Q1,Explicit firmwide fee totals are rounded narrative values and exclude self-led deals where stated,Not precision-comparable with USD-million table rows,keep displayed one-decimal precision and source exclusion
+BAC,equity,2016Q2,Deck text moves from rounded USD billions to USD millions,Unit/display change; row remains net-DVA-excluded rather than a confirmed GAAP-equivalent line,convert amounts to USD bn and keep source unit
+C,ib,2022Q3,Source label changes from Investment Banking to Investment banking fees(1),Footnote and fee wording may change source scope; footnote definition requires full review,retain exact row labels and do not treat as a proven continuous series
+C,ib,2020Q3,Source label capitalization changes from Investment Banking to Investment banking,May be presentation-only; no scope change inferred from case alone,retain exact source label
+C,ib,2023Q4,Source label changes from Investment banking fees(1) to Investment Banking fees,Likely presentational change but definition not proven equivalent,retain source label and flag
+C,equity,2021Q1,Release exhibit not confirmed in inherited register,Availability/accession gap rather than zero,leave missing for both metrics

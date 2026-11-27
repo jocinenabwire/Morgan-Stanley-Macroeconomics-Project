@@ -1,0 +1,26 @@
+slot,series,n,MAE_bn,MAPE_pct,MAPE_nonzero_denoms,bias_bn,R2_vs_RL,label,key,error_bn,actual_PPNR
+"H-IB EVE, all 9 targets",candidate,9,0.2217789090150153,11.104683768194194,9,-0.04389734405432069,0.19055132654640705,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, all 9 targets",twin,9,0.17874062746705327,8.880191507015603,9,-0.040842730359231215,0.21901056389848972,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, all 9 targets",RL,9,0.24466666666666656,11.95435066281689,9,-0.05999999999999998,0.0,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, all 9 targets",SR,9,0.44,21.770905945338093,9,-0.4224444444444444,-2.3865586540961776,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, claim-active subset (7)",candidate,7,0.2300014544478768,11.725531939674584,7,-0.02472515664126949,0.21975199942143964,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, claim-active subset (7)",twin,7,0.17466652102906852,8.865470461016391,7,-0.020797796176154452,0.2525724180639013,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, claim-active subset (7)",RL,7,0.25942857142857134,12.81796080418948,7,-0.045428571428571436,0.0,descriptive — test period previously used for F; no promotion possible,,,
+"H-IB EVE, claim-active subset (7)",SR,7,0.43957142857142856,22.398412430255394,7,-0.417,-1.9672940245399162,descriptive — test period previously used for F; no promotion possible,,,
+"H-NII h4 NII, 9 targets",candidate,9,0.258516901891435,7.667150030195407,9,-0.13874308931215987,0.6877402105639139,descriptive — test period previously used for F; no promotion possible,,,
+"H-NII h4 NII, 9 targets",twin,9,0.27104867161190893,7.808565045591026,9,-0.25874284026318356,0.6363278184244805,descriptive — test period previously used for F; no promotion possible,,,
+"H-NII h4 NII, 9 targets",RL,9,0.484,13.985392557710249,9,-0.484,0.0,descriptive — test period previously used for F; no promotion possible,,,
+"H-NII h4 NII, 9 targets",SR,9,0.484,13.985392557710249,9,-0.484,0.0,descriptive — test period previously used for F; no promotion possible,,,
+"H-COMP path PPNR, carry-forward",candidate,9,2.488763864328189,39.9103853063385,9,-2.488763864328189,-0.9532932616108842,descriptive — test period previously used for F; no promotion possible,,,
+"H-COMP path PPNR, carry-forward",twin,9,2.5179497002433333,40.328413587947075,9,-2.5179497002433333,-1.0086652860468237,descriptive — test period previously used for F; no promotion possible,,,
+"H-COMP path PPNR, carry-forward",F,9,2.5179497002433333,40.328413587947075,9,-2.5179497002433333,-1.0086652860468237,descriptive — test period previously used for F; no promotion possible,,,
+"H-COMP path PPNR, carry-forward",RL,9,1.7241111111111114,27.233292408730303,9,-1.7241111111111114,0.0,descriptive — test period previously used for F; no promotion possible,,,
+"H-COMP path PPNR, carry-forward",SR,9,2.4243333333333332,40.2722313858493,9,-2.4243333333333332,-0.7594638122950421,descriptive — test period previously used for F; no promotion possible,,,
+,candidate_PPNR,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-1.3926697623172903,4.839
+,noclaim_PPNR,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-1.3637818927200005,4.839
+,F_PPNR,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-1.3637818927200005,4.839
+,RL_PPNR,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-0.6860000000000008,4.839
+,SR_PPNR,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-0.6860000000000008,4.839
+,candidate_NII,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-0.06964528533334224,
+,F_NII,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-0.10319150169999958,
+,RL_NII,,,,,,,descriptive — test period previously used for F; no promotion possible,"2024 Q2 -> 2025 Q2 (h=4), N=1",-0.0860000000000003,

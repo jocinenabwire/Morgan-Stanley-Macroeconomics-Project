@@ -1,0 +1,2 @@
+"Model","Macro_Method","Scope","Origins","Target","MAE_USD_bn","MAPE_pct","H7_9_MAE_USD_bn","H7_9_MAPE_pct","Guard","Beats_Benchmark"
+"Direct NII AR","Flat","Early",5,"PPNR",0.604075474190092,23.5065229433009,0.658261013890072,23.6194742768033,FALSE,FALSE

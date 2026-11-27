@@ -1,0 +1,6 @@
+cells rows=180; origins=20 2017 Q2..2022 Q1; targets=28 2017 Q3..2024 Q2
+key origin,target,h unique (180); lead consistent with calendar gap: PASS
+max |n_NII - (II-IE)| = 1.044e-14; max |PPNR_F - (II-IE+NIR-NIE)| = 8.926e-14 (tolerance 1e-9 USD bn)
+max |F actual - ms_y9c_training label| = 0.000e+00 USD bn (tolerance 0.001); label mismatches = 0 []
+f_train.csv rows=180 (forecast fields only; actual columns not exported)
+f_path_2024q2.csv rows=9; max |n_NII-(II-IE)| = 6.928e-14

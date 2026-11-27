@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-11-27T02:52:09+00:00",
+  "cutoff": "2024Q2",
+  "file_sha256": {
+    "balance_training.csv": "500b416b795184c5672c08395312e3bb4c9c41693076592d1703510d3da71799",
+    "build_training_snapshots.py": "d4bebdf2ae87dfe80c407be53820363ccfb92089f020faa150c72a3903da2844",
+    "cboe_daily_reconciliation.csv": "1c9071ac217a427e5d9ea8fbf5120d2e463bef4540c8c64404601bf21cd3c756",
+    "cboe_no_volume_dates.csv": "5f9d5fe43a0ba08b543dc1ab91dc7728fc075e17bc8c443c5cfe7c60d0b0709d",
+    "coverage_report.md": "56f2e6d2c8775b2a540ce8ae7c5e08bf3499cd8bac7d1f08ca925e35b69f6378",
+    "evidence_coverage_register.csv": "b6ccf2109abc057ceab5cd2df961c5524b765db5994a190844f0bb7d57dd8af8",
+    "fee_training.csv": "f1e249ad903a25da9739375fe08022e71293c729b2b6034b9fb6e4ba94143864",
+    "macro_activity_training.csv": "0afcd2c327c6149656337d9f0448460332a4464052f14a2675032489055b82d2",
+    "market_quarter_training.csv": "a1806f102b89ab5cb9de43ea502f672517bee508f96b4bf5bee3a8d39261c4b5"
+  },
+  "extractor_sha256": "d4bebdf2ae87dfe80c407be53820363ccfb92089f020faa150c72a3903da2844",
+  "cboe_bounded_sha256_by_year": {
+    "2009": "1d1505bbe2638cca32056b7989288dc790bec44f7a7384463c0ac0d9003a6a9f",
+    "2010": "c190bf41845a4a98355ceb2d348afb118e1ecc4f312ee86f4eab1f8cde61ebe2",
+    "2011": "0322c32d588cea4204bad2b3767285dc2ed2ae9159d59b73283cba5f950347e9",
+    "2012": "8c81a15374e2112cc8f40bbda33693373e594e258ee9b953e80d1420be71eb3c",
+    "2013": "012a67501eed3928a3b13d7f9fa0d14163902124f77352b995b0f71194349e66",
+    "2014": "bdd41fdd6de19885582757b63405e36c3467342bd0a23796734850b8d01deb45",
+    "2015": "3cb5a875702d6afeebc49d2e0475d8b2638c03f67f895bfa7cebfa93990e9cff",
+    "2016": "7ee56b51ecda00b537ac47e36f25f5cd5cdf5bdb3203df655264e73d435cc12f",
+    "2017": "a1875d30685625a5918a05631ede2c887f46ff467f4aaea3b553b6abd4a81dc6",
+    "2018": "c74e6dc17777a2ac98199f4cd967bd05fbe5acaf0396510e0019881c40dd2c9b",
+    "2019": "a4f2495c952fff817f5d6d8b8b28ee940e38a889edf8dcf92646cc05fec960c4",
+    "2020": "d43803accac82145271045f062d6e0af57cc9aa40da4b904fc9b90d30a869a0d",
+    "2021": "bb67715fe2bf9c52067b69a6a280fe7b4e827d0ec335d177b2dad3d86d4dc3ad",
+    "2022": "61051498e02558ee1387ae66ca994d9e678342c89c8c1a56a43e513a7aba9788",
+    "2023": "17d673f4ea93a6938e74f41ba70e4aa8477a73e178026b27deb5fe8d704f4500",
+    "2024": "27129ead74fcedce2347ed3c3fb428b35dc301335c8f47116c9e225436b8f2b5"
+  },
+  "cboe_fetch_log": [
+    "2009: ok (3232 eligible source rows)",
+    "2010: ok (3302 eligible source rows)",
+    "2011: ok (3780 eligible source rows)",
+    "2012: ok (3750 eligible source rows)",
+    "2013: ok (3780 eligible source rows)",
+    "2014: ok (3686 eligible source rows)",
+    "2015: ok (3302 eligible source rows)",
+    "2016: ok (3622 eligible source rows)",
+    "2017: ok (3534 eligible source rows)",
+    "2018: ok (3670 eligible source rows)",
+    "2019: ok (3970 eligible source rows)",
+    "2020: ok (4254 eligible source rows)",
+    "2021: ok (4788 eligible source rows)",
+    "2022: ok (4769 eligible source rows)",
+    "2023: ok (4750 eligible source rows)",
+    "2024: ok (2356 eligible source rows)"
+  ],
+  "firewall_note": "Only records with leading date/quarter <= 2024Q2 were parsed into snapshots. Raw-source files were not saved. Post-cutoff values accidentally surfaced in two initial diagnostics; see coverage_report.md."
+}

@@ -1,0 +1,99 @@
+   family                   item     raw_p  applicable                                                                                                                         note
+0  H-COMP      explanatory_claim  0.004681        True                                                                           HAC Wald chi2(1) two-sided, claim = dR, expected +
+1  H-COMP  explanatory_stability  0.090784        True                                                                          pooled interaction post2016 x claim, HAC, two-sided
+2  H-COMP            utility_EVE  0.983702        True  assumption_based_eve (deadline-assumed Y-9C availability, lead decision); max over native RL/SR/NC + PPNR bridged contrasts
+3  H-COMP             utility_h1  0.916208        True                         max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR (bridged, definitional Comp-in-NIE)
+4  H-COMP             utility_h4  1.000000        True                         max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR (bridged, definitional Comp-in-NIE)
+5  H-COMP           utility_path  0.457254        True                           max over PPNR vs F, aggregate RL, aggregate SR on the complete 9-lead grid; NIE guardrail separate
+   slot  gate1_coverage_support  gate2_comparators_and_guardrail  raw_p_max                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      detail
+0   EVE                    True                            False   0.983702                                                                                                                                                                                                        C_RL: gain 17.37%, R2 0.210, loyo_neg=True, valid 1.000, p=0.0006 | C_SR: gain 14.53%, R2 0.349, loyo_neg=True, valid 1.000, p=0.1013 | C_NC: gain -8.76%, R2 -0.167, loyo_neg=False, valid 1.000, p=0.9837 | PBASE: gain -1.38%, R2 0.005, loyo_neg=False, valid 1.000, p=0.7139 | PSR: gain 15.49%, R2 0.253, loyo_neg=True, valid 1.000, p=0.1977 | NIE guardrail deterioration 6.47% (limit 10%)
+1    h1                    True                            False   0.916208                                                                                                                                     C_RL: gain 16.15%, R2 0.185, loyo_neg=True, valid 1.000, p=0.0002 | C_SR: gain 12.55%, R2 0.363, loyo_neg=True, valid 1.000, p=0.1325 | C_NC: gain -6.42%, R2 -0.150, loyo_neg=False, valid 1.000, p=0.9162 | PF: gain -2.51%, R2 -0.053, loyo_neg=False, valid 1.000, p=0.8552 | PRL: gain -21.99%, R2 -0.320, loyo_neg=False, valid 1.000, p=0.8153 | PSR: gain 5.25%, R2 0.167, loyo_neg=True, valid 1.000, p=0.2890 | NIE guardrail deterioration 4.89% (limit 10%)
+2    h4                    True                            False   1.000000  C_RL: gain -3.87%, R2 0.084, loyo_neg=False, valid 1.000, p=0.6377 | C_SR: gain -3.87%, R2 0.084, loyo_neg=False, valid 1.000, p=0.6377 | C_NC: gain 0.00%, R2 0.000, loyo_neg=False, valid 1.000, p=1.0000 | PF: gain 0.00%, R2 0.000, loyo_neg=True, valid 1.000, p=0.1075 | PRL: gain 27.66%, R2 0.428, loyo_neg=True, valid 1.000, p=0.0607 | PSR: gain 27.66%, R2 0.428, loyo_neg=True, valid 1.000, p=0.0607 | NIE guardrail deterioration 0.00% (limit 10%) | ZERO-VARIANCE FEATURE: x identically 0 on every scored cell of this slot (SR quarter = last observed quarter), slot inapplicable, p=1
+3  path                    True                            False   0.457254                                                                                                                                                                                                                                                                                                                                                      PF: gain 0.14%, R2 -0.021, loyo_neg=False, valid 1.000, p=0.4573 | PRL: gain 30.37%, R2 0.504, loyo_neg=True, valid 1.000, p=0.0143 | PSR: gain 31.01%, R2 0.512, loyo_neg=True, valid 1.000, p=0.0293 | NIE guardrail deterioration 1.81% (limit 10%)
+{
+ "n_eligible_fits": 174,
+ "x_slope_pos": 98,
+ "x_slope_neg": 76,
+ "n_fallback": 0,
+ "n_cells": 219
+} {
+ "EVE": {
+  "n": 26,
+  "D_MAE_candidate_minus_nc": 0.036193041770602674,
+  "gain_pct": -8.760481802400903
+ },
+ "h1": {
+  "n": 20,
+  "D_MAE_candidate_minus_nc": 0.030368330659736598,
+  "gain_pct": -6.416500461396788
+ },
+ "h1_secondary": {
+  "n": 8,
+  "D_MAE_candidate_minus_nc": 0.03335679447143869,
+  "gain_pct": -25.403692876615285
+ }
+}
+           grid  h  cells  fit  feature_eligible  feature_available
+0           EVE  1     26   26                26                 26
+1     Q_primary  1     20   20                20                 20
+2     Q_primary  2     20   20                20                 20
+3     Q_primary  3     20   20                20                 20
+4     Q_primary  4     20   20                 0                 20
+5     Q_primary  5     20   20                20                 20
+6     Q_primary  6     20   20                20                 20
+7     Q_primary  7     20   20                20                 20
+8     Q_primary  8     20   20                 0                 20
+9     Q_primary  9     20   20                20                 20
+10  Q_secondary  1      8    8                 8                  8
+11  Q_secondary  4      5    5                 0                  5
+            slot                  variant contrast_code  n_cells  MAE_cand  MAE_bench      gain_pct        OOS_R2  p_onesided  valid_share
+0            EVE  full_grid_with_fallback          C_RL       26  0.449333   0.543769  1.736699e+01  2.101586e-01    0.000600          1.0
+1            EVE  full_grid_with_fallback          C_SR       26  0.449333   0.525692  1.452550e+01  3.494561e-01    0.101290          1.0
+2            EVE  full_grid_with_fallback          C_NC       26  0.449333   0.413140 -8.760482e+00 -1.671929e-01    0.983702          1.0
+3            EVE  full_grid_with_fallback         PBASE       26  0.703438   0.693846 -1.382396e+00  5.035799e-03    0.713929          1.0
+4            EVE  full_grid_with_fallback           PSR       26  0.703438   0.832346  1.548734e+01  2.533884e-01    0.197680          1.0
+5            EVE  full_grid_with_fallback     NIE_GUARD       26  0.542626   0.509654 -6.469540e+00           NaN         NaN          NaN
+6            EVE         feature_eligible          C_RL       26  0.449333   0.543769  1.736699e+01  2.101586e-01    0.000600          1.0
+7            EVE         feature_eligible          C_SR       26  0.449333   0.525692  1.452550e+01  3.494561e-01    0.101290          1.0
+8            EVE         feature_eligible          C_NC       26  0.449333   0.413140 -8.760482e+00 -1.671929e-01    0.983702          1.0
+9            EVE         feature_eligible         PBASE       26  0.703438   0.693846 -1.382396e+00  5.035799e-03    0.713929          1.0
+10           EVE         feature_eligible           PSR       26  0.703438   0.832346  1.548734e+01  2.533884e-01    0.197680          1.0
+11           EVE         feature_eligible     NIE_GUARD       26  0.542626   0.509654 -6.469540e+00           NaN         NaN          NaN
+12            h1  full_grid_with_fallback          C_RL       20  0.503653   0.600650  1.614863e+01  1.851690e-01    0.000200          1.0
+13            h1  full_grid_with_fallback          C_SR       20  0.503653   0.575950  1.255260e+01  3.626715e-01    0.132487          1.0
+14            h1  full_grid_with_fallback          C_NC       20  0.503653   0.473285 -6.416500e+00 -1.504414e-01    0.916208          1.0
+15            h1  full_grid_with_fallback            PF       20  0.699250   0.682160 -2.505264e+00 -5.348517e-02    0.855214          1.0
+16            h1  full_grid_with_fallback           PRL       20  0.699250   0.573200 -2.199063e+01 -3.202464e-01    0.815318          1.0
+17            h1  full_grid_with_fallback           PSR       20  0.699250   0.738000  5.250637e+00  1.672441e-01    0.288971          1.0
+18            h1  full_grid_with_fallback     NIE_GUARD       20  0.532670   0.507837 -4.889924e+00           NaN         NaN          NaN
+19            h1         feature_eligible          C_RL       20  0.503653   0.600650  1.614863e+01  1.851690e-01    0.000200          1.0
+20            h1         feature_eligible          C_SR       20  0.503653   0.575950  1.255260e+01  3.626715e-01    0.132487          1.0
+21            h1         feature_eligible          C_NC       20  0.503653   0.473285 -6.416500e+00 -1.504414e-01    0.916208          1.0
+22            h1         feature_eligible            PF       20  0.699250   0.682160 -2.505264e+00 -5.348517e-02    0.855214          1.0
+23            h1         feature_eligible           PRL       20  0.699250   0.573200 -2.199063e+01 -3.202464e-01    0.815318          1.0
+24            h1         feature_eligible           PSR       20  0.699250   0.738000  5.250637e+00  1.672441e-01    0.288971          1.0
+25            h1         feature_eligible     NIE_GUARD       20  0.532670   0.507837 -4.889924e+00           NaN         NaN          NaN
+26            h4  full_grid_with_fallback          C_RL       20  0.589753   0.567800 -3.866283e+00  8.407469e-02    0.637736          1.0
+27            h4  full_grid_with_fallback          C_SR       20  0.589753   0.567800 -3.866283e+00  8.407469e-02    0.637736          1.0
+28            h4  full_grid_with_fallback          C_NC       20  0.589753   0.589753  0.000000e+00  0.000000e+00    1.000000          1.0
+29            h4  full_grid_with_fallback            PF       20  0.651052   0.651052  7.680388e-10  1.335709e-12    0.107489          1.0
+30            h4  full_grid_with_fallback           PRL       20  0.651052   0.900050  2.766489e+01  4.275146e-01    0.060694          1.0
+31            h4  full_grid_with_fallback           PSR       20  0.651052   0.900050  2.766489e+01  4.275146e-01    0.060694          1.0
+32            h4  full_grid_with_fallback     NIE_GUARD       20  0.728654   0.728654 -0.000000e+00           NaN         NaN          NaN
+33          path  full_grid_with_fallback            PF      180  0.676063   0.677033  1.432978e-01 -2.114685e-02    0.457254          1.0
+34          path  full_grid_with_fallback           PRL      180  0.676063   0.970919  3.036876e+01  5.035793e-01    0.014299          1.0
+35          path  full_grid_with_fallback           PSR      180  0.676063   0.979976  3.101235e+01  5.122421e-01    0.029297          1.0
+36          path  full_grid_with_fallback     NIE_GUARD      180  0.718770   0.705988 -1.810522e+00           NaN         NaN          NaN
+37          path         feature_eligible            PF      140  0.686493   0.689470  4.318202e-01 -2.208194e-02    0.388261          1.0
+38          path         feature_eligible           PRL      140  0.686493   0.959709  2.846867e+01  4.806035e-01    0.020398          1.0
+39          path         feature_eligible           PSR      140  0.686493   0.979301  2.989977e+01  4.953319e-01    0.038196          1.0
+40          path         feature_eligible     NIE_GUARD      140  0.711276   0.695083 -2.329631e+00           NaN         NaN          NaN
+41  h1_secondary  full_grid_with_fallback          C_RL        8  0.164664   0.289750  4.317043e+01  7.024457e-01    0.000100          1.0
+42  h1_secondary  full_grid_with_fallback          C_SR        8  0.164664   0.302125  4.549817e+01  5.848567e-01    0.045895          1.0
+43  h1_secondary  full_grid_with_fallback          C_NC        8  0.164664   0.131307 -2.540369e+01 -1.281123e+00    0.952205          1.0
+44  h1_secondary         feature_eligible          C_RL        8  0.164664   0.289750  4.317043e+01  7.024457e-01    0.000100          1.0
+45  h1_secondary         feature_eligible          C_SR        8  0.164664   0.302125  4.549817e+01  5.848567e-01    0.045895          1.0
+46  h1_secondary         feature_eligible          C_NC        8  0.164664   0.131307 -2.540369e+01 -1.281123e+00    0.952205          1.0
+47  h4_secondary  full_grid_with_fallback          C_RL        5  0.151254   0.372800  5.942749e+01  8.198002e-01    0.000100          1.0
+48  h4_secondary  full_grid_with_fallback          C_SR        5  0.151254   0.372800  5.942749e+01  8.198002e-01    0.000100          1.0
+49  h4_secondary  full_grid_with_fallback          C_NC        5  0.151254   0.151254  0.000000e+00  0.000000e+00    1.000000          1.0

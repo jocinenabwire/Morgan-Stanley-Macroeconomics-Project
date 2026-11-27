@@ -1,0 +1,147 @@
+{
+ "raw_p": {
+  "EVE": {
+   "raw_p": 0.4654534546545345,
+   "why": "max over 5 applicable required contrasts",
+   "g1": false,
+   "g2": false
+  },
+  "h1": {
+   "raw_p": 0.8127187281271873,
+   "why": "max over 9 applicable required contrasts",
+   "g1": true,
+   "g2": false
+  },
+  "h4": {
+   "raw_p": 0.8924107589241076,
+   "why": "max over 7 applicable required contrasts",
+   "g1": true,
+   "g2": false
+  },
+  "path": {
+   "raw_p": 0.9536046395360464,
+   "why": "max over 3 applicable required contrasts",
+   "g1": true,
+   "g2": false
+  },
+  "h1_secondary": {
+   "raw_p": 0.8747125287471252,
+   "why": "max over 3 applicable required contrasts",
+   "g1": false,
+   "g2": false
+  },
+  "h4_secondary": {
+   "raw_p": 0.9598040195980402,
+   "why": "max over 2 applicable required contrasts",
+   "g1": false,
+   "g2": false
+  }
+ },
+ "slot_info": {
+  "EVE": {
+   "n_paired": 26,
+   "scheduled": 26,
+   "coverage": 1.0,
+   "n_targets": 26,
+   "n_years": 7,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 26
+  },
+  "h1": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 20
+  },
+  "h4": {
+   "n_paired": 20,
+   "scheduled": 20,
+   "coverage": 1.0,
+   "n_targets": 20,
+   "n_years": 6,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 20
+  },
+  "path": {
+   "n_paired": 180,
+   "scheduled": 180,
+   "coverage": 1.0,
+   "n_targets": 28,
+   "n_years": 8,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 180,
+   "complete_nine_lead_origins": 20
+  },
+  "h1_secondary": {
+   "n_paired": 8,
+   "scheduled": 8,
+   "coverage": 1.0,
+   "n_targets": 8,
+   "n_years": 3,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 8
+  },
+  "h4_secondary": {
+   "n_paired": 5,
+   "scheduled": 5,
+   "coverage": 1.0,
+   "n_targets": 5,
+   "n_years": 2,
+   "feature_avail_share": 1.0,
+   "n_feature_eligible": 5
+  }
+ },
+ "explanatory": {
+  "p_claim": 0.9504114637178583,
+  "p_stab": 0.0023695761053500923,
+  "era_claim_p": {
+   "2009Q4-2016Q4": 0.000732980042515241,
+   "2017Q1-2024Q2": 0.11415805872807874
+  },
+  "sign": [
+   {
+    "term": "fund_term_x2",
+    "expected": "negative (designated)",
+    "coef": 8.006910010533094,
+    "sign_matches": false
+   },
+   {
+    "term": "dlogL_lag1",
+    "expected": "positive (designated)",
+    "coef": -18.601753260799782,
+    "sign_matches": false
+   },
+   {
+    "term": "dR_t",
+    "expected": "two-sided",
+    "coef": -2.25603563792816,
+    "sign_matches": null
+   },
+   {
+    "term": "dlogA_lag1",
+    "expected": "two-sided",
+    "coef": 13.767322596997229,
+    "sign_matches": null
+   }
+  ]
+ },
+ "n_cells": 219,
+ "n_fallback": 0,
+ "na_contrasts": {
+  "EVE": {
+   "PBASE": "design_duplicate_of_PRL(benchmark identical on every cell)"
+  },
+  "h4": {
+   "C_SR": "design_duplicate_of_C_RL(benchmark identical on every cell)",
+   "PSR": "design_duplicate_of_PRL(benchmark identical on every cell)"
+  },
+  "h4_secondary": {
+   "C_SR": "design_duplicate_of_C_RL(benchmark identical on every cell)"
+  }
+ },
+ "seed": 20261127,
+ "draws": 10000
+}

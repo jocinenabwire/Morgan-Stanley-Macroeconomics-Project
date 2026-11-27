@@ -1,0 +1,16 @@
+quarter,MS_IS_IB_bn,filing_date,accession,public_by,document,admitted
+2023 Q1,1.247,2023-05-02,0000895421-23-000315,2023-05-02,SEC Form 10-Q; first public release date not audited,yes (training perimeter)
+2023 Q2,1.075,2023-08-03,0000895421-23-000374,2023-08-03,SEC Form 10-Q; first public release date not audited,yes (training perimeter)
+2023 Q3,0.938,2023-11-03,0000895421-23-000441,2023-11-03,SEC Form 10-Q; first public release date not audited,yes (training perimeter)
+2023 Q4,1.318,2024-02-22,0000895421-24-000300,2024-02-22,Derived Q4 from 10-K annual less Q1-Q3 10-Qs; first public release date not audited,yes (training perimeter)
+2024 Q1,1.447,2024-05-03,0000895421-24-000322,2024-05-03,SEC Form 10-Q; first public release date not audited,yes (training perimeter)
+2024 Q2,1.619,2024-08-05,0000895421-24-000403,2024-08-05,SEC Form 10-Q; first public release date not audited,yes (training perimeter)
+2024 Q3,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2024 Q4,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2025 Q1,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2025 Q2,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2025 Q3,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2025 Q4,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2026 Q1,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2026 Q2,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment
+2026 Q3,,,,,,no: post-cutoff MS IS IB not in the training perimeter; companyfacts InvestmentBankingRevenue differs from IS_IB_revenue (not admitted); SEC archive pages returned HTTP 403 from this environment

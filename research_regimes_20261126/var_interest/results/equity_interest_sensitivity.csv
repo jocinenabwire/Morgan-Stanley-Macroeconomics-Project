@@ -1,0 +1,1281 @@
+system,index,condition,outcome,bridge,scope,excluded_target_year,n,r2_vs_parent
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1,2017,18,0.237096824643
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1,2018,16,0.243021478365
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1,2019,16,0.246282512027
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1,2020,16,0.151123473121
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1,2021,16,0.175756592945
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1,2022,18,0.295854954773
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h4,2018,17,0.0259757703769
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h4,2019,16,0.0247254498515
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h4,2020,16,0.0260655227793
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h4,2021,16,0.00361147156574
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h4,2022,16,0.0352600732569
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h4,2023,19,0.0464853124856
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2017,177,0.0227804343435
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2018,162,0.0228445299916
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2019,147,0.0228554085054
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2020,144,0.0229020484824
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2021,144,0.018051771065
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2022,147,0.0114272772457
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2023,162,0.0492864065968
+BVAR:full:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2024,177,0.0252401756884
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1,2017,18,0.164884781849
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1,2018,16,0.196840158567
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1,2019,16,0.214507517085
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1,2020,16,0.0459479361421
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1,2021,16,0.160165108962
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1,2022,18,0.168211981864
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h4,2018,17,0.0149388470152
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h4,2019,16,0.0146483274431
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h4,2020,16,0.0157891113581
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h4,2021,16,-0.00169832933211
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h4,2022,16,0.0206612735846
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h4,2023,19,0.0308006388437
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2017,177,0.0191686890115
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2018,162,0.0191608430177
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2019,147,0.019164350641
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2020,144,0.0200365240013
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2021,144,0.015562182822
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2022,147,0.00893848319018
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2023,162,0.0406253495748
+BVAR:full:joint:main,DJIA,endogenous,II,USD bn,h1–9,2024,177,0.0213962787881
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1,2017,18,-0.0859736252668
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1,2018,16,-0.109805185677
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1,2019,16,-0.0469125780485
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1,2020,16,-0.0595620634683
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1,2021,16,-0.0437624654462
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1,2022,18,-0.0833893264106
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h4,2018,17,0.0328472086196
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h4,2019,16,0.0140145567495
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h4,2020,16,0.031664167824
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h4,2021,16,-0.00485743233301
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h4,2022,16,0.0188037036015
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h4,2023,19,0.0204021381668
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2017,177,0.0036483789217
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2018,162,0.00347732133898
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2019,147,0.00249711156153
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2020,144,0.00768964532507
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2021,144,0.00320793111385
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2022,147,-0.00151380357191
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2023,162,0.00766329097345
+BVAR:full:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2024,177,0.0040330696793
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2017,18,0.239393175185
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2018,16,0.244912225533
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2019,16,0.24567001804
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2020,16,0.157435226321
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2021,16,0.169731386878
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2022,18,0.298534596394
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2018,17,0.0276484858947
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2019,16,0.0267581353975
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2020,16,0.0271603803396
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2021,16,0.0121749786027
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2022,16,0.0313561958499
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2023,19,0.0431805429456
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2017,177,0.0201917535837
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2018,162,0.0202830425808
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2019,147,0.0202991847127
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2020,144,0.0202832986553
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2021,144,0.016939725894
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2022,147,0.0129045287827
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2023,162,0.0381496219921
+BVAR:full:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2024,177,0.0213876469593
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1,2017,18,0.229280234009
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1,2018,16,0.285321923986
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1,2019,16,0.291165328578
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1,2020,16,0.0905366344547
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1,2021,16,0.205401593972
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1,2022,18,0.231588195451
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h4,2018,17,0.0182031171571
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h4,2019,16,0.0186027045643
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h4,2020,16,0.0192323990176
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h4,2021,16,0.00618914376516
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h4,2022,16,0.0201643353437
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h4,2023,19,0.0307125402206
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2017,177,0.0194960749267
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2018,162,0.0194965465054
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2019,147,0.0194998560591
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2020,144,0.020153306012
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2021,144,0.016702305816
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2022,147,0.0119116340541
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2023,162,0.0364314231251
+BVAR:full:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2024,177,0.0208352743833
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2017,18,-0.0812060450859
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2018,16,-0.094187694332
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2019,16,-0.0511719354478
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2020,16,-0.0733431874876
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2021,16,-0.0226515211801
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2022,18,-0.0854349314941
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2018,17,0.00480104866296
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2019,16,-0.00115404304409
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2020,16,0.0238157478981
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2021,16,-0.0192413060358
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2022,16,0.00790413323488
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2023,19,0.00597244289821
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2017,177,-0.00664942409087
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2018,162,-0.0123720519257
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2019,147,-0.0157839671977
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2020,144,-0.00239021234798
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2021,144,0.00132314062526
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2022,147,0.000558593419916
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2023,162,-0.00406847259076
+BVAR:full:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2024,177,-0.00587420254091
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2017,18,0.191993437008
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2018,16,0.19751296528
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2019,16,0.195174008559
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2020,16,0.0623906802356
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2021,16,0.139219282985
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2022,18,0.290897601035
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2018,17,0.0141236529339
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2019,16,0.0130870215128
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2020,16,0.0135705157251
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2021,16,0.00234260122784
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2022,16,0.0169534841175
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2023,19,0.0300284317314
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2017,177,0.00907234364554
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2018,162,0.00905140371056
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2019,147,0.0089847784251
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2020,144,0.00842450733775
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2021,144,0.00633499722514
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2022,147,0.00558934767671
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2023,162,0.0220565037192
+BVAR:full:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2024,177,0.00984703475922
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1,2017,18,0.213750878492
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1,2018,16,0.268200424728
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1,2019,16,0.254353008132
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1,2020,16,0.100287106972
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1,2021,16,0.166349999277
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1,2022,18,0.236215712334
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h4,2018,17,0.00732369151903
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h4,2019,16,0.00741410761934
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h4,2020,16,0.00700239198452
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h4,2021,16,5.93355421888e-05
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h4,2022,16,0.00695807814239
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h4,2023,19,0.0195133347417
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2017,177,0.00933158606059
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2018,162,0.00930100322238
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2019,147,0.00922560236306
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2020,144,0.00932182747421
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2021,144,0.00665548452234
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2022,147,0.00497174871716
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2023,162,0.0225255783837
+BVAR:full:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2024,177,0.0102358590665
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2017,18,-0.082212743969
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2018,16,-0.0808842322267
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2019,16,-0.0567081065747
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2020,16,-0.0279971385352
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2021,16,-0.0450599292451
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2022,18,-0.0906466437512
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2018,17,0.0370212823543
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2019,16,0.0471407748916
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2020,16,0.0621436417527
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2021,16,-0.0111066232903
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2022,16,0.0448098925188
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2023,19,0.0405849029854
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2017,177,0.0140079986258
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2018,162,0.00803090870179
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2019,147,0.00548245272399
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2020,144,0.019298906463
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2021,144,0.0198211185065
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2022,147,0.0228848159935
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2023,162,0.0184029817384
+BVAR:full:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2024,177,0.0153910623258
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1,2017,18,0.231182505684
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1,2018,16,0.236119830452
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1,2019,16,0.237581433022
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1,2020,16,0.15905495096
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1,2021,16,0.167833792628
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1,2022,18,0.280885257546
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h4,2018,17,0.0303808940968
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h4,2019,16,0.0293880669994
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h4,2020,16,0.0305586789792
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h4,2021,16,0.0165195966665
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h4,2022,16,0.0295683362463
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h4,2023,19,0.046592717039
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2017,177,0.0213752102501
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2018,162,0.0214579076027
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2019,147,0.0214715171698
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2020,144,0.0215989557186
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2021,144,0.0185161735585
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2022,147,0.0147055842477
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2023,162,0.0375105578202
+BVAR:full:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2024,177,0.0223401678276
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1,2017,18,0.22811764988
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1,2018,16,0.281573925224
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1,2019,16,0.292039859633
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1,2020,16,0.0974615618973
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1,2021,16,0.207060325007
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1,2022,18,0.222564443925
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h4,2018,17,0.0203310983109
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h4,2019,16,0.0206215709529
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h4,2020,16,0.0217756800052
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h4,2021,16,0.00948770760354
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h4,2022,16,0.0186330882883
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h4,2023,19,0.0337386052441
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2017,177,0.0206170254722
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2018,162,0.0206074517176
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2019,147,0.0206052302813
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2020,144,0.0214281448985
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2021,144,0.0181244597099
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2022,147,0.0135585261722
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2023,162,0.035979081596
+BVAR:full:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2024,177,0.0217436426535
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1,2017,18,-0.0752687905492
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1,2018,16,-0.089476037684
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1,2019,16,-0.0444291740547
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1,2020,16,-0.070114439321
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1,2021,16,-0.0198838462639
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1,2022,18,-0.0799643883115
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h4,2018,17,0.00874009854566
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h4,2019,16,0.00158949989867
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h4,2020,16,0.0262800455618
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h4,2021,16,-0.019230597134
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h4,2022,16,0.0113111656812
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h4,2023,19,0.00910653388754
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2017,177,-0.00518643140732
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2018,162,-0.0101657851937
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2019,147,-0.0132245274233
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2020,144,-0.00175961481808
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2021,144,0.00164816674878
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2022,147,0.00193496808429
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2023,162,-0.00297250105291
+BVAR:full:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2024,177,-0.00453822939099
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1,2017,18,0.0887915093719
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1,2018,16,0.0974128233244
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1,2019,16,0.0973441421618
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1,2020,16,0.00556307397163
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1,2021,16,0.0706340516668
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1,2022,18,0.140547890881
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h4,2018,17,0.000324640407955
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h4,2019,16,4.5476791104e-05
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h4,2020,16,-1.65465069837e-05
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h4,2021,16,-0.0022963040005
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h4,2022,16,0.000370798707196
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h4,2023,19,0.00605784445517
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2017,177,0.00215040557654
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2018,162,0.00215674794502
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2019,147,0.00216064210973
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2020,144,0.00176768413556
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2021,144,0.0014060701014
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2022,147,0.000704989705641
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2023,162,0.0067303634418
+BVARX:full:joint:tight,DJIA,flat,IE,USD bn,h1–9,2024,177,0.0028326149709
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1,2017,18,0.0607234199558
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1,2018,16,0.0713429819854
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1,2019,16,0.0753622706679
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1,2020,16,-0.0100173363142
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1,2021,16,0.0630625766849
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1,2022,18,0.0728589381065
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h4,2018,17,-0.0012790493698
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h4,2019,16,-0.00151328539852
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h4,2020,16,-0.00171205207613
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h4,2021,16,-0.00309186836331
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h4,2022,16,-0.00151269731398
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h4,2023,19,0.00252372158139
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2017,177,0.00203576770795
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2018,162,0.00204684724884
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2019,147,0.00205293054734
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2020,144,0.00188386419552
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2021,144,0.00157066448077
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2022,147,0.000328938735802
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2023,162,0.00581389181988
+BVARX:full:joint:tight,DJIA,flat,II,USD bn,h1–9,2024,177,0.00269234129047
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1,2017,18,-0.0268957357015
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1,2018,16,-0.0432670608258
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1,2019,16,-0.0132417900441
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1,2020,16,-0.0112055972124
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1,2021,16,-0.0103069532872
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1,2022,18,-0.0272140145239
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h4,2018,17,0.0190464986716
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h4,2019,16,0.000910812622625
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h4,2020,16,0.0184944642771
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h4,2021,16,0.00480903577767
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h4,2022,16,0.0208294036081
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h4,2023,19,0.0135156102407
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2017,177,0.000203170194451
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2018,162,0.000131282486321
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2019,147,-0.00209234677441
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2020,144,-0.000419846553392
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2021,144,-0.00115404136564
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2022,147,0.00481739420894
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2023,162,0.00233474825309
+BVARX:full:joint:tight,DJIA,flat,NII,USD bn,h1–9,2024,177,0.000625584879447
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1,2017,18,0.0979668380345
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1,2018,16,0.106202307513
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1,2019,16,0.106526017276
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1,2020,16,0.00244451655901
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1,2021,16,0.0831257422963
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1,2022,18,0.142236886469
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h4,2018,17,-0.00253825041381
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h4,2019,16,-0.00305196180686
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h4,2020,16,-0.00336601474997
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h4,2021,16,-0.0060925175878
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h4,2022,16,-0.00204872282357
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h4,2023,19,0.00507305429917
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2017,177,-0.000684852534946
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2018,162,-0.000688688630554
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2019,147,-0.000707659226043
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2020,144,-0.00143313738965
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2021,144,-0.00177827331436
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2022,147,-0.00244117176535
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2023,162,0.00517954603192
+BVARX:full:joint:tight,DJIA,spf,IE,USD bn,h1–9,2024,177,0.000482509130393
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1,2017,18,0.0635478271709
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1,2018,16,0.0727792944202
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1,2019,16,0.0770211667647
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1,2020,16,-0.0117288929065
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1,2021,16,0.067760371616
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1,2022,18,0.0716016638662
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h4,2018,17,-0.00477437697118
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h4,2019,16,-0.00487155005026
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h4,2020,16,-0.0056528925306
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h4,2021,16,-0.00699139331418
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h4,2022,16,-0.0048514420695
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h4,2023,19,0.000685524423338
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2017,177,-0.00115523681486
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2018,162,-0.00116890638024
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2019,147,-0.00120667144998
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2020,144,-0.0015025933317
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2021,144,-0.00182451723979
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2022,147,-0.00321420270111
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2023,162,0.00346127793924
+BVARX:full:joint:tight,DJIA,spf,II,USD bn,h1–9,2024,177,-5.56719653979e-05
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1,2017,18,-0.0257596601089
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1,2018,16,-0.0422407744009
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1,2019,16,-0.0122437550452
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1,2020,16,-0.0102879606461
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1,2021,16,-0.00966267417568
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1,2022,18,-0.0269845133903
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h4,2018,17,0.0250366739841
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h4,2019,16,0.00733615275457
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h4,2020,16,0.0265575969686
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h4,2021,16,0.00766238901028
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h4,2022,16,0.0268627839307
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h4,2023,19,0.0197794652342
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2017,177,0.0078969622743
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2018,162,0.00864099439243
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2019,147,0.00544114165051
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2020,144,0.00524408966695
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2021,144,0.00546873105349
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2022,147,0.0118335088936
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2023,162,0.0115413505044
+BVARX:full:joint:tight,DJIA,spf,NII,USD bn,h1–9,2024,177,0.00829354371021
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1,2017,18,0.0758970139289
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1,2018,16,0.0820356658909
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1,2019,16,0.0813808393713
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1,2020,16,0.00644821204969
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1,2021,16,0.0534431824481
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1,2022,18,0.127197516968
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h4,2018,17,0.00179361200448
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h4,2019,16,0.00147091309981
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h4,2020,16,0.00150463997694
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h4,2021,16,-0.000677280221693
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h4,2022,16,-0.000448462051571
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h4,2023,19,0.00897748179418
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2017,177,0.00269162073045
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2018,162,0.00270245630596
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2019,147,0.00270706708291
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2020,144,0.0023455235374
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2021,144,0.00198589986233
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2022,147,0.00136648709882
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2023,162,0.00665111314102
+BVARX:full:joint:tight,Fed total stock,flat,IE,USD bn,h1–9,2024,177,0.00341797784778
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1,2017,18,0.07284549773
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1,2018,16,0.0845475909208
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1,2019,16,0.0913895390915
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1,2020,16,0.00232219195063
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1,2021,16,0.06939750569
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1,2022,18,0.0870642427036
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h4,2018,17,0.000250492760333
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h4,2019,16,0.000119942128959
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h4,2020,16,0.000103887945056
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h4,2021,16,-0.00153745004515
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h4,2022,16,-0.00225930148989
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h4,2023,19,0.00627164379122
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2017,177,0.00290968731981
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2018,162,0.00290653050884
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2019,147,0.0028857221321
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2020,144,0.00277052213018
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2021,144,0.00243527409362
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2022,147,0.00117892123142
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2023,162,0.00657777579042
+BVARX:full:joint:tight,Fed total stock,flat,II,USD bn,h1–9,2024,177,0.00369886757121
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1,2017,18,-0.0125957951259
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1,2018,16,-0.0251972728739
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1,2019,16,0.000918104858113
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1,2020,16,-0.011918829654
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1,2021,16,0.00944673470446
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1,2022,18,-0.0170097947809
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h4,2018,17,0.000809943295166
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h4,2019,16,-0.0158536653725
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h4,2020,16,0.00455379892481
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h4,2021,16,-0.00943585974641
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h4,2022,16,0.00343022875323
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h4,2023,19,-0.00251657272267
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2017,177,0.00723843984514
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2018,162,0.0068891000887
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2019,147,0.00486549261798
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2020,144,0.00466124689455
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2021,144,0.00652013443577
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2022,147,0.0124065139652
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2023,162,0.0100878739247
+BVARX:full:joint:tight,Fed total stock,flat,NII,USD bn,h1–9,2024,177,0.00742825942938
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1,2017,18,0.0844482000274
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1,2018,16,0.0904227941154
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1,2019,16,0.0902249848911
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1,2020,16,0.00872153545014
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1,2021,16,0.0646990608526
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1,2022,18,0.127636371822
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h4,2018,17,0.000539102808465
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h4,2019,16,3.31195819061e-05
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h4,2020,16,-8.12459679378e-06
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h4,2021,16,-0.00259902639962
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h4,2022,16,-0.000744842875323
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h4,2023,19,0.00811599217864
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2017,177,0.00130803182154
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2018,162,0.00131474800361
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2019,147,0.00130057702515
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2020,144,0.00076675300159
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2021,144,0.000371393251773
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2022,147,-0.000112066483335
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2023,162,0.00617977034337
+BVARX:full:joint:tight,Fed total stock,spf,IE,USD bn,h1–9,2024,177,0.00215632689468
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1,2017,18,0.0763436047909
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1,2018,16,0.0864383986757
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1,2019,16,0.0935272624264
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1,2020,16,0.00546200586731
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1,2021,16,0.0747419149523
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1,2022,18,0.0850939312787
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h4,2018,17,-0.00175013072965
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h4,2019,16,-0.001741710074
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h4,2020,16,-0.00217414055082
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h4,2021,16,-0.00394314746895
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h4,2022,16,-0.00362613913561
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h4,2023,19,0.00438077023582
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2017,177,0.0011153163885
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2018,162,0.00110342741261
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2019,147,0.00107857487391
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2020,144,0.000855900287316
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2021,144,0.000499733028879
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2022,147,-0.000748508992463
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2023,162,0.00542702485532
+BVARX:full:joint:tight,Fed total stock,spf,II,USD bn,h1–9,2024,177,0.00200366480724
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1,2017,18,-0.0112215495499
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1,2018,16,-0.0239203919177
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1,2019,16,0.0022178853014
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1,2020,16,-0.0102880963644
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1,2021,16,0.0102595675185
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1,2022,18,-0.0166233510137
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h4,2018,17,0.00726596286079
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h4,2019,16,-0.0115188472073
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h4,2020,16,0.0138670966129
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h4,2021,16,-0.000679895484572
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h4,2022,16,0.0110640152303
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h4,2023,19,0.00483086297396
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2017,177,0.0144602051838
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2018,162,0.014610126969
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2019,147,0.0112317043237
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2020,144,0.0106451028363
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2021,144,0.0138267787305
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2022,147,0.0192943957464
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2023,162,0.0179447892709
+BVARX:full:joint:tight,Fed total stock,spf,NII,USD bn,h1–9,2024,177,0.0145188846507
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1,2017,18,0.0468019705806
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1,2018,16,0.0497316450992
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1,2019,16,0.0481565100328
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1,2020,16,-0.0277399925477
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1,2021,16,0.0295810327101
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1,2022,18,0.111534620903
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h4,2018,17,-0.00241108580902
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h4,2019,16,-0.00279749872419
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h4,2020,16,-0.00284754328445
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h4,2021,16,-0.00449068799975
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h4,2022,16,-0.00534932963804
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h4,2023,19,0.00642148960526
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2017,177,-0.000525011762886
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2018,162,-0.000537569631576
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2019,147,-0.000554839552374
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2020,144,-0.000959206672053
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2021,144,-0.00121723071737
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2022,147,-0.00151792350515
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2023,162,0.00284203064577
+BVARX:full:joint:tight,Nasdaq,flat,IE,USD bn,h1–9,2024,177,0.000300129718885
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1,2017,18,0.0600052197428
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1,2018,16,0.0713284421702
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1,2019,16,0.0739894506105
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1,2020,16,-0.00646710726517
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1,2021,16,0.0499768641949
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1,2022,18,0.0832795728407
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h4,2018,17,-0.00343834198627
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h4,2019,16,-0.00349117076458
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h4,2020,16,-0.00404154357932
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h4,2021,16,-0.00524057905521
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h4,2022,16,-0.00685871240257
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h4,2023,19,0.00466523709765
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2017,177,-0.000427320611265
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2018,162,-0.000427538605109
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2019,147,-0.000443007804255
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2020,144,-0.000798624490987
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2021,144,-0.00107221916477
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2022,147,-0.00181752978618
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2023,162,0.00320629847771
+BVARX:full:joint:tight,Nasdaq,flat,II,USD bn,h1–9,2024,177,0.000481510691544
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1,2017,18,-0.00775998969977
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1,2018,16,-0.0106492320956
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1,2019,16,0.00891881056039
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1,2020,16,0.00029415542667
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1,2021,16,0.00463266308453
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1,2022,18,-0.0129294016863
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h4,2018,17,-0.00137883060598
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h4,2019,16,-0.0157673335051
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h4,2020,16,0.00710546169058
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h4,2021,16,-0.00794859862924
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h4,2022,16,-0.00279099229343
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h4,2023,19,-0.00347952909594
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2017,177,0.0153232754362
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2018,162,0.015675920886
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2019,147,0.013322711928
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2020,144,0.0134473161288
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2021,144,0.0163056660872
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2022,147,0.0186540511614
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2023,162,0.017892226033
+BVARX:full:joint:tight,Nasdaq,flat,NII,USD bn,h1–9,2024,177,0.0156930492263
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1,2017,18,0.0577240178592
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1,2018,16,0.061395381256
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1,2019,16,0.0592312003793
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1,2020,16,-0.0266031031517
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1,2021,16,0.0419821013247
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1,2022,18,0.112103618448
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h4,2018,17,-0.00191891803609
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h4,2019,16,-0.00263938728228
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h4,2020,16,-0.00256710555608
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h4,2021,16,-0.00463183915383
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h4,2022,16,-0.00350854373662
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h4,2023,19,0.00607018104483
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2017,177,-0.000125252601968
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2018,162,-0.000128039964284
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2019,147,-0.000151988942924
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2020,144,-0.000828004770251
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2021,144,-0.00101823153755
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2022,147,-0.000939189069201
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2023,162,0.00424118195346
+BVARX:full:joint:tight,Nasdaq,spf,IE,USD bn,h1–9,2024,177,0.000529296160576
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1,2017,18,0.0679315916557
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1,2018,16,0.0782313147642
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1,2019,16,0.0816276661533
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1,2020,16,0.00436020221324
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1,2021,16,0.0593960887071
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1,2022,18,0.083143994485
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h4,2018,17,-0.00334263559515
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h4,2019,16,-0.00332442061605
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h4,2020,16,-0.00391515146836
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h4,2021,16,-0.00544993228346
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h4,2022,16,-0.00517990795255
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h4,2023,19,0.00389662639563
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2017,177,-0.000251267776553
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2018,162,-0.000274040853098
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2019,147,-0.000334939209171
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2020,144,-0.000694368167706
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2021,144,-0.0010169585771
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2022,147,-0.00146939599186
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2023,162,0.00408973881874
+BVARX:full:joint:tight,Nasdaq,spf,II,USD bn,h1–9,2024,177,0.000442806122155
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1,2017,18,-0.00630874366972
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1,2018,16,-0.0101604800775
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1,2019,16,0.00957344080468
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1,2020,16,0.000724094889844
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1,2021,16,0.00504830337483
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1,2022,18,-0.0130423612423
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h4,2018,17,-0.00173420128637
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h4,2019,16,-0.0109630029139
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h4,2020,16,0.0122597978227
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h4,2021,16,-0.0028787857169
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h4,2022,16,0.0015462737075
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h4,2023,19,0.000130363482691
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2017,177,0.019707790232
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2018,162,0.0200039672448
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2019,147,0.0171276222439
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2020,144,0.0169034622784
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2021,144,0.020123917799
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2022,147,0.0227911967886
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2023,162,0.0227639555248
+BVARX:full:joint:tight,Nasdaq,spf,NII,USD bn,h1–9,2024,177,0.0199216603512
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1,2017,18,0.0743129816631
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1,2018,16,0.0799179755002
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1,2019,16,0.0799376498488
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1,2020,16,0.0084483744213
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1,2021,16,0.0538605908364
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1,2022,18,0.121235208223
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h4,2018,17,0.00355344176587
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h4,2019,16,0.00318770737834
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h4,2020,16,0.00353601381957
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h4,2021,16,0.00119813601577
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h4,2022,16,-0.000138608218914
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h4,2023,19,0.0112258153831
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2017,177,0.00363013589492
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2018,162,0.00364698853474
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2019,147,0.00366052838528
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2020,144,0.00335222564993
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2021,144,0.00301148377438
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2022,147,0.00238640542711
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2023,162,0.00718894659086
+BVARX:full:joint:tight,S&P 500,flat,IE,USD bn,h1–9,2024,177,0.00425236157879
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1,2017,18,0.0742989722751
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1,2018,16,0.0860907040963
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1,2019,16,0.0932968101119
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1,2020,16,0.00737641149388
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1,2021,16,0.0714258269884
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1,2022,18,0.0855203285813
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h4,2018,17,0.00213221642291
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h4,2019,16,0.00192905384878
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h4,2020,16,0.00215313802982
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h4,2021,16,0.000351624046617
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h4,2022,16,-0.00171626276025
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h4,2023,19,0.00869459634094
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2017,177,0.003929871862
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2018,162,0.00393564387188
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2019,147,0.00393050741263
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2020,144,0.00383824844986
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2021,144,0.00350410462457
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2022,147,0.00230782587447
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2023,162,0.00726266020813
+BVARX:full:joint:tight,S&P 500,flat,II,USD bn,h1–9,2024,177,0.00461579297294
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1,2017,18,-0.00964892133703
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1,2018,16,-0.0218989176669
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1,2019,16,0.0040300488941
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1,2020,16,-0.0100995982679
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1,2021,16,0.0106691768448
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1,2022,18,-0.0141646893318
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h4,2018,17,0.00435845300809
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h4,2019,16,-0.0123434716269
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h4,2020,16,0.00875633666482
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h4,2021,16,-0.00721603556911
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h4,2022,16,0.00761846206777
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h4,2023,19,0.00115021906612
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2017,177,0.00835149630802
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2018,162,0.00821105438416
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2019,147,0.00610541427062
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2020,144,0.00569495128548
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2021,144,0.00763968415399
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2022,147,0.0128036819058
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2023,162,0.0113891971595
+BVARX:full:joint:tight,S&P 500,flat,NII,USD bn,h1–9,2024,177,0.00853198090865
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1,2017,18,0.0820683108436
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1,2018,16,0.0875337711092
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1,2019,16,0.0879664083193
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1,2020,16,0.0102418802825
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1,2021,16,0.0641669123504
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1,2022,18,0.121659213364
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h4,2018,17,0.00248764545742
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h4,2019,16,0.00194960030156
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h4,2020,16,0.00237411387299
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h4,2021,16,-0.000451915159789
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h4,2022,16,-0.000605471109181
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h4,2023,19,0.0105985041916
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2017,177,0.00242534346415
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2018,162,0.0024355439661
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2019,147,0.00242388444399
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2020,144,0.0019900660799
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2021,144,0.00161595619069
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2022,147,0.00106632297521
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2023,162,0.00677561839076
+BVARX:full:joint:tight,S&P 500,spf,IE,USD bn,h1–9,2024,177,0.00317744837472
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1,2017,18,0.077378677518
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1,2018,16,0.087465521703
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1,2019,16,0.0948860763867
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1,2020,16,0.0104385274458
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1,2021,16,0.0761461831579
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1,2022,18,0.0836062938088
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h4,2018,17,0.000434564145237
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h4,2019,16,0.000387698325747
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h4,2020,16,0.000309496965928
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h4,2021,16,-0.00167812422262
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h4,2022,16,-0.00306791090731
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h4,2023,19,0.00723239526129
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2017,177,0.00239297014002
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2018,162,0.00238477403015
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2019,147,0.00236049950251
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2020,144,0.00222638695789
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2021,144,0.00184718446449
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2022,147,0.000617739051937
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2023,162,0.00629512993003
+BVARX:full:joint:tight,S&P 500,spf,II,USD bn,h1–9,2024,177,0.00319185701991
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1,2017,18,-0.00828461971124
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1,2018,16,-0.0205786983367
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1,2019,16,0.00527342829895
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1,2020,16,-0.00845881696377
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1,2021,16,0.0114411910951
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1,2022,18,-0.0138050388826
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h4,2018,17,0.0099115406726
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h4,2019,16,-0.00845354064389
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h4,2020,16,0.0170428233096
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h4,2021,16,0.000592562113181
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h4,2022,16,0.014183272841
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h4,2023,19,0.00759426021958
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2017,177,0.0148009880782
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2018,162,0.0151368314671
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2019,147,0.0118544640828
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2020,144,0.0108967943441
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2021,144,0.0142478713443
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2022,147,0.0189197523713
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2023,162,0.0183665992835
+BVARX:full:joint:tight,S&P 500,spf,NII,USD bn,h1–9,2024,177,0.0148502271639
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1,2017,18,0.302906677391
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1,2018,16,0.308085546929
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1,2019,16,0.311503247637
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1,2020,16,0.334674976552
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1,2021,16,0.269562491195
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1,2022,18,0.313405622101
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h4,2018,17,0.0936893444586
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h4,2019,16,0.0912490562762
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h4,2020,16,0.0958595984959
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h4,2021,16,0.00257349547519
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h4,2022,16,0.147652925122
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h4,2023,19,0.114675775737
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2017,177,0.103171677153
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2018,162,0.103280904172
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2019,147,0.103332430768
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2020,144,0.105175845652
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2021,144,0.0914214823426
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2022,147,0.041480398741
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2023,162,0.15779637364
+VAR:deposits:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2024,177,0.109005597642
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1,2017,18,0.237162089119
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1,2018,16,0.253548078734
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1,2019,16,0.266468117381
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1,2020,16,0.0786060394367
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1,2021,16,0.246186258697
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1,2022,18,0.181805055842
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h4,2018,17,0.0841124539194
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h4,2019,16,0.0856630326458
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h4,2020,16,0.0882260905537
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h4,2021,16,0.0228892601949
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h4,2022,16,0.135449117325
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h4,2023,19,0.0782816035799
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2017,177,0.0733646149117
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2018,162,0.0734346543303
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2019,147,0.0737066907767
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2020,144,0.0763524767973
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2021,144,0.0649432577654
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2022,147,0.0289395581443
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2023,162,0.109931438816
+VAR:deposits:joint:main,DJIA,endogenous,II,USD bn,h1–9,2024,177,0.0775521247201
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1,2017,18,-0.157935732436
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1,2018,16,-0.248591108457
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1,2019,16,0.0285311749285
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1,2020,16,-0.162126389891
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1,2021,16,-0.133689193167
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1,2022,18,-0.148637298048
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h4,2018,17,0.193248664159
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h4,2019,16,0.131410801074
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h4,2020,16,0.219260902096
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h4,2021,16,0.200374094308
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h4,2022,16,0.00885684828501
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h4,2023,19,0.123884894205
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2017,177,0.162090700175
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2018,162,0.180927816107
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2019,147,0.195307574351
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2020,144,0.160768977508
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2021,144,0.147286140371
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2022,147,0.0731577642961
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2023,162,0.178511954956
+VAR:deposits:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2024,177,0.162107345823
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2017,18,0.312570672703
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2018,16,0.320529431656
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2019,16,0.308111270165
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2020,16,0.358887687057
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2021,16,0.28346987493
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2022,18,0.32034612127
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2018,17,0.073030874973
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2019,16,0.0708344125675
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2020,16,0.0727635013356
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2021,16,0.0146563509542
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2022,16,0.110424277342
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2023,19,0.0847365976111
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2017,177,0.0748560330454
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2018,162,0.0749636822263
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2019,147,0.0750284464914
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2020,144,0.0763589555392
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2021,144,0.0671638865538
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2022,147,0.0327514606296
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2023,162,0.111966217201
+VAR:deposits:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2024,177,0.0784067238398
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1,2017,18,0.397018061562
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1,2018,16,0.440249404124
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1,2019,16,0.418880225653
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1,2020,16,0.175785939186
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1,2021,16,0.378986341417
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1,2022,18,0.334409019988
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h4,2018,17,0.0836993846662
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h4,2019,16,0.0845523188659
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h4,2020,16,0.0867402164231
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h4,2021,16,0.0269966143252
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h4,2022,16,0.139749317171
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h4,2023,19,0.0727414548472
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2017,177,0.0829644148987
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2018,162,0.0830600545946
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2019,147,0.0832957909387
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2020,144,0.0858423557796
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2021,144,0.0746295322761
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2022,147,0.0357932627721
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2023,162,0.122050957399
+VAR:deposits:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2024,177,0.0869557544901
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2017,18,-0.110376528274
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2018,16,-0.16140104793
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2019,16,-0.00907156210426
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2020,16,-0.0910816445303
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2021,16,-0.106954302672
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2022,18,-0.125710923337
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2018,17,0.152913151518
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2019,16,0.0687879842854
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2020,16,0.163488301627
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2021,16,0.117266132652
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2022,16,-0.0330626319655
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2023,19,0.0653643151241
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2017,177,-0.0320076527622
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2018,162,-0.0378114355002
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2019,147,-0.0400219700218
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2020,144,-0.0342467961344
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2021,144,-0.0356809615711
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2022,147,0.000484082324121
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2023,162,-0.0499296595089
+VAR:deposits:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2024,177,-0.0292430756304
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2017,18,0.263149460796
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2018,16,0.275987688183
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2019,16,0.256011978101
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2020,16,0.0861637673142
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2021,16,0.249666938288
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2022,18,0.306775008027
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2018,17,0.0372759784298
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2019,16,0.0350164432206
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2020,16,0.0367420555408
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2021,16,0.014319900467
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2022,16,0.0559931838139
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2023,19,0.040765982229
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2017,177,0.0337332911172
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2018,162,0.0337618262562
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2019,147,0.033715606618
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2020,144,0.0337178900692
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2021,144,0.0298205156126
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2022,147,0.0171595058481
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2023,162,0.0509461927781
+VAR:deposits:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2024,177,0.0348770740122
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1,2017,18,0.405828795887
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1,2018,16,0.450975517631
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1,2019,16,0.410304228477
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1,2020,16,0.210975019818
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1,2021,16,0.347254063869
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1,2022,18,0.366912452556
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h4,2018,17,0.044002299383
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h4,2019,16,0.0442580249855
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h4,2020,16,0.0450880656665
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h4,2021,16,0.0489487375337
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h4,2022,16,0.0748972167351
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h4,2023,19,0.0103213779054
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2017,177,0.0379355094891
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2018,162,0.0379754839206
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2019,147,0.0380650922259
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2020,144,0.0392787549583
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2021,144,0.0343051501785
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2022,147,0.0173715906084
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2023,162,0.0551870848515
+VAR:deposits:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2024,177,0.0394273183979
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2017,18,-0.0686641252967
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2018,16,-0.0846349034284
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2019,16,0.0133542800489
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2020,16,-0.00558744309224
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2021,16,-0.0865169156059
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2022,18,-0.0910609717381
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2018,17,0.0364837037148
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2019,16,0.0111434888174
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2020,16,0.0896899713149
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2021,16,0.0407123212276
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2022,16,-0.0686540045619
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2023,19,0.0446006360094
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2017,177,-0.0168107320382
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2018,162,-0.0220778683557
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2019,147,-0.0239210653944
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2020,144,-0.0136726342083
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2021,144,-0.0161304796201
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2022,147,0.00550839376814
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2023,162,-0.032811368045
+VAR:deposits:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2024,177,-0.00829828246828
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1,2017,18,0.302717482148
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1,2018,16,0.309005774536
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1,2019,16,0.29961499693
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1,2020,16,0.371930008416
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1,2021,16,0.270623763835
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1,2022,18,0.309396788862
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h4,2018,17,0.0743157598691
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h4,2019,16,0.0721827890897
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h4,2020,16,0.0744910250955
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h4,2021,16,0.0193316168332
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h4,2022,16,0.109201754827
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h4,2023,19,0.0849383375516
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2017,177,0.0745720845703
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2018,162,0.0746720203626
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2019,147,0.0747324683626
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2020,144,0.0761074333262
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2021,144,0.0672068504877
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2022,147,0.0342888233921
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2023,162,0.110224972042
+VAR:deposits:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2024,177,0.0777816762232
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1,2017,18,0.373302334934
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1,2018,16,0.413468630436
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1,2019,16,0.398388251186
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1,2020,16,0.168013702704
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1,2021,16,0.359431080925
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1,2022,18,0.30963320191
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h4,2018,17,0.0777566181049
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h4,2019,16,0.0786717749075
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h4,2020,16,0.0807502297372
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h4,2021,16,0.0228320407195
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h4,2022,16,0.135269910064
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h4,2023,19,0.0646012093757
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2017,177,0.0794299800459
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2018,162,0.0795207060051
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2019,147,0.0797556268125
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2020,144,0.0822737054661
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2021,144,0.0717093747861
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2022,147,0.0360299982589
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2023,162,0.115571549026
+VAR:deposits:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2024,177,0.0828057367752
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1,2017,18,-0.110594943109
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1,2018,16,-0.164681325113
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1,2019,16,0.000492241077675
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1,2020,16,-0.0984510780495
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1,2021,16,-0.100845594906
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1,2022,18,-0.12322709541
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h4,2018,17,0.158405911179
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h4,2019,16,0.0806426439208
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h4,2020,16,0.179149547965
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h4,2021,16,0.129576487608
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h4,2022,16,-0.0170783601776
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h4,2023,19,0.077247479448
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2017,177,-0.00506069794823
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2018,162,-0.00835575361927
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2019,147,-0.00899783067311
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2020,144,-0.00686684651923
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2021,144,-0.00921324966052
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2022,147,0.0146906225877
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2023,162,-0.0199247959198
+VAR:deposits:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2024,177,-0.00208389274636
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1,2017,18,-0.190615454356
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1,2018,16,-0.347224347794
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1,2019,16,0.00146334491
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1,2020,16,-0.183970620854
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1,2021,16,-0.112148876092
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1,2022,18,-0.180780010828
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h4,2018,17,-0.203612161228
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h4,2019,16,-0.281672163723
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h4,2020,16,-0.190566922406
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h4,2021,16,-0.0363518311615
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h4,2022,16,-0.157728483716
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h4,2023,19,-0.170306251927
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2017,177,-0.231675025377
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2018,162,-0.262531410932
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2019,147,-0.266187946521
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2020,144,-0.268686668278
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2021,144,-0.229316715335
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2022,147,-0.0452961434985
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2023,162,-0.253322362176
+VAR:rates_only:direct:main,DJIA,endogenous,NII,USD bn,h1–9,2024,177,-0.229294988785
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1,2017,18,-0.101537565057
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1,2018,16,-0.19342961994
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1,2019,16,0.0362271684655
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1,2020,16,-0.112833061398
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1,2021,16,-0.0537869485691
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1,2022,18,-0.104530670912
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h4,2018,17,-0.0710730247209
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h4,2019,16,-0.145569937068
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h4,2020,16,-0.0619394740389
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h4,2021,16,-0.0230973232095
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h4,2022,16,-0.0586532574504
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h4,2023,19,-0.0716018571868
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2017,177,-0.0945482642452
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2018,162,-0.107299414532
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2019,147,-0.107247046918
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2020,144,-0.121355411442
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2021,144,-0.112494318868
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2022,147,0.0141782639631
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2023,162,-0.102087829622
+VAR:rates_only:direct:main,Fed total stock,endogenous,NII,USD bn,h1–9,2024,177,-0.0933622919719
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1,2017,18,-0.0746756598043
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1,2018,16,-0.120969971481
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1,2019,16,0.0239917784829
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1,2020,16,-0.0318149738058
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1,2021,16,-0.073995727744
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1,2022,18,-0.0725796031562
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h4,2018,17,0.118097037217
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h4,2019,16,0.0957617960504
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h4,2020,16,0.139386152366
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h4,2021,16,0.0335860723612
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h4,2022,16,0.112050017247
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h4,2023,19,0.0946678156506
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2017,177,0.103211972646
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2018,162,0.112310704
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2019,147,0.118962298474
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2020,144,0.0986749611041
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2021,144,0.0803386291313
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2022,147,0.0875045514021
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2023,162,0.109766844294
+VAR:rates_only:direct:main,Nasdaq,endogenous,NII,USD bn,h1–9,2024,177,0.103512526169
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1,2017,18,-0.102308575139
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1,2018,16,-0.197275133119
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1,2019,16,0.0335606910918
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1,2020,16,-0.125646888736
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1,2021,16,-0.0480278577842
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1,2022,18,-0.107089345347
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h4,2018,17,-0.0569220145383
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h4,2019,16,-0.128363700227
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h4,2020,16,-0.0475392321489
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h4,2021,16,-0.019785052403
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h4,2022,16,-0.0416554549198
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h4,2023,19,-0.0586838576135
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2017,177,-0.086192028119
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2018,162,-0.0978621119682
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2019,147,-0.0969713722599
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2020,144,-0.112741253877
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2021,144,-0.10472272655
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2022,147,0.0134269496252
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2023,162,-0.090785977043
+VAR:rates_only:direct:main,S&P 500,endogenous,NII,USD bn,h1–9,2024,177,-0.0848488837394
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1,2017,18,0.389396477028
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1,2018,16,0.399647783263
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1,2019,16,0.403834382531
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1,2020,16,0.367591231741
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1,2021,16,0.361143732851
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1,2022,18,0.393178116991
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h4,2018,17,0.0407397861731
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h4,2019,16,0.0383510328308
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h4,2020,16,0.041364068093
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h4,2021,16,-0.00637720828191
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h4,2022,16,0.0606547967736
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h4,2023,19,0.0629124348879
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2017,177,0.049380968017
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2018,162,0.0494437370845
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2019,147,0.0493806191064
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2020,144,0.049700637534
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2021,144,0.0440272459046
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2022,147,0.0183322565198
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2023,162,0.0776306680095
+VAR:rates_only:joint:main,DJIA,endogenous,IE,USD bn,h1–9,2024,177,0.0531391956982
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1,2017,18,0.348754740453
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1,2018,16,0.368797564974
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1,2019,16,0.380808644066
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1,2020,16,-0.0118366308348
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1,2021,16,0.404130920977
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1,2022,18,0.274064684321
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h4,2018,17,0.0437411645381
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h4,2019,16,0.0454196920439
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h4,2020,16,0.0452627558681
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h4,2021,16,0.0122621183774
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h4,2022,16,0.074048850624
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h4,2023,19,0.0396539509039
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2017,177,0.0468406552986
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2018,162,0.0468916436994
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2019,147,0.0470959580301
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2020,144,0.0490552570199
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2021,144,0.0415878716429
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2022,147,0.0158526739173
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2023,162,0.072680957271
+VAR:rates_only:joint:main,DJIA,endogenous,II,USD bn,h1–9,2024,177,0.0501191378768
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1,2017,18,-0.219293355494
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1,2018,16,-0.350943085618
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1,2019,16,-0.00323580422705
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1,2020,16,-0.193911825825
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1,2021,16,-0.130318218719
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1,2022,18,-0.213158850229
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h4,2018,17,0.187437054574
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h4,2019,16,0.06725934331
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h4,2020,16,0.161217553495
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h4,2021,16,0.151187041424
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h4,2022,16,-0.0148017426286
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h4,2023,19,0.0913378095152
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2017,177,-0.00469797309594
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2018,162,-0.0050861942384
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2019,147,0.00161214450143
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2020,144,-0.00990079784795
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2021,144,-0.000552650072103
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2022,147,-0.0108925906391
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2023,162,-0.00787721954929
+VAR:rates_only:joint:main,DJIA,endogenous,NII,USD bn,h1–9,2024,177,0.000312174099484
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2017,18,0.396782269652
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2018,16,0.407823315284
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2019,16,0.397376756335
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2020,16,0.402615631957
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2021,16,0.375522476946
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1,2022,18,0.400209855202
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2018,17,0.0289431768969
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2019,16,0.0264883273853
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2020,16,0.0272431462424
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2021,16,0.00799780272418
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2022,16,0.0376825613504
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h4,2023,19,0.0412045686941
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2017,177,0.0277473075869
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2018,162,0.0278049225023
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2019,147,0.0277683300846
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2020,144,0.0277101225573
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2021,144,0.0254694936758
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2022,147,0.0129926884404
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2023,162,0.0411935842031
+VAR:rates_only:joint:main,Fed total stock,endogenous,IE,USD bn,h1–9,2024,177,0.029402005544
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1,2017,18,0.499810998735
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1,2018,16,0.532515956176
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1,2019,16,0.525185619847
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1,2020,16,0.114404309748
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1,2021,16,0.517943763396
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1,2022,18,0.42317287765
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h4,2018,17,0.0224505492573
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h4,2019,16,0.0233644665854
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h4,2020,16,0.0214205242497
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h4,2021,16,0.0182682335712
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h4,2022,16,0.0462468757655
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h4,2023,19,0.00574575745736
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2017,177,0.0311585026082
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2018,162,0.0311991968819
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2019,147,0.031316687488
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2020,144,0.032574058695
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2021,144,0.0291301287892
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2022,147,0.0126998214886
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2023,162,0.0453746214467
+VAR:rates_only:joint:main,Fed total stock,endogenous,II,USD bn,h1–9,2024,177,0.0327087014471
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2017,18,-0.128049888807
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2018,16,-0.203085155682
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2019,16,-0.0107268182393
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2020,16,-0.126796178918
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2021,16,-0.0662077364809
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1,2022,18,-0.151664807392
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2018,17,0.171691992344
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2019,16,0.0319331420268
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2020,16,0.125665571744
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2021,16,0.0658521295016
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2022,16,-0.0342809496478
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h4,2023,19,0.0524912937728
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2017,177,-0.0308465748052
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2018,162,-0.0263445234285
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2019,147,-0.0179442822376
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2020,144,-0.0346085943385
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2021,144,-0.0437934329635
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2022,147,-0.0248262655822
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2023,162,-0.0442851864065
+VAR:rates_only:joint:main,Fed total stock,endogenous,NII,USD bn,h1–9,2024,177,-0.0263399222406
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2017,18,0.345371875779
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2018,16,0.360362607287
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2019,16,0.34022478974
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2020,16,0.0510266896426
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2021,16,0.347421477658
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1,2022,18,0.385598308172
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2018,17,0.00836871396006
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2019,16,0.00602078675405
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2020,16,0.00701256013547
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2021,16,0.0136568115414
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2022,16,0.00863744161856
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h4,2023,19,0.00925694595451
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2017,177,0.000187615798867
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2018,162,0.000141228584974
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2019,147,-3.30254415501e-05
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2020,144,-0.00107664821732
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2021,144,0.000347577643045
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2022,147,0.00357875945057
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2023,162,-0.000136587753187
+VAR:rates_only:joint:main,Nasdaq,endogenous,IE,USD bn,h1–9,2024,177,-0.000170146860483
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1,2017,18,0.501612752246
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1,2018,16,0.534760018708
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1,2019,16,0.511743636355
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1,2020,16,0.152707218921
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1,2021,16,0.485265807302
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1,2022,18,0.451450444661
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h4,2018,17,-0.00122634386751
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h4,2019,16,-0.000945636974402
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h4,2020,16,-0.00304686273237
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h4,2021,16,0.0495080334605
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h4,2022,16,0.00684661569456
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h4,2023,19,-0.0489554552863
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2017,177,-0.00200463974174
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2018,162,-0.00200316798765
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2019,147,-0.00201414329285
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2020,144,-0.00182863335372
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2021,144,-0.00045072975574
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2022,147,-0.00018954073669
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2023,162,-0.00542051909815
+VAR:rates_only:joint:main,Nasdaq,endogenous,II,USD bn,h1–9,2024,177,-0.00248353924418
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2017,18,-0.0796814174642
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2018,16,-0.108572321411
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2019,16,0.00640156013109
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2020,16,-0.0269200355546
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2021,16,-0.0538772064935
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1,2022,18,-0.112992082526
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2018,17,0.043092937538
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2019,16,0.0148851551583
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2020,16,0.0906910806814
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2021,16,-0.00968629458586
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2022,16,-0.027199702403
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h4,2023,19,0.0852233876083
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2017,177,0.0120633911461
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2018,162,0.00995712616485
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2019,147,0.00702903694118
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2020,144,0.0144680332687
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2021,144,0.00311184678737
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2022,147,0.0116809211253
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2023,162,0.00668089366029
+VAR:rates_only:joint:main,Nasdaq,endogenous,NII,USD bn,h1–9,2024,177,0.0300935428279
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1,2017,18,0.390021011321
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1,2018,16,0.399778329812
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1,2019,16,0.392103291413
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1,2020,16,0.424011628527
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1,2021,16,0.365391292636
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1,2022,18,0.392224077411
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h4,2018,17,0.03049870087
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h4,2019,16,0.0281003145693
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h4,2020,16,0.0292446045118
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h4,2021,16,0.0124169803063
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h4,2022,16,0.0362834117397
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h4,2023,19,0.0421558562928
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2017,177,0.028088329762
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2018,162,0.0281403617328
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2019,147,0.0281011752631
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2020,144,0.0280995301069
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2021,144,0.0261375018847
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2022,147,0.0147859771533
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2023,162,0.0402055938475
+VAR:rates_only:joint:main,S&P 500,endogenous,IE,USD bn,h1–9,2024,177,0.0294483760776
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1,2017,18,0.477065247111
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1,2018,16,0.508395905635
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1,2019,16,0.505489150021
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1,2020,16,0.101763416107
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1,2021,16,0.502218776327
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1,2022,18,0.399066090674
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h4,2018,17,0.0185760953939
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h4,2019,16,0.0195769767537
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h4,2020,16,0.0176468571669
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h4,2021,16,0.0137362506506
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h4,2022,16,0.0448336788969
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h4,2023,19,0.000653196772992
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2017,177,0.0306940308496
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2018,162,0.0307319509841
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2019,147,0.030852043579
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2020,144,0.0321608419987
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2021,144,0.0289996329462
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2022,147,0.0142347751457
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2023,162,0.0433255229681
+VAR:rates_only:joint:main,S&P 500,endogenous,II,USD bn,h1–9,2024,177,0.0317747587405
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1,2017,18,-0.132877682711
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1,2018,16,-0.212258714359
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1,2019,16,-0.00519985971157
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1,2020,16,-0.137775442812
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1,2021,16,-0.0630062159726
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1,2022,18,-0.153610413723
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h4,2018,17,0.166000337525
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h4,2019,16,0.0403268377785
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h4,2020,16,0.136541044856
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h4,2021,16,0.0840277900647
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h4,2022,16,-0.0205648438163
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h4,2023,19,0.0609645337392
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2017,177,-0.0214388913116
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2018,162,-0.0188414005456
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2019,147,-0.0124548405508
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2020,144,-0.0253029161092
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2021,144,-0.0316622762439
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2022,147,-0.0125042661578
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2023,162,-0.0338589973384
+VAR:rates_only:joint:main,S&P 500,endogenous,NII,USD bn,h1–9,2024,177,-0.0164927817533

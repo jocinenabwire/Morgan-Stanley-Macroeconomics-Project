@@ -1,0 +1,5 @@
+label,class_,series,n,MAE,MAPE_pct,MAPE_nonzero_denominators,bias,R2_vs_RL
+descriptive — test period previously used for F; no promotion possible,H-NII h4 NII (4 of 9 scheduled targets scored),admitted_candidate_B,4,0.43600000000000005,14.155817043523996,4,-0.43600000000000005,0.0
+descriptive — test period previously used for F; no promotion possible,H-NII h4 NII (4 of 9 scheduled targets scored),RL,4,0.43600000000000005,14.155817043523996,4,-0.43600000000000005,0.0
+descriptive — test period previously used for F; no promotion possible,H-NII h4 NII (4 of 9 scheduled targets scored),SR,4,0.43600000000000005,14.155817043523996,4,-0.43600000000000005,0.0
+descriptive — test period previously used for F; no promotion possible,H-NII h4 NII (4 of 9 scheduled targets scored),twin_noclaim_B,4,0.43600000000000005,14.155817043523996,4,-0.43600000000000005,0.0

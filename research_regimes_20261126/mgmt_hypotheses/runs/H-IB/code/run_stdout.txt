@@ -1,0 +1,141 @@
+  hypothesis_id                                            item     raw_p  applicable                                                                                                                      note
+0            IB                               explanatory_claim  0.019225        True                                                  HAC Wald chi2(1), two-sided, peer IB YoY log factor, primary sample n=38
+1            IB                           explanatory_stability  1.000000        True                                era support insufficient (2015Q1-2016Q4 n=8 < 12); stability unresolved -> p = 1 per brief
+2        IB-IPO            mechanism_equity_underwriting_vs_IPO       NaN       False  data_unavailable: IPO proceeds series not built (D02 coverage: 0 quarters); p = NA by lead decision (brief would give 1)
+3       IB-BOND  mechanism_fixed_income_vs_corporate_bond_issue       NaN       False            data_unavailable: SIFMA gross corporate issuance not built (D02 coverage: 0 quarters); p = NA by lead decision
+4         IB-MA              mechanism_advisory_vs_completed_MA       NaN       False                      data_unavailable: completed M&A series not built (D02 coverage: 0 quarters); p = NA by lead decision
+5            IB                                     utility_EVE  0.609039        True                       native IS vs RL, SR, no-claim; assumption_based_eve label (no Y-9C input); no aggregate (unbridged)
+6            IB                                      utility_h1  0.793421        True                                               native IS vs RL, SR, no-claim; Q_documented clock; no aggregate (unbridged)
+7            IB                                      utility_h4  0.919108        True                                               native IS vs RL, SR, no-claim; Q_documented clock; no aggregate (unbridged)
+8            IB                                    utility_path  1.000000        True                                                    UNSCORABLE: unbridged subline (no PPNR identity); p = 1 (inapplicable)
+   slot  gate1_coverage_support_clock  gate1_strict_PROGRAM_clock  gate2_comparators_and_NC     raw_p
+0   EVE                         False                        True                     False  0.609039
+1    h1                         False                        True                     False  0.793421
+2    h4                         False                        True                     False  0.919108
+3  path                         False                       False                     False  1.000000
+  scenario   n  k_no_claim  k_aug  df_resid_aug  adj_r2_no_claim  adj_r2_aug  delta_adj_r2  claim_wald_chi2_1  claim_p_two_sided  claim_coef  claim_ci_lo  claim_ci_hi claim_expected_sign claim_sign_matches claim_ci_excludes_zero first_row last_row  banks_per_row_min  banks_per_row_max                                             status
+0  primary  38         5.0    6.0          32.0        -0.012366    0.245739      0.258105           5.480903           0.019225    0.602957     0.078346     1.127569                   +               True                   True   2015 Q1  2024 Q2                2.0                4.0                                                NaN
+1       S1  37         5.0    6.0          31.0        -0.029438    0.221950      0.251388           4.578558           0.032374    0.566290     0.026529     1.106050                   +               True                   True   2015 Q1  2024 Q2                2.0                4.0                                                NaN
+2       S2   0         NaN    NaN           NaN              NaN         NaN           NaN                NaN                NaN         NaN          NaN          NaN                 NaN                NaN                    NaN       NaN      NaN                NaN                NaN  unavailable (insufficient rows or no peer factor)
+3       S3  38         5.0    6.0          32.0        -0.012366    0.244179      0.256545           5.489104           0.019135    0.599091     0.078234     1.119949                   +               True                   True   2015 Q1  2024 Q2                2.0                3.0                                                NaN
+           grid  h  cells  fit  feature_available  feature_eligible
+0           EVE  1     26   17                 22                17
+1     Q_primary  1     20   11                 20                11
+2     Q_primary  2     20   10                 20                10
+3     Q_primary  3     20    9                 20                 9
+4     Q_primary  4     20    8                 20                 8
+5     Q_primary  5     20    7                 20                 7
+6     Q_primary  6     20    6                 20                 6
+7     Q_primary  7     20    5                 20                 5
+8     Q_primary  8     20    4                 20                 4
+9     Q_primary  9     20    3                 20                 3
+10  Q_secondary  1      8    8                  8                 8
+11  Q_secondary  4      5    5                  5                 5
+    scenario          slot                  variant contrast_code  n_cells  n_targets  MAE_cand  MAE_bench    gain_pct     OOS_R2  p_onesided  valid_share
+0    primary           EVE  full_grid_with_fallback          C_RL       26         26  0.302999   0.289846   -4.537888  -0.054707    0.609039       1.0000
+1    primary           EVE  full_grid_with_fallback          C_SR       26         26  0.302999   0.482423   37.192256   0.686929    0.029597       1.0000
+2    primary           EVE  full_grid_with_fallback          C_NC       26         26  0.302999   0.297450   -1.865498  -0.049489    0.567843       1.0000
+3    primary           EVE         feature_eligible          C_RL       17         17  0.295763   0.275647   -7.297808  -0.090045    0.604840       1.0000
+4    primary           EVE         feature_eligible          C_SR       17         17  0.295763   0.387824   23.737672   0.553200    0.153185       1.0000
+5    primary           EVE         feature_eligible          C_NC       17         17  0.295763   0.287277   -2.954154  -0.081197    0.566143       1.0000
+6    primary            h1  full_grid_with_fallback          C_RL       20         20  0.396130   0.369700   -7.149099  -0.286367    0.790221       1.0000
+7    primary            h1  full_grid_with_fallback          C_SR       20         20  0.396130   0.428950    7.651191   0.066749    0.334867       1.0000
+8    primary            h1  full_grid_with_fallback          C_NC       20         20  0.396130   0.379106   -4.490615  -0.171954    0.793421       1.0000
+9    primary            h1         feature_eligible          C_RL       11         11  0.560328   0.512273   -9.380734  -0.313802    0.769184       0.9968
+10   primary            h1         feature_eligible          C_SR       11         11  0.560328   0.635818   11.872972   0.085283    0.290601       0.9968
+11   primary            h1         feature_eligible          C_NC       11         11  0.560328   0.529375   -5.847103  -0.186836    0.770489       0.9968
+12   primary            h4  full_grid_with_fallback          C_RL       20         20  0.704004   0.657200   -7.121712  -0.215815    0.919108       1.0000
+13   primary            h4  full_grid_with_fallback          C_SR       20         20  0.704004   0.626250  -12.415791  -0.423304    0.796520       1.0000
+14   primary            h4  full_grid_with_fallback          C_NC       20         20  0.704004   0.712342    1.170583   0.042103    0.326967       1.0000
+15   primary            h4         feature_eligible          C_RL        8          8  1.223135   1.106125  -10.578345  -0.273063    0.889919       0.9819
+16   primary            h4         feature_eligible          C_SR        8          8  1.223135   0.923875  -32.391798  -0.780056    0.982994       0.9819
+17   primary            h4         feature_eligible          C_NC        8          8  1.223135   1.243981    1.675781   0.050433    0.331059       0.9819
+18   primary  h1_secondary  full_grid_with_fallback          C_RL        8          8  0.517745   0.263250  -96.674329  -2.540262    1.000000       1.0000
+19   primary  h1_secondary  full_grid_with_fallback          C_SR        8          8  0.517745   0.536625    3.518254   0.448942    0.436956       1.0000
+20   primary  h1_secondary  full_grid_with_fallback          C_NC        8          8  0.517745   0.346748  -49.314580  -0.480208    0.983802       1.0000
+21   primary  h1_secondary         feature_eligible          C_RL        8          8  0.517745   0.263250  -96.674329  -2.540262    1.000000       1.0000
+22   primary  h1_secondary         feature_eligible          C_SR        8          8  0.517745   0.536625    3.518254   0.448942    0.436956       1.0000
+23   primary  h1_secondary         feature_eligible          C_NC        8          8  0.517745   0.346748  -49.314580  -0.480208    0.983802       1.0000
+24   primary  h4_secondary  full_grid_with_fallback          C_RL        5          5  1.309225   0.260200 -403.161023 -17.450235    1.000000       1.0000
+25   primary  h4_secondary  full_grid_with_fallback          C_SR        5          5  1.309225   1.012400  -29.318943  -0.355031    0.920008       1.0000
+26   primary  h4_secondary  full_grid_with_fallback          C_NC        5          5  1.309225   0.500866 -161.392269  -3.052506    1.000000       1.0000
+27   primary  h4_secondary         feature_eligible          C_RL        5          5  1.309225   0.260200 -403.161023 -17.450235    1.000000       1.0000
+28   primary  h4_secondary         feature_eligible          C_SR        5          5  1.309225   1.012400  -29.318943  -0.355031    0.920008       1.0000
+29   primary  h4_secondary         feature_eligible          C_NC        5          5  1.309225   0.500866 -161.392269  -3.052506    1.000000       1.0000
+30        S1           EVE  full_grid_with_fallback          C_RL       26         26  0.309069   0.289846   -6.632216  -0.081265    0.654235       1.0000
+31        S1           EVE  full_grid_with_fallback          C_SR       26         26  0.309069   0.482423   35.933957   0.679046    0.036296       1.0000
+32        S1           EVE  full_grid_with_fallback          C_NC       26         26  0.309069   0.301617   -2.470640  -0.054727    0.584442       1.0000
+33        S1           EVE         feature_eligible          C_RL       16         16  0.300363   0.269125  -11.607148  -0.143365    0.641136       1.0000
+34        S1           EVE         feature_eligible          C_SR       16         16  0.300363   0.407938   26.370403   0.562384    0.124488       1.0000
+35        S1           EVE         feature_eligible          C_NC       16         16  0.300363   0.288253   -4.200925  -0.094770    0.582142       1.0000
+36        S1            h1  full_grid_with_fallback          C_RL       20         20  0.398193   0.369700   -7.707003  -0.302819    0.797520       1.0000
+37        S1            h1  full_grid_with_fallback          C_SR       20         20  0.398193   0.428950    7.170349   0.054813    0.341166       1.0000
+38        S1            h1  full_grid_with_fallback          C_NC       20         20  0.398193   0.379106   -5.034677  -0.186943    0.800920       1.0000
+39        S1            h1         feature_eligible          C_RL       11         11  0.564078   0.512273  -10.112791  -0.331830    0.778915       0.9968
+40        S1            h1         feature_eligible          C_SR       11         11  0.564078   0.635818   11.283160   0.072731    0.303441       0.9968
+41        S1            h1         feature_eligible          C_NC       11         11  0.564078   0.529375   -6.555511  -0.203122    0.780720       0.9968
+42        S1            h4  full_grid_with_fallback          C_RL       20         20  0.704322   0.657200   -7.170130  -0.216706    0.919908       1.0000
+43        S1            h4  full_grid_with_fallback          C_SR       20         20  0.704322   0.626250  -12.466602  -0.424348    0.797320       1.0000
+44        S1            h4  full_grid_with_fallback          C_NC       20         20  0.704322   0.712342    1.125913   0.041400    0.335066       1.0000
+45        S1            h4         feature_eligible          C_RL        8          8  1.223930   1.106125  -10.650265  -0.274191    0.890835       0.9819
+46        S1            h4         feature_eligible          C_SR        8          8  1.223930   0.923875  -32.477904  -0.781634    0.982994       0.9819
+47        S1            h4         feature_eligible          C_NC        8          8  1.223930   1.243981    1.611832   0.049591    0.335031       0.9819
+48        S1  h1_secondary  full_grid_with_fallback          C_RL        8          8  0.535044   0.263250 -103.245533  -2.782977    1.000000       1.0000
+49        S1  h1_secondary  full_grid_with_fallback          C_SR        8          8  0.535044   0.536625    0.294644   0.411162    0.436956       1.0000
+50        S1  h1_secondary  full_grid_with_fallback          C_NC        8          8  0.535044   0.346748  -54.303418  -0.581689    0.983802       1.0000
+51        S1  h1_secondary         feature_eligible          C_RL        8          8  0.535044   0.263250 -103.245533  -2.782977    1.000000       1.0000
+52        S1  h1_secondary         feature_eligible          C_SR        8          8  0.535044   0.536625    0.294644   0.411162    0.436956       1.0000
+53        S1  h1_secondary         feature_eligible          C_NC        8          8  0.535044   0.346748  -54.303418  -0.581689    0.983802       1.0000
+54        S1  h4_secondary  full_grid_with_fallback          C_RL        5          5  1.342949   0.260200 -416.121794 -18.597528    1.000000       1.0000
+55        S1  h4_secondary  full_grid_with_fallback          C_SR        5          5  1.342949   1.012400  -32.650031  -0.439291    0.920008       1.0000
+56        S1  h4_secondary  full_grid_with_fallback          C_NC        5          5  1.342949   0.500866 -168.125393  -3.304503    1.000000       1.0000
+57        S1  h4_secondary         feature_eligible          C_RL        5          5  1.342949   0.260200 -416.121794 -18.597528    1.000000       1.0000
+58        S1  h4_secondary         feature_eligible          C_SR        5          5  1.342949   1.012400  -32.650031  -0.439291    0.920008       1.0000
+59        S1  h4_secondary         feature_eligible          C_NC        5          5  1.342949   0.500866 -168.125393  -3.304503    1.000000       1.0000
+60        S2           EVE  full_grid_with_fallback          C_RL       26         26  0.289846   0.289846    0.000000   0.000000    1.000000       1.0000
+61        S2           EVE  full_grid_with_fallback          C_SR       26         26  0.289846   0.482423   39.918680   0.703168    0.061794       1.0000
+62        S2           EVE  full_grid_with_fallback          C_NC       26         26  0.289846   0.289846    0.000000   0.000000    1.000000       1.0000
+63        S2            h1  full_grid_with_fallback          C_RL       20         20  0.369700   0.369700    0.000000   0.000000    1.000000       1.0000
+64        S2            h1  full_grid_with_fallback          C_SR       20         20  0.369700   0.428950   13.812799   0.274507    0.230377       1.0000
+65        S2            h1  full_grid_with_fallback          C_NC       20         20  0.369700   0.369700    0.000000   0.000000    1.000000       1.0000
+66        S2            h4  full_grid_with_fallback          C_RL       20         20  0.657200   0.657200    0.000000   0.000000    1.000000       1.0000
+67        S2            h4  full_grid_with_fallback          C_SR       20         20  0.657200   0.626250   -4.942116  -0.170658    0.658134       1.0000
+68        S2            h4  full_grid_with_fallback          C_NC       20         20  0.657200   0.657200    0.000000   0.000000    1.000000       1.0000
+69        S2  h1_secondary  full_grid_with_fallback          C_RL        8          8  0.263250   0.263250    0.000000   0.000000    1.000000       1.0000
+70        S2  h1_secondary  full_grid_with_fallback          C_SR        8          8  0.263250   0.536625   50.943396   0.844345    0.122488       1.0000
+71        S2  h1_secondary  full_grid_with_fallback          C_NC        8          8  0.263250   0.263250    0.000000   0.000000    1.000000       1.0000
+72        S2  h4_secondary  full_grid_with_fallback          C_RL        5          5  0.260200   0.260200    0.000000   0.000000    1.000000       1.0000
+73        S2  h4_secondary  full_grid_with_fallback          C_SR        5          5  0.260200   1.012400   74.298696   0.926558    0.000100       1.0000
+74        S2  h4_secondary  full_grid_with_fallback          C_NC        5          5  0.260200   0.260200    0.000000   0.000000    1.000000       1.0000
+75        S3           EVE  full_grid_with_fallback          C_RL       26         26  0.303983   0.289846   -4.877321  -0.058431    0.619638       1.0000
+76        S3           EVE  full_grid_with_fallback          C_SR       26         26  0.303983   0.482423   36.988321   0.685824    0.030397       1.0000
+77        S3           EVE  full_grid_with_fallback          C_NC       26         26  0.303983   0.297450   -2.196254  -0.053194    0.578642       1.0000
+78        S3           EVE         feature_eligible          C_RL       17         17  0.297268   0.275647   -7.843681  -0.096174    0.612739       1.0000
+79        S3           EVE         feature_eligible          C_SR       17         17  0.297268   0.387824   23.349691   0.550688    0.154585       1.0000
+80        S3           EVE         feature_eligible          C_NC       17         17  0.297268   0.287277   -3.477929  -0.087277    0.576742       1.0000
+81        S3            h1  full_grid_with_fallback          C_RL       20         20  0.390649   0.369700   -5.666546  -0.268481    0.762224       1.0000
+82        S3            h1  full_grid_with_fallback          C_SR       20         20  0.390649   0.428950    8.928961   0.079726    0.315968       1.0000
+83        S3            h1  full_grid_with_fallback          C_NC       20         20  0.390649   0.379106   -3.044847  -0.155659    0.762824       1.0000
+84        S3            h1         feature_eligible          C_RL       11         11  0.550362   0.512273   -7.435393  -0.294202    0.739091       0.9968
+85        S3            h1         feature_eligible          C_SR       11         11  0.550362   0.635818   13.440314   0.098929    0.272043       0.9968
+86        S3            h1         feature_eligible          C_NC       11         11  0.550362   0.529375   -3.964609  -0.169130    0.744006       0.9968
+87        S3            h4  full_grid_with_fallback          C_RL       20         20  0.697086   0.657200   -6.069046  -0.183879    0.915108       1.0000
+88        S3            h4  full_grid_with_fallback          C_SR       20         20  0.697086   0.626250  -11.311101  -0.385918    0.785621       1.0000
+89        S3            h4  full_grid_with_fallback          C_NC       20         20  0.697086   0.712342    2.141762   0.067263    0.254875       1.0000
+90        S3            h4         feature_eligible          C_RL        8          8  1.205839   1.106125   -9.014753  -0.232656    0.900102       0.9819
+91        S3            h4         feature_eligible          C_SR        8          8  1.205839   0.923875  -30.519760  -0.723558    0.964664       0.9819
+92        S3            h4         feature_eligible          C_NC        8          8  1.205839   1.243981    3.066099   0.080572    0.246436       0.9819
+93        S3  h1_secondary  full_grid_with_fallback          C_RL        8          8  0.521994   0.263250  -98.288489  -2.602731    1.000000       1.0000
+94        S3  h1_secondary  full_grid_with_fallback          C_SR        8          8  0.521994   0.536625    2.726402   0.439218    0.436956       1.0000
+95        S3  h1_secondary  full_grid_with_fallback          C_NC        8          8  0.521994   0.346748  -50.540045  -0.506326    0.983802       1.0000
+96        S3  h1_secondary         feature_eligible          C_RL        8          8  0.521994   0.263250  -98.288489  -2.602731    1.000000       1.0000
+97        S3  h1_secondary         feature_eligible          C_SR        8          8  0.521994   0.536625    2.726402   0.439218    0.436956       1.0000
+98        S3  h1_secondary         feature_eligible          C_NC        8          8  0.521994   0.346748  -50.540045  -0.506326    0.983802       1.0000
+99        S3  h4_secondary  full_grid_with_fallback          C_RL        5          5  1.307524   0.260200 -402.507314 -17.324468    1.000000       1.0000
+100       S3  h4_secondary  full_grid_with_fallback          C_SR        5          5  1.307524   1.012400  -29.150931  -0.345794    0.920008       1.0000
+101       S3  h4_secondary  full_grid_with_fallback          C_NC        5          5  1.307524   0.500866 -161.052667  -3.024882    1.000000       1.0000
+102       S3  h4_secondary         feature_eligible          C_RL        5          5  1.307524   0.260200 -402.507314 -17.324468    1.000000       1.0000
+103       S3  h4_secondary         feature_eligible          C_SR        5          5  1.307524   1.012400  -29.150931  -0.345794    0.920008       1.0000
+104       S3  h4_secondary         feature_eligible          C_NC        5          5  1.307524   0.500866 -161.052667  -3.024882    1.000000       1.0000
+cov {'EVE|full_grid_with_fallback': {'n_paired': 26, 'scheduled': 26, 'coverage': 1.0, 'n_targets': 26, 'n_years': 7, 'claim_operational_share': 0.6538461538461539, 'feature_avail_share': 0.8461538461538461, 'n_feature_eligible': 17, 'n_RL_eq_SR': 0}, 'EVE|feature_eligible': {'n_paired': 17, 'scheduled': 26, 'coverage': 0.6538461538461539, 'n_targets': 17, 'n_years': 6, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 17, 'n_RL_eq_SR': 0}, 'h1|full_grid_with_fallback': {'n_paired': 20, 'scheduled': 20, 'coverage': 1.0, 'n_targets': 20, 'n_years': 6, 'claim_operational_share': 0.55, 'feature_avail_share': 1.0, 'n_feature_eligible': 11, 'n_RL_eq_SR': 0}, 'h1|feature_eligible': {'n_paired': 11, 'scheduled': 20, 'coverage': 0.55, 'n_targets': 11, 'n_years': 4, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 11, 'n_RL_eq_SR': 0}, 'h4|full_grid_with_fallback': {'n_paired': 20, 'scheduled': 20, 'coverage': 1.0, 'n_targets': 20, 'n_years': 6, 'claim_operational_share': 0.4, 'feature_avail_share': 1.0, 'n_feature_eligible': 8, 'n_RL_eq_SR': 0}, 'h4|feature_eligible': {'n_paired': 8, 'scheduled': 20, 'coverage': 0.4, 'n_targets': 8, 'n_years': 3, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 8, 'n_RL_eq_SR': 0}, 'path|full_grid_with_fallback': {'n_paired': 180, 'scheduled': 180, 'coverage': 1.0}, 'path|feature_eligible': {'n_paired': 63, 'scheduled': 180, 'coverage': 0.35}, 'h1_secondary|full_grid_with_fallback': {'n_paired': 8, 'scheduled': 8, 'coverage': 1.0, 'n_targets': 8, 'n_years': 3, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 8, 'n_RL_eq_SR': 0}, 'h1_secondary|feature_eligible': {'n_paired': 8, 'scheduled': 8, 'coverage': 1.0, 'n_targets': 8, 'n_years': 3, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 8, 'n_RL_eq_SR': 0}, 'h4_secondary|full_grid_with_fallback': {'n_paired': 5, 'scheduled': 5, 'coverage': 1.0, 'n_targets': 5, 'n_years': 2, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 5, 'n_RL_eq_SR': 0}, 'h4_secondary|feature_eligible': {'n_paired': 5, 'scheduled': 5, 'coverage': 1.0, 'n_targets': 5, 'n_years': 2, 'claim_operational_share': 1.0, 'feature_avail_share': 1.0, 'n_feature_eligible': 5, 'n_RL_eq_SR': 0}}
+grid {'path_complete_nine_lead_origins': 20, 'path_origins_all_nine_fit': 3} clock {'rows': 336, 'disagreements': 0, 'rejected_after_cutoff': 0}

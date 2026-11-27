@@ -1,0 +1,5 @@
+sample,n,k_aug,df_resid,status,reason,raw_p
+2009Q1-2024Q2 primary,4,7,-3,insufficient_support,"n=4 < 12 or residual df=-3 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",1.0
+2009Q1-2024Q2 sensitivity (adds D00 derived Q4),10,7,3,insufficient_support,"n=10 < 12 or residual df=3 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",1.0
+2009Q1-2016Q4,1,7,-6,insufficient_support,"n=1 < 12 or residual df=-6 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",1.0
+2017Q1-2024Q2,3,7,-4,insufficient_support,"n=3 < 12 or residual df=-4 < 6 (7 parameters: intercept, 3 season dummies, prior change, 2 claim slopes)",1.0

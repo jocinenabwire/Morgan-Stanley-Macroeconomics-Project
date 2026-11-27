@@ -1,0 +1,18 @@
+(1) explicit-loop bootstrap, all 10000 draws
+  EVE C_SR D=-0.1120 p=0.00800 valid=10000
+  h1 C_F D=0.0069 p=0.57664 valid=10000
+  path PRL D=-0.2233 p=0.06709 valid=10000
+(2) PPNR identity max |PPNR_cand - (NII_agg + NIR_agg - NIE_agg)| = 8.700151710172577e-11
+(3) Q primary by lead (USD bn):
+   MAE_PPNR_F  MAE_PPNR_cand  MAE_NII_agg  MAE_NIR_minus_NIE_F
+h                                                             
+1      0.6822         0.6746       0.2488               0.6576
+2      0.7399         0.6835       0.2740               0.7063
+3      0.7361         0.6480       0.3182               0.6726
+4      0.6511         0.5741       0.2879               0.6198
+5      0.6850         0.5299       0.3099               0.6129
+6      0.5767         0.5681       0.4934               0.4415
+7      0.6219         0.8758       0.5850               0.6269
+8      0.7033         1.1541       0.6195               0.7299
+9      0.8173         1.1702       0.6985               0.8200
+(4) max target 2024 Q2 max origin 2024 Q1

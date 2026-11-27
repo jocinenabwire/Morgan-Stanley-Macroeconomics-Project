@@ -1,0 +1,4 @@
+component,MAE_candidate,MAE_same_regulatory_base_F,change_pct,limit_pct,pass
+NIR (F NIR + aug-minus-nc revision),1.270583,1.178500,7.813585,10,True
+NII (unchanged F),0.000000,0.000000,0.0,10,True
+NIE (unchanged F),0.000000,0.000000,0.0,10,True

@@ -1,0 +1,14 @@
+candidate,comparator,n,dMAE_bn,R2_candidate_vs_comparator,candidate_closer,comparator_closer,ties,slot,label
+candidate,twin,9,0.04303828154796202,-0.03643997733713711,1,6,2,"H-IB EVE, all 9 (fallbacks tie)",descriptive — test period previously used for F; no promotion possible
+candidate,RL,9,-0.02288775765165127,0.19055132654640705,5,2,2,"H-IB EVE, all 9 (fallbacks tie)",descriptive — test period previously used for F; no promotion possible
+candidate,SR,9,-0.2182210909849847,0.7609819418085281,7,2,0,"H-IB EVE, all 9 (fallbacks tie)",descriptive — test period previously used for F; no promotion possible
+candidate,twin,7,0.055334933418808296,-0.043911168701381564,1,6,0,"H-IB EVE, claim-active 7",descriptive — test period previously used for F; no promotion possible
+candidate,RL,7,-0.02942711698069453,0.21975199942143964,5,2,0,"H-IB EVE, claim-active 7",descriptive — test period previously used for F; no promotion possible
+candidate,SR,7,-0.20956997412355174,0.7370506616042072,5,2,0,"H-IB EVE, claim-active 7",descriptive — test period previously used for F; no promotion possible
+candidate,twin,9,-0.012531769720473929,0.14137015351765947,5,4,0,"H-NII h4 NII, 9",descriptive — test period previously used for F; no promotion possible
+candidate,RL,9,-0.22548309810856498,0.6877402105639139,8,1,0,"H-NII h4 NII, 9",descriptive — test period previously used for F; no promotion possible
+candidate,SR,9,-0.22548309810856498,0.6877402105639139,8,1,0,"H-NII h4 NII, 9",descriptive — test period previously used for F; no promotion possible
+candidate,twin,9,-0.02918583591514423,0.02756657608441815,5,4,0,"H-COMP path PPNR, 9",descriptive — test period previously used for F; no promotion possible
+candidate,RL,9,0.7646527532170777,-0.9532932616108842,0,9,0,"H-COMP path PPNR, 9",descriptive — test period previously used for F; no promotion possible
+candidate,SR,9,0.06443053099485585,-0.11016393060281882,4,5,0,"H-COMP path PPNR, 9",descriptive — test period previously used for F; no promotion possible
+candidate,F,9,-0.02918583591514423,0.02756657608441815,5,4,0,"H-COMP path PPNR, 9",descriptive — test period previously used for F; no promotion possible

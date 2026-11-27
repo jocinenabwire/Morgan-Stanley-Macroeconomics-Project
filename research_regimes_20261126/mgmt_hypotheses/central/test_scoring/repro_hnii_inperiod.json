@@ -1,0 +1,21 @@
+{
+  "origin": "2023 Q2",
+  "target": "2024 Q2",
+  "h": 4,
+  "grid": "Q_secondary_h4",
+  "n_rows": 24,
+  "fit_status_candidate": "fit",
+  "recomputed": {
+    "candidate_NII": 2.588207154179344,
+    "noclaim_NII": 3.1408299233170665,
+    "RL_NII": 2.662
+  },
+  "saved": {
+    "candidate_NII": 2.588207154179344,
+    "noclaim_NII": 3.1408299233170665,
+    "RL_NII": 2.662
+  },
+  "max_abs_diff": 0.0,
+  "pass_": true,
+  "note": "reproduces the saved training row only; the test-period H-NII forecasts use the B fallback, so these fits are custody records and are not admitted"
+}

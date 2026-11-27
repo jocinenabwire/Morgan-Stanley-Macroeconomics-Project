@@ -1,0 +1,15 @@
+script,input_or_output,read_mode,period_content,verdict
+research_training_20261122/followup/origin_model.R,data_splits/train_y9c_outcomes_2009Q1_2024Q2.csv,read.csv full,labels 2009Q1–2024Q2,SAFE by design (label file)
+origin_model.R,2025-Table_1A_Historic_Domestic.csv,read.csv nrows=194,Scenario table with Date column; 2025 macro levels lack as-published vintages (PROGRAM §6),UNSAFE: row-count bound on unverified order; gate by Date column
+origin_model.R,Morgan_Stanley_Balance_Sheet.csv,read.csv nrows=length(q),Date column; period coverage not verified,UNSAFE: row-count bound; gate by Date
+origin_model.R,y9c_source/Morgan_Stanley_Y9C_2009Q1_2026Q3_source.csv,read.csv nrows=length(q),Mixed-period 2009Q1–2026Q3 source (name),UNSAFE: mixed period read by row count; gate by ReportDate
+origin_model.R,results/ppnr_component_output_gaps_training/indicators.csv,read.csv full,Quarter column; period not verified,UNRESOLVED: check Quarter range
+origin_model.R,data_splits/training_macro/cycle_indicators/NFCICREDIT.csv,read.csv full,observation_date; likely extends past 2024Q2,UNSAFE: full read of mixed-period file
+origin_model.R,research_training_20261122/followup/philadelphia_real_gdp_vintages.csv,read.csv full,Vintage/Quarter; later vintages likely present (program: later comparative restatements),UNSAFE: full read; gate by Vintage ≤2024Q2
+origin_model.R,research_training_20261122/followup/philadelphia_real_gdp_2024Q2.csv,read.csv full,2024Q2 vintage,SAFE (single vintage)
+origin_model.R,data_splits/spf_training/spf_treasury_vintages.csv,read.csv full,Released column; later releases likely present,UNSAFE: full read; gate by Released
+origin_model.R,research_training_20261122/followup/spf_2024Q2.csv,read.csv full,2024Q2 release,SAFE (single release)
+alfred_control_inputs.R,research_training_20261122/followup/alfred_controls_vintages.csv,read.csv full,asserts max Vintage_date = 2024-06-30 and Observation < Vintage,SAFE by in-script assertion (asserted after read)
+s2_reproduce_F.R,research_training_20261122/followup/alfred_control_forecasts.csv,read.csv full (line 85),"Model, Origin, Target, Lead, NIR, NIR_actual, PPNR, PPNR_actual: outcome columns for all targets in file",UNSAFE: outcome payload read; do not use for model agents
+s2_reproduce_F.R,research_training_20261122/followup/frozen_macro_vintage_forecasts_2024Q2.csv,read.csv full (line 101),"Model, Date, II, IE, NIR, NIE: 2024Q2 forecast path (Dates to 2026Q3)",SAFE for forecast fields; scheduling dates only
+s2_reproduce_F.R,"writes model_2024Q2/d_fee_bridge/s2_F_cells_180.csv, s2_F_forecast_2024Q2.csv, s2_reproduction_checks.txt",write.csv / writeLines,Overwrites the saved F exports if run,Do not run without redirected output paths

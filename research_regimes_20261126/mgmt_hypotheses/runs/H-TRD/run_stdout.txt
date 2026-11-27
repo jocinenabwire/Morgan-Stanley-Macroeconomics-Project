@@ -1,0 +1,142 @@
+  family                   item     raw_p  applicable                                                                                                                                 note
+0  H-TRD      explanatory_claim  0.510306        True                                                                      HAC Wald chi2(2) two-sided, claim block (dlog shares, dlog VIX)
+1  H-TRD  explanatory_stability  0.596571        True                                                                    pooled interaction post2016 x claim block, HAC chi2(2), two-sided
+2  H-TRD            utility_EVE  0.631437        True  assumption_based_eve (deadline-assumed Y-9C) and association market clock; max over native RL/SR/NC + PPNR vs aggregate base and SR
+3  H-TRD             utility_h1  0.918808        True                                     association/Q pseudo-real-time; max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR
+4  H-TRD             utility_h4  0.924508        True                                     association/Q pseudo-real-time; max over native RL/SR/NC + PPNR vs F, aggregate RL, aggregate SR
+5  H-TRD           utility_path  0.987401        True   association/Q pseudo-real-time; max over PPNR vs F, aggregate RL, aggregate SR on the complete 9-lead grid; NIR guardrail separate
+   slot  gate1_coverage_support_assumption_clock  gate1_strict_PROGRAM_clock  gate2_comparators_guardrail_and_NC     raw_p
+0   EVE                                     True                       False                               False  0.631437
+1    h1                                     True                       False                               False  0.918808
+2    h4                                     True                       False                               False  0.924508
+3  path                                     True                       False                               False  0.987401
+{
+ "shares_slope": 2.201664854024005,
+ "shares_ci": [
+  -1.9932718046631508,
+  6.396601512711161
+ ],
+ "shares_expected": "+",
+ "shares_sign_matches": true,
+ "shares_ci_excludes_zero": false,
+ "vix_slope": -0.2749200673533383,
+ "vix_ci": [
+  -2.2559166698858775,
+  1.7060765351792009
+ ],
+ "vix_expected": "two-sided",
+ "vix_ci_excludes_zero": false
+}
+{
+ "quarters": 62,
+ "all_reconcile": true,
+ "all_complete": true,
+ "max_weekday_gap": 4,
+ "min_obs_days": 60
+}
+           grid  h  cells  fit  feature_eligible  feature_available
+0           EVE  1     26   26                26                 26
+1     Q_primary  1     20   20                20                 20
+2     Q_primary  2     20   20                20                 20
+3     Q_primary  3     20   20                20                 20
+4     Q_primary  4     20   20                20                 20
+5     Q_primary  5     20   20                20                 20
+6     Q_primary  6     20   20                20                 20
+7     Q_primary  7     20   20                20                 20
+8     Q_primary  8     20   20                20                 20
+9     Q_primary  9     20   20                20                 20
+10  Q_secondary  1      8    8                 8                  8
+11  Q_secondary  4      5    5                 5                  5
+            slot                  variant contrast_code  n_cells  n_targets  MAE_cand  MAE_bench   gain_pct    OOS_R2  p_onesided  valid_share
+0            EVE  full_grid_with_fallback          C_RL       26         26  0.454194   0.840500  45.961412  0.458526    0.000200          1.0
+1            EVE  full_grid_with_fallback          C_SR       26         26  0.454194   0.630654  27.980407  0.254598    0.024798          1.0
+2            EVE  full_grid_with_fallback          C_NC       26         26  0.454194   0.448926  -1.173467 -0.257292    0.527747          1.0
+3            EVE  full_grid_with_fallback         PBASE       26         26  0.712626   0.693846  -2.706574 -0.092534    0.631437          1.0
+4            EVE  full_grid_with_fallback           PSR       26         26  0.712626   0.832346  14.383504  0.180173    0.238376          1.0
+5            EVE  full_grid_with_fallback     NIR_GUARD       26         26  0.996108   1.042654   4.464204       NaN         NaN          NaN
+6            EVE         feature_eligible          C_RL       26         26  0.454194   0.840500  45.961412  0.458526    0.000200          1.0
+7            EVE         feature_eligible          C_SR       26         26  0.454194   0.630654  27.980407  0.254598    0.024798          1.0
+8            EVE         feature_eligible          C_NC       26         26  0.454194   0.448926  -1.173467 -0.257292    0.527747          1.0
+9            EVE         feature_eligible         PBASE       26         26  0.712626   0.693846  -2.706574 -0.092534    0.631437          1.0
+10           EVE         feature_eligible           PSR       26         26  0.712626   0.832346  14.383504  0.180173    0.238376          1.0
+11           EVE         feature_eligible     NIR_GUARD       26         26  0.996108   1.042654   4.464204       NaN         NaN          NaN
+12            h1  full_grid_with_fallback          C_RL       20         20  0.553162   0.863150  35.913584  0.395901    0.002000          1.0
+13            h1  full_grid_with_fallback          C_SR       20         20  0.553162   0.708350  21.908393  0.278737    0.150285          1.0
+14            h1  full_grid_with_fallback          C_NC       20         20  0.553162   0.553745   0.105320 -0.070037    0.502850          1.0
+15            h1  full_grid_with_fallback            PF       20         20  0.798011   0.682160 -16.982851 -0.546447    0.855214          1.0
+16            h1  full_grid_with_fallback           PRL       20         20  0.798011   0.573200 -39.220284 -0.938035    0.918808          1.0
+17            h1  full_grid_with_fallback           PSR       20         20  0.798011   0.738000  -8.131526 -0.222431    0.814919          1.0
+18            h1  full_grid_with_fallback     NIR_GUARD       20         20  1.035343   0.955176  -8.392921       NaN         NaN          NaN
+19            h1         feature_eligible          C_RL       20         20  0.553162   0.863150  35.913584  0.395901    0.002000          1.0
+20            h1         feature_eligible          C_SR       20         20  0.553162   0.708350  21.908393  0.278737    0.150285          1.0
+21            h1         feature_eligible          C_NC       20         20  0.553162   0.553745   0.105320 -0.070037    0.502850          1.0
+22            h1         feature_eligible            PF       20         20  0.798011   0.682160 -16.982851 -0.546447    0.855214          1.0
+23            h1         feature_eligible           PRL       20         20  0.798011   0.573200 -39.220284 -0.938035    0.918808          1.0
+24            h1         feature_eligible           PSR       20         20  0.798011   0.738000  -8.131526 -0.222431    0.814919          1.0
+25            h1         feature_eligible     NIR_GUARD       20         20  1.035343   0.955176  -8.392921       NaN         NaN          NaN
+26            h4  full_grid_with_fallback          C_RL       20         20  0.755171   0.758150   0.392912  0.070348    0.492851          1.0
+27            h4  full_grid_with_fallback          C_SR       20         20  0.755171   0.758150   0.392912  0.070348    0.492851          1.0
+28            h4  full_grid_with_fallback          C_NC       20         20  0.755171   0.732498  -3.095310  0.000057    0.675932          1.0
+29            h4  full_grid_with_fallback            PF       20         20  0.720239   0.651052 -10.626936 -0.139022    0.924508          1.0
+30            h4  full_grid_with_fallback           PRL       20         20  0.720239   0.900050  19.977880  0.347927    0.165683          1.0
+31            h4  full_grid_with_fallback           PSR       20         20  0.720239   0.900050  19.977880  0.347927    0.165683          1.0
+32            h4  full_grid_with_fallback     NIR_GUARD       20         20  1.196071   1.138005  -5.102416       NaN         NaN          NaN
+33            h4         feature_eligible          C_RL       20         20  0.755171   0.758150   0.392912  0.070348    0.492851          1.0
+34            h4         feature_eligible          C_SR       20         20  0.755171   0.758150   0.392912  0.070348    0.492851          1.0
+35            h4         feature_eligible          C_NC       20         20  0.755171   0.732498  -3.095310  0.000057    0.675932          1.0
+36            h4         feature_eligible            PF       20         20  0.720239   0.651052 -10.626936 -0.139022    0.924508          1.0
+37            h4         feature_eligible           PRL       20         20  0.720239   0.900050  19.977880  0.347927    0.165683          1.0
+38            h4         feature_eligible           PSR       20         20  0.720239   0.900050  19.977880  0.347927    0.165683          1.0
+39            h4         feature_eligible     NIR_GUARD       20         20  1.196071   1.138005  -5.102416       NaN         NaN          NaN
+40          path  full_grid_with_fallback            PF      180         28  0.721997   0.677033  -6.641349 -0.106787    0.987401          1.0
+41          path  full_grid_with_fallback           PRL      180         28  0.721997   0.970919  25.637742  0.461946    0.024298          1.0
+42          path  full_grid_with_fallback           PSR      180         28  0.721997   0.979976  26.325064  0.471336    0.032897          1.0
+43          path  full_grid_with_fallback     NIR_GUARD      180         28  1.031307   1.044900   1.300806       NaN         NaN          NaN
+44          path         feature_eligible            PF      180         28  0.721997   0.677033  -6.641349 -0.106787    0.987401          1.0
+45          path         feature_eligible           PRL      180         28  0.721997   0.970919  25.637742  0.461946    0.024298          1.0
+46          path         feature_eligible           PSR      180         28  0.721997   0.979976  26.325064  0.471336    0.032897          1.0
+47          path         feature_eligible     NIR_GUARD      180         28  1.031307   1.044900   1.300806       NaN         NaN          NaN
+48  h1_secondary  full_grid_with_fallback          C_RL        8          8  0.313022   0.626625  50.046366  0.831289    0.000100          1.0
+49  h1_secondary  full_grid_with_fallback          C_SR        8          8  0.313022   0.397625  21.277093  0.482622    0.200680          1.0
+50  h1_secondary  full_grid_with_fallback          C_NC        8          8  0.313022   0.291371  -7.430893  0.257102    0.747625          1.0
+51  h1_secondary         feature_eligible          C_RL        8          8  0.313022   0.626625  50.046366  0.831289    0.000100          1.0
+52  h1_secondary         feature_eligible          C_SR        8          8  0.313022   0.397625  21.277093  0.482622    0.200680          1.0
+53  h1_secondary         feature_eligible          C_NC        8          8  0.313022   0.291371  -7.430893  0.257102    0.747625          1.0
+54  h4_secondary  full_grid_with_fallback          C_RL        5          5  0.346451   0.239200 -44.837463 -0.871197    1.000000          1.0
+55  h4_secondary  full_grid_with_fallback          C_SR        5          5  0.346451   0.239200 -44.837463 -0.871197    1.000000          1.0
+56  h4_secondary  full_grid_with_fallback          C_NC        5          5  0.346451   0.277534 -24.831911  0.127904    0.878312          1.0
+57  h4_secondary         feature_eligible          C_RL        5          5  0.346451   0.239200 -44.837463 -0.871197    1.000000          1.0
+58  h4_secondary         feature_eligible          C_SR        5          5  0.346451   0.239200 -44.837463 -0.871197    1.000000          1.0
+59  h4_secondary         feature_eligible          C_NC        5          5  0.346451   0.277534 -24.831911  0.127904    0.878312          1.0
+{
+ "EVE": {
+  "n": 26,
+  "D_MAE_candidate_minus_nc": 0.005268003316720893,
+  "gain_pct": -1.1734672148383947
+ },
+ "h1": {
+  "n": 20,
+  "D_MAE_candidate_minus_nc": -0.0005832041154179013,
+  "gain_pct": 0.1053199592698498
+ },
+ "h4": {
+  "n": 20,
+  "D_MAE_candidate_minus_nc": 0.022673086615168425,
+  "gain_pct": -3.095310155966346
+ },
+ "path": {
+  "n": 180,
+  "D_MAE_candidate_minus_nc": 0.06307111419220413,
+  "gain_pct": -10.42664981165825
+ },
+ "h1_secondary": {
+  "n": 8,
+  "D_MAE_candidate_minus_nc": 0.021651431886441863,
+  "gain_pct": -7.430892933956036
+ },
+ "h4_secondary": {
+  "n": 5,
+  "D_MAE_candidate_minus_nc": 0.06891703910035102,
+  "gain_pct": -24.83191112780432
+ }
+}
